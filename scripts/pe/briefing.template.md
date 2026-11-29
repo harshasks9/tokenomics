@@ -153,6 +153,8 @@ Together they combine the largest controlled books, the strongest operating team
 | Australia/NZ | Pacific Equity Partners |
 | Southeast Asia | Navis |
 
+This list departs from the dashboard's algorithmic "engage" ranking in one deliberate way. That ranking also places ChrysCapital and Kedaara in its top ten, but each holds control of only two of its companies. They are better approached company by company. MBK (Korea and Japan), Pacific Equity Partners (Australia) and Integral (a Japanese DX office already running generative-AI rollouts) take their places, adding control-heavy books in markets the global platforms cover thinly.
+
 The next five are Unison (Japan healthcare platform), CVC (multi-vendor AI programme), BGH, Advent and Kedaara. **KKR almost certainly belongs in the first ten** on scale, but its holdings could not be verified here, so it is a "verify first" priority rather than a ranked one.
 
 **Ten micro-vertical clusters:**

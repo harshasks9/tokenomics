@@ -180,6 +180,19 @@ export function AiView({ ctx }: { ctx: Ctx }) {
   const y = (v: number) => H - P - (Math.sqrt(v / maxAi)) * (H - P - 16);
   const r = (m: MicroVertical) => 4 + Math.sqrt(m.stats.n) * 2.2;
   const wl = new Map(d.workloads.map((w) => [w.id, w]));
+  // Direct labels for the strongest dots only, skipping any that would collide with one already placed.
+  const placed: { x: number; y: number; w: number }[] = [];
+  const labels = [...mvs].sort((a, b) => b.scores.composite - a.scores.composite).slice(0, 14).flatMap((m) => {
+    const cx = x(m.scores.repeat), cy = y(m.aiAdj.total[1]);
+    const text = m.name.length > 30 ? `${m.name.slice(0, 29)}…` : m.name;
+    const w = text.length * 6.2;
+    const right = cx > W * 0.62;
+    const lx = right ? cx - r(m) - 4 : cx + r(m) + 4;
+    const box = { x: right ? lx - w : lx, y: cy, w };
+    if (placed.some((p) => Math.abs(p.y - box.y) < 13 && box.x < p.x + p.w && p.x < box.x + box.w)) return [];
+    placed.push(box);
+    return [{ id: m.id, x: lx, y: cy + 4, anchor: (right ? "end" : "start") as "end" | "start", text }];
+  }).slice(0, 8);
   return (
     <div className="pe-grid" style={{ gap: 16 }}>
       <div className="pe-card">
@@ -196,7 +209,7 @@ export function AiView({ ctx }: { ctx: Ctx }) {
                 onMouseMove={(e) => tip.show(e, <div><b>{m.name}</b><div>{m.stats.n} companies · {m.stats.nFirms} sponsors · {m.stats.nCountries} countries</div><div>AI base {fmtUsdM(m.aiAdj.total[1])}/yr (incl. estimates) · repeatability {m.scores.repeat}</div></div>)}
                 onMouseLeave={tip.hide} onClick={() => ctx.push({ kind: "mv", id: m.id })} onKeyDown={(e) => { if (e.key === "Enter") ctx.push({ kind: "mv", id: m.id }); }} />
             ))}
-            {mvs.slice(0, 10).map((m) => <text key={m.id} x={x(m.scores.repeat) + r(m) + 3} y={y(m.aiAdj.total[1]) + 4} style={{ fill: "var(--ink)" }}>{m.name.length > 28 ? `${m.name.slice(0, 27)}…` : m.name}</text>)}
+            {labels.map((l) => <text key={l.id} x={l.x} y={l.y} textAnchor={l.anchor} style={{ fill: "var(--ink)" }}>{l.text}</text>)}
           </svg>
         </div>
         {tip.node}
