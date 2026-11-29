@@ -2,13 +2,17 @@
   "note": "Manual entity resolution and scope decisions. Every entry carries its reason.",
   "merge": {
     "Busybees Logistics Solutions": "XpressBees",
-    "Lumina CloudInfra": "AirTrunk"
+    "Lumina CloudInfra": "AirTrunk",
+    "George Clinical": "Emerald Clinical Trials"
   },
   "merge_reasons": {
     "Busybees Logistics Solutions": "Busybees Logistics Solutions is the legal entity behind XpressBees (B12 research note).",
-    "Lumina CloudInfra": "Lumina CloudInfra was combined into AirTrunk; it is not an exit (B12 research note)."
+    "Lumina CloudInfra": "Lumina CloudInfra was combined into AirTrunk; it is not an exit (B12 research note).",
+    "George Clinical": "George Clinical was renamed Emerald Clinical Trials (B15 research note)."
   },
-  "drop": ["Crown Resorts"],
+  "drop": [
+    "Crown Resorts"
+  ],
   "drop_reasons": {
     "Crown Resorts": "Held by Blackstone real-estate funds; real-estate fund holdings are out of scope."
   },
