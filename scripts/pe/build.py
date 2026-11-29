@@ -831,6 +831,7 @@ def main():
     os.makedirs(os.path.join(LIB, "build"), exist_ok=True)
     with open(os.path.join(LIB, "build", "audit.json"), "w", encoding="utf-8") as fh:
         json.dump({"generated": AS_OF, "merges": merges, "warnings": sorted(set(warnings)), "fetch": fetch_notes,
+                   "all_keys": sorted(p["key"] for p in pcs),
                    "classify_queue": [{"key": p["key"], "name": p["name"], "hq": p["hq"], "desc": p["desc"], "sector": p["sector_hint"], "bm": p["bm_hint"]} for p in pcs if p["mv"] == "MV-000"]},
                   fh, ensure_ascii=False, indent=1)
     import exports  # noqa: E402  (sibling module)

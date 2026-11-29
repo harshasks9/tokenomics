@@ -1,8 +1,8 @@
 {
- "version": "1.0",
+ "version": "1.1",
  "mvs": [
   {
-   "id": "MV-001",
+   "id": "MV-hosp",
    "code": "hosp",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -17,7 +17,7 @@
    "growth": null
   },
   {
-   "id": "MV-002",
+   "id": "MV-eldc",
    "code": "eldc",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -32,7 +32,7 @@
    "growth": null
   },
   {
-   "id": "MV-003",
+   "id": "MV-dent",
    "code": "dent",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -47,7 +47,7 @@
    "growth": null
   },
   {
-   "id": "MV-004",
+   "id": "MV-phar",
    "code": "phar",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -62,7 +62,7 @@
    "growth": null
   },
   {
-   "id": "MV-005",
+   "id": "MV-hcops",
    "code": "hcops",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -77,7 +77,7 @@
    "growth": null
   },
   {
-   "id": "MV-006",
+   "id": "MV-vet",
    "code": "vet",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -92,7 +92,7 @@
    "growth": null
   },
   {
-   "id": "MV-007",
+   "id": "MV-cdmo",
    "code": "cdmo",
    "l1": "Healthcare",
    "l2": "Life sciences",
@@ -107,7 +107,7 @@
    "growth": null
   },
   {
-   "id": "MV-008",
+   "id": "MV-cro",
    "code": "cro",
    "l1": "Healthcare",
    "l2": "Life sciences",
@@ -122,7 +122,7 @@
    "growth": null
   },
   {
-   "id": "MV-009",
+   "id": "MV-bgen",
    "code": "bgen",
    "l1": "Healthcare",
    "l2": "Pharmaceuticals",
@@ -137,7 +137,7 @@
    "growth": null
   },
   {
-   "id": "MV-010",
+   "id": "MV-estb",
    "code": "estb",
    "l1": "Healthcare",
    "l2": "Pharmaceuticals",
@@ -152,7 +152,7 @@
    "growth": null
   },
   {
-   "id": "MV-011",
+   "id": "MV-otc",
    "code": "otc",
    "l1": "Healthcare",
    "l2": "Pharmaceuticals",
@@ -167,7 +167,7 @@
    "growth": null
   },
   {
-   "id": "MV-012",
+   "id": "MV-meddev",
    "code": "meddev",
    "l1": "Healthcare",
    "l2": "Medtech",
@@ -182,7 +182,7 @@
    "growth": null
   },
   {
-   "id": "MV-013",
+   "id": "MV-dentd",
    "code": "dentd",
    "l1": "Healthcare",
    "l2": "Medtech",
@@ -197,7 +197,7 @@
    "growth": null
   },
   {
-   "id": "MV-014",
+   "id": "MV-lsinst",
    "code": "lsinst",
    "l1": "Healthcare",
    "l2": "Medtech",
@@ -212,7 +212,7 @@
    "growth": null
   },
   {
-   "id": "MV-015",
+   "id": "MV-aidx",
    "code": "aidx",
    "l1": "Healthcare",
    "l2": "Medtech",
@@ -227,7 +227,7 @@
    "growth": null
   },
   {
-   "id": "MV-016",
+   "id": "MV-edufin",
    "code": "edufin",
    "l1": "Financial services",
    "l2": "Lending",
@@ -242,7 +242,7 @@
    "growth": null
   },
   {
-   "id": "MV-017",
+   "id": "MV-hfc",
    "code": "hfc",
    "l1": "Financial services",
    "l2": "Lending",
@@ -257,7 +257,7 @@
    "growth": null
   },
   {
-   "id": "MV-018",
+   "id": "MV-msme",
    "code": "msme",
    "l1": "Financial services",
    "l2": "Lending",
@@ -272,7 +272,7 @@
    "growth": null
   },
   {
-   "id": "MV-019",
+   "id": "MV-bank",
    "code": "bank",
    "l1": "Financial services",
    "l2": "Banking",
@@ -287,7 +287,7 @@
    "growth": null
   },
   {
-   "id": "MV-020",
+   "id": "MV-pay",
    "code": "pay",
    "l1": "Financial services",
    "l2": "Payments",
@@ -302,7 +302,7 @@
    "growth": null
   },
   {
-   "id": "MV-021",
+   "id": "MV-life",
    "code": "life",
    "l1": "Financial services",
    "l2": "Insurance",
@@ -317,7 +317,7 @@
    "growth": null
   },
   {
-   "id": "MV-022",
+   "id": "MV-exch",
    "code": "exch",
    "l1": "Financial services",
    "l2": "Market infrastructure",
@@ -332,7 +332,7 @@
    "growth": null
   },
   {
-   "id": "MV-023",
+   "id": "MV-am",
    "code": "am",
    "l1": "Financial services",
    "l2": "Asset management",
@@ -347,7 +347,7 @@
    "growth": null
   },
   {
-   "id": "MV-024",
+   "id": "MV-credit",
    "code": "credit",
    "l1": "Financial services",
    "l2": "Information services",
@@ -362,7 +362,7 @@
    "growth": null
   },
   {
-   "id": "MV-025",
+   "id": "MV-bosaas",
    "code": "bosaas",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -377,7 +377,7 @@
    "growth": null
   },
   {
-   "id": "MV-026",
+   "id": "MV-datasw",
    "code": "datasw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -392,7 +392,7 @@
    "growth": null
   },
   {
-   "id": "MV-027",
+   "id": "MV-si",
    "code": "si",
    "l1": "Technology",
    "l2": "IT services",
@@ -407,7 +407,7 @@
    "growth": null
   },
   {
-   "id": "MV-028",
+   "id": "MV-offs",
    "code": "offs",
    "l1": "Technology",
    "l2": "IT services",
@@ -422,7 +422,7 @@
    "growth": null
   },
   {
-   "id": "MV-029",
+   "id": "MV-bizinfo",
    "code": "bizinfo",
    "l1": "Technology",
    "l2": "Information platforms",
@@ -437,7 +437,7 @@
    "growth": null
   },
   {
-   "id": "MV-030",
+   "id": "MV-semi",
    "code": "semi",
    "l1": "Technology",
    "l2": "Semiconductors",
@@ -452,7 +452,7 @@
    "growth": null
   },
   {
-   "id": "MV-031",
+   "id": "MV-its",
    "code": "its",
    "l1": "Technology",
    "l2": "Public-sector technology",
@@ -467,7 +467,7 @@
    "growth": null
   },
   {
-   "id": "MV-032",
+   "id": "MV-pcb",
    "code": "pcb",
    "l1": "Industrials",
    "l2": "Electronics manufacturing",
@@ -482,7 +482,7 @@
    "growth": null
   },
   {
-   "id": "MV-033",
+   "id": "MV-prec",
    "code": "prec",
    "l1": "Industrials",
    "l2": "Precision manufacturing",
@@ -497,7 +497,7 @@
    "growth": null
   },
   {
-   "id": "MV-034",
+   "id": "MV-inst",
    "code": "inst",
    "l1": "Industrials",
    "l2": "Precision instruments",
@@ -512,7 +512,7 @@
    "growth": null
   },
   {
-   "id": "MV-035",
+   "id": "MV-auto",
    "code": "auto",
    "l1": "Industrials",
    "l2": "Automotive",
@@ -527,7 +527,7 @@
    "growth": null
   },
   {
-   "id": "MV-036",
+   "id": "MV-indeq",
    "code": "indeq",
    "l1": "Industrials",
    "l2": "Industrial machinery & equipment",
@@ -542,7 +542,7 @@
    "growth": null
   },
   {
-   "id": "MV-037",
+   "id": "MV-bldg",
    "code": "bldg",
    "l1": "Industrials",
    "l2": "Building products",
@@ -557,7 +557,7 @@
    "growth": null
   },
   {
-   "id": "MV-038",
+   "id": "MV-const",
    "code": "const",
    "l1": "Industrials",
    "l2": "Construction",
@@ -572,7 +572,7 @@
    "growth": null
   },
   {
-   "id": "MV-039",
+   "id": "MV-aero",
    "code": "aero",
    "l1": "Industrials",
    "l2": "Aerospace",
@@ -587,7 +587,7 @@
    "growth": null
   },
   {
-   "id": "MV-040",
+   "id": "MV-batt",
    "code": "batt",
    "l1": "Industrials",
    "l2": "Energy transition",
@@ -602,7 +602,7 @@
    "growth": null
   },
   {
-   "id": "MV-041",
+   "id": "MV-chem",
    "code": "chem",
    "l1": "Materials",
    "l2": "Chemicals",
@@ -617,7 +617,7 @@
    "growth": null
   },
   {
-   "id": "MV-042",
+   "id": "MV-metal",
    "code": "metal",
    "l1": "Materials",
    "l2": "Metals & packaging",
@@ -632,7 +632,7 @@
    "growth": null
   },
   {
-   "id": "MV-043",
+   "id": "MV-biof",
    "code": "biof",
    "l1": "Energy & infrastructure",
    "l2": "Energy",
@@ -647,7 +647,7 @@
    "growth": null
   },
   {
-   "id": "MV-044",
+   "id": "MV-dc",
    "code": "dc",
    "l1": "Energy & infrastructure",
    "l2": "Digital infrastructure",
@@ -662,7 +662,7 @@
    "growth": null
   },
   {
-   "id": "MV-045",
+   "id": "MV-waste",
    "code": "waste",
    "l1": "Energy & infrastructure",
    "l2": "Environmental services",
@@ -677,7 +677,7 @@
    "growth": null
   },
   {
-   "id": "MV-046",
+   "id": "MV-park",
    "code": "park",
    "l1": "Energy & infrastructure",
    "l2": "Transport infrastructure",
@@ -692,7 +692,7 @@
    "growth": null
   },
   {
-   "id": "MV-047",
+   "id": "MV-staff",
    "code": "staff",
    "l1": "Business services",
    "l2": "Staffing & HR services",
@@ -707,7 +707,7 @@
    "growth": null
   },
   {
-   "id": "MV-048",
+   "id": "MV-salesm",
    "code": "salesm",
    "l1": "Business services",
    "l2": "Sales & marketing services",
@@ -722,7 +722,7 @@
    "growth": null
   },
   {
-   "id": "MV-049",
+   "id": "MV-facil",
    "code": "facil",
    "l1": "Business services",
    "l2": "Facility & workplace services",
@@ -737,7 +737,7 @@
    "growth": null
   },
   {
-   "id": "MV-050",
+   "id": "MV-corp",
    "code": "corp",
    "l1": "Business services",
    "l2": "Professional services",
@@ -752,7 +752,7 @@
    "growth": null
   },
   {
-   "id": "MV-051",
+   "id": "MV-3pl",
    "code": "3pl",
    "l1": "Logistics",
    "l2": "Logistics services",
@@ -767,7 +767,7 @@
    "growth": null
   },
   {
-   "id": "MV-052",
+   "id": "MV-xpress",
    "code": "xpress",
    "l1": "Logistics",
    "l2": "Logistics services",
@@ -782,7 +782,7 @@
    "growth": null
   },
   {
-   "id": "MV-053",
+   "id": "MV-qsr",
    "code": "qsr",
    "l1": "Consumer",
    "l2": "Food service",
@@ -797,7 +797,7 @@
    "growth": null
   },
   {
-   "id": "MV-054",
+   "id": "MV-cafe",
    "code": "cafe",
    "l1": "Consumer",
    "l2": "Food service",
@@ -812,7 +812,7 @@
    "growth": null
   },
   {
-   "id": "MV-055",
+   "id": "MV-food",
    "code": "food",
    "l1": "Consumer",
    "l2": "Food & beverage",
@@ -827,7 +827,7 @@
    "growth": null
   },
   {
-   "id": "MV-056",
+   "id": "MV-fash",
    "code": "fash",
    "l1": "Consumer",
    "l2": "Apparel & accessories",
@@ -842,7 +842,7 @@
    "growth": null
   },
   {
-   "id": "MV-057",
+   "id": "MV-jewel",
    "code": "jewel",
    "l1": "Consumer",
    "l2": "Apparel & accessories",
@@ -857,7 +857,7 @@
    "growth": null
   },
   {
-   "id": "MV-058",
+   "id": "MV-beauty",
    "code": "beauty",
    "l1": "Consumer",
    "l2": "Beauty & personal care",
@@ -872,7 +872,7 @@
    "growth": null
   },
   {
-   "id": "MV-059",
+   "id": "MV-supp",
    "code": "supp",
    "l1": "Consumer",
    "l2": "Beauty & personal care",
@@ -887,7 +887,7 @@
    "growth": null
   },
   {
-   "id": "MV-060",
+   "id": "MV-persvc",
    "code": "persvc",
    "l1": "Consumer",
    "l2": "Consumer services",
@@ -902,7 +902,7 @@
    "growth": null
   },
   {
-   "id": "MV-061",
+   "id": "MV-spret",
    "code": "spret",
    "l1": "Consumer",
    "l2": "Retail",
@@ -917,7 +917,7 @@
    "growth": null
   },
   {
-   "id": "MV-062",
+   "id": "MV-appl",
    "code": "appl",
    "l1": "Consumer",
    "l2": "Consumer durables",
@@ -932,7 +932,7 @@
    "growth": null
   },
   {
-   "id": "MV-063",
+   "id": "MV-toys",
    "code": "toys",
    "l1": "Consumer",
    "l2": "Leisure products",
@@ -947,7 +947,7 @@
    "growth": null
   },
   {
-   "id": "MV-064",
+   "id": "MV-ecom",
    "code": "ecom",
    "l1": "Consumer",
    "l2": "Consumer internet",
@@ -962,7 +962,7 @@
    "growth": null
   },
   {
-   "id": "MV-065",
+   "id": "MV-ent",
    "code": "ent",
    "l1": "Consumer",
    "l2": "Media & entertainment",
@@ -977,7 +977,7 @@
    "growth": null
   },
   {
-   "id": "MV-066",
+   "id": "MV-hotel",
    "code": "hotel",
    "l1": "Consumer",
    "l2": "Hospitality & leisure",
@@ -992,7 +992,7 @@
    "growth": null
   },
   {
-   "id": "MV-067",
+   "id": "MV-resi",
    "code": "resi",
    "l1": "Real estate services",
    "l2": "Property services",
@@ -1007,7 +1007,7 @@
    "growth": null
   },
   {
-   "id": "MV-068",
+   "id": "MV-stud",
    "code": "stud",
    "l1": "Real estate services",
    "l2": "Property services",
@@ -1022,7 +1022,7 @@
    "growth": null
   },
   {
-   "id": "MV-069",
+   "id": "MV-flex",
    "code": "flex",
    "l1": "Real estate services",
    "l2": "Property services",
@@ -1037,7 +1037,7 @@
    "growth": null
   },
   {
-   "id": "MV-070",
+   "id": "MV-care",
    "code": "care",
    "l1": "Education & social services",
    "l2": "Social services",
@@ -1052,7 +1052,7 @@
    "growth": null
   },
   {
-   "id": "MV-071",
+   "id": "MV-lang",
    "code": "lang",
    "l1": "Education & social services",
    "l2": "Education",
@@ -1067,7 +1067,7 @@
    "growth": null
   },
   {
-   "id": "MV-072",
+   "id": "MV-k12",
    "code": "k12",
    "l1": "Education & social services",
    "l2": "Education",
@@ -1082,7 +1082,7 @@
    "growth": null
   },
   {
-   "id": "MV-073",
+   "id": "MV-tert",
    "code": "tert",
    "l1": "Education & social services",
    "l2": "Education",
@@ -1097,7 +1097,7 @@
    "growth": null
   },
   {
-   "id": "MV-074",
+   "id": "MV-edtech",
    "code": "edtech",
    "l1": "Education & social services",
    "l2": "Education",
@@ -1112,7 +1112,7 @@
    "growth": null
   },
   {
-   "id": "MV-075",
+   "id": "MV-allied",
    "code": "allied",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1127,7 +1127,7 @@
    "growth": null
   },
   {
-   "id": "MV-076",
+   "id": "MV-hcsw",
    "code": "hcsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -1142,7 +1142,7 @@
    "growth": null
   },
   {
-   "id": "MV-077",
+   "id": "MV-fleet",
    "code": "fleet",
    "l1": "Financial services",
    "l2": "Leasing",
@@ -1157,7 +1157,7 @@
    "growth": null
   },
   {
-   "id": "MV-078",
+   "id": "MV-wealth",
    "code": "wealth",
    "l1": "Financial services",
    "l2": "Wealth management",
@@ -1172,7 +1172,7 @@
    "growth": null
   },
   {
-   "id": "MV-079",
+   "id": "MV-restor",
    "code": "restor",
    "l1": "Business services",
    "l2": "Property & insurance services",
@@ -1187,7 +1187,7 @@
    "growth": null
   },
   {
-   "id": "MV-080",
+   "id": "MV-traffic",
    "code": "traffic",
    "l1": "Business services",
    "l2": "Field services",
@@ -1202,7 +1202,7 @@
    "growth": null
   },
   {
-   "id": "MV-081",
+   "id": "MV-mro",
    "code": "mro",
    "l1": "Industrials",
    "l2": "Industrial distribution",
@@ -1217,7 +1217,7 @@
    "growth": null
   },
   {
-   "id": "MV-082",
+   "id": "MV-energy",
    "code": "energy",
    "l1": "Energy & infrastructure",
    "l2": "Energy",
@@ -1232,7 +1232,7 @@
    "growth": null
   },
   {
-   "id": "MV-083",
+   "id": "MV-agri",
    "code": "agri",
    "l1": "Energy & infrastructure",
    "l2": "Agriculture",
@@ -1247,7 +1247,7 @@
    "growth": null
   },
   {
-   "id": "MV-084",
+   "id": "MV-seniorl",
    "code": "seniorl",
    "l1": "Real estate services",
    "l2": "Property services",
@@ -1262,7 +1262,7 @@
    "growth": null
   },
   {
-   "id": "MV-085",
+   "id": "MV-venue",
    "code": "venue",
    "l1": "Consumer",
    "l2": "Hospitality & leisure",
@@ -1277,7 +1277,7 @@
    "growth": null
   },
   {
-   "id": "MV-086",
+   "id": "MV-variety",
    "code": "variety",
    "l1": "Consumer",
    "l2": "Retail",
@@ -1292,7 +1292,7 @@
    "growth": null
   },
   {
-   "id": "MV-087",
+   "id": "MV-pack",
    "code": "pack",
    "l1": "Materials",
    "l2": "Packaging",
@@ -1307,7 +1307,7 @@
    "growth": null
   },
   {
-   "id": "MV-088",
+   "id": "MV-vehfin",
    "code": "vehfin",
    "l1": "Financial services",
    "l2": "Lending",
@@ -1322,7 +1322,7 @@
    "growth": null
   },
   {
-   "id": "MV-089",
+   "id": "MV-ride",
    "code": "ride",
    "l1": "Consumer",
    "l2": "Consumer internet",
@@ -1337,7 +1337,7 @@
    "growth": null
   },
   {
-   "id": "MV-090",
+   "id": "MV-travel",
    "code": "travel",
    "l1": "Consumer",
    "l2": "Travel",
@@ -1352,7 +1352,7 @@
    "growth": null
   },
   {
-   "id": "MV-091",
+   "id": "MV-hvymach",
    "code": "hvymach",
    "l1": "Industrials",
    "l2": "Industrial machinery & equipment",
@@ -1367,7 +1367,7 @@
    "growth": null
   },
   {
-   "id": "MV-092",
+   "id": "MV-hcpmkt",
    "code": "hcpmkt",
    "l1": "Healthcare",
    "l2": "Healthcare information & services",
@@ -1382,7 +1382,7 @@
    "growth": null
   },
   {
-   "id": "MV-093",
+   "id": "MV-secmon",
    "code": "secmon",
    "l1": "Business services",
    "l2": "Security services",
@@ -1397,7 +1397,7 @@
    "growth": null
   },
   {
-   "id": "MV-094",
+   "id": "MV-cybsvc",
    "code": "cybsvc",
    "l1": "Technology",
    "l2": "IT services",
@@ -1412,7 +1412,7 @@
    "growth": null
   },
   {
-   "id": "MV-095",
+   "id": "MV-jobplat",
    "code": "jobplat",
    "l1": "Business services",
    "l2": "Staffing & HR services",
@@ -1427,7 +1427,7 @@
    "growth": null
   },
   {
-   "id": "MV-096",
+   "id": "MV-elt",
    "code": "elt",
    "l1": "Education & social services",
    "l2": "Education",
@@ -1442,7 +1442,7 @@
    "growth": null
   },
   {
-   "id": "MV-097",
+   "id": "MV-gamesvc",
    "code": "gamesvc",
    "l1": "Technology",
    "l2": "IT services",
@@ -1457,7 +1457,7 @@
    "growth": null
   },
   {
-   "id": "MV-098",
+   "id": "MV-rcm",
    "code": "rcm",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1472,7 +1472,7 @@
    "growth": null
   },
   {
-   "id": "MV-099",
+   "id": "MV-assess",
    "code": "assess",
    "l1": "Education & social services",
    "l2": "Education",
@@ -1487,7 +1487,7 @@
    "growth": null
   },
   {
-   "id": "MV-100",
+   "id": "MV-finsw",
    "code": "finsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -1502,7 +1502,7 @@
    "growth": null
   },
   {
-   "id": "MV-101",
+   "id": "MV-secsw",
    "code": "secsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -1517,7 +1517,7 @@
    "growth": null
   },
   {
-   "id": "MV-102",
+   "id": "MV-autosw",
    "code": "autosw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -1532,7 +1532,7 @@
    "growth": null
   },
   {
-   "id": "MV-103",
+   "id": "MV-funeral",
    "code": "funeral",
    "l1": "Consumer",
    "l2": "Consumer services",
@@ -1547,7 +1547,7 @@
    "growth": null
   },
   {
-   "id": "MV-104",
+   "id": "MV-ivf",
    "code": "ivf",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1562,7 +1562,7 @@
    "growth": null
   },
   {
-   "id": "MV-105",
+   "id": "MV-dximg",
    "code": "dximg",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1577,7 +1577,7 @@
    "growth": null
   },
   {
-   "id": "MV-106",
+   "id": "MV-specnet",
    "code": "specnet",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1592,7 +1592,7 @@
    "growth": null
   },
   {
-   "id": "MV-107",
+   "id": "MV-gp",
    "code": "gp",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1607,7 +1607,7 @@
    "growth": null
   },
   {
-   "id": "MV-108",
+   "id": "MV-epharm",
    "code": "epharm",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1622,7 +1622,7 @@
    "growth": null
   },
   {
-   "id": "MV-109",
+   "id": "MV-meddist",
    "code": "meddist",
    "l1": "Healthcare",
    "l2": "Healthcare distribution",
@@ -1637,7 +1637,7 @@
    "growth": null
   },
   {
-   "id": "MV-110",
+   "id": "MV-aesth",
    "code": "aesth",
    "l1": "Healthcare",
    "l2": "Medtech",
@@ -1652,7 +1652,7 @@
    "growth": null
   },
   {
-   "id": "MV-111",
+   "id": "MV-dlend",
    "code": "dlend",
    "l1": "Financial services",
    "l2": "Lending",
@@ -1667,7 +1667,7 @@
    "growth": null
   },
   {
-   "id": "MV-112",
+   "id": "MV-mfi",
    "code": "mfi",
    "l1": "Financial services",
    "l2": "Lending",
@@ -1682,7 +1682,7 @@
    "growth": null
   },
   {
-   "id": "MV-113",
+   "id": "MV-infrafin",
    "code": "infrafin",
    "l1": "Financial services",
    "l2": "Lending",
@@ -1697,7 +1697,7 @@
    "growth": null
   },
   {
-   "id": "MV-114",
+   "id": "MV-merch",
    "code": "merch",
    "l1": "Financial services",
    "l2": "Payments",
@@ -1712,7 +1712,7 @@
    "growth": null
   },
   {
-   "id": "MV-115",
+   "id": "MV-telco",
    "code": "telco",
    "l1": "Media & telecom",
    "l2": "Telecom",
@@ -1727,7 +1727,7 @@
    "growth": null
   },
   {
-   "id": "MV-116",
+   "id": "MV-groc",
    "code": "groc",
    "l1": "Consumer",
    "l2": "Retail",
@@ -1742,7 +1742,7 @@
    "growth": null
   },
   {
-   "id": "MV-117",
+   "id": "MV-recom",
    "code": "recom",
    "l1": "Consumer",
    "l2": "Retail",
@@ -1757,7 +1757,7 @@
    "growth": null
   },
   {
-   "id": "MV-118",
+   "id": "MV-wdist",
    "code": "wdist",
    "l1": "Consumer",
    "l2": "Distribution",
@@ -1772,7 +1772,7 @@
    "growth": null
   },
   {
-   "id": "MV-119",
+   "id": "MV-fit",
    "code": "fit",
    "l1": "Consumer",
    "l2": "Consumer services",
@@ -1787,7 +1787,7 @@
    "growth": null
   },
   {
-   "id": "MV-120",
+   "id": "MV-pest",
    "code": "pest",
    "l1": "Business services",
    "l2": "Facility & workplace services",
@@ -1802,7 +1802,7 @@
    "growth": null
   },
   {
-   "id": "MV-121",
+   "id": "MV-dairy",
    "code": "dairy",
    "l1": "Consumer",
    "l2": "Food & beverage",
@@ -1817,7 +1817,7 @@
    "growth": null
   },
   {
-   "id": "MV-122",
+   "id": "MV-agfood",
    "code": "agfood",
    "l1": "Consumer",
    "l2": "Food & beverage",
@@ -1832,7 +1832,7 @@
    "growth": null
   },
   {
-   "id": "MV-123",
+   "id": "MV-fing",
    "code": "fing",
    "l1": "Materials",
    "l2": "Specialty ingredients",
@@ -1847,7 +1847,7 @@
    "growth": null
   },
   {
-   "id": "MV-124",
+   "id": "MV-hhgoods",
    "code": "hhgoods",
    "l1": "Consumer",
    "l2": "Household & personal goods",
@@ -1862,7 +1862,7 @@
    "growth": null
   },
   {
-   "id": "MV-125",
+   "id": "MV-cebrand",
    "code": "cebrand",
    "l1": "Consumer",
    "l2": "Consumer durables",
@@ -1877,7 +1877,7 @@
    "growth": null
   },
   {
-   "id": "MV-126",
+   "id": "MV-elecsys",
    "code": "elecsys",
    "l1": "Industrials",
    "l2": "Electrical equipment",
@@ -1892,7 +1892,7 @@
    "growth": null
   },
   {
-   "id": "MV-127",
+   "id": "MV-autooem",
    "code": "autooem",
    "l1": "Industrials",
    "l2": "Automotive",
@@ -1907,7 +1907,7 @@
    "growth": null
   },
   {
-   "id": "MV-128",
+   "id": "MV-autosvc",
    "code": "autosvc",
    "l1": "Industrials",
    "l2": "Automotive",
@@ -1922,7 +1922,7 @@
    "growth": null
   },
   {
-   "id": "MV-129",
+   "id": "MV-toll",
    "code": "toll",
    "l1": "Energy & infrastructure",
    "l2": "Transport infrastructure",
@@ -1937,7 +1937,7 @@
    "growth": null
   },
   {
-   "id": "MV-130",
+   "id": "MV-air",
    "code": "air",
    "l1": "Logistics",
    "l2": "Passenger transport",
@@ -1952,7 +1952,7 @@
    "growth": null
   },
   {
-   "id": "MV-131",
+   "id": "MV-fuel",
    "code": "fuel",
    "l1": "Energy & infrastructure",
    "l2": "Energy",
@@ -1967,7 +1967,7 @@
    "growth": null
   },
   {
-   "id": "MV-132",
+   "id": "MV-agchem",
    "code": "agchem",
    "l1": "Materials",
    "l2": "Chemicals",
@@ -1982,7 +1982,7 @@
    "growth": null
   },
   {
-   "id": "MV-133",
+   "id": "MV-natcap",
    "code": "natcap",
    "l1": "Energy & infrastructure",
    "l2": "Environmental services",
@@ -1997,7 +1997,7 @@
    "growth": null
   },
   {
-   "id": "MV-134",
+   "id": "MV-resielec",
    "code": "resielec",
    "l1": "Energy & infrastructure",
    "l2": "Energy transition",
@@ -2012,7 +2012,7 @@
    "growth": null
   },
   {
-   "id": "MV-135",
+   "id": "MV-law",
    "code": "law",
    "l1": "Business services",
    "l2": "Professional services",
@@ -2027,7 +2027,7 @@
    "growth": null
   },
   {
-   "id": "MV-136",
+   "id": "MV-bec",
    "code": "bec",
    "l1": "Business services",
    "l2": "Professional services",
@@ -2042,7 +2042,7 @@
    "growth": null
   },
   {
-   "id": "MV-137",
+   "id": "MV-advis",
    "code": "advis",
    "l1": "Business services",
    "l2": "Professional services",
@@ -2057,7 +2057,7 @@
    "growth": null
   },
   {
-   "id": "MV-138",
+   "id": "MV-mktres",
    "code": "mktres",
    "l1": "Business services",
    "l2": "Professional services",
@@ -2072,7 +2072,7 @@
    "growth": null
   },
   {
-   "id": "MV-139",
+   "id": "MV-match",
    "code": "match",
    "l1": "Consumer",
    "l2": "Consumer services",
@@ -2087,7 +2087,7 @@
    "growth": null
   },
   {
-   "id": "MV-140",
+   "id": "MV-faithsw",
    "code": "faithsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -2102,7 +2102,7 @@
    "growth": null
   },
   {
-   "id": "MV-141",
+   "id": "MV-resw",
    "code": "resw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -2117,7 +2117,7 @@
    "growth": null
   },
   {
-   "id": "MV-142",
+   "id": "MV-prodsw",
    "code": "prodsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -2132,7 +2132,7 @@
    "growth": null
   },
   {
-   "id": "MV-143",
+   "id": "MV-msp",
    "code": "msp",
    "l1": "Technology",
    "l2": "IT services",
@@ -2147,7 +2147,7 @@
    "growth": null
   },
   {
-   "id": "MV-144",
+   "id": "MV-intsch",
    "code": "intsch",
    "l1": "Education & social services",
    "l2": "Education",
@@ -2162,7 +2162,7 @@
    "growth": null
   },
   {
-   "id": "MV-145",
+   "id": "MV-bpo",
    "code": "bpo",
    "l1": "Business services",
    "l2": "Business process outsourcing",
@@ -2177,7 +2177,7 @@
    "growth": null
   },
   {
-   "id": "MV-146",
+   "id": "MV-nonlife",
    "code": "nonlife",
    "l1": "Financial services",
    "l2": "Insurance",
@@ -2192,7 +2192,7 @@
    "growth": null
   },
   {
-   "id": "MV-147",
+   "id": "MV-insbrok",
    "code": "insbrok",
    "l1": "Financial services",
    "l2": "Insurance",
@@ -2207,7 +2207,7 @@
    "growth": null
   },
   {
-   "id": "MV-148",
+   "id": "MV-digbank",
    "code": "digbank",
    "l1": "Financial services",
    "l2": "Banking",
@@ -2222,7 +2222,7 @@
    "growth": null
   },
   {
-   "id": "MV-149",
+   "id": "MV-amc",
    "code": "amc",
    "l1": "Financial services",
    "l2": "Asset management",
@@ -2237,7 +2237,7 @@
    "growth": null
   },
   {
-   "id": "MV-150",
+   "id": "MV-bfsisw",
    "code": "bfsisw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -2252,7 +2252,7 @@
    "growth": null
   },
   {
-   "id": "MV-151",
+   "id": "MV-carrent",
    "code": "carrent",
    "l1": "Logistics",
    "l2": "Passenger transport",
@@ -2267,7 +2267,7 @@
    "growth": null
   },
   {
-   "id": "MV-152",
+   "id": "MV-ship",
    "code": "ship",
    "l1": "Logistics",
    "l2": "Shipping",
@@ -2282,7 +2282,7 @@
    "growth": null
   },
   {
-   "id": "MV-153",
+   "id": "MV-dfreight",
    "code": "dfreight",
    "l1": "Logistics",
    "l2": "Logistics services",
@@ -2297,7 +2297,7 @@
    "growth": null
   },
   {
-   "id": "MV-154",
+   "id": "MV-einfra",
    "code": "einfra",
    "l1": "Energy & infrastructure",
    "l2": "Energy",
@@ -2312,7 +2312,7 @@
    "growth": null
   },
   {
-   "id": "MV-155",
+   "id": "MV-cement",
    "code": "cement",
    "l1": "Materials",
    "l2": "Construction materials",
@@ -2327,7 +2327,7 @@
    "growth": null
   },
   {
-   "id": "MV-156",
+   "id": "MV-textile",
    "code": "textile",
    "l1": "Materials",
    "l2": "Textiles & leather",
@@ -2342,7 +2342,7 @@
    "growth": null
   },
   {
-   "id": "MV-157",
+   "id": "MV-rxgen",
    "code": "rxgen",
    "l1": "Healthcare",
    "l2": "Pharmaceuticals",
@@ -2357,7 +2357,7 @@
    "growth": null
   },
   {
-   "id": "MV-158",
+   "id": "MV-aesclin",
    "code": "aesclin",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -2372,7 +2372,7 @@
    "growth": null
   },
   {
-   "id": "MV-159",
+   "id": "MV-bband",
    "code": "bband",
    "l1": "Media & telecom",
    "l2": "Telecom",
@@ -2387,7 +2387,7 @@
    "growth": null
   },
   {
-   "id": "MV-160",
+   "id": "MV-dcont",
    "code": "dcont",
    "l1": "Media & telecom",
    "l2": "Digital media",
@@ -2402,7 +2402,7 @@
    "growth": null
   },
   {
-   "id": "MV-161",
+   "id": "MV-tic",
    "code": "tic",
    "l1": "Business services",
    "l2": "Professional services",
@@ -2417,7 +2417,7 @@
    "growth": null
   },
   {
-   "id": "MV-162",
+   "id": "MV-hospsw",
    "code": "hospsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -2432,7 +2432,7 @@
    "growth": null
   },
   {
-   "id": "MV-163",
+   "id": "MV-c3_biopharma",
    "code": "c3_biopharma",
    "l1": "Healthcare",
    "l2": "Pharmaceuticals",
@@ -2447,7 +2447,7 @@
    "growth": null
   },
   {
-   "id": "MV-164",
+   "id": "MV-c3_animalh",
    "code": "c3_animalh",
    "l1": "Healthcare",
    "l2": "Pharmaceuticals",
@@ -2462,7 +2462,7 @@
    "growth": null
   },
   {
-   "id": "MV-165",
+   "id": "MV-c3_lab",
    "code": "c3_lab",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -2477,7 +2477,7 @@
    "growth": null
   },
   {
-   "id": "MV-166",
+   "id": "MV-c3_semidev",
    "code": "c3_semidev",
    "l1": "Technology",
    "l2": "Semiconductors",
@@ -2492,7 +2492,7 @@
    "growth": null
   },
   {
-   "id": "MV-167",
+   "id": "MV-c3_aero",
    "code": "c3_aero",
    "l1": "Industrials",
    "l2": "Aerospace",
@@ -2507,7 +2507,7 @@
    "growth": null
   },
   {
-   "id": "MV-168",
+   "id": "MV-c3_fire",
    "code": "c3_fire",
    "l1": "Industrials",
    "l2": "Building systems",
@@ -2522,7 +2522,7 @@
    "growth": null
   },
   {
-   "id": "MV-169",
+   "id": "MV-c3_rentg",
    "code": "c3_rentg",
    "l1": "Financial services",
    "l2": "Insurance",
@@ -2537,7 +2537,7 @@
    "growth": null
   },
   {
-   "id": "MV-170",
+   "id": "MV-c3_eqfin",
    "code": "c3_eqfin",
    "l1": "Financial services",
    "l2": "Leasing",
@@ -2552,7 +2552,7 @@
    "growth": null
   },
   {
-   "id": "MV-171",
+   "id": "MV-c3_util",
    "code": "c3_util",
    "l1": "Energy & infrastructure",
    "l2": "Energy",
@@ -2567,7 +2567,7 @@
    "growth": null
   },
   {
-   "id": "MV-172",
+   "id": "MV-c3_agtrade",
    "code": "c3_agtrade",
    "l1": "Consumer",
    "l2": "Food & beverage",
@@ -2582,7 +2582,7 @@
    "growth": null
   },
   {
-   "id": "MV-173",
+   "id": "MV-c3_stream",
    "code": "c3_stream",
    "l1": "Media & telecom",
    "l2": "Digital media",
@@ -2597,7 +2597,7 @@
    "growth": null
   },
   {
-   "id": "MV-174",
+   "id": "MV-c3_vfx",
    "code": "c3_vfx",
    "l1": "Media & telecom",
    "l2": "Media production services",
@@ -2612,7 +2612,7 @@
    "growth": null
   },
   {
-   "id": "MV-175",
+   "id": "MV-c3_share",
    "code": "c3_share",
    "l1": "Consumer",
    "l2": "Consumer services",

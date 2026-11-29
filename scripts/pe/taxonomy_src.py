@@ -502,29 +502,27 @@ def load_extra():
 
 def main():
     load_extra()
-    codes = list(MV)
     mvs = []
-    for i, code in enumerate(codes):
-        l1, l2, l3, name, prof, sim, reg, mat, d, play = MV[code]
-        mvs.append({"id": f"MV-{i + 1:03d}", "code": code, "l1": l1, "l2": l2, "l3": l3, "name": name, "profile": prof, "similarity": sim, "regulatory": reg, "maturity": mat, "def": d, "play": play, "growth": None})
+    for code, row in MV.items():
+        l1, l2, l3, name, prof, sim, reg, mat, d, play = row
+        # IDs derive from the code, so they never shift when categories are added or reordered.
+        mvs.append({"id": f"MV-{code}", "code": code, "l1": l1, "l2": l2, "l3": l3, "name": name, "profile": prof, "similarity": sim, "regulatory": reg, "maturity": mat, "def": d, "play": play, "growth": None})
     by_code = {m["code"]: m["id"] for m in mvs}
     with open(os.path.join(LIB, "taxonomy.json"), "w", encoding="utf-8") as f:
-        json.dump({"version": "1.0", "mvs": mvs}, f, ensure_ascii=False, indent=1)
+        json.dump({"version": "1.1", "mvs": mvs}, f, ensure_ascii=False, indent=1)
     audit = json.load(open(os.path.join(LIB, "build", "audit.json"), encoding="utf-8"))
-    existing = json.load(open(os.path.join(LIB, "classification.json"), encoding="utf-8")) if os.path.exists(os.path.join(LIB, "classification.json")) else {}
-    out = dict(existing)
-    miss = []
-    for p in audit["classify_queue"]:
-        k = p["key"]
-        hit = C.get(k) or next((v for kk, v in C.items() if len(kk) >= 4 and (k.startswith(kk + " ") or k.startswith(kk) and len(kk) >= 8)), None)
+    keys = audit.get("all_keys") or [p["key"] for p in audit["classify_queue"]]
+    out, miss = {}, []
+    for k in keys:  # rebuilt from scratch every run: no stale assignments survive
+        hit = C.get(k) or next((v for kk, v in C.items() if len(kk) >= 4 and (k.startswith(kk + " ") or (k.startswith(kk) and len(kk) >= 8))), None)
         if not hit:
             miss.append(k)
             continue
         mv, bm, why, *rest = hit
-        out[k] = {"mv": by_code[mv], "mv2": [by_code[x] for x in (rest[0] if rest else [])], "bm": bm, "why": why}
+        out[k] = {"mv": by_code[mv], "mv2": [by_code[x] for x in (rest[0] if rest else []) if x in by_code], "bm": bm, "why": why}
     with open(os.path.join(LIB, "classification.json"), "w", encoding="utf-8") as f:
         json.dump(dict(sorted(out.items())), f, ensure_ascii=False, indent=1)
-    print(f"{len(mvs)} micro-verticals · {len(out)} classified · unmatched: {miss}")
+    print(f"{len(mvs)} micro-verticals · {len(out)} of {len(keys)} companies classified · unmatched: {miss}")
 
 
 if __name__ == "__main__":
