@@ -54,17 +54,99 @@
     "B10",
     "B6"
    ]
+  },
+  {
+   "key": "japan wellbeing",
+   "a": "Japan Wellbeing Corp",
+   "b": "Japan Wellbeing Corp",
+   "batches": [
+    "B12",
+    "B8"
+   ]
+  },
+  {
+   "key": "care hospitals",
+   "a": "Aster DM Quality Care",
+   "b": "CARE Hospitals",
+   "batches": [
+    "B12",
+    "B3"
+   ]
+  },
+  {
+   "key": "xpressbees",
+   "a": "Xpressbees",
+   "b": "Xpressbees",
+   "batches": [
+    "B12",
+    "B3"
+   ]
+  },
+  {
+   "key": "alinamin pharmaceutical",
+   "a": "Alinamin Pharmaceutical",
+   "b": "Alinamin Pharmaceutical",
+   "batches": [
+    "B12",
+    "B8"
+   ]
   }
  ],
  "warnings": [
+  "dropped by override: Crown Resorts",
+  "unclassified: AGS Health (ags health)",
+  "unclassified: ASK Asset & Wealth Management Group (ask asset and wealth management)",
+  "unclassified: Aadhar Housing Finance (aadhar housing finance)",
+  "unclassified: Ace Insurance Brokers (ace insurance brokers)",
+  "unclassified: Aditya Birla Housing Finance (aditya birla housing finance)",
+  "unclassified: AirTrunk (airtrunk)",
+  "unclassified: Apollo HealthCo (Apollo 24|7) (apollo healthco)",
+  "unclassified: Aster DM Quality Care (aster dm quality care)",
+  "unclassified: Automic Group (automic)",
+  "unclassified: Ayumi Pharmaceutical (ayumi pharmaceutical)",
+  "unclassified: CMIC Holdings (cmic)",
   "unclassified: CUE Group (cue)",
+  "unclassified: Cohance Lifesciences (cohance lifesciences)",
+  "unclassified: DFM Foods (dfm foods)",
   "unclassified: Enewill (enewill)",
+  "unclassified: Eureka Forbes (eureka forbes)",
+  "unclassified: FUTRONIC (futronic)",
+  "unclassified: Federal Bank (federal bank)",
   "unclassified: Fitzpatrick (fitzpatrick)",
+  "unclassified: GS Capsule (gs capsule)",
   "unclassified: Ginko International (ginko international)",
   "unclassified: HB F&B (hb f and b)",
   "unclassified: Horizon Group (horizon)",
+  "unclassified: I'rom Group (i rom)",
+  "unclassified: IIFL Finance (iifl finance)",
+  "unclassified: International Gemological Institute (IGI) (international gemological institute)",
+  "unclassified: Interplex (interplex)",
+  "unclassified: Iscon Balaji Foods (iscon balaji foods)",
+  "unclassified: JUNO Hair (juno hair)",
+  "unclassified: KreditBee (kreditbee)",
+  "unclassified: LBS Group (lbs)",
+  "unclassified: MechaComic (mechacomic)",
+  "unclassified: Modenik Lifestyle (modenik lifestyle)",
+  "unclassified: Mphasis (mphasis)",
+  "unclassified: NZCR Group (nzcr)",
+  "unclassified: Neysa Networks (neysa networks)",
+  "unclassified: Nucleus Network (nucleus network)",
+  "unclassified: PGP Glass (pgp glass)",
   "unclassified: Partnered Health (partnered health)",
+  "unclassified: R Systems International (r systems international)",
+  "unclassified: Royal Challengers Bengaluru (royal challengers bengaluru)",
+  "unclassified: SP.LINKS (sp links)",
+  "unclassified: Seek Pet Food (seek pet food)",
+  "unclassified: Simplilearn (simplilearn)",
+  "unclassified: Svatantra Microfin (svatantra microfin)",
   "unclassified: TWOSVGE (twosvge)",
+  "unclassified: TechnoPro Holdings (technopro)",
+  "unclassified: The Learning Lab (learning lab)",
+  "unclassified: VNU Exhibitions Asia (Globus Events) (vnu exhibitions asia)",
+  "unclassified: Wagas (wagas)",
+  "unclassified: YES Bank (yes bank)",
+  "unclassified: Yatharth Hospital & Trauma Care Services (yatharth hospital and trauma care services)",
+  "unclassified: ZIMMERMANN (zimmermann)",
   "wage fallback used for BD",
   "wage fallback used for KH",
   "wage fallback used for LK",
@@ -122,6 +204,11 @@
    "batch": "B10",
    "webfetch_ok": false,
    "notes": "WebFetch failed with DNS/ENOTFOUND for pep.com.au and bghcapital.com (session allow-list), so it was abandoned after two hosts. WebSearch worked for ~9 queries, then the shared per-turn search budget was exhausted. All remaining work used curl via the agent proxy, which reached firm sites directly: PEP (strategies page with live/closed cards, team, RI Report 2026 PDF), BGH (portfolio list only - Blazor dialogs not readable), Quadrant (funds page with existing/exited logos per fund + AFR articles reposted on quadrantpe.com.au), Potentia (potentiacap.com; note potentiacapital.com.au is an unrelated mortgage broker), Allegro (sitemap -> each investment page; ESG report PDF), Adamantem (portfolio pages, press-release PDFs, Sustainability Report 2026). Company sites were scanned for leadership/scale/AI text; several returned HTTP 403 (CyberCX, Village Roadshow, Virtus, Laurent, Nexon) or were JS-only (TenPeaks). No search engine was queried via curl."
+  },
+  {
+   "batch": "B12",
+   "webfetch_ok": false,
+   "notes": "WebFetch not used (known DNS failure). curl via session proxy: adventinternational.com fully accessible incl. WordPress REST (investment, news, people endpoints) - used as primary source. blackstone.com (incl. /news/press, sitemap, wp-json) returns a Cloudflare bot challenge (HTTP 403) - not circumvented; ir.blackstone.com reachable but holds no deal releases. businesswire.com and stocktitan.net returned 403. Fallbacks: Google News RSS search feed (news.google.com/rss/search) via curl for headline discovery/status (cited as Google News redirect links with original publisher named), Business Wire releases republished by Antara News, company/exchange sites (tsukui.net, eurekaforbes.com, airtrunk.com etc.), and 5 WebSearch queries for discovery. Facts taken only from a Google News headline (not the article body) are marked as such by the source title; where a WebSearch summary was the only evidence (Blackstone operating-team page, Ganesh Mani profile) the source title says so."
   }
  ],
  "classify_queue": [
@@ -148,6 +235,14 @@
    "desc": "Greater China technology company (EQT sector label: Technology)",
    "sector": "technology",
    "bm": ""
+  },
+  {
+   "key": "aster dm quality care",
+   "name": "Aster DM Quality Care",
+   "hq": "IN",
+   "desc": "Listed Indian hospital group formed by merging Blackstone-backed Quality Care India (CARE Hospitals) into Aster DM Healthcare (India).",
+   "sector": "healthcare - hospitals",
+   "bm": "B2C"
   },
   {
    "key": "hb f and b",
@@ -188,6 +283,358 @@
    "desc": "Business per Quadrant logo 'fitzpatrick' (fitz.com.au).",
    "sector": "unknown",
    "bm": ""
+  },
+  {
+   "key": "automic",
+   "name": "Automic Group",
+   "hq": "AU",
+   "desc": "Cloud-native share registry, employee share plan, shareholder analytics and fund administration platform serving 1,400+ companies and funds in Australia and New Zealand.",
+   "sector": "financial services technology - registry / fund administration",
+   "bm": "B2B"
+  },
+  {
+   "key": "zimmermann",
+   "name": "ZIMMERMANN",
+   "hq": "AU",
+   "desc": "Sydney-headquartered global luxury fashion brand.",
+   "sector": "consumer - luxury fashion / apparel retail",
+   "bm": "B2C"
+  },
+  {
+   "key": "nzcr",
+   "name": "NZCR Group",
+   "hq": "NZ",
+   "desc": "Physician-led clinical research site network (NZCR, CMAX, Optimal, Fusion brands) running early- and late-phase trials in New Zealand and Australia.",
+   "sector": "healthcare - clinical research sites / pharma services",
+   "bm": "B2B"
+  },
+  {
+   "key": "iscon balaji foods",
+   "name": "Iscon Balaji Foods",
+   "hq": "IN",
+   "desc": "Manufacturer and exporter of processed frozen potato products (fries, hash browns) supplying QSRs and food-service distributors in India, Asia, Middle East and Australia.",
+   "sector": "consumer - packaged / frozen foods",
+   "bm": "B2B"
+  },
+  {
+   "key": "aditya birla housing finance",
+   "name": "Aditya Birla Housing Finance",
+   "hq": "IN",
+   "desc": "Housing finance company (wholly owned subsidiary of Aditya Birla Capital before the deal); AUM Rs 42,204 crore at 31-Dec-2025.",
+   "sector": "financial services - housing finance",
+   "bm": "B2C"
+  },
+  {
+   "key": "svatantra microfin",
+   "name": "Svatantra Microfin",
+   "hq": "IN",
+   "desc": "Non-bank microfinance institution lending to women entrepreneurs (merged with Chaitanya India Fin Credit).",
+   "sector": "financial services - microfinance",
+   "bm": "B2C"
+  },
+  {
+   "key": "apollo healthco",
+   "name": "Apollo HealthCo (Apollo 24|7)",
+   "hq": "IN",
+   "desc": "Omnichannel pharmacy and digital health platform (Apollo 24|7) of Apollo Hospitals, integrating wholesale distributor Keimed.",
+   "sector": "healthcare - pharmacy retail / digital health",
+   "bm": "B2C"
+  },
+  {
+   "key": "kreditbee",
+   "name": "KreditBee",
+   "hq": "IN",
+   "desc": "Indian digital lending / consumer-credit fintech platform.",
+   "sector": "financial services - digital consumer lending",
+   "bm": "B2C"
+  },
+  {
+   "key": "yes bank",
+   "name": "YES Bank",
+   "hq": "IN",
+   "desc": "Indian private-sector bank.",
+   "sector": "financial services - banking",
+   "bm": "B2C"
+  },
+  {
+   "key": "eureka forbes",
+   "name": "Eureka Forbes",
+   "hq": "IN",
+   "desc": "Health and hygiene consumer durables (Aquaguard water purifiers, Forbes vacuum cleaners, air purifiers) with a pan-India direct service network.",
+   "sector": "consumer - durables / water purifiers",
+   "bm": "B2C"
+  },
+  {
+   "key": "cohance lifesciences",
+   "name": "Cohance Lifesciences",
+   "hq": "IN",
+   "desc": "CDMO and merchant API manufacturer formed by merging Advent-owned Cohance with listed Suven Pharmaceuticals.",
+   "sector": "healthcare - pharma CDMO / API",
+   "bm": "B2B"
+  },
+  {
+   "key": "dfm foods",
+   "name": "DFM Foods",
+   "hq": "IN",
+   "desc": "Packaged snacks maker (CRAX brand corn puffs).",
+   "sector": "consumer - packaged snacks",
+   "bm": "B2C"
+  },
+  {
+   "key": "modenik lifestyle",
+   "name": "Modenik Lifestyle",
+   "hq": "IN",
+   "desc": "Innerwear and apparel company formed by merging Dixcy Textiles and Gokaldas Intimatewear (Enamor).",
+   "sector": "consumer - apparel / innerwear",
+   "bm": "B2C"
+  },
+  {
+   "key": "yatharth hospital and trauma care services",
+   "name": "Yatharth Hospital & Trauma Care Services",
+   "hq": "IN",
+   "desc": "Listed North Indian multi-specialty hospital chain: nine hospitals, ~2,800 beds.",
+   "sector": "healthcare - hospitals",
+   "bm": "B2C"
+  },
+  {
+   "key": "learning lab",
+   "name": "The Learning Lab",
+   "hq": "SG",
+   "desc": "K-12 academic enrichment and tutoring centres in Singapore.",
+   "sector": "consumer - education / tutoring",
+   "bm": "B2C"
+  },
+  {
+   "key": "seek pet food",
+   "name": "Seek Pet Food",
+   "hq": "CN",
+   "desc": "China's largest third-party kibble manufacturer and pet-food innovation partner (Shandong).",
+   "sector": "consumer - pet food manufacturing",
+   "bm": "B2B"
+  },
+  {
+   "key": "vnu exhibitions asia",
+   "name": "VNU Exhibitions Asia (Globus Events)",
+   "hq": "CN",
+   "desc": "Shanghai-based exhibition and conference organiser (Pet Fair Asia, building/décor, 3D printing, agri-tech) in 10 cities.",
+   "sector": "business services - exhibitions / events",
+   "bm": "B2B"
+  },
+  {
+   "key": "lbs",
+   "name": "LBS Group",
+   "hq": "HK",
+   "desc": "Pest control and hygiene solutions provider operating in 30+ cities across Greater China and Southeast Asia.",
+   "sector": "business services - pest control / hygiene",
+   "bm": "B2B"
+  },
+  {
+   "key": "wagas",
+   "name": "Wagas",
+   "hq": "CN",
+   "desc": "Western fast-casual restaurant and bakery group in China (350+ stores per Mar-2024 release).",
+   "sector": "consumer - restaurants / F&B",
+   "bm": "B2C"
+  },
+  {
+   "key": "gs capsule",
+   "name": "GS Capsule",
+   "hq": "CN",
+   "desc": "Research, development and production of hard (medical) capsules in China.",
+   "sector": "healthcare - pharma packaging / capsules",
+   "bm": "B2B"
+  },
+  {
+   "key": "mphasis",
+   "name": "Mphasis",
+   "hq": "IN",
+   "desc": "IT services company (BFSI-focused application, cloud and AI services).",
+   "sector": "technology - IT services",
+   "bm": "B2B"
+  },
+  {
+   "key": "aadhar housing finance",
+   "name": "Aadhar Housing Finance",
+   "hq": "IN",
+   "desc": "Affordable housing finance company.",
+   "sector": "financial services - affordable housing finance",
+   "bm": "B2C"
+  },
+  {
+   "key": "international gemological institute",
+   "name": "International Gemological Institute (IGI)",
+   "hq": "IN",
+   "desc": "Diamond, gemstone and jewellery certification/grading laboratories (natural and lab-grown).",
+   "sector": "business services - testing / certification",
+   "bm": "B2B"
+  },
+  {
+   "key": "r systems international",
+   "name": "R Systems International",
+   "hq": "IN",
+   "desc": "Product engineering and digital/IT services company.",
+   "sector": "technology - IT / product engineering services",
+   "bm": "B2B"
+  },
+  {
+   "key": "ask asset and wealth management",
+   "name": "ASK Asset & Wealth Management Group",
+   "hq": "IN",
+   "desc": "Wealth management, portfolio management and asset management group.",
+   "sector": "financial services - wealth / asset management",
+   "bm": "B2C"
+  },
+  {
+   "key": "ags health",
+   "name": "AGS Health",
+   "hq": "IN",
+   "desc": "Revenue-cycle-management (RCM) services and software for US healthcare providers, delivered largely from India.",
+   "sector": "healthcare services - revenue cycle management BPM",
+   "bm": "B2B"
+  },
+  {
+   "key": "simplilearn",
+   "name": "Simplilearn",
+   "hq": "IN",
+   "desc": "Online professional upskilling / bootcamp platform (AI, data, cloud courses).",
+   "sector": "education - online professional learning",
+   "bm": "B2C"
+  },
+  {
+   "key": "neysa networks",
+   "name": "Neysa Networks",
+   "hq": "IN",
+   "desc": "AI acceleration cloud (GPU infrastructure) for enterprises, government and institutions to train, fine-tune and deploy AI in India.",
+   "sector": "technology - AI cloud / GPU infrastructure",
+   "bm": "B2B"
+  },
+  {
+   "key": "ace insurance brokers",
+   "name": "Ace Insurance Brokers",
+   "hq": "IN",
+   "desc": "Insurance broking company.",
+   "sector": "financial services - insurance broking",
+   "bm": "B2B"
+  },
+  {
+   "key": "federal bank",
+   "name": "Federal Bank",
+   "hq": "IN",
+   "desc": "Indian private-sector commercial bank.",
+   "sector": "financial services - banking",
+   "bm": "B2C"
+  },
+  {
+   "key": "iifl finance",
+   "name": "IIFL Finance",
+   "hq": "IN",
+   "desc": "Listed non-bank lender (gold loans, home and business loans).",
+   "sector": "financial services - NBFC",
+   "bm": "B2C"
+  },
+  {
+   "key": "royal challengers bengaluru",
+   "name": "Royal Challengers Bengaluru",
+   "hq": "IN",
+   "desc": "Indian Premier League (IPL) cricket franchise.",
+   "sector": "media & entertainment - sports franchise",
+   "bm": "B2C"
+  },
+  {
+   "key": "pgp glass",
+   "name": "PGP Glass",
+   "hq": "IN",
+   "desc": "Glass packaging manufacturer for pharma, cosmetics/perfumery and specialty beverages (ex-Piramal Glass).",
+   "sector": "industrial - glass packaging",
+   "bm": "B2B"
+  },
+  {
+   "key": "airtrunk",
+   "name": "AirTrunk",
+   "hq": "AU",
+   "desc": "Hyperscale data-centre platform across Asia-Pacific and Middle East: >3GW operating and planned capacity across 20 campuses in Australia, Singapore, Japan, Malaysia, Hong Kong and India (incl. Lumina CloudInfra).",
+   "sector": "infrastructure - hyperscale / AI data centres",
+   "bm": "B2B"
+  },
+  {
+   "key": "nucleus network",
+   "name": "Nucleus Network",
+   "hq": "AU",
+   "desc": "Australian early-phase (Phase I) clinical-trial operator.",
+   "sector": "healthcare - early-phase clinical research",
+   "bm": "B2B"
+  },
+  {
+   "key": "technopro",
+   "name": "TechnoPro Holdings",
+   "hq": "JP",
+   "desc": "Japan's largest engineering/IT and R&D outsourcing group (engineers and researchers placed with large corporations).",
+   "sector": "technology - engineering / IT services",
+   "bm": "B2B"
+  },
+  {
+   "key": "cmic",
+   "name": "CMIC Holdings",
+   "hq": "JP",
+   "desc": "Japan's first and leading contract research organisation (CRO) with CDMO, CSO, SMO and healthcare businesses.",
+   "sector": "healthcare - CRO / CDMO",
+   "bm": "B2B"
+  },
+  {
+   "key": "i rom",
+   "name": "I'rom Group",
+   "hq": "JP",
+   "desc": "Clinical-trial site management (SMO) and CRO services group.",
+   "sector": "healthcare - SMO / clinical research",
+   "bm": "B2B"
+  },
+  {
+   "key": "mechacomic",
+   "name": "MechaComic",
+   "hq": "JP",
+   "desc": "Japanese e-comics platform (\"めちゃコミック\"), creator platform and original manga; subsidiaries incl. Everystar (novel posting) and WithLinks (webtoon).",
+   "sector": "consumer internet - digital comics",
+   "bm": "B2C"
+  },
+  {
+   "key": "sp links",
+   "name": "SP.LINKS",
+   "hq": "JP",
+   "desc": "Card-payment processing and payment services provider (formerly Sony Payment Services).",
+   "sector": "financial services - payments processing",
+   "bm": "B2B"
+  },
+  {
+   "key": "ayumi pharmaceutical",
+   "name": "Ayumi Pharmaceutical",
+   "hq": "JP",
+   "desc": "Japanese specialty pharmaceutical company.",
+   "sector": "healthcare - specialty pharma",
+   "bm": "B2B"
+  },
+  {
+   "key": "juno hair",
+   "name": "JUNO Hair",
+   "hq": "KR",
+   "desc": "South Korea's largest hair-salon franchise / hair and beauty brand.",
+   "sector": "consumer services - hair salons / beauty",
+   "bm": "B2C"
+  },
+  {
+   "key": "futronic",
+   "name": "FUTRONIC",
+   "hq": "KR",
+   "desc": "Actuator and motion-control technology provider (automotive actuators; targeting robotics).",
+   "sector": "industrial - automotive / robotics components",
+   "bm": "B2B"
+  },
+  {
+   "key": "interplex",
+   "name": "Interplex",
+   "hq": "SG",
+   "desc": "Singapore-based precision interconnect and component manufacturer (incl. data-centre interconnect unit being sold).",
+   "sector": "industrial - precision components / interconnects",
+   "bm": "B2B"
   }
  ]
 }
