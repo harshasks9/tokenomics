@@ -54,9 +54,15 @@ describe("PE dataset integrity", () => {
   });
 
   it("headline totals are the sum over unique companies", () => {
-    const sum = d.portcos.reduce((a, p) => a + p.ai.total[1], 0);
+    const sum = d.portcos.reduce((a, p) => a + (p.lev === "passive" ? 0 : p.ai.total[1]), 0);
     expect(Math.abs(sum - d.meta.totals.ai[1])).toBeLessThan(0.05);
     expect(d.meta.portcos).toBe(d.portcos.length);
+  });
+
+  it("keeps passive minority stakes out of priority lists", () => {
+    const byId = new Map(d.portcos.map((p) => [p.id, p]));
+    for (const id of d.priorities.portcos) expect(byId.get(id)?.lev).not.toBe("passive");
+    for (const l of d.priorities.lighthouses) expect(byId.get(l.pc)?.lev).toBe("control");
   });
 
   it("priority lists reference real entities and respect their sizes", () => {

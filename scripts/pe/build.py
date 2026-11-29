@@ -540,10 +540,11 @@ def main():
             ev = None
         p["emp"] = {"v": ev, "basis": e.get("basis"), "src": e.get("source_id") if e.get("source_id") in sources else None, "asOf": e.get("as_of"), "estimated": False}
         if ev is None and usd:
-            rpe = prof["rpe_em"] if p["hq"] in set(asm["emerging_markets"]) else prof["rpe_dev"]
+            rpe = prof["rpe_em"] if p["hq"] in set(asm.get("emerging_rpe_markets", asm["emerging_markets"])) else prof["rpe_dev"]
             p["emp"] = {"v": round(usd * 1000 / rpe), "basis": "E", "src": None, "asOf": None, "estimated": True, "note": f"revenue ÷ {rpe}k USD per employee ({prof['name']})"}
         sized = size_company(p, prof, asm, wages)
         p["ai"] = sized or {"seat": [0, 0, 0], "api": [0, 0, 0], "total": [0, 0, 0], "ebitda": [0, 0, 0], "lines": [], "sized": False}
+        p["lev"] = leverage(p, set(firms_raw))
 
     pc_by_id = {p["id"]: p for p in pcs}
     universe = set(firms_raw)
@@ -562,9 +563,11 @@ def main():
         ctry = Counter(p["hq"] for p in members)
         both = [p for p in members if p["rev"]["usd"] and p["emp"]["v"] and not p["emp"]["estimated"]]
         li = (sum(p["emp"]["v"] for p in both) / sum(p["rev"]["usd"] for p in both)) if both else None
-        agg = lambda k, s: sum(p["ai"][k][s] for p in members)  # noqa: E731
+        agg = lambda k, s: sum(A(p, k, s) for p in members)  # noqa: E731
         wl_tot = Counter()
         for p in members:
+            if p["lev"] == "passive":
+                continue
             for ln in p["ai"]["lines"]:
                 wl_tot[ln["w"]] += ln["ai"][1]
         mv_list.append({
@@ -592,7 +595,7 @@ def main():
     def months(m):
         lines = Counter()
         for p in pcs:
-            if p["mv"] == m["id"]:
+            if p["mv"] == m["id"] and p["lev"] != "passive":
                 for ln in p["ai"]["lines"]:
                     lines[ln["w"]] += ln["ai"][1]
         tot = sum(lines.values())
@@ -679,8 +682,8 @@ def main():
                 "countries": dict(Counter(p["hq"] for p in held)), "l1": dict(Counter(mv_by[p["mv"]]["l1"] for p in held)),
                 "revenueGross": round(sum(p["rev"]["usd"] or 0 for p in held), 1), "revenueAttr": round(attr, 1), "revenueCovered": sum(1 for p in held if p["rev"]["usd"]),
                 "employeesGross": int(sum(p["emp"]["v"] or 0 for p in held if not p["emp"]["estimated"])), "employeesCovered": sum(1 for p in held if p["emp"]["v"] and not p["emp"]["estimated"]),
-                "ai": [round(sum(p["ai"]["total"][s] for p in held), 3) for s in range(3)], "ebitda": [round(sum(p["ai"]["ebitda"][s] for p in held), 3) for s in range(3)],
-                "aiSeat": [round(sum(p["ai"]["seat"][s] for p in held), 3) for s in range(3)], "aiApi": [round(sum(p["ai"]["api"][s] for p in held), 3) for s in range(3)],
+                "ai": [round(sum(A(p, "total", s) for p in held), 3) for s in range(3)], "ebitda": [round(sum(A(p, "ebitda", s) for p in held), 3) for s in range(3)],
+                "aiSeat": [round(sum(A(p, "seat", s) for p in held), 3) for s in range(3)], "aiApi": [round(sum(A(p, "api", s) for p in held), 3) for s in range(3)],
                 "topMvs": [{"mv": k, "n": v} for k, v in topmv.most_common(12)], "recentEntries": sum(1 for y in years if y >= 2023), "medianHold": None,
             },
             "notes": f.get("notes") or "",
@@ -693,13 +696,13 @@ def main():
     f_ai = pctile([p["ai"]["total"][1] for p in pcs]) if pcs else (lambda x: 0)
     for p in pcs:
         sponsor = max((infl.get(o["firm"], 0) for o in p["owners"]), default=0)
-        ctrl = any(o["stake"] in ("majority", "co-control") and o["firm"] in universe for o in p["owners"])
+        ctrl = {"control": 100, "significant": 50}.get(p["lev"], 0) / 100
         ev = 100 if (p["aiSignals"] or p["cloud"]) else 0
         conf = {"high": 100, "medium": 60, "low": 20}.get(p["conf"], 20)
-        act = 1.0 if p["status"] == "active" else 0.6 if p["status"] == "unverified" else 0.3
-        s = 0.35 * f_ai(p["ai"]["total"][1]) + 0.2 * sponsor + 0.2 * mv_by[p["mv"]]["scores"]["repeat"] + 0.1 * ev + 0.1 * (100 if ctrl else 0) + 0.05 * conf
+        act = (1.0 if p["status"] == "active" else 0.6 if p["status"] == "unverified" else 0.3) * (0.4 if p["lev"] == "passive" else 1.0)
+        s = 0.35 * f_ai(p["ai"]["total"][1]) + 0.2 * sponsor + 0.2 * mv_by[p["mv"]]["scores"]["repeat"] + 0.1 * ev + 0.1 * 100 * ctrl + 0.05 * conf
         p["score"] = round(s * act)
-    ranked = sorted([p for p in pcs if p["ai"]["sized"]], key=lambda p: -p["score"])
+    ranked = sorted([p for p in pcs if p["ai"]["sized"] and p["lev"] != "passive"], key=lambda p: -p["score"])
     for i, p in enumerate(ranked):
         p["rank"] = i + 1
     for p in pcs:
@@ -779,11 +782,11 @@ def main():
     data = {
         "meta": {
             "asOf": AS_OF, "generated": date.today().isoformat(), "firms": len(firms_out), "portcos": len(pcs), "exited": len(exits), "sources": len(sources), "mvs": sum(1 for m in mv_list if m["stats"]["n"] > 0 and m["id"] != "MV-000"),
-            "sized": sum(1 for p in pcs if p["ai"]["sized"]), "withRevenue": sum(1 for p in pcs if p["rev"]["usd"]), "withEmployees": sum(1 for p in pcs if p["emp"]["v"] and not p["emp"]["estimated"]),
+            "sized": sum(1 for p in pcs if p["ai"]["sized"]), "leverage": dict(Counter(p["lev"] for p in pcs)), "sizedCounted": sum(1 for p in pcs if p["ai"]["sized"] and p["lev"] != "passive"), "withRevenue": sum(1 for p in pcs if p["rev"]["usd"]), "withEmployees": sum(1 for p in pcs if p["emp"]["v"] and not p["emp"]["estimated"]),
             "fx": fx_rows,
             "totals": {"revenue": round(sum(p["rev"]["usd"] or 0 for p in pcs), 1), "employees": int(sum(p["emp"]["v"] or 0 for p in pcs if not p["emp"]["estimated"])),
-                       "ai": [round(sum(p["ai"]["total"][s] for p in pcs), 2) for s in range(3)], "ebitda": [round(sum(p["ai"]["ebitda"][s] for p in pcs), 2) for s in range(3)],
-                       "aiSeat": [round(sum(p["ai"]["seat"][s] for p in pcs), 2) for s in range(3)], "aiApi": [round(sum(p["ai"]["api"][s] for p in pcs), 2) for s in range(3)]},
+                       "ai": [round(sum(A(p, "total", s) for p in pcs), 2) for s in range(3)], "ebitda": [round(sum(A(p, "ebitda", s) for p in pcs), 2) for s in range(3)],
+                       "aiSeat": [round(sum(A(p, "seat", s) for p in pcs), 2) for s in range(3)], "aiApi": [round(sum(A(p, "api", s) for p in pcs), 2) for s in range(3)]},
         },
         "firms": sorted(firms_out, key=lambda f: f["ranks"]["engage"]), "portcos": pcs_out, "exited": exits, "mvs": sorted(mv_list, key=lambda m: m["rank"]), "workloads": wl_out,
         "sources": {k: {kk: vv for kk, vv in v.items() if kk != "accessed"} for k, v in sources.items()},
@@ -803,6 +806,29 @@ def main():
     exports.write_all(data, sources, asm, PUB)
     print(f"firms {len(firms_out)} · portcos {len(pcs)} · exits {len(exits)} · sources {len(sources)} · mvs live {data['meta']['mvs']} · sized {data['meta']['sized']}")
     print(f"AI total low/base/high USD m: {data['meta']['totals']['ai']}  · warnings {len(set(warnings))} · merges {len(merges)}")
+
+
+def A(p, k, s):
+    """A company's AI figure as it enters aggregates: passive minority holdings count zero."""
+    return 0.0 if p.get("lev") == "passive" else p["ai"][k][s]
+
+
+def leverage(p, universe):
+    """Best sponsor leverage among in-universe owners: control > significant > passive (see assumptions.leverage)."""
+    best = "passive"
+    for o in p["owners"]:
+        if o["firm"] not in universe:
+            continue
+        try:
+            pct = float(o["pct"]) if o.get("pct") is not None else None
+        except (TypeError, ValueError):
+            pct = None
+        st = o.get("stake") or "unknown"
+        if st in ("majority", "co-control") or (pct is not None and pct >= 50):
+            return "control"
+        if st == "consortium" or (pct is not None and pct >= 10) or (pct is None and not p["listed"]):
+            best = "significant"
+    return best
 
 
 def as_text(x):

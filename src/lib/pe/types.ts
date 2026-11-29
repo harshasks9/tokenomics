@@ -52,6 +52,7 @@ export interface PortCo {
   cloud: { provider: string; text: string; src: string }[];
   status: string; statusSrc: string | null; conf: Conf; notes: string;
   ai: { seat: Scen; api: Scen; total: Scen; ebitda: Scen; lines: WorkloadLine[]; sized: boolean };
+  lev: "control" | "significant" | "passive";
   score: number; rank: number | null; srcs: string[];
 }
 
@@ -74,7 +75,7 @@ export interface Source { url: string; title: string; pub: string | null; date: 
 export interface PeData {
   meta: {
     asOf: string; generated: string; firms: number; portcos: number; exited: number; sources: number; mvs: number;
-    sized: number; withRevenue: number; withEmployees: number; fx: { ccy: string; perUsd: number; date: string; src: string }[];
+    sized: number; sizedCounted: number; leverage: Record<string, number>; withRevenue: number; withEmployees: number; fx: { ccy: string; perUsd: number; date: string; src: string }[];
     totals: { revenue: number; employees: number; ai: Scen; ebitda: Scen; aiSeat: Scen; aiApi: Scen };
   };
   firms: Firm[]; portcos: PortCo[]; exited: Exit[]; mvs: MicroVertical[]; workloads: Workload[];

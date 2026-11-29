@@ -94,6 +94,7 @@ export default function PeApp({ dataUrl }: { dataUrl: string }) {
           <label>Revenue<select value={f.rev} onChange={set("rev")}><option value="">All</option>{REV_BUCKETS.map((b) => <option key={b.id} value={b.id}>{b.label}</option>)}</select></label>
           <label>Employees<select value={f.emp} onChange={set("emp")}><option value="">All</option>{EMP_BUCKETS.map((b) => <option key={b.id} value={b.id}>{b.label}</option>)}</select></label>
           <label>Investment date<select value={f.year} onChange={set("year")}><option value="">All</option>{YEAR_BUCKETS.map((b) => <option key={b.id} value={b.id}>{b.label}</option>)}</select></label>
+          <label>Sponsor leverage<select value={f.lev} onChange={set("lev")}><option value="">All</option><option value="control">Control</option><option value="significant">Significant minority</option><option value="passive">Passive minority (not counted)</option></select></label>
           <label>Status<select value={f.status} onChange={set("status")}><option value="">All</option><option value="active">Active</option><option value="exit-announced">Exit announced</option><option value="unverified">Unverified</option></select></label>
           {active && <button type="button" className="pe-btn" onClick={() => setF(EMPTY_FILTERS)}>Clear filters</button>}
           <span className="pe-small pe-muted" style={{ alignSelf: "center" }}>{list.length} of {d.portcos.length} companies</span>

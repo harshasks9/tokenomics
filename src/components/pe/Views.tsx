@@ -20,7 +20,7 @@ export function Overview({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
         <Stat label="PE firms researched" value={m.firms} sub="top-40 by JAPAC presence; see Method for selection" />
         <Stat label="Active JAPAC portfolio companies" value={fmtInt(tot.n)} sub={`${fmtInt(m.portcos)} in dataset · ${fmtInt(m.exited)} exits kept separately`} />
         <Stat label="Revenue of holdings (where disclosed)" value={fmtUsdM(tot.revenue, 0)} sub={`${tot.withRev} of ${tot.n} companies have a revenue figure`} />
-        <Stat label="Modelled AI spend at maturity" value={fmtUsdM(tot.ai, 0)} sub={<>base case per year · <Tag b="A" /> range {fmtRange(m.totals.ai)} (all)</>} />
+        <Stat label="Modelled AI spend at maturity" value={fmtUsdM(tot.ai, 0)} sub={<>base case per year, {m.sizedCounted} sized companies with control or significant-minority sponsors · <Tag b="A" /> full range {fmtRange(m.totals.ai)}</>} />
       </div>
       <div className="pe-grid c2">
         <div className="pe-card"><h3>Holdings by headquarters country</h3>

@@ -45,7 +45,7 @@ def tables(data, sources, asm):
 
     T["B-portfolio-company-master"] = [
         ["portco_id", "name", "aliases", "hq_country", "operating_countries", "website", "description", "industry_l1", "vertical_l2", "subvertical_l3", "micro_vertical_l4", "micro_vertical_id",
-         "secondary_micro_verticals", "business_model_l5", "classification_rationale", "asset_class", "sponsors", "status", "listed", "ticker",
+         "secondary_micro_verticals", "business_model_l5", "classification_rationale", "asset_class", "sponsors", "sponsor_leverage", "status", "listed", "ticker",
          "revenue_usd_m", "revenue_original", "revenue_ccy", "revenue_unit", "revenue_fy", "revenue_basis", "revenue_confidence", "revenue_source",
          "employees", "employees_basis", "employees_as_of", "employees_source", "executives", "ai_signals", "cloud_signals",
          "ai_seat_low", "ai_seat_base", "ai_seat_high", "ai_api_low", "ai_api_base", "ai_api_high", "ai_total_low", "ai_total_base", "ai_total_high", "ebitda_low", "ebitda_base", "ebitda_high",
@@ -55,7 +55,7 @@ def tables(data, sources, asm):
         a = p["ai"]
         T["B-portfolio-company-master"].append([
             p["id"], p["name"], "; ".join(p["aliases"]), p["hq"], "; ".join(p["countries"]), p["web"], p["desc"], m.get("l1"), m.get("l2"), m.get("l3"), m.get("name"), p["mv"],
-            "; ".join(mvs[x]["name"] for x in p["mv2"] if x in mvs), p["bm"], p["why"], p["asset"], "; ".join(f"{fname(o['firm'])} ({o['stake']})" for o in p["owners"]), p["status"], p["listed"], p["ticker"],
+            "; ".join(mvs[x]["name"] for x in p["mv2"] if x in mvs), p["bm"], p["why"], p["asset"], "; ".join(f"{fname(o['firm'])} ({o['stake']})" for o in p["owners"]), p["lev"], p["status"], p["listed"], p["ticker"],
             _r(p["rev"]["usd"], 1), p["rev"]["orig"], p["rev"]["ccy"], p["rev"]["unit"], p["rev"]["fy"], p["rev"]["basis"], p["rev"]["conf"], url(p["rev"]["src"]),
             p["emp"]["v"], "E" if p["emp"].get("estimated") else p["emp"]["basis"], p["emp"].get("asOf"), url(p["emp"].get("src")),
             "; ".join(f"{e['name']} ({e['title']})" for e in p["execs"]), " | ".join(s["text"] for s in p["aiSignals"]), " | ".join(f"{c['provider']}: {c['text']}" for c in p["cloud"]),

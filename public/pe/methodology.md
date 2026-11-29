@@ -82,6 +82,18 @@ Confidence (high / medium / low) is attached to each company record and each fin
 
   Gross figures are always shown alongside.
 
+## Sponsor leverage: who can actually move a technology decision
+
+Every company carries a **sponsor-leverage tier**, taken as the strongest position held by any of the 40 firms:
+
+| Tier | Rule (E) |
+|---|---|
+| **Control** | A majority or co-control position, or a disclosed stake of 50% or more. |
+| **Significant minority** | A consortium seat, a minority stake in an unlisted company (these normally carry board rights), or a disclosed stake of 10% or more. |
+| **Passive minority** | A stake in a listed company below 10%, or listed with the stake undisclosed. Examples: small stakes in Jio Platforms, Reliance Retail Ventures, Gree. |
+
+Passive holdings stay in the dataset, and their AI need is sized for reference. They are **excluded from every total, score and priority list**: a 1–15% shareholder in a listed conglomerate cannot steer its technology choices, and counting those companies would let a handful of giants swamp the analysis.
+
 ## The five firm rankings
 
 As the brief requires, these are ranked **independently**:

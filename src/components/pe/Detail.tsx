@@ -153,6 +153,7 @@ export function PcDetail({ ctx, id }: { ctx: Ctx; id: string }) {
         <dt>Revenue</dt><dd>{p.rev.orig != null ? `${p.rev.ccy} ${fmtInt(p.rev.orig)}${p.rev.unit ? ` ${p.rev.unit}` : ""}` : "Not disclosed"}{p.rev.fy ? ` (${p.rev.fy})` : ""}{p.rev.usd != null ? ` ≈ ${fmtUsdM(p.rev.usd)}` : ""} <Tag b={p.rev.basis} /> {p.rev.conf ? <span className="pe-chip">{p.rev.conf}</span> : null} <SrcLink d={d} id={p.rev.src} /></dd>
         <dt>Employees</dt><dd>{p.emp.v != null ? fmtInt(p.emp.v) : "Not disclosed"} {p.emp.estimated ? <Tag b="E" title="Estimated from revenue ÷ revenue-per-employee benchmark — used for sizing only" /> : <Tag b={p.emp.basis} />} {p.emp.asOf ? <span className="pe-small pe-muted">{p.emp.asOf}</span> : null} <SrcLink d={d} id={p.emp.src} /></dd>
         <dt>Listed</dt><dd>{p.listed ? `Yes${p.ticker ? ` — ${p.ticker}` : ""}` : "No"}</dd>
+        <dt>Sponsor leverage</dt><dd>{p.lev === "control" ? "Control" : p.lev === "significant" ? "Significant minority" : "Passive minority — listed and sized for reference, excluded from all totals and rankings"} <Tag b="E" title="Derived from stake type and disclosed percentage — see Method" /></dd>
         <dt>Asset class</dt><dd>{p.asset}</dd>
         <dt>Data confidence</dt><dd>{p.conf}</dd>
       </dl>
