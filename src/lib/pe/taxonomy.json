@@ -1308,6 +1308,51 @@
   },
   {
    "id": "MV-088",
+   "code": "vehfin",
+   "l1": "Financial services",
+   "l2": "Lending",
+   "l3": "Vehicle finance",
+   "name": "Vehicle & used-car finance lenders",
+   "profile": "P-FS",
+   "similarity": 5,
+   "regulatory": 5,
+   "maturity": 3,
+   "def": "Non-bank lenders financing new and used cars, two-wheelers and commercial vehicles, often through dealer channels.",
+   "play": "Loan-origination document extraction (vehicle papers, income proof), multilingual collections voice agents and dealer-channel copilots; five PE-backed peers across India, Indonesia and the Philippines.",
+   "growth": null
+  },
+  {
+   "id": "MV-089",
+   "code": "ride",
+   "l1": "Consumer",
+   "l2": "Consumer internet",
+   "l3": "Mobility platforms",
+   "name": "Ride-hailing, delivery & super-app platforms",
+   "profile": "P-SW",
+   "similarity": 3,
+   "regulatory": 3,
+   "maturity": 5,
+   "def": "Apps for ride-hailing, delivery and bundled payments (super-apps).",
+   "play": "Customer- and driver-support agents, trust-and-safety review and SDLC productivity; AI-native buyers with large in-house engineering teams.",
+   "growth": null
+  },
+  {
+   "id": "MV-090",
+   "code": "travel",
+   "l1": "Consumer",
+   "l2": "Travel",
+   "l3": "Travel distribution",
+   "name": "Online travel agencies, tour operators & bedbanks",
+   "profile": "P-SW",
+   "similarity": 4,
+   "regulatory": 2,
+   "maturity": 4,
+   "def": "Online and offline travel agencies, packaged-tour operators and B2B accommodation marketplaces.",
+   "play": "Multilingual booking and itinerary agents, supplier-content generation and contact-centre automation for changes and cancellations.",
+   "growth": null
+  },
+  {
+   "id": "MV-091",
    "code": "hvymach",
    "l1": "Industrials",
    "l2": "Industrial machinery & equipment",
@@ -1322,7 +1367,7 @@
    "growth": null
   },
   {
-   "id": "MV-089",
+   "id": "MV-092",
    "code": "hcpmkt",
    "l1": "Healthcare",
    "l2": "Healthcare information & services",
@@ -1337,7 +1382,7 @@
    "growth": null
   },
   {
-   "id": "MV-090",
+   "id": "MV-093",
    "code": "secmon",
    "l1": "Business services",
    "l2": "Security services",
@@ -1352,7 +1397,7 @@
    "growth": null
   },
   {
-   "id": "MV-091",
+   "id": "MV-094",
    "code": "cybsvc",
    "l1": "Technology",
    "l2": "IT services",
@@ -1367,7 +1412,7 @@
    "growth": null
   },
   {
-   "id": "MV-092",
+   "id": "MV-095",
    "code": "jobplat",
    "l1": "Business services",
    "l2": "Staffing & HR services",
@@ -1382,7 +1427,7 @@
    "growth": null
   },
   {
-   "id": "MV-093",
+   "id": "MV-096",
    "code": "elt",
    "l1": "Education & social services",
    "l2": "Education",
@@ -1397,7 +1442,7 @@
    "growth": null
   },
   {
-   "id": "MV-094",
+   "id": "MV-097",
    "code": "gamesvc",
    "l1": "Technology",
    "l2": "IT services",
@@ -1412,7 +1457,7 @@
    "growth": null
   },
   {
-   "id": "MV-095",
+   "id": "MV-098",
    "code": "rcm",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1427,7 +1472,7 @@
    "growth": null
   },
   {
-   "id": "MV-096",
+   "id": "MV-099",
    "code": "assess",
    "l1": "Education & social services",
    "l2": "Education",
@@ -1442,7 +1487,7 @@
    "growth": null
   },
   {
-   "id": "MV-097",
+   "id": "MV-100",
    "code": "finsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -1457,7 +1502,7 @@
    "growth": null
   },
   {
-   "id": "MV-098",
+   "id": "MV-101",
    "code": "secsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -1472,7 +1517,7 @@
    "growth": null
   },
   {
-   "id": "MV-099",
+   "id": "MV-102",
    "code": "autosw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -1487,7 +1532,7 @@
    "growth": null
   },
   {
-   "id": "MV-100",
+   "id": "MV-103",
    "code": "funeral",
    "l1": "Consumer",
    "l2": "Consumer services",
@@ -1502,7 +1547,7 @@
    "growth": null
   },
   {
-   "id": "MV-101",
+   "id": "MV-104",
    "code": "ivf",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1517,7 +1562,7 @@
    "growth": null
   },
   {
-   "id": "MV-102",
+   "id": "MV-105",
    "code": "dximg",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1532,7 +1577,7 @@
    "growth": null
   },
   {
-   "id": "MV-103",
+   "id": "MV-106",
    "code": "specnet",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1547,7 +1592,7 @@
    "growth": null
   },
   {
-   "id": "MV-104",
+   "id": "MV-107",
    "code": "gp",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1562,7 +1607,7 @@
    "growth": null
   },
   {
-   "id": "MV-105",
+   "id": "MV-108",
    "code": "epharm",
    "l1": "Healthcare",
    "l2": "Healthcare services",
@@ -1577,7 +1622,7 @@
    "growth": null
   },
   {
-   "id": "MV-106",
+   "id": "MV-109",
    "code": "meddist",
    "l1": "Healthcare",
    "l2": "Healthcare distribution",
@@ -1592,7 +1637,7 @@
    "growth": null
   },
   {
-   "id": "MV-107",
+   "id": "MV-110",
    "code": "aesth",
    "l1": "Healthcare",
    "l2": "Medtech",
@@ -1607,7 +1652,7 @@
    "growth": null
   },
   {
-   "id": "MV-108",
+   "id": "MV-111",
    "code": "dlend",
    "l1": "Financial services",
    "l2": "Lending",
@@ -1622,7 +1667,7 @@
    "growth": null
   },
   {
-   "id": "MV-109",
+   "id": "MV-112",
    "code": "mfi",
    "l1": "Financial services",
    "l2": "Lending",
@@ -1637,7 +1682,7 @@
    "growth": null
   },
   {
-   "id": "MV-110",
+   "id": "MV-113",
    "code": "infrafin",
    "l1": "Financial services",
    "l2": "Lending",
@@ -1652,7 +1697,7 @@
    "growth": null
   },
   {
-   "id": "MV-111",
+   "id": "MV-114",
    "code": "merch",
    "l1": "Financial services",
    "l2": "Payments",
@@ -1667,7 +1712,7 @@
    "growth": null
   },
   {
-   "id": "MV-112",
+   "id": "MV-115",
    "code": "telco",
    "l1": "Media & telecom",
    "l2": "Telecom",
@@ -1682,7 +1727,7 @@
    "growth": null
   },
   {
-   "id": "MV-113",
+   "id": "MV-116",
    "code": "groc",
    "l1": "Consumer",
    "l2": "Retail",
@@ -1697,7 +1742,7 @@
    "growth": null
   },
   {
-   "id": "MV-114",
+   "id": "MV-117",
    "code": "recom",
    "l1": "Consumer",
    "l2": "Retail",
@@ -1712,7 +1757,7 @@
    "growth": null
   },
   {
-   "id": "MV-115",
+   "id": "MV-118",
    "code": "wdist",
    "l1": "Consumer",
    "l2": "Distribution",
@@ -1727,7 +1772,7 @@
    "growth": null
   },
   {
-   "id": "MV-116",
+   "id": "MV-119",
    "code": "fit",
    "l1": "Consumer",
    "l2": "Consumer services",
@@ -1742,7 +1787,7 @@
    "growth": null
   },
   {
-   "id": "MV-117",
+   "id": "MV-120",
    "code": "pest",
    "l1": "Business services",
    "l2": "Facility & workplace services",
@@ -1757,7 +1802,7 @@
    "growth": null
   },
   {
-   "id": "MV-118",
+   "id": "MV-121",
    "code": "dairy",
    "l1": "Consumer",
    "l2": "Food & beverage",
@@ -1772,7 +1817,7 @@
    "growth": null
   },
   {
-   "id": "MV-119",
+   "id": "MV-122",
    "code": "agfood",
    "l1": "Consumer",
    "l2": "Food & beverage",
@@ -1787,7 +1832,7 @@
    "growth": null
   },
   {
-   "id": "MV-120",
+   "id": "MV-123",
    "code": "fing",
    "l1": "Materials",
    "l2": "Specialty ingredients",
@@ -1802,7 +1847,7 @@
    "growth": null
   },
   {
-   "id": "MV-121",
+   "id": "MV-124",
    "code": "hhgoods",
    "l1": "Consumer",
    "l2": "Household & personal goods",
@@ -1817,7 +1862,7 @@
    "growth": null
   },
   {
-   "id": "MV-122",
+   "id": "MV-125",
    "code": "cebrand",
    "l1": "Consumer",
    "l2": "Consumer durables",
@@ -1832,7 +1877,7 @@
    "growth": null
   },
   {
-   "id": "MV-123",
+   "id": "MV-126",
    "code": "elecsys",
    "l1": "Industrials",
    "l2": "Electrical equipment",
@@ -1847,7 +1892,7 @@
    "growth": null
   },
   {
-   "id": "MV-124",
+   "id": "MV-127",
    "code": "autooem",
    "l1": "Industrials",
    "l2": "Automotive",
@@ -1862,7 +1907,7 @@
    "growth": null
   },
   {
-   "id": "MV-125",
+   "id": "MV-128",
    "code": "autosvc",
    "l1": "Industrials",
    "l2": "Automotive",
@@ -1877,7 +1922,7 @@
    "growth": null
   },
   {
-   "id": "MV-126",
+   "id": "MV-129",
    "code": "toll",
    "l1": "Energy & infrastructure",
    "l2": "Transport infrastructure",
@@ -1892,7 +1937,7 @@
    "growth": null
   },
   {
-   "id": "MV-127",
+   "id": "MV-130",
    "code": "air",
    "l1": "Logistics",
    "l2": "Passenger transport",
@@ -1907,7 +1952,7 @@
    "growth": null
   },
   {
-   "id": "MV-128",
+   "id": "MV-131",
    "code": "fuel",
    "l1": "Energy & infrastructure",
    "l2": "Energy",
@@ -1922,7 +1967,7 @@
    "growth": null
   },
   {
-   "id": "MV-129",
+   "id": "MV-132",
    "code": "agchem",
    "l1": "Materials",
    "l2": "Chemicals",
@@ -1937,7 +1982,7 @@
    "growth": null
   },
   {
-   "id": "MV-130",
+   "id": "MV-133",
    "code": "natcap",
    "l1": "Energy & infrastructure",
    "l2": "Environmental services",
@@ -1952,7 +1997,7 @@
    "growth": null
   },
   {
-   "id": "MV-131",
+   "id": "MV-134",
    "code": "resielec",
    "l1": "Energy & infrastructure",
    "l2": "Energy transition",
@@ -1967,7 +2012,7 @@
    "growth": null
   },
   {
-   "id": "MV-132",
+   "id": "MV-135",
    "code": "law",
    "l1": "Business services",
    "l2": "Professional services",
@@ -1982,7 +2027,7 @@
    "growth": null
   },
   {
-   "id": "MV-133",
+   "id": "MV-136",
    "code": "bec",
    "l1": "Business services",
    "l2": "Professional services",
@@ -1997,7 +2042,7 @@
    "growth": null
   },
   {
-   "id": "MV-134",
+   "id": "MV-137",
    "code": "advis",
    "l1": "Business services",
    "l2": "Professional services",
@@ -2012,7 +2057,7 @@
    "growth": null
   },
   {
-   "id": "MV-135",
+   "id": "MV-138",
    "code": "mktres",
    "l1": "Business services",
    "l2": "Professional services",
@@ -2027,7 +2072,7 @@
    "growth": null
   },
   {
-   "id": "MV-136",
+   "id": "MV-139",
    "code": "match",
    "l1": "Consumer",
    "l2": "Consumer services",
@@ -2042,7 +2087,7 @@
    "growth": null
   },
   {
-   "id": "MV-137",
+   "id": "MV-140",
    "code": "faithsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -2057,7 +2102,7 @@
    "growth": null
   },
   {
-   "id": "MV-138",
+   "id": "MV-141",
    "code": "resw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -2072,7 +2117,7 @@
    "growth": null
   },
   {
-   "id": "MV-139",
+   "id": "MV-142",
    "code": "prodsw",
    "l1": "Technology",
    "l2": "Enterprise software",
@@ -2087,7 +2132,7 @@
    "growth": null
   },
   {
-   "id": "MV-140",
+   "id": "MV-143",
    "code": "msp",
    "l1": "Technology",
    "l2": "IT services",
@@ -2102,7 +2147,7 @@
    "growth": null
   },
   {
-   "id": "MV-141",
+   "id": "MV-144",
    "code": "intsch",
    "l1": "Education & social services",
    "l2": "Education",
@@ -2117,7 +2162,7 @@
    "growth": null
   },
   {
-   "id": "MV-142",
+   "id": "MV-145",
    "code": "bpo",
    "l1": "Business services",
    "l2": "Business process outsourcing",
@@ -2129,6 +2174,261 @@
    "maturity": 3,
    "def": "Outsourcers running customer-experience contact centres, collections and recoveries, claims and legal processing, and data/content operations for enterprises.",
    "play": "Contact-centre and voice AI, collections and claims document workflows, and AI-assisted data/content operations.",
+   "growth": null
+  },
+  {
+   "id": "MV-146",
+   "code": "nonlife",
+   "l1": "Financial services",
+   "l2": "Insurance",
+   "l3": "Non-life & health insurance",
+   "name": "General, health & digital non-life insurers",
+   "profile": "P-INS",
+   "similarity": 4,
+   "regulatory": 5,
+   "maturity": 3,
+   "def": "Licensed general, motor, health and digital-first insurers that underwrite non-life risks and settle claims through agency, broker, bancassurance and online channels.",
+   "play": "Claims-intake and adjudication document workflows (motor and health), contact-centre / voice AI for policy servicing and first notice of loss, and underwriting and fraud agentic workflows.",
+   "growth": null
+  },
+  {
+   "id": "MV-147",
+   "code": "insbrok",
+   "l1": "Financial services",
+   "l2": "Insurance",
+   "l3": "Insurance distribution",
+   "name": "Insurance broking & risk-advisory firms",
+   "profile": "P-INS",
+   "similarity": 4,
+   "regulatory": 4,
+   "maturity": 3,
+   "def": "Brokers and advisers that place corporate, specialty and high-net-worth life / wealth-protection insurance with carriers, earning commissions and fees.",
+   "play": "Submission, policy-wording and claims-advocacy document workflows, account-executive knowledge-worker productivity for placement and renewals, and client sales & marketing.",
+   "growth": null
+  },
+  {
+   "id": "MV-148",
+   "code": "digbank",
+   "l1": "Financial services",
+   "l2": "Banking",
+   "l3": "Digital banking",
+   "name": "Digital banks & neobanks",
+   "profile": "P-FS",
+   "similarity": 4,
+   "regulatory": 5,
+   "maturity": 5,
+   "def": "App-only licensed digital banks and neobank platforms offering deposits, cards, payments and lending without branch networks, often embedded in partner ecosystems.",
+   "play": "In-app customer service and voice AI, credit-underwriting, fraud and KYC agentic workflows, and SDLC for the banking stack.",
+   "growth": null
+  },
+  {
+   "id": "MV-149",
+   "code": "amc",
+   "l1": "Financial services",
+   "l2": "Asset management",
+   "l3": "Mutual funds",
+   "name": "Mutual-fund & retail asset-management companies",
+   "profile": "P-AM",
+   "similarity": 4,
+   "regulatory": 4,
+   "maturity": 4,
+   "def": "Regulated asset-management companies running mutual-fund and other pooled retail schemes distributed through banks, advisers and online platforms.",
+   "play": "Research and fund-commentary knowledge-worker productivity, regulatory filing and factsheet document workflows, and distributor / investor sales & marketing with service automation.",
+   "growth": null
+  },
+  {
+   "id": "MV-150",
+   "code": "bfsisw",
+   "l1": "Technology",
+   "l2": "Enterprise software",
+   "l3": "Vertical SaaS",
+   "name": "Banking, lending & fintech-infrastructure software",
+   "profile": "P-SW",
+   "similarity": 4,
+   "regulatory": 4,
+   "maturity": 5,
+   "def": "Software and data platforms sold to banks, lenders and insurers for digital-banking engagement, account aggregation, financial-data analytics, verification and identity / risk decisioning.",
+   "play": "SDLC, embedded AI for document verification and credit / risk decisioning (industry-specific agentic workflows), and technical customer-support automation.",
+   "growth": null
+  },
+  {
+   "id": "MV-151",
+   "code": "carrent",
+   "l1": "Logistics",
+   "l2": "Passenger transport",
+   "l3": "Car rental & sharing",
+   "name": "Car-rental, car-sharing & chauffeured-car operators",
+   "profile": "P-AUTO",
+   "similarity": 4,
+   "regulatory": 2,
+   "maturity": 4,
+   "def": "Fleet-owning operators of short- and long-term car rental, app-based car sharing and chauffeured car services for consumers and corporates.",
+   "play": "Booking and customer-service voice AI / contact centre, fleet utilisation, pricing and maintenance agentic workflows, and damage-assessment and claims document workflows.",
+   "growth": null
+  },
+  {
+   "id": "MV-152",
+   "code": "ship",
+   "l1": "Logistics",
+   "l2": "Shipping",
+   "l3": "Bulk & gas shipping",
+   "name": "Dry-bulk, tanker & LNG-carrier shipping companies",
+   "profile": "P-LOG",
+   "similarity": 3,
+   "regulatory": 4,
+   "maturity": 2,
+   "def": "Owners and operators of ocean-going dry-bulk, tanker and gas-carrier fleets, typically employed on long-term contracts of affreightment or time charters with shippers and energy majors.",
+   "play": "Voyage-planning, chartering and fleet-operations agentic workflows, charter-party and compliance document workflows, and procurement of bunkers and ship services.",
+   "growth": null
+  },
+  {
+   "id": "MV-153",
+   "code": "dfreight",
+   "l1": "Logistics",
+   "l2": "Logistics services",
+   "l3": "Digital road freight",
+   "name": "Digital freight & on-demand trucking platforms",
+   "profile": "P-LOG",
+   "similarity": 4,
+   "regulatory": 2,
+   "maturity": 4,
+   "def": "Asset-light platforms that match shippers with gig or partner truck and van drivers for intra-city and inter-city goods transport, with app-based booking, pricing and tracking.",
+   "play": "Load-matching, dynamic-pricing and dispatch agentic workflows, driver and shipper support via voice AI / contact centre, and SDLC for the platform.",
+   "growth": null
+  },
+  {
+   "id": "MV-154",
+   "code": "einfra",
+   "l1": "Energy & infrastructure",
+   "l2": "Energy",
+   "l3": "Contracted energy assets",
+   "name": "Power, CHP & liquid-bulk terminal infrastructure",
+   "profile": "P-INFRA",
+   "similarity": 3,
+   "regulatory": 4,
+   "maturity": 3,
+   "def": "Owners and operators of contracted energy assets such as gas-fired power and combined heat-and-power plants serving industrial complexes, and commercial tank terminals storing oil, gas and chemicals.",
+   "play": "Asset-operations and predictive-maintenance agentic workflows, permit, regulatory and storage-contract document workflows, and fuel procurement and dispatch optimisation.",
+   "growth": null
+  },
+  {
+   "id": "MV-155",
+   "code": "cement",
+   "l1": "Materials",
+   "l2": "Construction materials",
+   "l3": "Cement",
+   "name": "Cement & heavy building-materials producers",
+   "profile": "P-PROC",
+   "similarity": 4,
+   "regulatory": 4,
+   "maturity": 2,
+   "def": "Integrated producers of clinker, cement and slag cement, increasingly co-processing waste-derived fuels, selling to ready-mix and construction customers.",
+   "play": "Kiln and plant-operations AI (supply chain & operations), fuel and raw-material procurement, and emissions / environmental-compliance document workflows.",
+   "growth": null
+  },
+  {
+   "id": "MV-156",
+   "code": "textile",
+   "l1": "Materials",
+   "l2": "Textiles & leather",
+   "l3": "Textile & apparel OEM",
+   "name": "Textile, footwear-material & apparel contract manufacturers",
+   "profile": "P-PROC",
+   "similarity": 3,
+   "regulatory": 2,
+   "maturity": 2,
+   "def": "B2B manufacturers and sourcing platforms supplying fabrics, footwear textiles, leather and finished apparel (e.g. denim) to global brands under OEM contracts.",
+   "play": "Production-planning and supply-chain operations AI, procurement of fibres and inputs, and brand-compliance / sustainability-certification document workflows.",
+   "growth": null
+  },
+  {
+   "id": "MV-157",
+   "code": "rxgen",
+   "l1": "Healthcare",
+   "l2": "Pharmaceuticals",
+   "l3": "Generics & APIs",
+   "name": "Regulated-markets generics, specialty formulations & API makers",
+   "profile": "P-LS",
+   "similarity": 4,
+   "regulatory": 5,
+   "maturity": 3,
+   "def": "Pharma companies developing and manufacturing generic and complex formulations (injectables, oral solids) and active ingredients for the US, EU and other regulated markets under ANDA / DMF filings.",
+   "play": "Regulatory-dossier and quality / GMP document workflows, R&D and analytical knowledge-worker productivity, and manufacturing supply-chain and procurement planning.",
+   "growth": null
+  },
+  {
+   "id": "MV-158",
+   "code": "aesclin",
+   "l1": "Healthcare",
+   "l2": "Healthcare services",
+   "l3": "Aesthetic clinics",
+   "name": "Medical-aesthetic, dermatology & plastic-surgery clinic chains",
+   "profile": "P-HCP",
+   "similarity": 4,
+   "regulatory": 3,
+   "maturity": 3,
+   "def": "Multi-site clinic networks, and the management-services companies behind them, delivering dermatology, aesthetic, cosmetic-surgery and hair treatments, largely self-pay.",
+   "play": "Patient-acquisition sales & marketing, booking and enquiry voice AI / contact centre, and consult-note and consent document workflows.",
+   "growth": null
+  },
+  {
+   "id": "MV-159",
+   "code": "bband",
+   "l1": "Media & telecom",
+   "l2": "Telecom",
+   "l3": "Fixed-line & cable",
+   "name": "Cable TV & fixed-broadband operators",
+   "profile": "P-TMT",
+   "similarity": 4,
+   "regulatory": 4,
+   "maturity": 3,
+   "def": "Regional cable-TV (MSO) and wired-broadband operators that own last-mile networks and sell bundled broadband, TV and voice to households and businesses.",
+   "play": "Subscriber customer-service and voice AI, field-technician scheduling and network-operations agentic workflows, and churn-focused sales & marketing.",
+   "growth": null
+  },
+  {
+   "id": "MV-160",
+   "code": "dcont",
+   "l1": "Media & telecom",
+   "l2": "Digital media",
+   "l3": "Games & content apps",
+   "name": "Mobile games, fantasy-sports & digital-content apps",
+   "profile": "P-SW",
+   "similarity": 4,
+   "regulatory": 3,
+   "maturity": 5,
+   "def": "Consumer apps that monetise digital entertainment through in-app purchases, contest entry fees, subscriptions and ads, such as social-casino games, fantasy sports and e-comics / webtoon platforms.",
+   "play": "Generative content and live-ops pipelines with SDLC, player / user-support contact-centre automation, and AI-driven user-acquisition sales & marketing.",
+   "growth": null
+  },
+  {
+   "id": "MV-161",
+   "code": "tic",
+   "l1": "Business services",
+   "l2": "Professional services",
+   "l3": "Testing, inspection & certification",
+   "name": "Testing, inspection & certification laboratories",
+   "profile": "P-PRO",
+   "similarity": 4,
+   "regulatory": 3,
+   "maturity": 3,
+   "def": "Independent laboratories that grade, test and certify products such as diamonds, gemstones and jewellery and issue reports relied on by the trade and consumers.",
+   "play": "AI-assisted grading / inspection with report-generation document workflows, client-service automation, and trade sales & marketing.",
+   "growth": null
+  },
+  {
+   "id": "MV-162",
+   "code": "hospsw",
+   "l1": "Technology",
+   "l2": "Enterprise software",
+   "l3": "Vertical SaaS",
+   "name": "Restaurant, hospitality & leisure-venue software",
+   "profile": "P-SW",
+   "similarity": 4,
+   "regulatory": 1,
+   "maturity": 4,
+   "def": "Point-of-sale, operations and booking software, often paired with consumer apps, for restaurants, F&B chains, golf courses and other leisure venues.",
+   "play": "SDLC, embedded AI for ordering, booking and venue-operations workflows, and merchant customer-support automation.",
    "growth": null
   }
  ]

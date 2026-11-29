@@ -1,0 +1,29 @@
+{
+ "note": "Hand-made corrections applied before agent classification files (first file wins per company).",
+ "new_mvs": {
+  "vehfin": ["Financial services", "Lending", "Vehicle finance", "Vehicle & used-car finance lenders", "P-FS", 5, 5, 3,
+             "Non-bank lenders financing new and used cars, two-wheelers and commercial vehicles, often through dealer channels.",
+             "Loan-origination document extraction (vehicle papers, income proof), multilingual collections voice agents and dealer-channel copilots; five PE-backed peers across India, Indonesia and the Philippines."],
+  "ride":   ["Consumer", "Consumer internet", "Mobility platforms", "Ride-hailing, delivery & super-app platforms", "P-SW", 3, 3, 5,
+             "Apps for ride-hailing, delivery and bundled payments (super-apps).",
+             "Customer- and driver-support agents, trust-and-safety review and SDLC productivity; AI-native buyers with large in-house engineering teams."],
+  "travel": ["Consumer", "Travel", "Travel distribution", "Online travel agencies, tour operators & bedbanks", "P-SW", 4, 2, 4,
+             "Online and offline travel agencies, packaged-tour operators and B2B accommodation marketplaces.",
+             "Multilingual booking and itinerary agents, supplier-content generation and contact-centre automation for changes and cancellations."]
+ },
+ "classify": {
+  "bfi finance indonesia": ["vehfin", "Multi-finance: vehicle & property-backed loans", "Indonesian multi-finance company, vehicle-backed lending core.", []],
+  "ikf finance": ["vehfin", "Vehicle & mortgage NBFC (B2C, semi-urban/rural)", "Vehicle finance and mortgage loans in semi-urban and rural India.", []],
+  "asialink finance": ["vehfin", "Secured vehicle lender (B2B/B2C)", "Philippine NBFI with 300+ branches providing secured vehicle financing.", []],
+  "kogta financial": ["vehfin", "Vehicle & MSME retail NBFC (B2C)", "Retail NBFC financing used and new vehicles.", ["msme"]],
+  "indostar capital finance": ["vehfin", "Vehicle-finance NBFC (listed)", "Listed NBFC focused on vehicle finance.", []],
+  "kakao mobility": ["ride", "Ride-hailing & mobility platform", "Kakao T taxi-hailing, driver and navigation services.", []],
+  "goto gojek tokopedia": ["ride", "Mobility, delivery & fintech super-app", "Gojek ride-hailing/delivery plus Tokopedia commerce and fintech.", ["ecom"]],
+  "grab": ["ride", "Ride-hailing, delivery & fintech super-app", "Southeast Asian super-app.", []],
+  "angkas": ["ride", "Motorcycle ride-hailing & delivery app", "Philippines' leading motorcycle ride-hailing and delivery platform.", []],
+  "good choice": ["travel", "Online accommodation & travel booking", "Korean accommodation and travel-booking app (Yeogi Eottae).", []],
+  "tripadeal": ["travel", "Online travel agent — packaged tours", "Sells packaged tours, cruises and hotel packages online.", []],
+  "mg": ["travel", "B2B hotel bedbank marketplace", "Southeast Asia's B2B hospitality marketplace / bedbank.", []],
+  "hanatour service": ["travel", "Outbound travel agency / packaged tours", "Korea's largest outbound travel agency.", []]
+ }
+}
