@@ -23,7 +23,8 @@ export default function Matrix({ d, list, mvById, mode, onCell, onRow, onCol }: 
   const label = (rowId: string) => (mode === "firm" ? firmName.get(rowId) ?? rowId : d.countryNames[rowId] ?? rowId);
   const colLabel = (k: string) => (level === "mv" ? mvById.get(k)?.name ?? k : k.split(" › ").pop() ?? k);
 
-  const colKeys = [...cols.entries()].sort((a, b) => metricOf(b[1], metric) - metricOf(a[1], metric) || b[1].n - a[1].n).slice(0, maxCols).map(([k]) => k);
+  const unclassified = (cols.get("MV-000")?.n ?? 0) + (cols.get("Unclassified")?.n ?? 0);
+  const colKeys = [...cols.entries()].filter(([k]) => k !== "MV-000" && k !== "Unclassified").sort((a, b) => metricOf(b[1], metric) - metricOf(a[1], metric) || b[1].n - a[1].n).slice(0, maxCols).map(([k]) => k);
   const rowKeys = [...rows.entries()].sort((a, b) => metricOf(b[1], metric) - metricOf(a[1], metric) || b[1].n - a[1].n).map(([k]) => k);
   const max = Math.max(1, ...colKeys.flatMap((c) => rowKeys.map((r) => metricOf(cells.get(`${r}|${c}`), metric))));
 
@@ -58,7 +59,7 @@ export default function Matrix({ d, list, mvById, mode, onCell, onRow, onCol }: 
         {mode === "firm"
           ? "Rows: PE firms. A company held by two firms in the universe appears in both rows (sponsor exposure), so row totals overlap; column totals count each company once."
           : "Rows: headquarters country. Each company counted once."}{" "}
-        Columns sorted by {m.label.toLowerCase()}; showing {colKeys.length} of {cols.size}. Revenue and employees sum only disclosed or reported figures; AI opportunity is the modelled base case (assumptions on the Method page).
+        Columns sorted by {m.label.toLowerCase()}; showing {colKeys.length} of {cols.size - (unclassified ? 1 : 0)}{unclassified ? ` (${unclassified} not-yet-classified companies are left out)` : ""}. Revenue and employees sum only disclosed or reported figures; AI opportunity is the modelled base case (assumptions on the Method page).
       </p>
       <HeatLegend max={max} fmt={m.fmt} />
       <div className="pe-table-wrap tall" style={{ marginTop: 8 }}>

@@ -201,4 +201,5 @@
 
 .pe-foot { color: var(--ink-3); font-size: 12.5px; padding: 30px 0 50px; border-top: 1px solid var(--line); margin-top: 30px; }
 .pe-skel { padding: 40px; text-align: center; color: var(--ink-3); }
+@media (max-width: 700px) { .pe-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; } .pe-tabs button { white-space: nowrap; } }
 @media (max-width: 560px) { .pe-wrap { padding: 0 16px; } .pe-kv { grid-template-columns: minmax(0, 1fr); } .pe-kv dt { margin-top: 6px; } }

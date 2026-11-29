@@ -56,8 +56,8 @@ export function FirmsView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
   };
   const firms = [...d.firms].sort((a, b) => key[sort](b) - key[sort](a));
   const exportCsv = () => downloadText("pe-firms.csv", toCsv([
-    ["firm_id", "name", "type", "hq", "japac_offices", "global_aum_usd_bn", "japac_aum", "japac_aum_definition", "dry_powder_est_usd_bn", "active_japac_holdings", "control", "minority", "exits_recorded", "holdings_revenue_gross_usd_m", "holdings_revenue_ownership_adj_usd_m", "employees_gross", "ai_base_usd_m", "influence_score", "rank_regional_aum", "rank_count", "rank_revenue", "rank_employees", "rank_influence", "rank_engage"],
-    ...firms.map((f) => [f.id, f.name, f.type, f.hq, f.offices.join("; "), f.globalAum.v, f.japacAum.v, f.japacAum.definition ?? null, f.dryPowder.v, f.stats.nActive, f.stats.nControl, f.stats.nMinority, f.stats.nExited, Math.round(f.stats.revenueGross), Math.round(f.stats.revenueAttr), f.stats.employeesGross, Math.round(f.stats.ai[1] * 10) / 10, f.influence.score, f.ranks.aum, f.ranks.count, f.ranks.revenue, f.ranks.employees, f.ranks.influence, f.ranks.engage]),
+    ["firm_id", "name", "type", "hq", "japac_offices", "global_aum_usd_bn", "japac_aum", "japac_aum_ccy", "japac_aum_usd_bn", "japac_aum_definition", "dry_powder_est_usd_bn", "active_japac_holdings", "control", "minority", "exits_recorded", "holdings_revenue_gross_usd_m", "holdings_revenue_ownership_adj_usd_m", "employees_gross", "ai_base_usd_m", "influence_score", "rank_regional_aum", "rank_count", "rank_revenue", "rank_employees", "rank_influence", "rank_engage"],
+    ...firms.map((f) => [f.id, f.name, f.type, f.hq, f.offices.join("; "), f.globalAum.v, f.japacAum.v, f.japacAum.ccy ?? null, f.japacAumUsdBn, f.japacAum.definition ?? null, f.dryPowder.v, f.stats.nActive, f.stats.nControl, f.stats.nMinority, f.stats.nExited, Math.round(f.stats.revenueGross), Math.round(f.stats.revenueAttr), f.stats.employeesGross, Math.round(f.stats.ai[1] * 10) / 10, f.influence.score, f.ranks.aum, f.ranks.count, f.ranks.revenue, f.ranks.employees, f.ranks.influence, f.ranks.engage]),
   ]));
   const cols: { id: FirmSort; label: string }[] = [
     { id: "engage", label: "Engage rank" }, { id: "aum", label: "Regional AUM rank" }, { id: "count", label: "Holdings rank" }, { id: "revenue", label: "Revenue rank" }, { id: "employees", label: "Employees rank" }, { id: "influence", label: "Influence rank" }, { id: "ai", label: "AI base" },
@@ -72,7 +72,7 @@ export function FirmsView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
         <table>
           <thead><tr>
             <th>Firm</th><th>Type</th>
-            <th className="num">JAPAC AUM</th><th className="num">Holdings</th><th className="num">Revenue</th><th className="num">Employees</th><th className="num">Influence</th><th className="num">AI base/yr</th>
+            <th className="num">JAPAC AUM (USD)</th><th className="num">Holdings</th><th className="num">Revenue</th><th className="num">Employees</th><th className="num">Influence</th><th className="num">AI base/yr</th>
             {cols.map((c) => <th key={c.id} className="num"><button type="button" className="pe-link" style={{ fontWeight: sort === c.id ? 800 : 600 }} onClick={() => setSort(c.id)}>{c.label}{sort === c.id ? " ▾" : ""}</button></th>)}
           </tr></thead>
           <tbody>{firms.map((f) => {
@@ -81,7 +81,7 @@ export function FirmsView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
               <tr key={f.id}>
                 <td><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "firm", id: f.id })}><b>{f.name}</b></button></td>
                 <td className="pe-small">{f.type}</td>
-                <td className="num">{f.japacAum.v != null ? `${f.japacAum.v}bn` : "n/d"}</td>
+                <td className="num" title={f.japacAum.v != null ? `${f.japacAum.ccy ?? "USD"} ${f.japacAum.v}bn${f.japacAum.definition ? ` — ${f.japacAum.definition}` : ""}` : "No JAPAC-specific AUM disclosed"}>{f.japacAumUsdBn != null ? `$${f.japacAumUsdBn}bn` : "n/d"}</td>
                 <td className="num">{f.stats.nActive}{fc && fc.n !== f.stats.nActive ? ` (${fc.n})` : ""}</td>
                 <td className="num">{fmtUsdM(f.stats.revenueGross, 0)}</td>
                 <td className="num">{fmtK(f.stats.employeesGross)}</td>

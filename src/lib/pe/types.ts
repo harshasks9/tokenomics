@@ -25,7 +25,7 @@ export interface FirmStats {
 
 export interface Firm {
   id: string; name: string; aliases: string[]; type: string; hq: string; offices: string[];
-  globalAum: Fact; japacAum: Fact & { definition?: string | null; ccy?: string | null };
+  globalAum: Fact; japacAum: Fact & { definition?: string | null; ccy?: string | null }; japacAumUsdBn: number | null;
   funds: Fund[]; dryPowder: Fact; assetClasses: string[];
   ops: { team: boolean | null; desc: string | null; programs: string[]; gpo: boolean | null; partners: string[]; srcs: string[] };
   people: { name: string; title: string; src: string }[];

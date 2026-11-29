@@ -46,6 +46,16 @@ COUNTRY = {
 }
 JAPAC = {k for k in COUNTRY if k not in {"US", "GB", "SE", "NL", "FR", "DE", "CH", "XX", "FI", "IE", "IL", "CA", "DK", "IT", "ES", "BE", "AE"}}
 
+FIRM_SHORT = {
+    "F-KKR": "KKR", "F-BX": "Blackstone", "F-CARLYLE": "Carlyle", "F-BAIN": "Bain Capital", "F-ADVENT": "Advent International", "F-EQT": "EQT (incl. BPEA EQT)",
+    "F-TPG": "TPG", "F-CVC": "CVC Capital Partners", "F-WARBURG": "Warburg Pincus", "F-PAG": "PAG", "F-AFFINITY": "Affinity Equity Partners", "F-AFFIRMA": "Affirma Capital",
+    "F-HILLHOUSE": "Hillhouse", "F-NAVIS": "Navis Capital", "F-NORTHSTAR": "Northstar Group", "F-CREADOR": "Creador", "F-JIP": "Japan Industrial Partners",
+    "F-JSTAR": "J-STAR", "F-ADVANTAGE": "Advantage Partners", "F-POLARIS": "Polaris Capital", "F-INTEGRAL": "Integral", "F-UNISON": "Unison Capital", "F-NSSK": "NSSK",
+    "F-JIC": "JIC Capital", "F-MBK": "MBK Partners", "F-HAHN": "Hahn & Co", "F-IMM": "IMM Private Equity", "F-VIG": "VIG Partners", "F-STIC": "STIC Investments",
+    "F-CHRYS": "ChrysCapital", "F-KEDAARA": "Kedaara Capital", "F-TRUENORTH": "True North", "F-MULTIPLES": "Multiples", "F-EVERSTONE": "Everstone",
+    "F-PEP": "Pacific Equity Partners", "F-BGH": "BGH Capital", "F-QUADRANT": "Quadrant PE", "F-POTENTIA": "Potentia Capital", "F-ALLEGRO": "Allegro Funds", "F-ADAMANTEM": "Adamantem Capital",
+}
+
 warnings: list[str] = []
 merges: list[dict] = []
 
@@ -178,6 +188,17 @@ def consolidate():
     # "supersedes_firms", and the earlier batch's firm records, exits and ownership edges for
     # those firms are dropped (its sources are kept; co-owners' edges are kept).
     loaded = [(path, load(path)) for path in batches]
+    enrich_files = [(path, load(path)) for path in sorted(glob.glob(os.path.join(RAW, "E*.json")))]
+    for _, e in enrich_files:
+        for s in e.get("sources", []):
+            url = (s.get("url") or "").strip()
+            if not url or not s.get("source_id"):
+                continue
+            if url in url_to_id:
+                src_alias[s["source_id"]] = url_to_id[url]
+                continue
+            url_to_id[url] = s["source_id"]
+            sources[s["source_id"]] = {"url": url, "title": s.get("title") or url, "pub": s.get("publisher"), "date": s.get("date_published"), "type": s.get("type") or "other", "accessed": s.get("date_accessed") or AS_OF}
     later_super: list[set] = []
     acc: set = set()
     for _, b in reversed(loaded):
@@ -336,6 +357,53 @@ def consolidate():
             "notes": " ".join(n for n in dict.fromkeys(m.get("notes") or "" for m in members) if n),
             "srcs": sorted(srcs), "batches": sorted({m["_batch"] for m in members}),
         })
+
+    # ---- enrichment (E*.json): revenue / employees / executives / signals for existing companies
+    by_key = {}
+    for pc in portcos:
+        for k in [pc["key"], *(norm_key(a) for a in pc["aliases"])]:
+            if k and len(k) >= 3:
+                by_key.setdefault(k, pc)
+    for path, e in enrich_files:
+        eid = e.get("batch") or os.path.basename(path)[:-5]
+        for k, rec in (e.get("enrich") or {}).items():
+            pc = by_key.get(k) or by_key.get(norm_key(k))
+            if not pc:
+                warnings.append(f"enrichment {eid}: no company for key {k!r}")
+                continue
+            rv = rec.get("revenue") or {}
+            if rv.get("value") is not None:
+                rv = {**rv, "source_id": sid(rv.get("source_id"))}
+                if rv["source_id"]:
+                    pc["rev_raw"] = best_fact(pc["rev_raw"], rv)
+            em = rec.get("employees") or {}
+            if em.get("value") is not None:
+                em = {**em, "source_id": sid(em.get("source_id"))}
+                if em["source_id"]:
+                    pc["emp_raw"] = best_fact(pc["emp_raw"], em)
+            have = {x["name"].strip().lower() for x in pc["execs"]}
+            for x in rec.get("executives") or []:
+                if x.get("name") and x["name"].strip().lower() not in have and sid(x.get("source_id")):
+                    pc["execs"].append({"name": x["name"], "title": x.get("title") or "", "src": sid(x.get("source_id"))})
+                    have.add(x["name"].strip().lower())
+            for x in rec.get("ai_signals") or []:
+                if x.get("text") and sid(x.get("source_id")):
+                    pc["aiSignals"].append({"text": x["text"], "src": sid(x.get("source_id"))})
+            for x in rec.get("cloud_signals") or []:
+                if sid(x.get("source_id")):
+                    pc["cloud"].append({"provider": x.get("provider") or "other", "text": x.get("text") or "", "src": sid(x.get("source_id"))})
+            if not pc["web"] and rec.get("website"):
+                pc["web"] = rec["website"]
+            for c in rec.get("operating_countries") or []:
+                if c and c not in pc["countries"]:
+                    pc["countries"].append(c)
+            if rec.get("notes"):
+                pc["notes"] = (pc["notes"] + " " + rec["notes"]).strip()
+            for v in re.findall(r"S-E\d+-\d+", json.dumps(rec)):
+                s2 = sid(v)
+                if s2 and s2 not in pc["srcs"]:
+                    pc["srcs"].append(s2)
+            pc["batches"] = sorted(set(pc["batches"]) | {eid})
 
     ex_out, seen_ex = [], set()
     for e in exits:
@@ -596,8 +664,10 @@ def main():
             "group purchasing": 10 if om.get("group_purchasing") else 0,
             "portfolio scale": round(min(20, 20 * math.log1p(len(held)) / math.log1p(60)), 1),
         }
+        full = f.get("name") or fid
+        short = FIRM_SHORT.get(fid, full)
         firms_out.append({
-            "id": fid, "name": f.get("name") or fid, "aliases": f.get("aliases") or [], "type": f.get("firm_type") or "—", "hq": f.get("hq_country") or "—", "offices": f.get("japac_offices") or [],
+            "id": fid, "name": short, "aliases": [a for a in dict.fromkeys(([full] if full != short else []) + (f.get("aliases") or []))], "type": f.get("firm_type") or "—", "hq": f.get("hq_country") or "—", "offices": f.get("japac_offices") or [],
             "globalAum": fact(f.get("global_aum_usd_bn")), "japacAum": {**fact(f.get("japac_aum")), "definition": (f.get("japac_aum") or {}).get("definition"), "ccy": (f.get("japac_aum") or {}).get("currency")},
             "funds": funds, "dryPowder": {"v": round(dp, 1) if dp_any else None, "basis": "E" if dp_any else None, "note": "JAPAC funds of vintage 2022+ × assumed undeployed share by age (85% yr0 → 10% yr4)" if dp_any else "no recent JAPAC fund size disclosed"},
             "assetClasses": f.get("asset_classes_japac") or [],
@@ -615,6 +685,7 @@ def main():
             },
             "notes": f.get("notes") or "",
             "_aum_usd": japac_aum_usd(f.get("japac_aum"), fx),
+            "japacAumUsdBn": round(japac_aum_usd(f.get("japac_aum"), fx) / 1000, 1) if japac_aum_usd(f.get("japac_aum"), fx) else None,
         })
 
     # ---- portco scores
