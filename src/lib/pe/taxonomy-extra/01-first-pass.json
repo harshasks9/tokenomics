@@ -1,0 +1,2669 @@
+{
+ "new_mvs": {
+  "hvymach": [
+   "Industrials",
+   "Industrial machinery & equipment",
+   "Construction, handling & lift machinery",
+   "Construction, material-handling & elevator machinery OEMs",
+   "P-MFG",
+   3,
+   3,
+   3,
+   "Makers of construction/mining machinery, forklifts, machinery attachments and elevators/escalators that earn a large share of profit from installed-base parts, maintenance and service.",
+   "Field-service and parts agentic workflows (predictive maintenance, technician dispatch, parts forecasting), dealer/customer-service copilots, and document-intensive tender/specification workflows."
+  ],
+  "hcpmkt": [
+   "Healthcare",
+   "Healthcare information & services",
+   "Pharma commercial services",
+   "HCP digital-engagement & pharma-marketing platforms",
+   "P-SW",
+   4,
+   4,
+   4,
+   "Online platforms that give physicians medical news, education and tools and monetise that audience through digital detailing, research and marketing services for pharma companies.",
+   "Medical-content generation with MLR-review document workflows, AI-personalised HCP sales & marketing, and SDLC for the platform."
+  ],
+  "secmon": [
+   "Business services",
+   "Security services",
+   "Electronic security",
+   "Alarm monitoring & integrated security services",
+   "P-FIELD",
+   4,
+   3,
+   3,
+   "Operators of central-station alarm, CCTV and guard-response services for commercial and residential sites, often bundled with cyber-security services.",
+   "Agentic alarm triage and video analytics in monitoring centres, voice AI / contact-centre automation for subscriber service, and field-technician scheduling."
+  ],
+  "cybsvc": [
+   "Technology",
+   "IT services",
+   "Cybersecurity services",
+   "Cybersecurity consulting & managed security services (MSSP)",
+   "P-ITS",
+   4,
+   3,
+   4,
+   "Firms providing security consulting, penetration testing, GRC and 24x7 managed detection and response to enterprises and government.",
+   "SOC alert-triage and incident-response agents, automated GRC/audit document workflows, and SDLC for security automation."
+  ],
+  "jobplat": [
+   "Business services",
+   "Staffing & HR services",
+   "Online recruitment",
+   "Online recruitment, job-matching & professional-network platforms",
+   "P-SW",
+   4,
+   2,
+   5,
+   "Digital platforms that match candidates with employers (job search, scouting, headhunting, professional networking) and monetise through hiring fees, subscriptions and advertising.",
+   "AI candidate-to-job matching and recruiter copilots (industry-specific agentic workflows), sales & marketing automation for employer acquisition, and SDLC."
+  ],
+  "elt": [
+   "Education & social services",
+   "Education",
+   "Language training",
+   "English-language training centre chains",
+   "P-EDU",
+   4,
+   2,
+   3,
+   "Chains of English-language centres teaching children and adults through in-centre, blended and online courses.",
+   "AI speaking-practice tutors (voice AI) and personalised learning content, enrolment sales & marketing, and contact-centre automation for parent/learner service."
+  ],
+  "gamesvc": [
+   "Technology",
+   "IT services",
+   "Game development services",
+   "Video-game development, art & QA outsourcing",
+   "P-ITS",
+   4,
+   1,
+   4,
+   "Outsourced providers of game art, co-development, QA/testing, localisation and player support to game publishers and studios.",
+   "Generative art/asset and code pipelines (SDLC), automated game QA and localisation document workflows, and player-support contact-centre automation."
+  ],
+  "rcm": [
+   "Healthcare",
+   "Healthcare services",
+   "Healthcare BPO",
+   "Healthcare revenue-cycle management & payer/provider BPO",
+   "P-BPO",
+   4,
+   4,
+   3,
+   "Outsourcers running medical coding, billing, claims processing, health-benefits administration and member services for providers, payers and employers.",
+   "Agentic coding, claims-adjudication and denial-management document workflows, contact-centre / voice AI for member and provider calls, and finance & accounting reconciliation."
+  ],
+  "assess": [
+   "Education & social services",
+   "Education",
+   "Testing & certification",
+   "Professional certification, testing & assessment services",
+   "P-EDU",
+   3,
+   3,
+   3,
+   "Certification bodies and service providers that develop professional exams and deliver them through test centres and online proctoring.",
+   "AI exam-item generation and courseware document workflows, AI proctoring plus candidate-support contact-centre automation, and SDLC for test platforms."
+  ],
+  "finsw": [
+   "Technology",
+   "Enterprise software",
+   "Vertical SaaS",
+   "Trust, fund & corporate-services administration software",
+   "P-SW",
+   4,
+   4,
+   4,
+   "Vertical software that trust companies, corporate-service providers and fund administrators use for entity, client, accounting and compliance administration.",
+   "SDLC, embedded AI for KYC/compliance document workflows, and customer-support automation."
+  ],
+  "secsw": [
+   "Technology",
+   "Enterprise software",
+   "Cybersecurity software",
+   "Cybersecurity software (SIEM, endpoint & identity)",
+   "P-SW",
+   4,
+   3,
+   5,
+   "Vendors of security-analytics/SIEM, endpoint application-control and identity-and-access-management software.",
+   "SDLC, AI-native detection and triage features (industry-specific agentic workflows), and technical customer-support automation."
+  ],
+  "autosw": [
+   "Technology",
+   "Enterprise software",
+   "Vertical SaaS",
+   "Automotive & motor-claims software and data",
+   "P-SW",
+   4,
+   2,
+   4,
+   "Software and data for vehicle claims estimating, parts and service, dealer operations and vehicle lifecycle management, sold to insurers, repairers, OEMs and dealers.",
+   "SDLC, AI claims-estimating and parts-lookup agentic workflows, and customer-service automation."
+  ],
+  "funeral": [
+   "Consumer",
+   "Consumer services",
+   "Deathcare",
+   "Funeral, cemetery & crematoria operators",
+   "P-FOOD",
+   4,
+   3,
+   2,
+   "Owner-operators of funeral homes, cemeteries, crematoria and columbaria, often selling pre-need plans.",
+   "24x7 voice AI / contact centre for family enquiries, pre-need sales & marketing, and document-intensive arrangement and permit workflows."
+  ],
+  "ivf": [
+   "Healthcare",
+   "Healthcare services",
+   "Fertility",
+   "Fertility & IVF clinic networks",
+   "P-HCP",
+   5,
+   4,
+   3,
+   "Multi-site fertility clinic groups providing IVF, egg freezing and related laboratory and diagnostic services, largely self-pay.",
+   "Patient-enquiry contact-centre and voice AI, AI embryo-assessment and lab agentic workflows, and patient-acquisition sales & marketing."
+  ],
+  "dximg": [
+   "Healthcare",
+   "Healthcare services",
+   "Diagnostics",
+   "Diagnostic imaging networks",
+   "P-HCP",
+   5,
+   4,
+   4,
+   "Multi-site radiology practices providing MRI, CT, PET, ultrasound and X-ray with employed or partner radiologists.",
+   "AI radiology triage and report-drafting agents, referral intake and booking via voice AI / contact centre, and billing/claims document workflows."
+  ],
+  "specnet": [
+   "Healthcare",
+   "Healthcare services",
+   "Specialist outpatient care",
+   "Oncology, cardiology & specialist-physician networks",
+   "P-HCP",
+   4,
+   4,
+   3,
+   "Networks of specialist-led outpatient centres (radiation and medical oncology, cardiology diagnostics and treatment), often with integrated pharmacy or remote monitoring.",
+   "Clinical documentation and referral/prior-authorisation document workflows, treatment-planning agents, and patient-scheduling contact-centre automation."
+  ],
+  "gp": [
+   "Healthcare",
+   "Healthcare services",
+   "Primary care",
+   "GP & primary-care medical-centre networks",
+   "P-HCP",
+   4,
+   4,
+   3,
+   "Operators of medical centres that provide premises and support services to independent GPs and other practitioners in return for a share of billings.",
+   "Ambient clinical documentation, appointment and phone voice AI, and billing / practitioner-payment finance & accounting automation."
+  ],
+  "epharm": [
+   "Healthcare",
+   "Healthcare services",
+   "Pharmacy",
+   "Online pharmacy & digital-health platforms",
+   "P-RETAIL",
+   4,
+   4,
+   4,
+   "E-pharmacy and O2O medicine-delivery platforms, often with tele-consultation and B2B pharmacy distribution.",
+   "Prescription-verification document workflows, customer-service automation, and demand-forecasting supply-chain AI."
+  ],
+  "meddist": [
+   "Healthcare",
+   "Healthcare distribution",
+   "Medical & pharma distribution",
+   "Medical, pharmaceutical & dental products distribution",
+   "P-LOG",
+   3,
+   4,
+   2,
+   "Importers, wholesalers and sales-and-marketing agents distributing pharmaceuticals, medical/dental devices, assistive equipment and scientific instruments to providers.",
+   "Order-to-cash and regulatory/tender document workflows, inside-sales & marketing copilots, and inventory / demand-planning supply-chain AI."
+  ],
+  "aesth": [
+   "Healthcare",
+   "Medtech",
+   "Medical aesthetics",
+   "Aesthetic injectables, energy-based devices & cosmeceuticals",
+   "P-LS",
+   4,
+   4,
+   3,
+   "Makers of skin boosters, fillers, energy-based (laser/IPL/RF) aesthetic devices and cosmeceuticals sold to clinics and consumers, often export-led.",
+   "Clinic-facing sales & marketing and KOL content, regulatory-registration document workflows, and distributor supply-chain planning."
+  ],
+  "dlend": [
+   "Financial services",
+   "Lending",
+   "Digital lending",
+   "Digital consumer-lending & BNPL platforms",
+   "P-FS",
+   4,
+   4,
+   5,
+   "App- and API-based lenders offering personal loans, credit lines and buy-now-pay-later (consumer and B2B) with automated underwriting.",
+   "AI credit-underwriting and fraud agentic workflows, collections via voice AI / contact centre, and SDLC."
+  ],
+  "mfi": [
+   "Financial services",
+   "Lending",
+   "Microfinance",
+   "Microfinance institutions & small finance banks",
+   "P-FS",
+   4,
+   5,
+   2,
+   "Lenders serving low-income and rural borrowers through branch and field-officer networks, including licensed small finance banks.",
+   "Field-officer copilots for KYC and loan document workflows, local-language voice AI for collections, and credit-risk agentic workflows."
+  ],
+  "infrafin": [
+   "Financial services",
+   "Lending",
+   "Infrastructure finance",
+   "Infrastructure debt & project-finance NBFCs",
+   "P-FS",
+   3,
+   4,
+   3,
+   "Specialist lenders refinancing operating infrastructure assets such as renewables, transmission and roads.",
+   "Credit-memo and loan-documentation workflows, portfolio-monitoring knowledge-worker productivity, and finance & accounting automation."
+  ],
+  "merch": [
+   "Financial services",
+   "Payments",
+   "Merchant payments",
+   "Merchant payment gateways & terminal-integration platforms",
+   "P-FS",
+   4,
+   3,
+   5,
+   "Providers of payment gateways, POS-terminal integration middleware and acquiring services connecting merchants to banks and acquirers.",
+   "SDLC for integrations, merchant-support contact-centre automation, and AI fraud and reconciliation finance workflows."
+  ],
+  "telco": [
+   "Media & telecom",
+   "Telecom",
+   "Mobile & digital telecom",
+   "Mobile operators, MVNOs & eSIM providers",
+   "P-TMT",
+   3,
+   4,
+   4,
+   "Mobile network operators and asset-light mobile / eSIM providers bundling connectivity with digital services.",
+   "Customer-service and voice AI, network-operations agentic workflows, and personalised sales & marketing."
+  ],
+  "groc": [
+   "Consumer",
+   "Retail",
+   "Grocery & multi-format retail",
+   "Supermarket, hypermarket & convenience chains",
+   "P-RETAIL",
+   4,
+   2,
+   3,
+   "Operators of grocery-led supermarket, hypermarket, convenience and multi-format retail networks.",
+   "Demand-forecasting and replenishment supply-chain AI, procurement and supplier negotiation, and loyalty-driven personalised marketing."
+  ],
+  "recom": [
+   "Consumer",
+   "Retail",
+   "Re-commerce",
+   "Re-commerce, buy-back & asset-auction platforms",
+   "P-RETAIL",
+   3,
+   2,
+   3,
+   "Businesses that source, authenticate, grade and resell pre-owned goods (luxury watches, jewellery, vehicles, salvage, equipment) through stores, wholesale or online auctions.",
+   "AI valuation, authentication and listing generation (industry agentic workflows), buyer/seller customer-service automation, and sales & marketing."
+  ],
+  "wdist": [
+   "Consumer",
+   "Distribution",
+   "Wholesale distribution",
+   "Consumer-goods & foodservice wholesale distributors",
+   "P-LOG",
+   3,
+   2,
+   3,
+   "Distributors that source branded consumer goods or foodservice supplies and sell them B2B to retailers, resellers and foodservice operators.",
+   "Order-to-cash and catalogue document workflows, inside-sales & marketing automation, and inventory and procurement planning."
+  ],
+  "fit": [
+   "Consumer",
+   "Consumer services",
+   "Fitness",
+   "Gym, fitness-club & corporate-fitness operators",
+   "P-FOOD",
+   4,
+   1,
+   3,
+   "Operators of gyms, personal-training studios and fitness clubs, and corporate fitness-network aggregators.",
+   "Membership sales & marketing with churn prediction, member contact-centre / voice AI, and AI coaching and programming."
+  ],
+  "pest": [
+   "Business services",
+   "Facility & workplace services",
+   "Pest control",
+   "Commercial & residential pest-control services",
+   "P-FIELD",
+   5,
+   3,
+   2,
+   "Route-based providers of pest control, termite treatment and integrated pest management to food plants, commercial premises and homes.",
+   "Technician routing/scheduling (supply chain & operations) with automated compliance-report document workflows, and voice AI for bookings and sales."
+  ],
+  "dairy": [
+   "Consumer",
+   "Food & beverage",
+   "Dairy & beverages",
+   "Dairy & beverage manufacturers",
+   "P-PROC",
+   3,
+   3,
+   2,
+   "Integrated dairy farmers/processors and makers of milk, ice cream, soy drinks and soft drinks sold through modern and traditional trade.",
+   "Demand forecasting and cold-chain supply-chain AI, procurement of milk and inputs, and trade sales & marketing."
+  ],
+  "agfood": [
+   "Consumer",
+   "Food & beverage",
+   "Fresh food & protein",
+   "Integrated protein & fresh-produce producers",
+   "P-PROC",
+   3,
+   4,
+   2,
+   "Vertically integrated producers of poultry, pork, processed meats, farmed fish and mushrooms, from farm/feed to processing and distribution.",
+   "Production-planning and supply-chain operations AI, food-safety compliance document workflows, and feed/input procurement."
+  ],
+  "fing": [
+   "Materials",
+   "Specialty ingredients",
+   "Food & flavour ingredients",
+   "Food ingredients, flavours & fragrances",
+   "P-PROC",
+   3,
+   3,
+   2,
+   "B2B makers of natural flavours and fragrances, seasonings, functional ingredients and sugar alcohols for food, pharma and consumer-goods customers.",
+   "AI formulation and R&D (industry-specific agentic workflows), regulatory/specification document workflows, and technical sales & marketing."
+  ],
+  "hhgoods": [
+   "Consumer",
+   "Household & personal goods",
+   "Household & stationery brands",
+   "Household & stationery consumer-goods brands",
+   "P-RETAIL",
+   3,
+   1,
+   2,
+   "Branded makers of household goods and writing instruments sold through retailers, wholesalers and online.",
+   "Retail sell-in sales & marketing, demand-planning supply chain, and product/packaging content generation."
+  ],
+  "cebrand": [
+   "Consumer",
+   "Consumer durables",
+   "Consumer electronics",
+   "Consumer-electronics & accessories brands",
+   "P-MFG",
+   3,
+   2,
+   3,
+   "Owners of gaming-peripheral, camera and mobile/PC-accessory brands, largely outsourcing or running lean manufacturing and selling via retail and online.",
+   "Product/firmware SDLC, customer-support automation, and demand-planning supply chain."
+  ],
+  "elecsys": [
+   "Industrials",
+   "Electrical equipment",
+   "Diversified electrical & infrastructure systems",
+   "Diversified electrical, energy & infrastructure-systems conglomerates",
+   "P-MFG",
+   2,
+   4,
+   3,
+   "Conglomerates spanning power-generation and grid equipment, public-infrastructure systems, electronic devices/storage and IT solutions.",
+   "Engineering knowledge-worker and SDLC productivity, document-intensive project bidding and specification workflows, and supply-chain/procurement AI."
+  ],
+  "autooem": [
+   "Industrials",
+   "Automotive",
+   "Vehicle OEMs",
+   "Passenger, electric & recreational-vehicle manufacturers",
+   "P-AUTO",
+   3,
+   4,
+   3,
+   "Vehicle makers that design, assemble and sell EVs, passenger cars and camper vans/RVs through dealer or direct channels.",
+   "Engineering/software SDLC, supply-chain & procurement AI, and dealer/customer sales & service automation."
+  ],
+  "autosvc": [
+   "Industrials",
+   "Automotive",
+   "Auto retail & aftermarket services",
+   "Car dealerships, collision repair & roadside assistance",
+   "P-AUTO",
+   3,
+   2,
+   2,
+   "Car dealers, smash-repair and aftercare networks, and roadside-assistance providers serving consumers, insurers and OEMs.",
+   "Voice AI / contact centre for bookings and assistance dispatch, AI damage-estimating and claims document workflows, and sales & marketing."
+  ],
+  "toll": [
+   "Energy & infrastructure",
+   "Transport infrastructure",
+   "Toll roads",
+   "Toll-road concessions",
+   "P-INFRA",
+   4,
+   4,
+   3,
+   "Owners and operators of tolled expressway concessions.",
+   "Toll-collection and asset-maintenance agentic workflows, customer-service automation, and concession/regulatory document workflows."
+  ],
+  "air": [
+   "Logistics",
+   "Passenger transport",
+   "Airlines",
+   "Scheduled passenger airlines",
+   "P-LOG",
+   4,
+   5,
+   3,
+   "Scheduled passenger airlines.",
+   "Customer-service and voice AI for bookings and disruption, crew/operations scheduling agents, and revenue-management sales & marketing."
+  ],
+  "fuel": [
+   "Energy & infrastructure",
+   "Energy",
+   "Fuel distribution",
+   "Fuel import, terminal & retail networks",
+   "P-RETAIL",
+   4,
+   3,
+   3,
+   "Independent fuel importers that run storage terminals and branded retail forecourt networks.",
+   "Fuel-pricing and terminal/supply-chain operations AI, procurement, and loyalty sales & marketing."
+  ],
+  "agchem": [
+   "Materials",
+   "Chemicals",
+   "Agrochemicals",
+   "Crop-protection & agrochemical companies",
+   "P-PROC",
+   4,
+   5,
+   3,
+   "Developers, registrants and manufacturers of generic and differentiated crop-protection products sold through distributors to farmers.",
+   "Regulatory registration-dossier document workflows, demand and supply-chain planning, and channel sales & marketing."
+  ],
+  "natcap": [
+   "Energy & infrastructure",
+   "Environmental services",
+   "Natural capital",
+   "Forest-management & carbon-project developers",
+   "P-FIELD",
+   3,
+   4,
+   2,
+   "Managers of forestry estates (nurseries, harvesting, log marketing) and developers of land-based carbon-offset projects with landholders.",
+   "Remote-sensing and carbon-accounting agentic workflows, methodology/registry document workflows, and harvest supply-chain planning."
+  ],
+  "resielec": [
+   "Energy & infrastructure",
+   "Energy transition",
+   "Home electrification",
+   "Residential solar, battery & EV-charging solutions",
+   "P-FIELD",
+   3,
+   3,
+   3,
+   "Installers and product companies selling home batteries, solar, EV chargers and electrification upgrades to households.",
+   "Lead-to-install sales & marketing automation, voice AI / customer service, and installer scheduling and operations."
+  ],
+  "law": [
+   "Business services",
+   "Professional services",
+   "Legal services",
+   "Law firms & IP-attorney groups",
+   "P-PRO",
+   3,
+   4,
+   3,
+   "Consumer, commercial and NewLaw law firms and patent / trade-mark attorney groups.",
+   "Legal drafting and review document workflows, matter-intake voice AI / contact centre, and knowledge-worker research productivity."
+  ],
+  "bec": [
+   "Business services",
+   "Professional services",
+   "Built-environment consulting",
+   "Engineering, environmental, project-management & valuation consultancies",
+   "P-PRO",
+   3,
+   3,
+   3,
+   "Consultancies providing environmental and planning approvals, engineering, project/construction management and property-valuation advice.",
+   "Report and valuation document workflows, knowledge-worker productivity for technical analysis, and proposal/tender sales & marketing."
+  ],
+  "advis": [
+   "Business services",
+   "Professional services",
+   "Management & economic advisory",
+   "Management, public-sector & economic advisory",
+   "P-PRO",
+   3,
+   2,
+   4,
+   "Advisory firms providing strategy, transformation, risk and quantitative market-modelling services to government and corporates.",
+   "Knowledge-worker productivity (research, analysis, report drafting), document-intensive workflows, and proposal sales & marketing."
+  ],
+  "mktres": [
+   "Business services",
+   "Professional services",
+   "Research & insights",
+   "Market research & expert-network platforms",
+   "P-PRO",
+   4,
+   2,
+   4,
+   "Online-panel market-research firms and expert-network platforms selling consumer and business insight to corporates and investors.",
+   "Survey design/analysis and report-generation document workflows, expert-matching agentic workflows, and sales & marketing."
+  ],
+  "match": [
+   "Consumer",
+   "Consumer services",
+   "Dating & matchmaking",
+   "Matchmaking & marriage-agency services",
+   "P-SW",
+   4,
+   2,
+   3,
+   "Membership-based matchmaking and marriage-agency services combining data matching with personal advisers.",
+   "AI matching and adviser copilots, member-acquisition sales & marketing, and customer-service automation."
+  ],
+  "faithsw": [
+   "Technology",
+   "Enterprise software",
+   "Vertical SaaS",
+   "Church & non-profit giving and management software",
+   "P-SW",
+   4,
+   2,
+   4,
+   "Software and embedded-payments platforms for churches and non-profits covering donations, member engagement and administration.",
+   "SDLC, customer-support automation, and AI-driven engagement sales & marketing."
+  ],
+  "resw": [
+   "Technology",
+   "Enterprise software",
+   "Vertical SaaS",
+   "Real-estate, property-management & construction software",
+   "P-SW",
+   4,
+   2,
+   4,
+   "Cloud software and marketplaces for property managers, real-estate agencies and commercial-construction tendering.",
+   "SDLC, embedded AI for tenancy and tender document workflows, and customer-support automation."
+  ],
+  "prodsw": [
+   "Technology",
+   "Enterprise software",
+   "Horizontal applications",
+   "Productivity, CRM, communications & design software",
+   "P-SW",
+   4,
+   1,
+   5,
+   "Horizontal application software for documents and e-signature, design, collaboration, CRM/SFA, low-code and enterprise messaging (CPaaS).",
+   "SDLC, AI-native product features, and sales & marketing plus customer-support automation."
+  ],
+  "msp": [
+   "Technology",
+   "IT services",
+   "Regional IT services",
+   "Regional system integrators, cloud partners & managed IT services",
+   "P-ITS",
+   4,
+   2,
+   4,
+   "ANZ and Southeast Asian IT services firms providing ERP/CRM and cloud integration, hyperscaler-partner services and managed infrastructure and network services.",
+   "SDLC and implementation automation, service-desk / AIOps contact-centre automation, and consultant knowledge-worker productivity."
+  ],
+  "intsch": [
+   "Education & social services",
+   "Education",
+   "International schools",
+   "International & premium K-12 school networks",
+   "P-EDU",
+   4,
+   3,
+   3,
+   "Operators of fee-paying international and premium K-12 schools across multiple countries.",
+   "Admissions sales & marketing and parent contact centre, teacher productivity (lesson and report generation), and school finance & accounting."
+  ],
+  "bpo": [
+   "Business services",
+   "Business process outsourcing",
+   "CX & KPO",
+   "CX, collections & knowledge-process outsourcing",
+   "P-BPO",
+   3,
+   3,
+   3,
+   "Outsourcers running customer-experience contact centres, collections and recoveries, claims and legal processing, and data/content operations for enterprises.",
+   "Contact-centre and voice AI, collections and claims document workflows, and AI-assisted data/content operations."
+  ]
+ },
+ "classify": {
+  "enewill": [
+   "UNCLASSIFIED",
+   "Unknown",
+   "Desc only says it is a Carlyle investee per Toyo Keizai; business line not captured in sources.",
+   []
+  ],
+  "fujitec": [
+   "hvymach",
+   "Elevator & escalator OEM + maintenance (B2B)",
+   "Makes elevators, escalators and moving walks; installed-base maintenance and modernisation drive the model.",
+   []
+  ],
+  "benesse": [
+   "k12",
+   "Home-learning / education services + nursing-home operator (B2C)",
+   "Japan's largest education-services provider (children's correspondence learning) and largest fee-paying nursing-home operator (350+ homes).",
+   [
+    "eldc"
+   ]
+  ],
+  "carenet": [
+   "hcpmkt",
+   "HCP information platform / pharma digital marketing (B2B2C)",
+   "Physician-facing medical education and news platform monetised through HCP marketing services for pharma.",
+   []
+  ],
+  "hrbrain": [
+   "bosaas",
+   "HR SaaS (subscription)",
+   "Cloud talent-management, employee-experience and labour-management software.",
+   []
+  ],
+  "mamezo": [
+   "si",
+   "IT consulting / system integration (B2B)",
+   "Tokyo IT consultancy modernising enterprise systems and implementing cloud and AI for manufacturing, auto and FS clients.",
+   []
+  ],
+  "kakaku com": [
+   "ecom",
+   "Price-comparison, review & job-search platforms (ad/referral)",
+   "Runs Kakaku.com price comparison, Tabelog restaurant reviews/reservations and Kyujin Box job search.",
+   []
+  ],
+  "sk shieldus": [
+   "secmon",
+   "Alarm monitoring & integrated physical/cyber security (B2B)",
+   "Central monitoring for ~680,000 commercial sites plus cyber-security consulting and monitoring.",
+   [
+    "cybsvc"
+   ]
+  ],
+  "rena": [
+   "waste",
+   "Environmental-infrastructure / waste platform (B2B)",
+   "EQT 'Energy & Environmental' platform; agent hint is waste/recycling - sub-sector needs confirmation.",
+   []
+  ],
+  "remember and": [
+   "jobplat",
+   "Professional-network & recruiting platform (B2B2C)",
+   "Business-card / professional-network app monetised via recruiting, headhunting and B2B marketing.",
+   []
+  ],
+  "kyobo life insurance": [
+   "life",
+   "Life insurer (B2C, agency-led)",
+   "Korean life insurer; closest existing code, though Kyobo sells mainly through its own planner force rather than banks.",
+   []
+  ],
+  "acuon": [
+   "msme",
+   "Capital company + savings bank (consumer & commercial lending)",
+   "Largest independent Korean capital company plus #5 savings bank (~KRW 10tn assets) lending to consumers and businesses.",
+   []
+  ],
+  "douzone bizon": [
+   "bosaas",
+   "SME ERP / cloud software (subscription)",
+   "ERP, tax, accounting and compliance software for Korean SMEs.",
+   []
+  ],
+  "vistra": [
+   "corp",
+   "Fund administration & corporate services (B2B)",
+   "Global fund-administration and corporate-secretarial services provider (merged with Tricor).",
+   []
+  ],
+  "wall street english": [
+   "elt",
+   "English-language training chain (B2C)",
+   "International English-language training centres.",
+   []
+  ],
+  "world freight": [
+   "3pl",
+   "Air-cargo GSSA / outsourced cargo management (B2B, asset-light)",
+   "Outsourced air-cargo sales and management for 300+ airlines in 80+ countries.",
+   []
+  ],
+  "ginko international": [
+   "UNCLASSIFIED",
+   "Unknown",
+   "Only an EQT 'Services' label and a website; no business description (the Taiwan-listed Ginko International is a contact-lens maker - confirm identity).",
+   []
+  ],
+  "cue": [
+   "UNCLASSIFIED",
+   "Unknown",
+   "Only an EQT 'Technology' label; no business description.",
+   []
+  ],
+  "shengmu organic milk": [
+   "dairy",
+   "Integrated organic dairy producer (B2C)",
+   "Chinese organic dairy farming and milk producer.",
+   []
+  ],
+  "guardian shanghai hygiene service": [
+   "pest",
+   "Commercial pest-control / IPM services (B2B)",
+   "China's largest domestic commercial pest-control operator serving food plants, restaurants, airports and pharma.",
+   []
+  ],
+  "china shine": [
+   "facil",
+   "Integrated facility management (B2B)",
+   "Chinese integrated facility-management services provider.",
+   []
+  ],
+  "virtuos": [
+   "gamesvc",
+   "Game co-development & art outsourcing (B2B)",
+   "Video-game development and art-production services for publishers.",
+   []
+  ],
+  "propertyguru": [
+   "bizinfo",
+   "Online property classifieds (listing subscriptions)",
+   "Southeast Asian online property marketplace; existing code covers real-estate listings platforms.",
+   []
+  ],
+  "mhc asia": [
+   "rcm",
+   "Health-benefits TPA / claims administration (B2B)",
+   "Administers healthcare benefits and claims for insurers and corporates (~800,000 members).",
+   []
+  ],
+  "health management international": [
+   "hosp",
+   "Hospital chain (B2C, provider)",
+   "Two tertiary hospitals in Malaysia plus ambulatory care and a Singapore GP-clinic stake.",
+   []
+  ],
+  "ec council": [
+   "assess",
+   "Cybersecurity training & certification body (B2B2C)",
+   "Global cybersecurity training and certification provider.",
+   []
+  ],
+  "quantios": [
+   "finsw",
+   "Vertical SaaS for trust, corporate & fund administrators (subscription)",
+   "SaaS platform for trust, corporate and fund services providers (ViewPoint + TrustQuay).",
+   []
+  ],
+  "indesso": [
+   "fing",
+   "Natural flavour & fragrance ingredients maker (B2B)",
+   "Southeast Asia's largest natural F&F ingredients and food/wellness solutions provider (2,000+ customers).",
+   []
+  ],
+  "crownx": [
+   "groc",
+   "Grocery / convenience retail platform (B2C)",
+   "Masan Group's Vietnamese consumer-retail platform (public profile: WinMart supermarket/minimart chain).",
+   []
+  ],
+  "vus": [
+   "elt",
+   "English-language training chain (B2C)",
+   "Leading English-language centre chain in Vietnam.",
+   []
+  ],
+  "ila vietnam": [
+   "elt",
+   "English-language training chain (B2C)",
+   "English-language training provider in Vietnam.",
+   []
+  ],
+  "straive": [
+   "bpo",
+   "Data, content & AI-operations KPO (B2B, offshore)",
+   "Data, content and AI-operationalisation services company (ex-SPi Global).",
+   []
+  ],
+  "sagility": [
+   "rcm",
+   "Healthcare BPM for US payers & providers (B2B, offshore)",
+   "Member-experience, claims and provider-services BPM for US health payers and providers.",
+   []
+  ],
+  "atain": [
+   "bpo",
+   "CX & digital services (B2B, offshore)",
+   "IT, digital and customer-experience services provider (ex-IGT Solutions); CX operations treated as primary.",
+   [
+    "offs"
+   ]
+  ],
+  "aig hospitals": [
+   "hosp",
+   "Specialty hospital (B2C, provider)",
+   "800-bed Hyderabad multi-speciality hospital focused on gastroenterology.",
+   []
+  ],
+  "indira ivf": [
+   "ivf",
+   "Fertility clinic chain (B2C, self-pay)",
+   "India's largest IVF clinic chain.",
+   []
+  ],
+  "niwas housing finance": [
+   "hfc",
+   "Affordable housing finance company (B2C)",
+   "Affordable HFC in tier 2-4 cities, INR 30bn AUM.",
+   []
+  ],
+  "virtusa": [
+   "offs",
+   "Digital engineering & IT services (B2B, offshore)",
+   "Digital engineering and IT services with a large India delivery base.",
+   []
+  ],
+  "indium software": [
+   "offs",
+   "Digital engineering services (B2B, offshore)",
+   "Chennai-based product engineering, data/AI, low-code and digital-assurance services.",
+   []
+  ],
+  "citiustech": [
+   "offs",
+   "Healthcare IT & digital engineering services (B2B, offshore)",
+   "Healthcare-technology and digital-engineering services provider with India delivery.",
+   []
+  ],
+  "gebbs healthcare solutions": [
+   "rcm",
+   "Healthcare RCM & HIM outsourcing (B2B, offshore)",
+   "Revenue-cycle management, health-information management and medical billing for US providers.",
+   []
+  ],
+  "vetpartners": [
+   "vet",
+   "Veterinary hospital group (B2C)",
+   "267+ vet clinics and specialty animal hospitals across Australia and NZ.",
+   []
+  ],
+  "pageup": [
+   "bosaas",
+   "HR / talent SaaS (subscription, enterprise)",
+   "Enterprise talent-acquisition and talent-management SaaS.",
+   []
+  ],
+  "apac hr tech": [
+   "fit",
+   "Corporate fitness-network aggregator (B2B2C)",
+   "Fitness Passport gives employees access to a gym network through their employer.",
+   []
+  ],
+  "compass education": [
+   "edtech",
+   "School-management SaaS (B2B)",
+   "Cloud K-12 school-management platform used by 3,000+ schools.",
+   []
+  ],
+  "propertyme": [
+   "resw",
+   "Property-management SaaS + payments (B2B)",
+   "Cloud property-management platform for 6,000+ agencies (~1.9m rentals) with MePay payments.",
+   []
+  ],
+  "icon": [
+   "specnet",
+   "Integrated cancer-care network (B2C, provider)",
+   "Australia's largest integrated cancer-care provider (radiation/medical oncology, pharmacy) across APAC.",
+   []
+  ],
+  "levande": [
+   "seniorl",
+   "Retirement-village operator (B2C)",
+   "Retirement-living communities with 10,000+ residents (ex-Stockland Retirement Living).",
+   []
+  ],
+  "metlifecare": [
+   "seniorl",
+   "Retirement-village & aged-care operator (B2C)",
+   "NZ retirement villages with integrated aged care.",
+   [
+    "eldc"
+   ]
+  ],
+  "cleanaway waste management": [
+   "waste",
+   "Integrated waste & resource recovery (B2B/B2G)",
+   "Australia's integrated waste-management and resource-recovery platform.",
+   []
+  ],
+  "pickles auctions": [
+   "recom",
+   "Digital asset-remarketing auctions (marketplace)",
+   "Auction marketplace for salvage, motor vehicles and industrial equipment (>A$3bn gross asset sales).",
+   []
+  ],
+  "nord anglia education": [
+   "intsch",
+   "International premium school operator (B2C)",
+   "80+ international schools in 33 countries.",
+   []
+  ],
+  "img academy": [
+   "k12",
+   "Sports-focused private boarding school (B2C)",
+   "Sports-focused boarding school and education brand.",
+   []
+  ],
+  "keywords studios": [
+   "gamesvc",
+   "Game services outsourcing (B2B)",
+   "Technical and creative services (art, co-development, QA, localisation) to the video-game industry.",
+   []
+  ],
+  "perficient": [
+   "offs",
+   "Digital consultancy & IT services (B2B, offshore/nearshore)",
+   "US digital consultancy and IT services firm with global delivery.",
+   []
+  ],
+  "wso2": [
+   "datasw",
+   "API, integration & IAM software (subscription / open source)",
+   "API management and integration middleware plus identity-and-access management.",
+   [
+    "secsw"
+   ]
+  ],
+  "securonix": [
+   "secsw",
+   "Cloud SIEM / security analytics (SaaS)",
+   "Cloud-native SIEM and security-analytics software.",
+   []
+  ],
+  "euclid vision": [
+   "meddev",
+   "Ophthalmic device maker (via eye-care practitioners)",
+   "Orthokeratology / myopia-control contact lenses.",
+   []
+  ],
+  "lumenis": [
+   "aesth",
+   "Energy-based aesthetic & ophthalmic devices (B2B)",
+   "Energy-based aesthetic and ophthalmic medical devices.",
+   []
+  ],
+  "prometric": [
+   "assess",
+   "Test development & delivery services (B2B)",
+   "Test development, delivery and assessment services.",
+   []
+  ],
+  "solera": [
+   "autosw",
+   "Vehicle lifecycle software & data (subscription)",
+   "Vehicle claims, repair and lifecycle-management software and data for insurers and auto ecosystem.",
+   []
+  ],
+  "greencross": [
+   "spret",
+   "Pet specialty retail + vet network (B2C)",
+   "ANZ's largest pet-wellness platform combining pet retail with vet clinics.",
+   [
+    "vet"
+   ]
+  ],
+  "invocare": [
+   "funeral",
+   "Funeral, cemetery & crematoria operator (B2C)",
+   "Funeral, cemetery and crematoria services in AU, NZ and Singapore.",
+   []
+  ],
+  "novotech": [
+   "cro",
+   "Full-service CRO (B2B)",
+   "Biotech-specialist full-service CRO with 30+ offices.",
+   []
+  ],
+  "funlab": [
+   "venue",
+   "Competitive-socialising venue operator (B2C)",
+   "Operates competitive-socialising entertainment venues.",
+   []
+  ],
+  "made": [
+   "food",
+   "Healthy packaged food & beverage brands (B2C)",
+   "One of Australia's largest healthy food and beverage businesses.",
+   []
+  ],
+  "five good friends": [
+   "eldc",
+   "Tech-enabled home-care provider + SaaS (B2C, publicly funded)",
+   "Top-20 Australian home-care provider that also sells Lookout SaaS to home-care operators.",
+   []
+  ],
+  "infomedia": [
+   "autosw",
+   "Automotive parts & service SaaS (subscription)",
+   "Global SaaS for the automotive parts and service sector.",
+   []
+  ],
+  "one aged care": [
+   "eldc",
+   "Nursing homes & senior care (B2C)",
+   "ECON Healthcare and Orange Valley nursing homes plus ambulance services in SG/MY.",
+   []
+  ],
+  "xcl education": [
+   "intsch",
+   "International / premium K-12 schools (B2C)",
+   "Desc says only 'education group'; classified from public profile (international and bilingual K-12 schools in Asia) - needs confirmation.",
+   []
+  ],
+  "billease": [
+   "dlend",
+   "BNPL / digital consumer lending (B2C)",
+   "Philippine BNPL and consumer-lending app.",
+   []
+  ],
+  "asia pacific university of technology and innovation": [
+   "tert",
+   "Private university (B2C)",
+   "Malaysian technology-focused private university (~13,000 students from 130+ countries).",
+   []
+  ],
+  "international medical university": [
+   "tert",
+   "Private medical university (B2C)",
+   "Malaysia's largest private medical and health-sciences university.",
+   []
+  ],
+  "japfa southeast asia branded dairy business": [
+   "dairy",
+   "Vertically integrated branded dairy (B2C)",
+   "Premium branded consumer dairy carved out of Japfa, integrated from farm to brand.",
+   []
+  ],
+  "grihum housing finance": [
+   "hfc",
+   "Affordable housing finance company (B2C)",
+   "Indian affordable housing finance company (ex-Poonawalla Housing Finance).",
+   []
+  ],
+  "manipal health enterprises": [
+   "hosp",
+   "Hospital chain (B2C, provider)",
+   "Leading Indian multi-specialty hospital chain.",
+   []
+  ],
+  "jana": [
+   "mfi",
+   "Small finance bank (B2C, microfinance roots)",
+   "Holding company of Jana Small Finance Bank (ex-Janalakshmi microfinance).",
+   []
+  ],
+  "upl": [
+   "agchem",
+   "Global crop-protection company (B2B)",
+   "UPL's crop-protection / agrochemicals platform including Arysta LifeScience.",
+   []
+  ],
+  "altimetrik": [
+   "offs",
+   "Digital engineering & AI services (B2B, offshore)",
+   "Platform modernisation, cloud, data and AI services with global delivery centres (6,000+ staff).",
+   []
+  ],
+  "fractal analytics": [
+   "offs",
+   "AI & analytics services (B2B, offshore delivery)",
+   "AI and advanced-analytics solutions for Fortune 500 clients with India delivery.",
+   []
+  ],
+  "tata passenger electric mobility": [
+   "autooem",
+   "EV passenger-vehicle OEM (B2C via dealers)",
+   "Tata Motors' passenger electric-vehicle subsidiary.",
+   []
+  ],
+  "asia healthcare": [
+   "hosp",
+   "Single-specialty hospital platform (B2C)",
+   "Motherhood (women & children) and nephrology/urology hospitals plus Nova IVF clinics.",
+   [
+    "ivf"
+   ]
+  ],
+  "schott poonawalla": [
+   "pack",
+   "Pharma primary-packaging maker (B2B)",
+   "Glass vials, ampoules and other drug-containment packaging (SCHOTT Pharma / Serum Institute JV).",
+   []
+  ],
+  "tessolve": [
+   "offs",
+   "Semiconductor engineering & test services (B2B)",
+   "Independent semiconductor design, validation and test-engineering services.",
+   []
+  ],
+  "hypervault": [
+   "dc",
+   "AI data-centre developer/operator (B2B)",
+   "TCS's AI-ready data-centre platform targeting >1GW in India.",
+   []
+  ],
+  "arka fincap": [
+   "msme",
+   "Secured retail / MSME NBFC (B2C)",
+   "Kirloskar-promoted NBFC building secured retail lending (~INR 8,000 crore AUM, 146 branches).",
+   []
+  ],
+  "aseem infrastructure finance": [
+   "infrafin",
+   "Infrastructure debt NBFC (B2B)",
+   "Mumbai-based sustainable-infrastructure debt financier (renewables, transmission).",
+   []
+  ],
+  "eruditus": [
+   "edtech",
+   "Online executive-education platform (B2C, university partnerships)",
+   "Global online and executive-education provider (Emeritus).",
+   []
+  ],
+  "xpressbees": [
+   "xpress",
+   "E-commerce express & 3PL (B2B)",
+   "Indian end-to-end e-commerce logistics and express delivery provider.",
+   []
+  ],
+  "fibe": [
+   "dlend",
+   "Digital consumer lending (B2C)",
+   "Indian consumer-lending fintech (ex-EarlySalary).",
+   []
+  ],
+  "fourth partner energy": [
+   "energy",
+   "C&I distributed-solar IPP (B2B PPAs)",
+   "Onsite and offsite solar for commercial and industrial customers in India.",
+   []
+  ],
+  "dr agarwal s health care": [
+   "hosp",
+   "Eye-care hospital chain (B2C)",
+   "Indian eye-care chain per name and sector hint; existing code covers single-specialty eye hospitals.",
+   []
+  ],
+  "sai life sciences": [
+   "cdmo",
+   "CRDMO (B2B)",
+   "Drug discovery, development and manufacturing services provider.",
+   []
+  ],
+  "jio platforms": [
+   "telco",
+   "Integrated mobile/broadband operator + digital services (B2C)",
+   "Reliance's telecom and digital-services platform.",
+   []
+  ],
+  "reliance retail ventures": [
+   "groc",
+   "Multi-format retailer (B2C)",
+   "Reliance Industries' retail arm; public profile is India's largest grocery-led multi-format retailer.",
+   []
+  ],
+  "columbia asia": [
+   "hosp",
+   "Hospital chain (B2C, provider)",
+   "Southeast Asian hospital group (#2 by beds after acquiring Ramsay Sime Darby).",
+   []
+  ],
+  "api": [
+   "epharm",
+   "E-pharmacy & digital-health platform (B2C)",
+   "Indian e-pharmacy and digital-healthcare group (PharmEasy).",
+   []
+  ],
+  "care hospitals": [
+   "hosp",
+   "Hospital chain (B2C, provider)",
+   "Indian multi-specialty hospital chain.",
+   []
+  ],
+  "five star business finance": [
+   "msme",
+   "Secured small-business lender (B2C)",
+   "South Indian secured small-business finance company.",
+   []
+  ],
+  "kakao mobility": [
+   "ecom",
+   "Ride-hailing & mobility platform",
+   "Kakao T taxi-hailing, driver and navigation services; existing code covers service-booking platforms.",
+   []
+  ],
+  "hb f and b": [
+   "UNCLASSIFIED",
+   "Unknown",
+   "No description in fetched source; sector is name-based only.",
+   []
+  ],
+  "kangji medical": [
+   "meddev",
+   "Surgical instrument maker (B2B)",
+   "Chinese minimally invasive surgical instruments maker.",
+   []
+  ],
+  "du xiaoman financial": [
+   "dlend",
+   "Digital consumer-lending / fintech (B2C)",
+   "Baidu spin-off fintech group centred on online consumer credit.",
+   []
+  ],
+  "chongho bridge": [
+   "mfi",
+   "Rural microfinance lender (B2C)",
+   "Chinese rural microfinance provider.",
+   []
+  ],
+  "dingdang health": [
+   "epharm",
+   "O2O pharmacy & online-health platform (B2C)",
+   "Chinese online healthcare and medicine-delivery platform.",
+   []
+  ],
+  "a bathing ape": [
+   "fash",
+   "Premium streetwear brand (B2C)",
+   "Japanese streetwear brand with ~150 points of sale in 23 countries.",
+   []
+  ],
+  "macromill": [
+   "mktres",
+   "Online market research (B2B)",
+   "Japanese online marketing-research and insights company.",
+   []
+  ],
+  "mandom": [
+   "beauty",
+   "Personal-care & grooming brands (B2C)",
+   "Japanese cosmetics, hair-care and grooming products company.",
+   []
+  ],
+  "riraku": [
+   "persvc",
+   "Budget relaxation / massage salon chain (B2C)",
+   "Japan's largest budget relaxation chain (620 outlets).",
+   []
+  ],
+  "sogo medical": [
+   "phar",
+   "Dispensing-pharmacy chain + medical-practice support (B2B2C)",
+   "790+ dispensing pharmacies plus medical-practice support and hospital outsourcing.",
+   [
+    "hcops"
+   ]
+  ],
+  "try": [
+   "k12",
+   "One-to-one tutoring operator (B2C)",
+   "Japan's largest one-to-one tutoring provider (classroom, home and online).",
+   []
+  ],
+  "good choice": [
+   "ecom",
+   "Online accommodation / travel booking platform",
+   "Korean accommodation and travel-booking app (Yeogi Eottae).",
+   []
+  ],
+  "pharmaresearch": [
+   "aesth",
+   "Aesthetic injectables & cosmeceuticals maker (B2B2C)",
+   "Rejuran skin booster, cosmeceuticals and regenerative medicines.",
+   []
+  ],
+  "silicon2": [
+   "wdist",
+   "B2B K-beauty export distributor / wholesale platform",
+   "Distributes 600+ K-beauty brands to 3,300+ customers in 177 countries via online wholesale platform.",
+   []
+  ],
+  "star vision": [
+   "spret",
+   "Coloured contact-lens brand & retailer (B2C)",
+   "OLENS coloured contact lenses made and sold through own retail and online channels.",
+   [
+    "meddev"
+   ]
+  ],
+  "fujian jinuo": [
+   "autosvc",
+   "Roadside-assistance network operator (B2B for insurers/OEMs)",
+   "China's largest roadside-assistance provider with an integrated online dispatch platform.",
+   []
+  ],
+  "xi an yikang pharmacy": [
+   "phar",
+   "Retail pharmacy chain with O2O (B2C)",
+   "Northwest China retail-pharmacy leader with 10m+ members, O2O and direct-to-patient pharmacy.",
+   []
+  ],
+  "rke international": [
+   "toll",
+   "Toll-road concession operator (B2B2C)",
+   "Toll-road operator (Indonesian / Chinese expressways).",
+   []
+  ],
+  "airalo": [
+   "telco",
+   "Travel eSIM provider (B2C app)",
+   "Global travel eSIM provider for 20m+ travellers in 200+ destinations.",
+   []
+  ],
+  "razer": [
+   "cebrand",
+   "Gaming hardware & lifestyle brand (B2C)",
+   "Gaming peripherals, laptops, software and services brand.",
+   []
+  ],
+  "nirvana asia": [
+   "funeral",
+   "Integrated funeral & cemetery operator (B2C, incl. pre-need)",
+   "Asia's largest integrated funeral and bereavement-care provider (cemeteries, columbaria, funerals).",
+   []
+  ],
+  "qsr brands": [
+   "qsr",
+   "Master franchisee / QSR operator (B2C)",
+   "Operates KFC and Pizza Hut in Malaysia (1,345+ outlets) and KFC in SG, BN, KH.",
+   []
+  ],
+  "pt mitra adiperkasa": [
+   "spret",
+   "Multi-brand franchise lifestyle retailer (B2C)",
+   "Indonesia's largest lifestyle retail group running 4,000+ stores for 150+ global brands.",
+   []
+  ],
+  "pt samator indo gas": [
+   "chem",
+   "Industrial & medical gas producer/distributor (B2B)",
+   "Indonesia's largest industrial and medical gas company; nearest existing code is chemicals.",
+   []
+  ],
+  "siloam international hospitals": [
+   "hosp",
+   "Hospital chain (B2C, provider)",
+   "Indonesia's leading private hospital operator (41 hospitals).",
+   []
+  ],
+  "soho global health": [
+   "otc",
+   "Consumer-health / OTC & herbal brands (B2C)",
+   "Indonesian branded consumer-health, OTC and herbal-supplement company.",
+   []
+  ],
+  "medical city": [
+   "hosp",
+   "Hospital network (B2C, provider)",
+   "Largest Philippine healthcare network (flagship + 4 provincial hospitals, 50+ clinics).",
+   []
+  ],
+  "tofusan": [
+   "dairy",
+   "Branded soy & dairy beverage maker (B2C)",
+   "Thai premium soy milk (Tofusan) and high-protein dairy (Sunshine Dairy) brands.",
+   []
+  ],
+  "phuong chau": [
+   "hosp",
+   "Specialty hospital group (B2C, provider)",
+   "Mekong Delta obstetrics, gynaecology and paediatrics hospital group (3 hospitals).",
+   []
+  ],
+  "aavas financiers": [
+   "hfc",
+   "Affordable housing finance company (B2C)",
+   "Jaipur-based HFC for low/middle-income customers.",
+   []
+  ],
+  "cohizon life sciences": [
+   "chem",
+   "Custom-synthesis chemicals CDMO (B2B)",
+   "CDMO for active ingredients, intermediates and specialty chemicals for agro and pharma end-markets.",
+   []
+  ],
+  "gujarat titans": [
+   "ent",
+   "Sports franchise (media rights, sponsorship, ticketing)",
+   "IPL cricket franchise; nearest existing code is entertainment IP.",
+   []
+  ],
+  "australian venue": [
+   "hotel",
+   "Pub & licensed-venue operator (B2C)",
+   "Owns/operates 243 pubs, bars and hotels across AU and NZ.",
+   []
+  ],
+  "ambrose construct": [
+   "restor",
+   "Insurance repair & restoration contractor (B2B)",
+   "Insurance-funded building repair and restoration with proprietary workflow technology.",
+   []
+  ],
+  "plus": [
+   "salesm",
+   "Marketing & creative agency group (B2B)",
+   "25 creative, media, PR and martech agencies with 3,000 staff in 12 countries.",
+   []
+  ],
+  "toshiba": [
+   "elecsys",
+   "Diversified electrical / infrastructure conglomerate (B2B)",
+   "Energy systems, infrastructure systems, electronic devices & storage and digital solutions.",
+   []
+  ],
+  "proterial": [
+   "metal",
+   "Specialty metals & magnetic materials maker (B2B)",
+   "Specialty steel, magnetic materials and functional components (ex-Hitachi Metals); nearest code is metals.",
+   []
+  ],
+  "hitachi construction machinery": [
+   "hvymach",
+   "Construction & mining machinery OEM (B2B, dealer + aftermarket)",
+   "Construction and mining machinery manufacturer.",
+   []
+  ],
+  "logisnext": [
+   "hvymach",
+   "Forklift & material-handling OEM (B2B, dealer + aftermarket)",
+   "Forklift and logistics-equipment/systems maker (ex-MHI subsidiary).",
+   []
+  ],
+  "nippon avionics": [
+   "inst",
+   "Defence/information systems & infrared/joining equipment maker (B2B)",
+   "Defence and information systems, infrared thermography and bonding equipment (ex-NEC subsidiary).",
+   []
+  ],
+  "tama electronics industry": [
+   "cebrand",
+   "Mobile & PC accessories brand (B2C)",
+   "Mobile-phone accessories and PC peripherals maker/seller.",
+   []
+  ],
+  "om digital solutions": [
+   "cebrand",
+   "Camera & imaging brand (B2C)",
+   "OM SYSTEM cameras and optical imaging (ex-Olympus imaging).",
+   []
+  ],
+  "em devices": [
+   "prec",
+   "Electromechanical component maker (B2B)",
+   "Automotive power relays and signal relays (ex-NEC TOKIN).",
+   []
+  ],
+  "okumura metal": [
+   "metal",
+   "Copper products maker (B2B)",
+   "Copper tubes, copper-tube parts and copper sheet.",
+   []
+  ],
+  "narumiya international": [
+   "fash",
+   "Children's apparel brand & retailer (B2C)",
+   "Children's apparel planning, manufacturing and retail.",
+   []
+  ],
+  "bostongene japan": [
+   "aidx",
+   "AI molecular-profiling & bioanalytics (B2B)",
+   "AI-based molecular/immune profiling for oncology drug development and precision medicine.",
+   []
+  ],
+  "nippon concept": [
+   "3pl",
+   "ISO tank-container logistics (B2B)",
+   "International bulk-liquid logistics using ISO tank containers.",
+   []
+  ],
+  "minoshima": [
+   "const",
+   "Specialty electrical contractor (B2B)",
+   "Temporary electrical construction works for construction sites.",
+   []
+  ],
+  "orange connex": [
+   "xpress",
+   "Cross-border e-commerce logistics + software (B2B)",
+   "Technology and cross-border logistics solutions for global e-commerce sellers.",
+   []
+  ],
+  "geomedi": [
+   "meddist",
+   "Dental device importer/distributor (B2B)",
+   "Imports and sells dental medical devices and materials.",
+   []
+  ],
+  "horiuchi machinery": [
+   "prec",
+   "Hydraulic-cylinder maker (B2B)",
+   "Hydraulic cylinder manufacturing and sales.",
+   []
+  ],
+  "dental": [
+   "dent",
+   "Dental support organisation (B2B)",
+   "Management and operations consulting platform for dental clinics.",
+   []
+  ],
+  "jinjer": [
+   "bosaas",
+   "HR / payroll SaaS (subscription)",
+   "Cloud HR, payroll, attendance and expense software for 5,000+ mid-market customers.",
+   []
+  ],
+  "renatus": [
+   "waste",
+   "Waste-management roll-up + building maintenance (B2B)",
+   "Holding company of a recycling/waste-disposal group (incl. Japan Waste) with environmental-infrastructure and building-maintenance arms.",
+   [
+    "facil"
+   ]
+  ],
+  "sanwa": [
+   "waste",
+   "Industrial-waste & contaminated-soil treatment (B2B)",
+   "Industrial-waste treatment and contaminated-soil treatment.",
+   []
+  ],
+  "caname": [
+   "fit",
+   "Personal-training & 24-hour gym operator (B2C)",
+   "Katagiri Juku personal-training gyms and 24-hour gyms.",
+   []
+  ],
+  "tokuyama shokai": [
+   "const",
+   "Demolition contractor + machinery sales/repair (B2B)",
+   "Demolition contracting plus construction-machinery sales and repair.",
+   []
+  ],
+  "j step": [
+   "const",
+   "Scaffolding services & rental roll-up (B2B)",
+   "Roll-up of scaffolding installation/management and scaffolding-materials rental companies.",
+   []
+  ],
+  "miraie": [
+   "si",
+   "SES engineering / system development (B2B)",
+   "IT consulting, SES engineering and system development.",
+   []
+  ],
+  "toy factory": [
+   "autooem",
+   "Camper-van / RV manufacturer (B2C)",
+   "Manufactures and sells camper vans and recreational vehicles.",
+   []
+  ],
+  "star logistics": [
+   "3pl",
+   "International forwarding & cargo transport (B2B)",
+   "Holding company for cargo-transport and international-forwarding businesses.",
+   []
+  ],
+  "genex": [
+   "meddist",
+   "Generic-drug wholesaler (B2B)",
+   "Wholesale of generic drugs.",
+   []
+  ],
+  "shirayuki": [
+   "hhgoods",
+   "Household-goods brand (B2C)",
+   "Plans, makes and sells household goods (Shirayuki kitchen cloths).",
+   []
+  ],
+  "sincere": [
+   "waste",
+   "Industrial-waste treatment + building maintenance (B2B)",
+   "Industrial-waste treatment and waste management with a building-maintenance business.",
+   [
+    "facil"
+   ]
+  ],
+  "hot palette": [
+   "qsr",
+   "Franchisor / restaurant operator (B2C)",
+   "Operates and franchises Pepper Lunch restaurants in Japan and Asia.",
+   []
+  ],
+  "n": [
+   "si",
+   "IT infrastructure operations & maintenance (B2B)",
+   "IT-services holding (infrastructure O&M via Nisucom and other IT firms).",
+   []
+  ],
+  "paiza": [
+   "jobplat",
+   "IT-engineer job matching + coding-learning platform",
+   "Engineer job-matching and programming-learning platform 'paiza'.",
+   [
+    "edtech"
+   ]
+  ],
+  "shinnihon kaihatsu": [
+   "waste",
+   "Industrial-waste treatment & appliance recycling (B2B)",
+   "Industrial-waste treatment and home-appliance recycling.",
+   []
+  ],
+  "tom": [
+   "prec",
+   "Audio equipment / acoustic component maker (B2B)",
+   "Audio-equipment manufacturing (Tokyo Onkyo) for business customers.",
+   []
+  ],
+  "sanwa service": [
+   "autosvc",
+   "Car dealership (B2C)",
+   "Car sales.",
+   []
+  ],
+  "harita": [
+   "waste",
+   "Scrap-metal recycler (B2B)",
+   "Metal recycling.",
+   []
+  ],
+  "kojima suisan": [
+   "agfood",
+   "Aquaculture feed & farmed-fish producer (B2B)",
+   "Aquaculture feed sales and farmed-fish sales, processing and transport.",
+   []
+  ],
+  "yaizu suisan kagaku kogyo": [
+   "fing",
+   "Seafood-derived seasoning & functional-ingredient maker (B2B)",
+   "Seafood-derived functional food ingredients and seasonings.",
+   []
+  ],
+  "its science and medical": [
+   "meddist",
+   "Scientific & medical equipment distributor + engineering services (B2B)",
+   "Distributes scientific/medical equipment with engineering services and hospital design across 7 SE Asian markets.",
+   []
+  ],
+  "eko grp industries": [
+   "prec",
+   "Die-casting & precision machining (B2B contract manufacturing)",
+   "Aluminium/zinc die-casting, CNC machining, stamping and assembly for MNCs.",
+   []
+  ],
+  "elise fashion": [
+   "fash",
+   "Vertically integrated women's fashion brand (B2C)",
+   "Vietnamese women's fashion brand with 95 stores.",
+   []
+  ],
+  "mdi novare": [
+   "msp",
+   "Regional system integrator (B2B)",
+   "Philippine SI covering application development, cloud infrastructure, data analytics and IT security.",
+   []
+  ],
+  "pharmaforte": [
+   "meddist",
+   "Pharma sales & marketing agency / distributor (B2B)",
+   "Commercialises and distributes pharmaceuticals, medical supplies/equipment and consumer-health products.",
+   []
+  ],
+  "maeden innovation": [
+   "prec",
+   "Specialty wire / conductor maker (B2B)",
+   "Tinsel conductors and specialty wire for automotive, acoustic and multimedia customers.",
+   []
+  ],
+  "winsome green": [
+   "dairy",
+   "Ice-cream, milk & bakery manufacturer (B2C)",
+   "Thai ice cream, milk and bakery maker/distributor (Mingo, SoFresh).",
+   []
+  ],
+  "spiral": [
+   "prodsw",
+   "Low-code SaaS platform (subscription)",
+   "SPIRAL low-code SaaS platform plus public-sector information-distribution solutions.",
+   []
+  ],
+  "act one yamaichi": [
+   "const",
+   "Temporary construction-materials rental (B2B)",
+   "Wholesale rental of scaffolding and light temporary construction materials.",
+   []
+  ],
+  "watchnian": [
+   "recom",
+   "Pre-owned luxury-watch buy-back & resale (B2C)",
+   "Pre-owned luxury-watch reuse group (merged with Quark).",
+   []
+  ],
+  "energywith": [
+   "batt",
+   "Lead-acid & energy-storage battery maker (B2B)",
+   "Energy-storage devices and systems carved out of Showa Denko Materials; nearest code is battery manufacturing.",
+   []
+  ],
+  "neo": [
+   "energy",
+   "SME energy-cost reduction & power-retail agency (B2B)",
+   "Cuts SME electricity costs via electronic breakers and acts as a power-retail agent.",
+   []
+  ],
+  "ecolocity": [
+   "park",
+   "Coin-operated parking operator (B2C)",
+   "Ecolo Park hourly parking with 4,000+ sites.",
+   []
+  ],
+  "furukawa battery": [
+   "batt",
+   "Battery manufacturer (B2B)",
+   "Automotive and industrial battery manufacturer.",
+   []
+  ],
+  "material": [
+   "salesm",
+   "PR & marketing-communications agency (B2B)",
+   "PR/communications and marketing group.",
+   []
+  ],
+  "q sai": [
+   "supp",
+   "Health-food maker / D2C (B2C)",
+   "Manufactures and sells health foods and related products.",
+   []
+  ],
+  "net protections": [
+   "dlend",
+   "BNPL / deferred-payment provider (B2B2C)",
+   "Deferred-payment services for consumer e-commerce and B2B transactions.",
+   []
+  ],
+  "space value": [
+   "const",
+   "System-building & multi-storey parking construction (B2B)",
+   "Prefab system-building construction and multi-storey parking development, manufacture and maintenance.",
+   []
+  ],
+  "lion specialty chemicals": [
+   "chem",
+   "Specialty chemicals (B2B)",
+   "Surfactants, conductive carbon and polymer rubber chemicals carved out of Lion.",
+   []
+  ],
+  "toho zinc": [
+   "metal",
+   "Non-ferrous smelter & recycler (B2B)",
+   "Zinc/lead smelting, environment & recycling, resources and electronic materials.",
+   []
+  ],
+  "pathmake": [
+   "lang",
+   "Japanese-language school operator (B2C)",
+   "Education group incl. Japanese-language education for international students (TCJ Global).",
+   []
+  ],
+  "rhythm automotive": [
+   "auto",
+   "Tier-1 chassis supplier (B2B)",
+   "Suspension and steering components carved out of THK.",
+   []
+  ],
+  "nareru": [
+   "staff",
+   "Construction-engineer staffing (B2B)",
+   "Agent tag says construction staffing; desc unverified - needs confirmation.",
+   []
+  ],
+  "daiho industrial": [
+   "prec",
+   "Plastic injection-moulding (B2B contract manufacturing)",
+   "Injection moulding and secondary processing at 10+ sites in Asia, Europe and US.",
+   []
+  ],
+  "quality first": [
+   "beauty",
+   "Sheet-mask skincare brand (B2C)",
+   "Plans, makes and sells sheet-mask-focused skincare.",
+   []
+  ],
+  "net japan": [
+   "recom",
+   "Secondary-market trader of precious metals, jewellery & watches (B2B)",
+   "Trades precious metals, jewellery and branded watches sourced from buy-back shops.",
+   []
+  ],
+  "nihonkasei": [
+   "bldg",
+   "Building-materials maker (B2B)",
+   "Wet building materials (plaster, tile materials).",
+   []
+  ],
+  "maftec": [
+   "chem",
+   "Advanced inorganic-fibre materials maker (B2B)",
+   "Crystalline alumina-fibre high-temperature insulation; nearest code is specialty chemicals/materials.",
+   []
+  ],
+  "nihon chouzai": [
+   "phar",
+   "Dispensing-pharmacy chain + generics maker (B2C)",
+   "Dispensing-pharmacy chain with generic-drug manufacturing and medical staffing.",
+   []
+  ],
+  "asante": [
+   "pest",
+   "Residential termite & pest-control services (B2C)",
+   "Termite control plus moisture and earthquake countermeasures for homes.",
+   []
+  ],
+  "pepper food service": [
+   "qsr",
+   "Restaurant chain operator (B2C)",
+   "Restaurant operator (Ikinari Steak / food services).",
+   []
+  ],
+  "eat and": [
+   "qsr",
+   "Restaurant operator + frozen-food maker (B2C)",
+   "Restaurant operation plus frozen-food manufacturing and sales.",
+   [
+    "food"
+   ]
+  ],
+  "tachi s": [
+   "auto",
+   "Tier-1 seat supplier (B2B)",
+   "Automotive seats and seat components.",
+   []
+  ],
+  "yamazen": [
+   "mro",
+   "Specialist trading company: machine tools, building materials, appliances (B2B/B2C)",
+   "Trades production goods (machine tools), housing/building materials and home appliances.",
+   [
+    "appl"
+   ]
+  ],
+  "renaissance": [
+   "fit",
+   "Fitness-club operator + health programmes (B2C)",
+   "Fitness clubs, municipal/corporate health programmes and rehab-care services.",
+   []
+  ],
+  "sodick": [
+   "indeq",
+   "Machine-tool & industrial-machinery maker (B2B)",
+   "EDM and other machine tools plus industrial and food machinery.",
+   []
+  ],
+  "ateam": [
+   "ecom",
+   "Comparison sites & digital-marketing media (ad/referral)",
+   "Internet lifestyle media and comparison sites plus digital-marketing services.",
+   []
+  ],
+  "hokuto": [
+   "agfood",
+   "Mushroom producer (B2C via retail)",
+   "Mushroom production, processing and sales.",
+   []
+  ],
+  "srs": [
+   "qsr",
+   "Japanese-cuisine restaurant chains & franchisor (B2C)",
+   "Japanese-cuisine restaurant chains and franchise HQ operations.",
+   []
+  ],
+  "star flyer": [
+   "air",
+   "Domestic airline (B2C)",
+   "Japanese domestic airline.",
+   []
+  ],
+  "koshidaka": [
+   "venue",
+   "Karaoke & hot-spring leisure operator (B2C)",
+   "Karaoke Manekineko / One Kara and hot-spring baths, with overseas karaoke.",
+   []
+  ],
+  "rakumo": [
+   "prodsw",
+   "Workplace-productivity SaaS (subscription)",
+   "Business-productivity SaaS add-ons.",
+   []
+  ],
+  "mitsubishi pencil": [
+   "hhgoods",
+   "Writing-instruments brand & maker (B2C)",
+   "Writing instruments and related products.",
+   []
+  ],
+  "visasq": [
+   "mktres",
+   "Expert-network platform (B2B)",
+   "Business knowledge / expert-network platform and new-business support services.",
+   []
+  ],
+  "okada aiyon": [
+   "hvymach",
+   "Construction-machinery attachment maker (B2B)",
+   "Demolition attachments for construction machinery plus forestry/environmental machinery.",
+   []
+  ],
+  "raccoon": [
+   "ecom",
+   "B2B wholesale marketplace + trade-credit fintech",
+   "Super Delivery B2B marketplace plus URIHO receivables guarantee and Paid B2B deferred payment.",
+   [
+    "dlend"
+   ]
+  ],
+  "sun frontier fudousan": [
+   "resi",
+   "Office-building regeneration & property services + hotels",
+   "Regenerates and resells office buildings, runs property services and hotels; nearest code (investment-property developer/manager).",
+   [
+    "hotel"
+   ]
+  ],
+  "tsubaki nakashima": [
+   "prec",
+   "Precision bearing-component maker (B2B)",
+   "Precision balls/rollers for bearings plus ball screws and blowers.",
+   []
+  ],
+  "endo lighting": [
+   "indeq",
+   "Lighting-fixture maker + equipment rental (B2B)",
+   "Lighting fixtures, lighting/energy-saving equipment rental and interior furniture.",
+   []
+  ],
+  "infinium": [
+   "biof",
+   "E-fuels producer (B2B)",
+   "Low-carbon synthetic e-fuels producer.",
+   []
+  ],
+  "twelvetm": [
+   "biof",
+   "CO2-to-fuels technology & producer (B2B)",
+   "Low-carbon synthetic fuel via electrochemical CO2 conversion.",
+   []
+  ],
+  "enrg tampere oy": [
+   "biof",
+   "E-methane project company (B2B)",
+   "E-methane production project in Tampere, Finland.",
+   []
+  ],
+  "softbrain": [
+   "prodsw",
+   "CRM / SFA SaaS (subscription)",
+   "e-Sales Manager CRM/SFA and customer-touchpoint cloud applications.",
+   []
+  ],
+  "dd": [
+   "qsr",
+   "Multi-brand restaurant & amusement operator (B2C)",
+   "Cafes, restaurants, izakaya plus billiards/darts amusement, hotels and real estate.",
+   [
+    "venue",
+    "hotel"
+   ]
+  ],
+  "b food science": [
+   "fing",
+   "Sugar-alcohol & functional-ingredient maker (B2B)",
+   "Sugar alcohols and functional food/pharma/chemical ingredients incl. contract manufacturing.",
+   []
+  ],
+  "stockmark": [
+   "datasw",
+   "Generative-AI applications & enterprise LLMs (B2B)",
+   "Anews enterprise search/insight, SAT data structuring and enterprise-specific LLM development.",
+   []
+  ],
+  "ospherion biomaterial fh ortho sas": [
+   "meddev",
+   "Orthopaedic implant maker (B2B)",
+   "Artificial bone and osteotomy plates (Japan) plus joint-replacement implants (FH Ortho).",
+   []
+  ],
+  "welbe": [
+   "care",
+   "Disability employment-transition & child-development support (B2G-funded)",
+   "Disability employment-transition support, child-development support and nursing care.",
+   []
+  ],
+  "kaigi": [
+   "bizinfo",
+   "B2B marketing trade media, events & training",
+   "Advertising/marketing trade publishing and web media, awards/events, training and creative recruitment.",
+   []
+  ],
+  "social inclu": [
+   "care",
+   "Disability group-home operator (B2G-funded)",
+   "Disability welfare services and group homes for people with disabilities.",
+   []
+  ],
+  "geotechnologies": [
+   "datasw",
+   "Digital-map & location-data provider (B2B)",
+   "Digital map data, location-based content and people-flow data.",
+   []
+  ],
+  "i pro": [
+   "inst",
+   "Security-camera, edge-AI & imaging-module maker (B2B)",
+   "Surveillance cameras and edge-AI devices, medical/industrial imaging modules, integration and maintenance.",
+   []
+  ],
+  "o net": [
+   "match",
+   "Data-matching marriage agency (B2C membership)",
+   "Data-matching matchmaking / marriage-agency service.",
+   []
+  ],
+  "lb": [
+   "dairy",
+   "Beverage & milk-drink manufacturer (B2B2C)",
+   "Soft drinks, fruit-juice drinks and milk beverages.",
+   []
+  ],
+  "bake": [
+   "cafe",
+   "Confectionery / dessert store chain + e-commerce (B2C)",
+   "Confectionery manufacturing and own-store retail, e-commerce and web media.",
+   []
+  ],
+  "千手": [
+   "care",
+   "Disability employment-continuation support (B2G-funded)",
+   "Japan's largest operator of Type-A employment-continuation support for people with disabilities.",
+   []
+  ],
+  "jsr": [
+   "semi",
+   "Semiconductor materials maker (B2B)",
+   "Photoresists (incl. EUV/MOR) and other semiconductor / digital-solutions materials.",
+   []
+  ],
+  "shinko electric industries": [
+   "pcb",
+   "IC-substrate & semiconductor-packaging maker (B2B)",
+   "IC substrates, lead frames and ceramic/glass components for back-end packaging.",
+   []
+  ],
+  "astemo": [
+   "auto",
+   "Global tier-1 supplier (B2B)",
+   "Powertrain, electrification, ADAS/AD and chassis systems (ex-Hitachi Automotive, Keihin, Showa, Nissin Kogyo).",
+   []
+  ],
+  "rabwin industries": [
+   "prec",
+   "Industrial parts maker (B2B) - unverified",
+   "Only a PitchBook 'industrial supplies and parts' tag; treated as component manufacturing - needs confirmation.",
+   []
+  ],
+  "abano healthcare": [
+   "dent",
+   "Dental support organisation (B2B)",
+   "Australasia's largest DSO (Lumino, Maven, 1300SMILES; 250+ locations).",
+   []
+  ],
+  "airlock digital": [
+   "secsw",
+   "Application-allowlisting security software (B2B)",
+   "Enterprise application-control cybersecurity software.",
+   []
+  ],
+  "aspen pharmacare australia": [
+   "estb",
+   "Established-brand Rx/OTC pharma + local manufacturing (B2B2C)",
+   "150+ Rx/OTC brands with a Dandenong manufacturing plant.",
+   [
+    "otc"
+   ]
+  ],
+  "cybercx": [
+   "cybsvc",
+   "Cybersecurity consulting & managed security (B2B)",
+   "ANZ cybersecurity services firm.",
+   []
+  ],
+  "forhealth": [
+   "gp",
+   "Medical-centre operator for independent GPs (B2B2C)",
+   "Network of medical centres supporting independent GPs, dentists, nurses and allied-health practitioners.",
+   []
+  ],
+  "fusion5": [
+   "msp",
+   "ERP/CRM & cloud integrator (B2B)",
+   "ERP/CRM, cloud, data and AI transformation partner across NZ and Australia.",
+   []
+  ],
+  "hazeldenes": [
+   "agfood",
+   "Integrated poultry producer (B2B2C)",
+   "One of Australia's largest fully integrated poultry producers.",
+   []
+  ],
+  "horizon": [
+   "UNCLASSIFIED",
+   "Unknown",
+   "Listed on BGH portfolio page only; business not identified.",
+   []
+  ],
+  "laurent": [
+   "cafe",
+   "Patisserie / bakery business (B2C)",
+   "Bakery/patisserie per BGH portfolio name only - format (retail vs wholesale) needs confirmation.",
+   []
+  ],
+  "navitas": [
+   "tert",
+   "University-partnership pathway colleges (B2C)",
+   "International education group running 100+ university-partnership colleges and campuses in 18 countries.",
+   []
+  ],
+  "pushpay": [
+   "faithsw",
+   "Church giving & management SaaS + payments (B2B)",
+   "Church giving, engagement and management software with a large US customer base.",
+   []
+  ],
+  "tripadeal": [
+   "ecom",
+   "Online travel agent - packaged tours (B2C)",
+   "Sells packaged tours, cruises and hotel packages online.",
+   []
+  ],
+  "twosvge": [
+   "UNCLASSIFIED",
+   "Unknown",
+   "Listed on BGH portfolio page (dialog id only); business not identified.",
+   []
+  ],
+  "village roadshow": [
+   "venue",
+   "Theme parks & cinema operator (B2C)",
+   "Theme parks and cinema exhibition / entertainment group.",
+   []
+  ],
+  "virtus health": [
+   "ivf",
+   "Fertility clinic group (B2C, self-pay)",
+   "Fertility / IVF clinic group.",
+   []
+  ],
+  "legalvision": [
+   "law",
+   "Subscription NewLaw commercial law firm (B2B)",
+   "Technology-enabled commercial law firm on a subscription model (4,500+ clients).",
+   []
+  ],
+  "stanley college": [
+   "tert",
+   "Vocational & higher-education college (B2C)",
+   "Vocational, undergraduate and postgraduate college in Perth and Adelaide (~4,000 students).",
+   []
+  ],
+  "canva": [
+   "prodsw",
+   "Online design platform (freemium SaaS)",
+   "Global online visual-design and communication platform.",
+   []
+  ],
+  "apm": [
+   "care",
+   "Government-funded employment & health services (B2G)",
+   "Employment services, return-to-work and disability/health support.",
+   []
+  ],
+  "emm consulting": [
+   "bec",
+   "Environmental & planning consultancy (B2B)",
+   "Environmental, planning and engineering consultancy (300+ staff).",
+   []
+  ],
+  "endgame analytics": [
+   "advis",
+   "Energy-market modelling consultancy (B2B)",
+   "Energy-market modelling and forecasting using mathematical models and ML.",
+   []
+  ],
+  "as colour": [
+   "fash",
+   "Blank-apparel brand, direct B2B + retail",
+   "Premium blank apparel sold direct to businesses via 6 DCs plus 27 retail sites.",
+   []
+  ],
+  "advanced navigation": [
+   "inst",
+   "Navigation / PNT & autonomy technology maker (B2B)",
+   "Navigation/PNT, robotics, photonics and autonomy tech for extreme environments.",
+   []
+  ],
+  "motorone": [
+   "autosvc",
+   "Auto aftercare products + smash-repair network (B2B2C)",
+   "Automotive aftercare (coatings, window film) and a smash-repair network.",
+   []
+  ],
+  "connetico": [
+   "msp",
+   "AWS/Microsoft cloud, data & security partner (B2B)",
+   "Cloud, data/AI and security services group (Cevo, Arinco, D6).",
+   []
+  ],
+  "circuitwise": [
+   "pcb",
+   "Electronics manufacturing services (B2B)",
+   "Electronics manufacturing services group.",
+   []
+  ],
+  "bastion security": [
+   "cybsvc",
+   "Cybersecurity consulting roll-up (B2B)",
+   "NZ GRC, penetration-testing and cloud-security services group.",
+   []
+  ],
+  "seertech solutions": [
+   "edtech",
+   "Learning-management software (B2B)",
+   "Learning-management system software provider.",
+   []
+  ],
+  "southern star research": [
+   "cro",
+   "CRO (B2B)",
+   "Australian CRO for biotechs with an Asia arm.",
+   []
+  ],
+  "cancer care associates": [
+   "specnet",
+   "Oncology services provider (B2C, provider)",
+   "Oncology / cancer-care services provider.",
+   []
+  ],
+  "evolution surgical": [
+   "meddev",
+   "Spine-surgery device company (B2B)",
+   "Australian spine-surgery technology and medical devices.",
+   []
+  ],
+  "aidacare": [
+   "meddist",
+   "Healthcare equipment & assistive-tech supplier (B2B)",
+   "Supplies healthcare equipment and assistive technology.",
+   []
+  ],
+  "jaybro": [
+   "mro",
+   "Civil, construction & safety products distributor (B2B)",
+   "Supplier of civil, construction and safety products.",
+   []
+  ],
+  "tsa riley": [
+   "bec",
+   "Project-management & construction consultancy (B2B)",
+   "Project management and construction consultancy.",
+   []
+  ],
+  "affinity education": [
+   "care",
+   "Early-childhood education & care operator (B2C)",
+   "Early-childhood education and care centre operator.",
+   []
+  ],
+  "birch and waite": [
+   "food",
+   "Sauces & condiments manufacturer (B2B + retail)",
+   "Chef-quality sauces, dressings and condiments for QSR, meal-kit and retail (3 plants).",
+   []
+  ],
+  "herron todd white": [
+   "bec",
+   "Property valuation & advisory firm (B2B)",
+   "Property valuation and advisory.",
+   []
+  ],
+  "carlisle health": [
+   "dximg",
+   "Diagnostic imaging network (B2C, provider)",
+   "27+ imaging clinics in NSW/QLD with 70+ radiologists.",
+   []
+  ],
+  "papinelle": [
+   "fash",
+   "Sleepwear brand (B2C)",
+   "Sleepwear / loungewear brand.",
+   []
+  ],
+  "love to dream": [
+   "fash",
+   "Baby sleepwear brand (B2C, wholesale + D2C)",
+   "Baby sleep products (swaddles, sleep bags) brand.",
+   []
+  ],
+  "partnered health": [
+   "UNCLASSIFIED",
+   "Unknown (healthcare)",
+   "Desc says only 'healthcare services group'; service line not identified.",
+   []
+  ],
+  "tdg environmental": [
+   "const",
+   "Drainage & wastewater asset-maintenance contractor (B2B)",
+   "Asset investigation, renewal and maintenance for drainage/wastewater (560+ staff, 400+ vehicles).",
+   []
+  ],
+  "tgi sport": [
+   "ent",
+   "Sports media & virtual-advertising technology (B2B)",
+   "Tech-led sports media company selling virtual advertising and broadcast tech; nearest code is entertainment IP.",
+   []
+  ],
+  "junior adventures": [
+   "care",
+   "Outside-school-hours care operator (B2C)",
+   "OSHC provider.",
+   []
+  ],
+  "rite bite": [
+   "food",
+   "Food manufacturer (B2B)",
+   "Food manufacturing group with 600+ staff across AU, NZ and US.",
+   []
+  ],
+  "my muscle chef": [
+   "food",
+   "Prepared-meal brand, D2C + retail (B2C)",
+   "Healthy prepared-meal delivery and retail brand.",
+   []
+  ],
+  "fitzpatrick": [
+   "UNCLASSIFIED",
+   "Unknown",
+   "Only a Quadrant logo and domain; business not identified.",
+   []
+  ],
+  "fitness and lifestyle": [
+   "fit",
+   "Multi-brand gym operator (B2C)",
+   "Goodlife, Fitness First, Jetts, Barry's and other gyms across ANZ and Thailand.",
+   []
+  ],
+  "teeg": [
+   "venue",
+   "Family-entertainment-centre operator (B2C)",
+   "Timezone family-entertainment centres (350+ across APAC) plus leisure/learning businesses.",
+   []
+  ],
+  "new zealand health": [
+   "eldc",
+   "Home & community care provider (publicly funded)",
+   "NZ's largest community health, disability and home-care group (60,000+ people).",
+   []
+  ],
+  "amart furniture": [
+   "spret",
+   "Furniture retail chain (B2C)",
+   "Furniture retailer that acquired Freedom (126 stores, ~A$1bn sales).",
+   []
+  ],
+  "storypark": [
+   "edtech",
+   "Early-childhood education software (B2B)",
+   "Family-communication, learning-record and centre-management software for 11,000+ centres.",
+   []
+  ],
+  "soprano design": [
+   "prodsw",
+   "CPaaS / enterprise messaging (B2B SaaS)",
+   "Communications-platform-as-a-service for enterprise and government.",
+   []
+  ],
+  "nitro software": [
+   "prodsw",
+   "PDF & eSignature productivity software (subscription)",
+   "PDF and eSignature software with 2.8m licensed users.",
+   []
+  ],
+  "rex software": [
+   "resw",
+   "Real-estate agency CRM (B2B SaaS)",
+   "Real-estate agency CRM and software platform (AU, NZ, UK).",
+   []
+  ],
+  "linkly": [
+   "merch",
+   "Payment-terminal integration middleware & gateway (B2B)",
+   "Links 500+ POS systems to 200,000+ terminals, processing 2bn+ transactions a year.",
+   []
+  ],
+  "estimateone": [
+   "resw",
+   "Construction tendering marketplace (subscription)",
+   "Tendering and procurement platform for commercial construction.",
+   []
+  ],
+  "team global express": [
+   "xpress",
+   "Express parcel, freight & contract logistics (B2B)",
+   "Multi-modal express parcel and freight network across AU/NZ (ex-Toll Global Express).",
+   [
+    "3pl"
+   ]
+  ],
+  "gull new zealand": [
+   "fuel",
+   "Fuel importer, terminal & retail network (B2C)",
+   "NZ's largest independent fuel retailer (117 outlets) with an import terminal.",
+   []
+  ],
+  "symbos": [
+   "bpo",
+   "Collections, CX & claims-recovery BPO (B2B)",
+   "Collections, CX, insurance claims recovery and legal services for banks, insurers, utilities and telcos.",
+   []
+  ],
+  "be campbell": [
+   "agfood",
+   "Pork & value-added meat processor (B2B)",
+   "Top-three Australian pork and value-added meat processor.",
+   []
+  ],
+  "camp australia": [
+   "care",
+   "Outside-school-hours care operator (B2C)",
+   "Australia's largest OSHC provider (500+ locations).",
+   []
+  ],
+  "scyne advisory": [
+   "advis",
+   "Public-sector advisory firm (B2G)",
+   "Strategy, risk, data/digital and infrastructure advisory for government (ex-PwC Australia).",
+   []
+  ],
+  "fantastic furniture": [
+   "spret",
+   "Value furniture retail chain (B2C, omnichannel)",
+   "Value furniture retailer with 85 stores and >30% online sales.",
+   []
+  ],
+  "perth radiological clinic": [
+   "dximg",
+   "Diagnostic imaging network (B2C, provider)",
+   "WA imaging provider with 80+ radiologists (MRI, CT, PET, ultrasound, X-ray).",
+   []
+  ],
+  "slater gordon": [
+   "law",
+   "Consumer law firm (B2C, contingency)",
+   "Personal-injury, superannuation/insurance, class-action and employment law.",
+   []
+  ],
+  "heritage lifecare": [
+   "eldc",
+   "Residential aged-care operator (B2C)",
+   "One of NZ's largest residential aged-care and retirement providers.",
+   [
+    "seniorl"
+   ]
+  ],
+  "zenitas": [
+   "care",
+   "Disability-support services (publicly funded)",
+   "Disability services (Claro) after selling its allied-health division.",
+   []
+  ],
+  "hellers": [
+   "agfood",
+   "Processed-meat & poultry producer (B2B2C)",
+   "NZ's leading processed-meat producer plus Australian poultry operations.",
+   []
+  ],
+  "legend": [
+   "mro",
+   "Electrical & datacom products engineer/distributor (B2B)",
+   "Engineers and supplies electrical, datacom, defence-electronics, gas and test products (30,000+ SKUs).",
+   []
+  ],
+  "climate friendly": [
+   "natcap",
+   "Carbon-offset project developer (B2B)",
+   "Develops land-based ACCU carbon projects with landholders and Traditional Custodians.",
+   []
+  ],
+  "nak hair": [
+   "beauty",
+   "Professional salon haircare brand (B2B2C)",
+   "Salon haircare sold through 3,000+ salons, retail and online.",
+   []
+  ],
+  "advara heartcare": [
+   "specnet",
+   "Cardiology services network (B2C, provider)",
+   "National cardiology diagnostics, treatment and remote-monitoring provider.",
+   []
+  ],
+  "retail zoo": [
+   "qsr",
+   "QSR franchisor (B2C)",
+   "Boost Juice and Betty's Burgers with 900+ stores incl. overseas franchises.",
+   []
+  ],
+  "ecoware": [
+   "wdist",
+   "Foodservice packaging distributor (B2B)",
+   "National distributor of sustainable packaging and serviceware to food service.",
+   []
+  ],
+  "evnex": [
+   "resielec",
+   "Smart EV-charger hardware & software (B2C)",
+   "Smart home EV-charging hardware and software.",
+   []
+  ],
+  "edge zero": [
+   "datasw",
+   "Grid-analytics SaaS for utilities (B2B)",
+   "Cloud low-voltage grid monitoring and digital-twin analytics for electricity utilities.",
+   []
+  ],
+  "qantm intellectual property": [
+   "law",
+   "Patent & trade-mark attorney group (B2B)",
+   "IP services group (Davies Collison Cave, FPA Patent Attorneys).",
+   []
+  ],
+  "microgrid power": [
+   "energy",
+   "Embedded networks & behind-the-meter solar (B2B)",
+   "Designs and operates embedded power networks with behind-the-meter solar in multi-tenant C&I buildings.",
+   []
+  ],
+  "mason stevens": [
+   "wealth",
+   "Adviser wealth platform (B2B)",
+   "Specialist wealth platform and investment services for financial advisers.",
+   []
+  ],
+  "nexon asia pacific": [
+   "msp",
+   "Managed IT services provider (B2B)",
+   "Managed network, contact-centre, cloud, data, AI and cyber services for 1,000+ clients.",
+   []
+  ],
+  "solar battery": [
+   "resielec",
+   "Home battery & electrification installer (B2C)",
+   "Home battery retrofit and electrification installer (30,000+ batteries).",
+   []
+  ],
+  "stand": [
+   "natcap",
+   "Forest-management services (B2B)",
+   "Largest independent forest manager in Australasia (~480,000 ha) incl. nurseries, harvesting and carbon accounting.",
+   []
+  ],
+  "apiam animal health": [
+   "vet",
+   "Mixed-animal veterinary network (B2C/B2B)",
+   "Mixed-animal vet services across 84 regional and outer-metro sites.",
+   []
+  ]
+ }
+}
