@@ -15,7 +15,7 @@
 
   Several of these micro-verticals have 10–18 sponsors each. That is the matrix's main finding: one build can be distributed through many owners.
 - **The money is modest per company and real in aggregate.** Modelled annual AI spend at maturity (all vendors, base case) is:
-  - **$457m** across the 286 companies that publish enough scale data to size;
+  - **$458m** across the 287 companies that publish enough scale data to size;
   - **$1.0bn** once similar unsized peers are included (range $272m–$2.4bn);
   - linked to roughly **$2.4bn a year of EBITDA improvement**.
 
@@ -27,13 +27,13 @@
   - Advent as a founding partner of the OpenAI Deployment Company.
 
   A sponsor-led motion is therefore competitive, not greenfield.
-- **Recommended focus.** Ten firms and ten micro-vertical clusters (Q7) together reach **490 controlled or significant-minority companies** (about $753m/yr of modelled AI spend). The 107 companies at their intersection are the first-wave pipeline.
+- **Recommended focus.** Ten firms and ten micro-vertical clusters (Q7) together reach **490 controlled or significant-minority companies** (about $751m/yr of modelled AI spend). The 107 companies at their intersection are the first-wave pipeline.
 
 > **Read this as a cited floor, not a census.** As of 2026-11-28, the dataset holds 993 companies, 482 separately recorded exits and 2,408 sources.
 >
 > - It covers the 40 most active JAPAC sponsors' **publicly verifiable** holdings, not the full 100–150-firm universe the brief envisaged.
 > - KKR's coverage is materially incomplete (see *Limits*).
-> - Revenue is public for only 169 companies and headcount for 254; everything else is estimated and tagged.
+> - Revenue is public for only 169 companies and headcount for 255; everything else is estimated and tagged.
 
 ## 1. Who controls the largest addressable pool of PE-backed businesses?
 
@@ -142,7 +142,7 @@ The composite ranks size, EBITDA impact, repeatability (companies, sponsors, cou
 | 4 | Omnichannel specialty retail & D2C brands | 18 / 14 | $6.0m | $15m | 93 | 75 | Customer service & contact centres, Sales & marketing |
 | 5 | Sales BPO, digital-marketing & content-production services | 8 / 6 | $75m | $165m | 72 | 62 | Knowledge-worker productivity, Customer service & contact centres |
 | 6 | Contract logistics & 3PL | 11 / 8 | $17m | $43m | 86 | 62 | Document-intensive workflows, Customer service & contact centres |
-| 7 | QSR & restaurant franchise operators | 22 / 15 | $13m | $32m | 99 | 50 | Customer service & contact centres, Industry-specific agentic workflows |
+| 7 | QSR & restaurant franchise operators | 22 / 15 | $12m | $27m | 99 | 50 | Customer service & contact centres, Industry-specific agentic workflows |
 | 8 | Japanese system integrators & SaaS implementation partners | 9 / 6 | $21m | $68m | 67 | 62 | Software development & SDLC, Knowledge-worker productivity |
 | 9 | CX, collections & knowledge-process outsourcing | 8 / 7 | $171m | $387m | 76 | 50 | Customer service & contact centres, Voice AI |
 | 10 | Productivity, CRM, communications & design software | 13 / 10 | $2.6m | $8.1m | 87 | 100 | Software development & SDLC, Sales & marketing |
@@ -199,14 +199,14 @@ These are base-case figures for the companies sized from their own data, by work
 |---|---:|---:|---:|---|
 | Software development & SDLC | $5.2bn | $71m | $270m | 1-3 months |
 | Document-intensive workflows | $3.3bn | $62m | $221m | 3-6 months |
-| Customer service & contact centres | $3.9bn | $79m | $185m | 3-6 months |
+| Customer service & contact centres | $3.9bn | $80m | $186m | 3-6 months |
 | Industry-specific agentic workflows | $5.2bn | $63m | $94m | 6-12+ months |
 | Knowledge-worker productivity | $28bn | $61m | $87m | 1-3 months |
 | Voice AI | $2.0bn | $40m | $70m | 4-9 months |
-| Supply chain & operations | $4.1bn | $28m | $55m | 6-12 months |
-| Finance & accounting | $1.5bn | $17m | $52m | 3-6 months |
+| Supply chain & operations | $4.1bn | $28m | $56m | 6-12 months |
+| Finance & accounting | $1.5bn | $17m | $53m | 3-6 months |
 | Sales & marketing | $2.9bn | $29m | $49m | 2-4 months |
-| Procurement | $804m | $8.7m | $27m | 4-8 months |
+| Procurement | $807m | $8.7m | $28m | 4-8 months |
 
 Within a four-to-six-year hold, the **fast, measurable** gains come from:
 
@@ -275,15 +275,15 @@ All figures are annual AI spend at maturity, across all vendors, for **this data
 
 | View | Base | Range | What it rests on |
 |---|---:|---:|---|
-| Bottom-up, sized companies | $457m | $124m–$1.1bn | 286 companies with public revenue or headcount; driver model |
-| Including peer estimates for unsized companies | $1.0bn | $272m–$2.4bn | Adds 579 companies at the median of sized peers (E) |
-| Control positions only | $531m | — | Where a sponsor can most credibly sponsor adoption |
-| Ten firms ∪ ten clusters | $753m | — | 490 companies reachable through either axis |
-| Ten firms ∩ ten clusters | $292m | — | 107 first-wave companies |
+| Bottom-up, sized companies | $458m | $124m–$1.1bn | 287 companies with public revenue or headcount; driver model |
+| Including peer estimates for unsized companies | $1.0bn | $272m–$2.4bn | Adds 578 companies at the median of sized peers (E) |
+| Control positions only | $529m | — | Where a sponsor can most credibly sponsor adoption |
+| Ten firms ∪ ten clusters | $751m | — | 490 companies reachable through either axis |
+| Ten firms ∩ ten clusters | $291m | — | 107 first-wave companies |
 
-**The defensible statement:** the companies these 40 sponsors visibly own would spend roughly **$457m–$1.0bn a year** on AI at maturity, in the base case. A single provider should plan on winning a share of that, not all of it. The figure is not extrapolated to undisclosed holdings, smaller sponsors or KKR's unverified book, all of which would raise it.
+**The defensible statement:** the companies these 40 sponsors visibly own would spend roughly **$458m–$1.0bn a year** on AI at maturity, in the base case. A single provider should plan on winning a share of that, not all of it. The figure is not extrapolated to undisclosed holdings, smaller sponsors or KKR's unverified book, all of which would raise it.
 
-The associated EBITDA effect (base $2.4bn, range $682m–$5.3bn) is what makes the case to a sponsor. AI spend at roughly 15% of the labour value it addresses pays back several times inside a hold.
+The associated EBITDA effect (base $2.4bn, range $681m–$5.3bn) is what makes the case to a sponsor. AI spend at roughly 15% of the labour value it addresses pays back several times inside a hold.
 
 ## 9. The 90-day and 12-month plan
 

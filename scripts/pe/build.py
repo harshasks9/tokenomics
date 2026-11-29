@@ -362,7 +362,7 @@ def consolidate():
     by_key = {}
     for pc in portcos:
         for k in [pc["key"], *(norm_key(a) for a in pc["aliases"])]:
-            if k and len(k) >= 3:
+            if k and (len(k) >= 3 or k == pc["key"]):
                 by_key.setdefault(k, pc)
     for path, e in enrich_files:
         eid = e.get("batch") or os.path.basename(path)[:-5]
