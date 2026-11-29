@@ -1,0 +1,1987 @@
+{
+  "batch": "B2",
+  "generated": "2026-11-28",
+  "fetch_status": {
+    "webfetch_ok": false,
+    "notes": "WebFetch failed with DNS ENOTFOUND for www.carlyle.com, www.baincapital.com and www.adventinternational.com (outside sandbox network allowlist); per tool guidance no further hosts were tried. Fallback: WebSearch result summaries (~22 queries), all Carlyle-focused, after which the session-wide WebSearch budget (200 calls shared by all agents) was exhausted, so Bain Capital and Advent International could not be researched at all. All facts come from search-result summaries of the cited URLs, not from reading the pages directly; treat as needing spot-checks. Hosts to allow for a re-run: www.carlyle.com, www.baincapital.com, www.adventinternational.com."
+  },
+  "firms": [
+    {
+      "firm_id": "F-CARLYLE",
+      "name": "The Carlyle Group",
+      "aliases": [
+        "Carlyle",
+        "カーライル・グループ",
+        "Carlyle Japan LLC",
+        "カーライル・ジャパン・エルエルシー"
+      ],
+      "hq_country": "US",
+      "firm_type": "global",
+      "japac_offices": [
+        "Tokyo"
+      ],
+      "global_aum_usd_bn": {
+        "value": 479,
+        "as_of": "2026-09-30",
+        "source_id": "S-B2-014",
+        "basis": "R",
+        "confidence": "medium"
+      },
+      "japac_aum": {
+        "value": null,
+        "currency": "USD",
+        "unit": "bn",
+        "definition": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_funds": [
+        {
+          "fund_id": "CARLYLE-CJP5",
+          "name": "Carlyle Japan Partners V",
+          "vintage": 2024,
+          "size": 430,
+          "currency": "JPY",
+          "unit": "bn",
+          "strategy": "buyout",
+          "status": "investing",
+          "source_id": "S-B2-001"
+        },
+        {
+          "fund_id": "CARLYLE-CJP4",
+          "name": "Carlyle Japan Partners IV",
+          "vintage": 2020,
+          "size": 258,
+          "currency": "JPY",
+          "unit": "bn",
+          "strategy": "buyout",
+          "status": "unknown",
+          "source_id": "S-B2-003"
+        },
+        {
+          "fund_id": "CARLYLE-CJP3",
+          "name": "Carlyle Japan Partners III",
+          "vintage": 2013,
+          "size": 1.0,
+          "currency": "USD",
+          "unit": "bn",
+          "strategy": "buyout",
+          "status": "unknown",
+          "source_id": "S-B2-004"
+        },
+        {
+          "fund_id": "CARLYLE-CJP2",
+          "name": "Carlyle Japan Partners II",
+          "vintage": null,
+          "size": 215.6,
+          "currency": "JPY",
+          "unit": "bn",
+          "strategy": "buyout",
+          "status": "unknown",
+          "source_id": "S-B2-060"
+        },
+        {
+          "fund_id": "CARLYLE-CAP6",
+          "name": "Carlyle Asia Partners VI",
+          "vintage": null,
+          "size": null,
+          "currency": "USD",
+          "unit": "bn",
+          "strategy": "buyout",
+          "status": "unknown",
+          "source_id": "S-B2-010"
+        },
+        {
+          "fund_id": "CARLYLE-CAP5",
+          "name": "Carlyle Asia Partners V",
+          "vintage": 2018,
+          "size": 6.55,
+          "currency": "USD",
+          "unit": "bn",
+          "strategy": "buyout",
+          "status": "harvesting",
+          "source_id": "S-B2-007"
+        },
+        {
+          "fund_id": "CARLYLE-CAP4",
+          "name": "Carlyle Asia Partners IV",
+          "vintage": null,
+          "size": 3.9,
+          "currency": "USD",
+          "unit": "bn",
+          "strategy": "buyout",
+          "status": "unknown",
+          "source_id": "S-B2-013"
+        }
+      ],
+      "asset_classes_japac": [
+        "buyout"
+      ],
+      "japac_investment_headcount": {
+        "value": null,
+        "as_of": null,
+        "source_id": null
+      },
+      "operating_model": {
+        "has_japac_ops_team": null,
+        "description": "Not verified. Only lead found: a Nikkei Business feature titled 'カーライル、プロ100人で成長手助け' ('Carlyle helps growth with 100 professionals'); content not read, so scope/team not confirmed. Carlyle Japan co-head Kazuhiro Yamada told Reuters (Aug 2025) Carlyle intends to broker inter-company industry consolidation in Japan.",
+        "digital_ai_programs": [],
+        "group_purchasing": null,
+        "named_operating_partners": [],
+        "source_ids": [
+          "S-B2-061",
+          "S-B2-015"
+        ]
+      },
+      "key_people_japac": [
+        {
+          "name": "Kazuhiro Yamada (山田和広)",
+          "title": "Co-Head, Carlyle Japan",
+          "source_id": "S-B2-015"
+        },
+        {
+          "name": "Icksoo Jung",
+          "title": "Head of Korea, Carlyle Asia Partners (appointed Apr 2026)",
+          "source_id": "S-B2-016"
+        },
+        {
+          "name": "John Kim",
+          "title": "Chairman of Korea, Carlyle (appointed Apr 2026)",
+          "source_id": "S-B2-016"
+        }
+      ],
+      "notes": "Credit and real estate excluded per task. CJP V: final close May 2024 at JPY 430bn (~USD 2.8bn) incl. GP commitment, hit hard cap; upper-mid-market Japan in TMT, consumer/retail/healthcare, general industries (S-B2-001, S-B2-002); 'vintage' = final-close year. CJP IV: JPY 258bn (~USD 2.3bn), 2020 (S-B2-003). CJP III: AVCJ headline USD 1bn (S-B2-004); Otemachi Prep gives 2013 and ~JPY 120bn (S-B2-005). CAP VI: no final close found. Reported target USD 8-10bn (S-B2-009); amended Form D filed 2025 (S-B2-010); aggregator snapshot 2025-03-10 shows ~USD 2.01bn sold, 39 investors (S-B2-011, interim, not a close); PitchBook shows CAP VI investments through Jun 2026 (S-B2-012). CAP V: USD 6.55bn final close (2018, target USD 5bn) (S-B2-007); PitchBook lists as fully invested (S-B2-008). CAP IV: USD 3.9bn (S-B2-013). A DealStreetAsia headline '[Updated] PE giant Carlyle closes latest Asia fund at $950m' (https://dealstreetasia.com/stories/carlyle-asia-fund-2-340563) was seen but fund name/strategy not confirmed, so not recorded. Japan track record: Tokyo office since 2000; 31 investments totalling >JPY 427bn as of Mar 2022 (S-B2-017). Korea PE team strengthened Apr 2026 (S-B2-016). Global AUM USD 479bn at 2026-09-30 per third-party coverage of Carlyle's Q3 2026 release (S-B2-014); no JAPAC-specific AUM found. Japan office city list limited to Tokyo because other Asia office cities were not confirmed in gathered sources. Orion Breweries (exited list): listed on TSE Prime 25 Sep 2025 (S-B2-063); Nomura and Carlyle each held ~40% pre-IPO (S-B2-045); Toyo Keizai says both sold all shares at listing (S-B2-044), though a Nomura fund filing showed 5.17% retained on listing day before the greenshoe — any Carlyle residual not verified."
+    },
+    {
+      "firm_id": "F-BAIN",
+      "name": "Bain Capital",
+      "aliases": [
+        "ベインキャピタル"
+      ],
+      "hq_country": "US",
+      "firm_type": "global",
+      "japac_offices": [],
+      "global_aum_usd_bn": {
+        "value": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_aum": {
+        "value": null,
+        "currency": "USD",
+        "unit": "bn",
+        "definition": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_funds": [],
+      "asset_classes_japac": [],
+      "japac_investment_headcount": {
+        "value": null,
+        "as_of": null,
+        "source_id": null
+      },
+      "operating_model": {
+        "has_japac_ops_team": null,
+        "description": null,
+        "digital_ai_programs": [],
+        "group_purchasing": null,
+        "named_operating_partners": [],
+        "source_ids": []
+      },
+      "key_people_japac": [],
+      "notes": "NOT RESEARCHED. WebFetch to www.baincapital.com failed (DNS not resolvable from this sandbox) and the session-wide WebSearch budget (200 calls shared by all agents) was exhausted before any Bain query ran. Per the brief's no-memory rule, no funds, holdings, exits or people are recorded. This firm needs a full re-run (Bain Capital Asia funds, Japan book, India, Korea, ANZ, China/SEA)."
+    },
+    {
+      "firm_id": "F-ADVENT",
+      "name": "Advent International",
+      "aliases": [
+        "Advent"
+      ],
+      "hq_country": "US",
+      "firm_type": "global",
+      "japac_offices": [],
+      "global_aum_usd_bn": {
+        "value": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_aum": {
+        "value": null,
+        "currency": "USD",
+        "unit": "bn",
+        "definition": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_funds": [],
+      "asset_classes_japac": [],
+      "japac_investment_headcount": {
+        "value": null,
+        "as_of": null,
+        "source_id": null
+      },
+      "operating_model": {
+        "has_japac_ops_team": null,
+        "description": null,
+        "digital_ai_programs": [],
+        "group_purchasing": null,
+        "named_operating_partners": [],
+        "source_ids": []
+      },
+      "key_people_japac": [],
+      "notes": "NOT RESEARCHED. WebFetch to www.adventinternational.com failed (DNS not resolvable from this sandbox) and the session-wide WebSearch budget was exhausted before any Advent query ran. No funds, holdings, exits or people recorded (no-memory rule). Needs a full re-run (Japan, India, China, ANZ)."
+    }
+  ],
+  "portcos": [
+    {
+      "local_id": "B2-0001",
+      "name": "KFC Holdings Japan",
+      "aliases": [
+        "日本KFCホールディングス",
+        "KFC Japan"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Operator of KFC restaurants in Japan.",
+      "sector_hint": "consumer — quick-service restaurants",
+      "business_model_hint": "B2C",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": 100,
+          "entry_year": 2024,
+          "entry_ev": 130000,
+          "entry_ev_currency": "JPY",
+          "source_id": "S-B2-018"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B2-006",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Tender offer completed 10 Jul 2024; Carlyle to own 100% by late Sep 2024 (S-B2-018). Nikkei Asia put the deal at ~JPY 130bn (USD 835m) (S-B2-019); The Japan Times reported the tender offer at JPY 95bn (different basis). entry_ev in JPY millions = reported deal value, not audited EV. Listed as a current holding on ja.wikipedia (S-B2-006); no exit found. Carlyle portfolio page not fetchable."
+    },
+    {
+      "local_id": "B2-0002",
+      "name": "Kyoden",
+      "aliases": [
+        "キョウデン",
+        "Kyoden Co., Ltd."
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": "https://www.kyoden.co.jp",
+      "description": "Japanese printed circuit board (PCB) manufacturer.",
+      "sector_hint": "industrial — electronics / PCB manufacturing",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2024,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-020"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B2-006",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle announced acquisition 5 Nov 2024 (S-B2-020, S-B2-021). Listed as current holding on ja.wikipedia (S-B2-006). Fund not stated in gathered sources."
+    },
+    {
+      "local_id": "B2-0003",
+      "name": "Kaonavi",
+      "aliases": [
+        "カオナビ",
+        "kaonavi, inc."
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Talent-management SaaS provider.",
+      "sector_hint": "software — HR tech / talent-management SaaS",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": "Keystone Investment Holdings, L.P. (Carlyle vehicle)",
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2025,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-022"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B2-005",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Tender offer by Keystone Investment Holdings, L.P. (Carlyle) closed 31 Mar 2025; settlement 7 Apr 2025; purchase amount JPY 38.185bn; ownership 93.65% after TOB (S-B2-022, S-B2-023). Delisted from TSE Growth (formerly 4435) in Jun 2025 per Otemachi Prep (S-B2-005). Offer price reportedly JPY 4,380/share. Pure software company: strong AI/cloud prospect but no AI/cloud evidence gathered."
+    },
+    {
+      "local_id": "B2-0004",
+      "name": "TRYT",
+      "aliases": [
+        "トライト",
+        "TRYT Inc."
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Formerly TSE-listed company (code 9164) taken private by Carlyle in 2025; business line not captured from gathered sources.",
+      "sector_hint": "services — staffing (unverified)",
+      "business_model_hint": null,
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": "TCG2505 K.K. (Carlyle vehicle)",
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2025,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-024"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B2-006",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle agreed (10 Jun 2025) to buy a ~40% stake from EQT Private Capital Asia and others for JPY 35.2bn (S-B2-025), then TCG2505 TOB at JPY 880/share closed 23 Jul 2025 (successful; aim: full ownership) (S-B2-024). Former owner EQT (BPEA) exited — relevant to F-EQT batch. Listed as current Carlyle holding on ja.wikipedia (S-B2-006). Delisting/squeeze-out not separately confirmed."
+    },
+    {
+      "local_id": "B2-0005",
+      "name": "Hogy Medical",
+      "aliases": [
+        "ホギメディカル",
+        "Hogy Medical Co., Ltd."
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": "https://www.hogy.co.jp",
+      "description": "Japanese medical products maker focused on surgical kits.",
+      "sector_hint": "healthcare — medical devices / surgical consumables",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": 951,
+          "entry_ev_currency": "USD",
+          "source_id": "S-B2-029"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": null,
+        "ticker": "3593 (TSE, pre-TOB)"
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B2-026",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle TOB at JPY 6,700/share announced 17 Dec 2025, board-endorsed; top holder Dalton Investments (~28%) agreed to tender (S-B2-027, S-B2-028). TOB closed 2 Mar 2026 and succeeded (S-B2-026). entry_ev = ~USD 951m equity value as reported (S-B2-029), USD millions; Nikkei Asia headline '$1bn' (https://asia.nikkei.com/business/health-care/carlyle-to-acquire-japan-s-hogy-medical-for-1bn). Delisting/squeeze-out completion not confirmed in gathered sources, so is_listed left null."
+    },
+    {
+      "local_id": "B2-0006",
+      "name": "SUGIKO",
+      "aliases": [
+        "SUGIKO Co., Ltd."
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Scaffolding rental operator founded 1953, headquartered in Kanagawa.",
+      "sector_hint": "industrial — construction equipment rental (scaffolding)",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-030"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B2-030",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle agreed to acquire SUGIKO from ORIX Corporation, subject to regulatory approvals (S-B2-030; release appears to date from ~Mar 2026). Closing not confirmed in gathered sources, hence 'unverified'. Seller ORIX = X-ORIX (exiting)."
+    },
+    {
+      "local_id": "B2-0007",
+      "name": "Nidec Components",
+      "aliases": [
+        "Nidec Components Corporation"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Electronic components maker being carved out of Nidec Corporation as an independent company.",
+      "sector_hint": "industrial — electronic components",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-031"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B2-031",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Signed 1 Oct 2026 as part of Nidec's portfolio rationalisation (S-B2-031, S-B2-032). Price, expected closing date, revenue and headcount not disclosed. Entry pending — not yet a closed holding, hence 'unverified'. Carve-out => likely needs standalone IT/ERP/cloud separation (inference, not evidence)."
+    },
+    {
+      "local_id": "B2-0008",
+      "name": "Rigaku Holdings",
+      "aliases": [
+        "リガク・ホールディングス",
+        "Rigaku",
+        "Rigaku Holdings Corporation"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Maker of X-ray analytical instruments, incl. process-control/metrology for semiconductors.",
+      "sector_hint": "industrial tech — X-ray analytical & semiconductor metrology instruments",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": "Carlyle Japan Partners IV (via Atom Investment, L.P.)",
+          "stake_type": "unknown",
+          "stake_pct": null,
+          "entry_year": 2021,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-040"
+        },
+        {
+          "firm_id": "X-OntoInnovation",
+          "fund": null,
+          "stake_type": "minority",
+          "stake_pct": 27,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-040"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": true,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B2-040",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle acquired ~80% in 2021 via its fourth Japan buyout fund; IPO on TSE Prime Oct 2024 raised JPY 129bn. Onto Innovation bought a 27% stake (61.1m shares) from Carlyle affiliate Atom Investment, L.P., closing 10 Aug 2026 for ~USD 720m (S-B2-040, S-B2-041). Carlyle's residual stake after that sale not found; Otemachi Prep lists Rigaku as 'partial exit' (S-B2-005). Also recorded in exited as partial."
+    },
+    {
+      "local_id": "B2-0009",
+      "name": "CHEMIPAZ",
+      "aliases": [
+        "CHEMIPAZ株式会社",
+        "星光PMC",
+        "Seiko PMC Corporation"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Paper and printing-ink chemicals manufacturer (formerly Seiko PMC).",
+      "sector_hint": "materials — specialty chemicals (paper/ink)",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2023,
+          "entry_ev": 32400,
+          "entry_ev_currency": "JPY",
+          "source_id": "S-B2-059"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": null,
+        "ticker": "4963 (TSE, former Seiko PMC code)"
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B2-035",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "AVCJ reported Carlyle tender offer valuing Tokyo-listed Seiko PMC at ~JPY 32.4bn (USD 221m) (S-B2-059); entry_ev = that TOB valuation, JPY millions. Renamed from 星光PMC to CHEMIPAZ on 1 Apr 2025 (S-B2-034). Investing.com lists Seiko PMC as subsidiary of The Carlyle Group (S-B2-035); PitchBook: formerly known as Seiko PMC (S-B2-036). ja.wikipedia lists CHEMIPAZ as current (2023-) (S-B2-006). Former parent (DIC) not confirmed in gathered sources."
+    },
+    {
+      "local_id": "B2-0010",
+      "name": "Sankyo Rikagaku",
+      "aliases": [
+        "三共理化学",
+        "Sankyo-Rikagaku Co., Ltd.",
+        "Fuji Star (brand)"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP",
+        "CN",
+        "US"
+      ],
+      "website": null,
+      "description": "Abrasives maker (coated abrasives, grinding stones, blasting equipment); sells overseas under the 'Fuji Star' brand.",
+      "sector_hint": "industrial — abrasives",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": 100,
+          "entry_year": 2019,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-033"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B2-006",
+      "status_as_of": "2026-11",
+      "confidence": "low",
+      "notes": "Carlyle acquired all issued shares (announced 15 Mar 2019); HQ Okegawa, Saitama; sales to China, SE Asia, US, Europe (S-B2-033). Shown as current only on ja.wikipedia (S-B2-006); Carlyle portfolio page not fetchable; 7-year hold so exit risk — unverified."
+    },
+    {
+      "local_id": "B2-0011",
+      "name": "Uzabase",
+      "aliases": [
+        "ユーザベース",
+        "Uzabase, Inc."
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese company taken private by Carlyle in 2022 per ja.wikipedia list; business description not verified in gathered sources.",
+      "sector_hint": null,
+      "business_model_hint": null,
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "unknown",
+          "stake_pct": null,
+          "entry_year": 2022,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-006"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B2-006",
+      "status_as_of": "2026-11",
+      "confidence": "low",
+      "notes": "Only evidence is ja.wikipedia's current-investee list (2022-) via search snippet (S-B2-006); deal terms, stake and current status not verified."
+    },
+    {
+      "local_id": "B2-0012",
+      "name": "Enewill",
+      "aliases": [
+        "エネウィル",
+        "Enewill Inc."
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese company described by Toyo Keizai as a Carlyle investee; business not verified in gathered sources.",
+      "sector_hint": null,
+      "business_model_hint": null,
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "unknown",
+          "stake_pct": null,
+          "entry_year": 2021,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-038"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B2-006",
+      "status_as_of": "2026-11",
+      "confidence": "low",
+      "notes": "Conflict: ja.wikipedia lists Enewill as current (2021-) (S-B2-006); Otemachi Prep says Carlyle exited via TSE Prime listing in Oct 2024 (S-B2-005); a targeted search found no evidence of an Enewill listing. Caplight logs a Carlyle M&A transaction dated 2021-09-07 (S-B2-038); Toyo Keizai calls it a Carlyle investee (S-B2-037)."
+    },
+    {
+      "local_id": "B2-0013",
+      "name": "WingArc1st",
+      "aliases": [
+        "ウイングアーク1st",
+        "WingArc1st Inc."
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "TSE-listed Japanese software company; Carlyle-backed listing approved in 2021.",
+      "sector_hint": "software — business software",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "unknown",
+          "stake_pct": null,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-039"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": true,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B2-005",
+      "status_as_of": "2026-11",
+      "confidence": "low",
+      "notes": "TSE approved listing of Carlyle-backed WingArc1st (Reuters via SBBIT, Feb 2021) (S-B2-039). Otemachi Prep states Carlyle's official portfolio page still shows WingArc1st as current (S-B2-005); Carlyle residual stake not verified."
+    },
+    {
+      "local_id": "B2-0014",
+      "name": "Iwasaki Electric",
+      "aliases": [
+        "岩崎電気",
+        "Iwasaki Electric Co., Ltd."
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Lighting solutions provider (projects from sports stadiums to hospitals).",
+      "sector_hint": "industrial — lighting equipment",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2023,
+          "entry_ev": 34900,
+          "entry_ev_currency": "JPY",
+          "source_id": "S-B2-059"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "exit-announced",
+      "status_source_id": "S-B2-042",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle took Iwasaki private via 2023 TOB valuing it at ~JPY 34.9bn (USD 266m) per AVCJ (S-B2-059; entry_ev JPY millions). Carlyle agreed to sell to Stanley Electric (terms undisclosed), completion expected by ~Apr 2026 (S-B2-042). Completion not confirmed in gathered sources — likely already exited; re-check before counting as active."
+    },
+    {
+      "local_id": "B2-0015",
+      "name": "KANAMEL",
+      "aliases": [
+        "カナメル"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese production and consulting company.",
+      "sector_hint": "media — content/advertising production & consulting",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-043"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "exit-announced",
+      "status_source_id": "S-B2-043",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle agreed to sell KANAMEL to Nippon Television Holdings for JPY 37.3bn (~USD 233m), subject to approvals, completion expected by end-Apr 2026 (S-B2-043). Completion not confirmed — likely already exited; re-check. Possible link to former AOI TYO Holdings / TYO not verified."
+    },
+    {
+      "local_id": "B2-0016",
+      "name": "Chungho Nais",
+      "aliases": [
+        "Chung Ho Nais",
+        "청호나이스",
+        "Chung Ho Group",
+        "Chungho Group",
+        "Crystal Holdings Korea (holding company)"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean water-purifier and home-appliance rental company; group includes filter maker Microfilter and parts supplier MCM.",
+      "sector_hint": "consumer — home appliance rental (water purifiers)",
+      "business_model_hint": "B2C",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": "Carlyle Asia Partners (fund not stated)",
+          "stake_type": "majority",
+          "stake_pct": 100,
+          "entry_year": 2026,
+          "entry_ev": 700,
+          "entry_ev_currency": "USD",
+          "source_id": "S-B2-050"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B2-048",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Talks reported Mar 2026 (~KRW 800bn); agreement Jun 2026 for up to 100% of Chung Ho Nais and affiliates from the founder's family (S-B2-049, S-B2-050). Completion Aug 2026 reported by Financial News, which also says Carlyle appointed a new CEO of holding company Crystal Holdings Korea right after closing (name not captured) (S-B2-048; single source for closing). Family feud and union protest disrupted the takeover in Apr 2026 (S-B2-058). entry_ev = reported deal value, USD millions."
+    },
+    {
+      "local_id": "B2-0017",
+      "name": "Waste Services Group",
+      "aliases": [
+        "WSG",
+        "Waste Services Group Pty Ltd"
+      ],
+      "hq_country": "AU",
+      "operating_countries": [
+        "AU"
+      ],
+      "website": null,
+      "description": "Australian commercial, industrial and liquid waste services company serving 10,000+ customers.",
+      "sector_hint": "industrial services — waste management",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": "Funds affiliated with Carlyle Asia Partners",
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2024,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-051"
+        },
+        {
+          "firm_id": "X-Livingbridge",
+          "fund": null,
+          "stake_type": "minority",
+          "stake_pct": null,
+          "entry_year": 2022,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-051"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": 600,
+        "as_of": "2024-12",
+        "basis": "D",
+        "source_id": "S-B2-051"
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B2-052",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle agreed Dec 2024 to buy a majority stake from Livingbridge, which reinvested for a significant minority; terms undisclosed (S-B2-051). HSF (Apr 2025) describes the completed acquisition via competitive auction with bespoke co-ownership structure (S-B2-052). Employees '600+' (S-B2-051). Bloomberg reported a >AUD 500m unitranche loan (Ares, KKR Credit, UBS)."
+    },
+    {
+      "local_id": "B2-0018",
+      "name": "Hexaware Technologies",
+      "aliases": [
+        "Hexaware"
+      ],
+      "hq_country": "IN",
+      "operating_countries": [
+        "IN"
+      ],
+      "website": null,
+      "description": "Indian IT services company, listed on NSE/BSE since Feb 2025.",
+      "sector_hint": "technology — IT services",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": "CA Magnum Holdings (Carlyle vehicle)",
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-053"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": true,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B2-053",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle portfolio page (seen only via search snippet) lists Hexaware as current (S-B2-053). IPO on BSE/NSE Feb 2025 (~USD 1bn IPO; Carlyle's CA Magnum Holdings sold shares); Carlyle holds board seats at Hexaware and Nxtra Data per Carlyle Asia Q1 2025 newsletter (S-B2-054). Post-IPO stake % not found (pre-IPO ~95% reported in social media only). IT-services firm = likely cloud partner/channel rather than only buyer; no AI/cloud evidence gathered."
+    },
+    {
+      "local_id": "B2-0019",
+      "name": "Nxtra Data",
+      "aliases": [
+        "Nxtra Data Ltd"
+      ],
+      "hq_country": "IN",
+      "operating_countries": [
+        "IN"
+      ],
+      "website": null,
+      "description": "One of the largest data-centre providers in India.",
+      "sector_hint": "digital infrastructure — data centres",
+      "business_model_hint": "B2B",
+      "asset_class": "infra",
+      "owners": [
+        {
+          "firm_id": "F-CARLYLE",
+          "fund": null,
+          "stake_type": "unknown",
+          "stake_pct": null,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B2-054"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B2-054",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Carlyle serves on Nxtra Data's board per Carlyle Asia Quarterly Investor Newsletter Q1 2025 (S-B2-054). Stake %, entry year and majority owner not captured from gathered sources; not re-confirmed after May 2025, hence 'unverified'."
+    }
+  ],
+  "exited": [
+    {
+      "name": "Orion Breweries",
+      "firm_id": "F-CARLYLE",
+      "exit_year": 2025,
+      "exit_type": "IPO",
+      "source_id": "S-B2-044"
+    },
+    {
+      "name": "TOTOKU",
+      "firm_id": "F-CARLYLE",
+      "exit_year": 2025,
+      "exit_type": "trade-sale",
+      "source_id": "S-B2-046"
+    },
+    {
+      "name": "Kokusai Kogyo",
+      "firm_id": "F-CARLYLE",
+      "exit_year": 2023,
+      "exit_type": "unknown",
+      "source_id": "S-B2-047"
+    },
+    {
+      "name": "Rigaku Holdings",
+      "firm_id": "F-CARLYLE",
+      "exit_year": 2026,
+      "exit_type": "partial",
+      "source_id": "S-B2-040"
+    },
+    {
+      "name": "Indegene",
+      "firm_id": "F-CARLYLE",
+      "exit_year": 2025,
+      "exit_type": "IPO",
+      "source_id": "S-B2-055"
+    },
+    {
+      "name": "Delhivery",
+      "firm_id": "F-CARLYLE",
+      "exit_year": null,
+      "exit_type": "IPO",
+      "source_id": "S-B2-056"
+    },
+    {
+      "name": "McDonald's China (mainland China, HK, Macau)",
+      "firm_id": "F-CARLYLE",
+      "exit_year": 2024,
+      "exit_type": "trade-sale",
+      "source_id": "S-B2-057"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-B2-001",
+      "url": "https://www.japantimes.co.jp/business/2024/05/21/carlyle-largest-japan-buyout-fund/",
+      "title": "Carlyle raises $2.8 billion for largest Japan buyout fund",
+      "publisher": "The Japan Times",
+      "date_published": "2024-05-21",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-002",
+      "url": "https://www.marketscreener.com/quote/stock/THE-CARLYLE-GROUP-INC-10531255/news/Carlyle-Raises-JPY-430-Billion-for-Fifth-Japanese-Buyout-Fund-46782378/",
+      "title": "Carlyle: Raises JPY 430 Billion for Fifth Japanese Buyout Fund (reprint of Carlyle release)",
+      "publisher": "MarketScreener",
+      "date_published": "2024-05",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-003",
+      "url": "https://pe-insights.com/carlyle-raises-2-3-billion-for-its-biggest-japan-fund-to-date",
+      "title": "Carlyle raises $2.3 billion for its biggest Japan fund to date",
+      "publisher": "PE Insights",
+      "date_published": "2020",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-004",
+      "url": "https://www.avcj.com/avcj/news/51016/carlyle-closes-third-japan-fund-at-usd1b",
+      "title": "Carlyle closes third Japan fund at USD1b",
+      "publisher": "AVCJ",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-005",
+      "url": "https://otemachiprep.com/pe-funds/carlyle-japan/",
+      "title": "カーライル・ジャパン（カーライル・グループ 日本バイアウト部門）｜PEファンド情報",
+      "publisher": "Otemachi Prep (secondary PE info site)",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "other"
+    },
+    {
+      "source_id": "S-B2-006",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97",
+      "title": "カーライル・グループ (Japanese Wikipedia; current/past Japan investee lists)",
+      "publisher": "Wikipedia (ja)",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "other"
+    },
+    {
+      "source_id": "S-B2-007",
+      "url": "https://privateequityinternational.com/carlyle-amasses-6-55bn-for-asia-buyout-fund",
+      "title": "Carlyle amasses $6.55bn for Asia buyout fund",
+      "publisher": "Private Equity International",
+      "date_published": "2018",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-008",
+      "url": "https://pitchbook.com/profiles/fund/15530-95F",
+      "title": "Carlyle Asia Partners V: Fund Performance",
+      "publisher": "PitchBook",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B2-009",
+      "url": "https://pe-insights.com/carlyle-upping-ante-with-up-to-10bn-for-next-asia-fundraise/",
+      "title": "Carlyle upping ante with up to $10bn for next Asia fundraise",
+      "publisher": "PE Insights",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-010",
+      "url": "https://www.sec.gov/Archives/edgar/data/1938491/000193849125000002/0001938491-25-000002-index.html",
+      "title": "Form D/A - Carlyle Asia Partners VI, L.P. (CIK 0001938491)",
+      "publisher": "US SEC EDGAR",
+      "date_published": "2025",
+      "date_accessed": "2026-11-28",
+      "type": "filing"
+    },
+    {
+      "source_id": "S-B2-011",
+      "url": "https://www.formds.com/issuers/carlyle-asia-partners-vi-l-p",
+      "title": "Carlyle Asia Partners VI, L.P. - Form D data",
+      "publisher": "FormDs.com (aggregator)",
+      "date_published": "2025-03-10",
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B2-012",
+      "url": "https://pitchbook.com/profiles/fund/20045-08F",
+      "title": "Carlyle Asia Partners VI: Fund Performance",
+      "publisher": "PitchBook",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B2-013",
+      "url": "https://www.avcj.com/avcj/news/55171/carlyle-closes-fourth-asia-buyout-fund-at-usd39b",
+      "title": "Carlyle closes fourth Asia buyout fund at USD3.9b",
+      "publisher": "AVCJ",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-014",
+      "url": "https://www.panabee.com/news/carlyle-earnings-q3-2026",
+      "title": "Carlyle Q3 Results: AUM Hits $479 Billion",
+      "publisher": "Panabee",
+      "date_published": "2026-11",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-015",
+      "url": "https://www.sbbit.jp/article/refers/170767",
+      "title": "Reuters (via SBBIT): Carlyle Japan co-head Kazuhiro Yamada on record PE investment and industry consolidation",
+      "publisher": "SBBIT / Reuters",
+      "date_published": "2025-08-26",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-016",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/carlyle-asia-partners-strengthens-korea-private-equity-team",
+      "title": "Carlyle Asia Partners Strengthens Korea Private Equity Team with Appointments of Icksoo Jung as Head of Korea and John Kim as Chairman of Korea",
+      "publisher": "The Carlyle Group",
+      "date_published": "2026-04-16",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-017",
+      "url": "https://carlyle.com/sites/default/files/press_releases/CJP_Press%20Release20220322_.pdf",
+      "title": "Carlyle Japan press release (2022-03-22): Tokyo office since 2000; 31 investments, >JPY 427bn",
+      "publisher": "The Carlyle Group",
+      "date_published": "2022-03-22",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-018",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/Carlyle-completes-tender-offer-for-KFC-Japan",
+      "title": "Carlyle completes tender offer for KFC Japan",
+      "publisher": "The Carlyle Group",
+      "date_published": "2024-07",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-019",
+      "url": "https://asia.nikkei.com/business/business-deals/carlyle-to-buy-japan-kfc-operator-for-835m",
+      "title": "Carlyle to buy Japan KFC operator for $835m",
+      "publisher": "Nikkei Asia",
+      "date_published": "2024-05",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-020",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/carlyle-acquires-kyoden",
+      "title": "Carlyle acquires Kyoden",
+      "publisher": "The Carlyle Group",
+      "date_published": "2024-11-05",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-021",
+      "url": "https://www.kyoden.co.jp/content2/wp-content/uploads/2024/12/news20241105_02.pdf",
+      "title": "Carlyle acquires Kyoden (Tokyo, 5 November 2024)",
+      "publisher": "Kyoden Co., Ltd.",
+      "date_published": "2024-11-05",
+      "date_accessed": "2026-11-28",
+      "type": "company-site"
+    },
+    {
+      "source_id": "S-B2-022",
+      "url": "https://maonline.jp/tobnews/2025_022b",
+      "title": "Keystone Investment Holdings, L.P.(カーライル・グループ)、カオナビ<4435>へのTOB成立",
+      "publisher": "M&A Online",
+      "date_published": "2025-04",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-023",
+      "url": "https://www.nihon-ma.co.jp/news/20250401_4435-2/",
+      "title": "カオナビ TOB結果 (Kaonavi tender offer result)",
+      "publisher": "Nihon M&A Center (news)",
+      "date_published": "2025-04-01",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-024",
+      "url": "https://www.nihon-ma.co.jp/news/20250724_9164-2/",
+      "title": "トライト TOB結果 (TRYT tender offer result, TCG2505)",
+      "publisher": "Nihon M&A Center (news)",
+      "date_published": "2025-07-24",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-025",
+      "url": "https://www.marketscreener.com/news/the-carlyle-group-inc-nasdaqgs-cg-completed-the-acquisition-of-40-stake-in-tryt-inc-from-eqt-pr-ce7c5fdad18af323",
+      "title": "The Carlyle Group completed the acquisition of 40% stake in TRYT Inc. from EQT Private Capital Asia",
+      "publisher": "MarketScreener (S&P Capital IQ feed)",
+      "date_published": "2025",
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B2-026",
+      "url": "https://www.nihon-ma.co.jp/news/20260303_3593-26/",
+      "title": "ホギメディカル TOB結果 (Hogy Medical tender offer result)",
+      "publisher": "Nihon M&A Center (news)",
+      "date_published": "2026-03-03",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-027",
+      "url": "https://www.bloomberg.com/news/articles/2025-12-17/carlyle-to-launch-tender-offer-to-buy-japanese-firm-hogy-medical",
+      "title": "Carlyle to Launch Tender Offer to Buy Japanese Firm Hogy Medical",
+      "publisher": "Bloomberg",
+      "date_published": "2025-12-17",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-028",
+      "url": "https://www.hogy.co.jp/english/news/Notice0.pdf",
+      "title": "Hogy Medical notice to all concerned (tender offer)",
+      "publisher": "Hogy Medical Co., Ltd.",
+      "date_published": "2025-12-17",
+      "date_accessed": "2026-11-28",
+      "type": "company-site"
+    },
+    {
+      "source_id": "S-B2-029",
+      "url": "https://peinsights.substack.com/p/carlyle-launches-tender-offer-for",
+      "title": "Carlyle launches tender offer for $951m Japanese medical products maker Hogy",
+      "publisher": "PE Insights (newsletter)",
+      "date_published": "2025-12",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-030",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/carlyle-agrees-acquire-sugiko",
+      "title": "Carlyle agrees to acquire SUGIKO",
+      "publisher": "The Carlyle Group",
+      "date_published": "2026-03",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-031",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/carlyle-agrees-acquire-nidec-components",
+      "title": "Carlyle agrees to acquire Nidec Components",
+      "publisher": "The Carlyle Group",
+      "date_published": "2026-10-01",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-032",
+      "url": "https://evertiq.com/design/2026-10-05-carlyle-to-acquire-nidec-components-from-nidec",
+      "title": "Carlyle to acquire Nidec Components from Nidec",
+      "publisher": "Evertiq",
+      "date_published": "2026-10-05",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-033",
+      "url": "https://www.carlyle.com/sites/default/files/press_releases/Carlyle_PressRelease_20190315.pdf",
+      "title": "三共理化学株式会社の株式取得に関するお知らせ (Acquisition of Sankyo Rikagaku)",
+      "publisher": "The Carlyle Group",
+      "date_published": "2019-03-15",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-034",
+      "url": "https://j-lic.com/companies/4963",
+      "title": "CHEMIPAZ株式会社 company profile (name history: 星光PMC until 2025-03-31)",
+      "publisher": "J-LIC (listed-company data site)",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B2-035",
+      "url": "https://www.investing.com/equities/seiko-pmc-corp",
+      "title": "Seiko PMC Corp company profile (subsidiary of The Carlyle Group Inc.)",
+      "publisher": "Investing.com",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B2-036",
+      "url": "https://pitchbook.com/profiles/company/159794-29",
+      "title": "CHEMIPAZ Overview (formerly known as Seiko PMC)",
+      "publisher": "PitchBook",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B2-037",
+      "url": "https://toyokeizai.net/articles/-/680099?display=b",
+      "title": "Toyo Keizai article referring to Enewill as a Carlyle investee",
+      "publisher": "Toyo Keizai Online",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-038",
+      "url": "https://www.caplight.com/company/enewill",
+      "title": "Enewill company profile (Carlyle M&A transaction dated 2021-09-07)",
+      "publisher": "Caplight",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B2-039",
+      "url": "https://www.sbbit.jp/article/refers/54230",
+      "title": "Reuters (via SBBIT): TSE approves listing of Carlyle-backed WingArc1st",
+      "publisher": "SBBIT / Reuters",
+      "date_published": "2021-02-18",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-040",
+      "url": "https://www.businesswire.com/news/home/20260806749283/en/",
+      "title": "Onto Innovation Completes Strategic Investment in Rigaku Holdings Corporation",
+      "publisher": "Business Wire (Onto Innovation)",
+      "date_published": "2026-08",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-041",
+      "url": "https://dealstreetasia.com/stories/carlyles-q3-pe-proceeds-500310",
+      "title": "Carlyle's Q3 private equity proceeds hit $5.7b on top exits including Rigaku",
+      "publisher": "DealStreetAsia (Reuters)",
+      "date_published": "2026-11",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-042",
+      "url": "https://www.rttnews.com/3614603/carlyle-to-sell-iwasaki-electric-to-stanley-electric-for-undisclosed-terms.aspx",
+      "title": "Carlyle to sell Iwasaki Electric to Stanley Electric for undisclosed terms",
+      "publisher": "RTTNews",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-043",
+      "url": "https://www.dealstreetasia.com/?p=476547",
+      "title": "Carlyle to sell Japan's KANAMEL to Nippon Television",
+      "publisher": "DealStreetAsia",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-044",
+      "url": "https://toyokeizai.net/articles/-/910053",
+      "title": "Toyo Keizai on Orion Breweries IPO (Nomura and Carlyle sell down)",
+      "publisher": "Toyo Keizai Online",
+      "date_published": "2025-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-045",
+      "url": "https://media.moneyforward.com/articles/10227",
+      "title": "Orion Breweries IPO: pre-IPO shareholders (Nomura, Carlyle ~40% each)",
+      "publisher": "Money Forward",
+      "date_published": "2025-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-046",
+      "url": "https://news.balentic.com/news/article/AZbEebuYs_yZXQLFpA3MDA/carlyle-to-sell-totoku-to-swcc",
+      "title": "Carlyle to sell TOTOKU to SWCC (reprint of Carlyle release)",
+      "publisher": "Balentic news",
+      "date_published": "2025-02",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-047",
+      "url": "https://www.sec.gov/Archives/edgar/data/1527166/000152716624000046/arsfiling2023ar_carlyle.pdf",
+      "title": "Carlyle Group Inc. Annual Report 2023 (Form ARS)",
+      "publisher": "US SEC EDGAR / The Carlyle Group",
+      "date_published": "2024",
+      "date_accessed": "2026-11-28",
+      "type": "filing"
+    },
+    {
+      "source_id": "S-B2-048",
+      "url": "https://en.fnnews.com/news/202609011008361854",
+      "title": "Carlyle completes Chungho Group acquisition; names executives for Crystal Holdings Korea",
+      "publisher": "Financial News (fnnews)",
+      "date_published": "2026-09-01",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-049",
+      "url": "https://www.theasset.com/article/56534/carlyle-to-acquire-korea-s-chung-ho-group",
+      "title": "Carlyle to acquire Korea's Chung Ho Group",
+      "publisher": "The Asset",
+      "date_published": "2026-06",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-050",
+      "url": "https://www.privateequitywire.co.uk/carlyle-agrees-to-acquire-south-koreas-chung-ho-group-for-700m/",
+      "title": "Carlyle agrees to acquire South Korea's Chung Ho Group for $700m",
+      "publisher": "Private Equity Wire",
+      "date_published": "2026-06",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-051",
+      "url": "https://www.livingbridge.com/livingroom/livingbridge-announces-partial-realisation-of-waste-services-group",
+      "title": "Livingbridge agrees the partial realisation of Waste Services Group",
+      "publisher": "Livingbridge",
+      "date_published": "2024-12",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-052",
+      "url": "https://www.hsfkramer.com/news/2025-04/hsf-advises-the-carlyle-group-on-acquisition-of-waste-services-group",
+      "title": "HSF advises The Carlyle Group on acquisition of Waste Services Group",
+      "publisher": "Herbert Smith Freehills Kramer",
+      "date_published": "2025-04",
+      "date_accessed": "2026-11-28",
+      "type": "other"
+    },
+    {
+      "source_id": "S-B2-053",
+      "url": "https://www.carlyle.com/portfolio",
+      "title": "Carlyle Investment Portfolio (not fetched: DNS blocked; content seen only via search snippet listing Hexaware as current)",
+      "publisher": "The Carlyle Group",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "firm-site"
+    },
+    {
+      "source_id": "S-B2-054",
+      "url": "https://www.carlyle.com/sites/default/files/2025-05/Carlyle_Asia_Quarterly_Investor_Newsletter_Q1_2025.pdf",
+      "title": "Carlyle Asia Quarterly Investor Newsletter Q1 2025",
+      "publisher": "The Carlyle Group",
+      "date_published": "2025-05",
+      "date_accessed": "2026-11-28",
+      "type": "firm-site"
+    },
+    {
+      "source_id": "S-B2-055",
+      "url": "https://hdfcsky.com/news/carlyle-group-sells-its-entire-stake-in-indegene",
+      "title": "Carlyle Exits Indegene, Sells Rs1,447 Cr Stake in Bulk Deal",
+      "publisher": "HDFC Sky",
+      "date_published": "2025-06-05",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-056",
+      "url": "https://www.multibagg.ai/market-pulse/articles/delhivery-carlyle-exit-block-deal-cmrlmxp6cbp79qt0je0xwigk0",
+      "title": "Delhivery block deal: Carlyle exits for Rs 709 cr",
+      "publisher": "Multibagg",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-057",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/mcdonald%E2%80%99s-acquire-carlyle%E2%80%99s-stake-mcdonald%E2%80%99s-china",
+      "title": "McDonald's to Acquire Carlyle's Stake in McDonald's China",
+      "publisher": "The Carlyle Group",
+      "date_published": "2023-11",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-058",
+      "url": "https://www.koreatimes.co.kr/business/companies/20260427/chungho-nais-family-feud-union-protest-disrupt-carlyles-takeover",
+      "title": "Chungho Nais family feud, union protest disrupt Carlyle's takeover",
+      "publisher": "The Korea Times",
+      "date_published": "2026-04-27",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-059",
+      "url": "https://www.avcj.com/tag/the-carlyle-group",
+      "title": "AVCJ: The Carlyle Group tag page (items on Iwasaki Electric and Seiko PMC tender offers)",
+      "publisher": "AVCJ",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-060",
+      "url": "https://carlyle.com/media-room/news-release-archive/carlyle-group-raises-jpy-2156-billion-second-japan-buyout-fund",
+      "title": "Carlyle Group raises JPY 215.6 billion second Japan buyout fund",
+      "publisher": "The Carlyle Group",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B2-061",
+      "url": "https://business.nikkei.com/atcl/NBD/19/special/02371/",
+      "title": "カーライル、プロ100人で成長手助け (title only seen; content not read)",
+      "publisher": "Nikkei Business",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-062",
+      "url": "https://www.dealstreetasia.com/stories/japan-asia-group-carlyle-214506",
+      "title": "Carlyle to take over Japan Asia Group & units in $357m buyout deal",
+      "publisher": "DealStreetAsia",
+      "date_published": "2020",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B2-063",
+      "url": "https://www.businessinsider.jp/article/2509-orion-beer-ipo/",
+      "title": "Orion Breweries IPO (Sept 2025)",
+      "publisher": "Business Insider Japan",
+      "date_published": "2025-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    }
+  ],
+  "coverage": [
+    {
+      "firm_id": "F-CARLYLE",
+      "portfolio_page_url": "https://www.carlyle.com/portfolio",
+      "portfolio_page_fetched": false,
+      "japac_holdings_listed_by_firm": null,
+      "japac_holdings_captured": 19,
+      "revenue_found": 0,
+      "exec_found": 0,
+      "gaps": "Portfolio page (also /ja/portfolio) DNS-blocked; WebSearch budget ran out mid-research. Of 19 records: 9 active, 2 exit-announced (Iwasaki, KANAMEL — closing dates passed, probably exited), 8 unverified (incl. 2 signed-not-closed entries SUGIKO and Nidec Components). Not researched: China, Taiwan, SE Asia holdings; most of India (beyond Hexaware/Nxtra and exits); older Korea/ANZ holdings (e.g. iNova Pharmaceuticals with PEP, minority stake in Shenzhen Salubris — status unknown); Japan Asia Group (2020 buyout, S-B2-062) status; Tokiwa capital alliance. No revenue, CEO/CIO, AI or cloud evidence collected for any holding (priorities 4-6 not reached). Excluded: intelliflo (UK-HQ, Carlyle buyout 2025 with Australia growth plan), Insignia Financial (Carlyle preferred-equity financing for CC Capital = credit-like). 'IPO' exit_type also covers post-IPO public-market sell-downs (Indegene, Delhivery). Wikipedia/Otemachi Prep used only for status where Carlyle's own page could not be read."
+    },
+    {
+      "firm_id": "F-BAIN",
+      "portfolio_page_url": "https://www.baincapital.com/portfolio",
+      "portfolio_page_fetched": false,
+      "japac_holdings_listed_by_firm": null,
+      "japac_holdings_captured": 0,
+      "revenue_found": 0,
+      "exec_found": 0,
+      "gaps": "Entire firm not researched: portfolio site DNS-blocked and the shared WebSearch budget was used up before any Bain query. No funds, holdings, exits, people or operating model recorded (no-memory rule). Needs full re-run."
+    },
+    {
+      "firm_id": "F-ADVENT",
+      "portfolio_page_url": "https://www.adventinternational.com/portfolio/",
+      "portfolio_page_fetched": false,
+      "japac_holdings_listed_by_firm": null,
+      "japac_holdings_captured": 0,
+      "revenue_found": 0,
+      "exec_found": 0,
+      "gaps": "Entire firm not researched: portfolio site DNS-blocked and shared WebSearch budget used up before any Advent query. Nothing recorded. Needs full re-run."
+    }
+  ]
+}

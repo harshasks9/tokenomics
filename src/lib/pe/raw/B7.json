@@ -1,0 +1,6880 @@
+{
+ "batch": "B7",
+ "generated": "2026-11-28",
+ "fetch_status": {
+  "webfetch_ok": false,
+  "notes": "WebFetch failed with DNS ENOTFOUND for every host tried (integralkk.com, unisoncap.com, jpx.co.jp). Fallback: direct HTTPS via curl through the session proxy worked for firm sites, company sites, TDnet/JPX and EDINET PDFs; pages parsed locally (BeautifulSoup/pdftotext/pypdf). WebSearch was used for 4 queries before the shared per-turn search budget was exhausted; no search-engine queries thereafter (company URLs taken from firm pages/releases or probed directly). Proxy 502 for non-existent guessed domains; tasaki.co.jp returned 503; some astemo.com paths reset the connection. NSSK portfolio statuses read from the site's public WordPress REST feed behind its portfolio page."
+ },
+ "firms": [
+  {
+   "firm_id": "F-INTEGRAL",
+   "name": "Integral Corporation",
+   "aliases": [
+    "インテグラル株式会社",
+    "Integral Group Corporation",
+    "インテグラル・グループ株式会社",
+    "Integral (TSE: 5842)"
+   ],
+   "hq_country": "JP",
+   "firm_type": "country-specialist",
+   "japac_offices": [
+    "Tokyo"
+   ],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": "D",
+    "confidence": "high"
+   },
+   "japac_aum": {
+    "value": 457.9,
+    "currency": "JPY",
+    "unit": "bn",
+    "definition": "Group AUM (PE + real estate + GlobalTech growth; larger of commitments or FV per fund), all Japan-focused (4,579億円)",
+    "as_of": "2026-09-30",
+    "source_id": "S-B7-003",
+    "basis": "D",
+    "confidence": "high"
+   },
+   "japac_funds": [
+    {
+     "fund_id": "INTEGRAL-II",
+     "name": "Integral Fund II Series (Integral 2 LPS / Integral Fund II (A) L.P.)",
+     "vintage": 2014,
+     "size": 44.2,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "harvesting",
+     "source_id": "S-B7-002"
+    },
+    {
+     "fund_id": "INTEGRAL-III",
+     "name": "Integral Fund III Series (Integral 3 LPS / Innovation Alpha L.P.)",
+     "vintage": 2017,
+     "size": 73.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "harvesting",
+     "source_id": "S-B7-002"
+    },
+    {
+     "fund_id": "INTEGRAL-IV",
+     "name": "Integral Fund IV Series (Integral 4 LPS / Innovation Alpha IV / Initiative Delta IV)",
+     "vintage": 2021,
+     "size": 123.8,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "harvesting",
+     "source_id": "S-B7-002"
+    },
+    {
+     "fund_id": "INTEGRAL-V",
+     "name": "Integral Fund V Series (Integral 5 LPS / Innovation Alpha V / Initiative Delta V / Infinity Gamma V)",
+     "vintage": 2025,
+     "size": 250.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "investing",
+     "source_id": "S-B7-002"
+    },
+    {
+     "fund_id": "INTEGRAL-GT1",
+     "name": "Innovation GlobalTech Partners Alpha LP (GlobalTech Growth Fund I, advised by Integral GlobalTech Partners)",
+     "vintage": 2025,
+     "size": 100.0,
+     "currency": "USD",
+     "unit": "m",
+     "strategy": "growth",
+     "status": "investing",
+     "source_id": "S-B7-002"
+    },
+    {
+     "fund_id": "INTEGRAL-RE1",
+     "name": "Integral Real Estate Fund I",
+     "vintage": 2025,
+     "size": 23.5,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "other",
+     "status": "investing",
+     "source_id": "S-B7-003"
+    }
+   ],
+   "asset_classes_japac": [
+    "buyout",
+    "growth",
+    "real-estate"
+   ],
+   "japac_investment_headcount": {
+    "value": 74,
+    "as_of": "2026-03",
+    "source_id": "S-B7-002"
+   },
+   "operating_model": {
+    "has_japac_ops_team": true,
+    "description": "'i-Engine': Integral professionals are seconded on-site (常駐) to portfolio companies to execute management support. A dedicated DX推進室 (DX Promotion Office, est. 2022) supports portfolio DX from strategy to execution, acting as PM, and runs an ecosystem of 100+ external experts for vendor selection. Hybrid model: fund capital plus Integral's own principal capital (no fixed term), so Integral often keeps a principal stake after fund exit/IPO.",
+    "digital_ai_programs": [
+     "DX推進室 (est. 2022): DX roadmap/strategy, hands-on PM execution, vendor matching from 100+ expert ecosystem",
+     "Cited engagements: company-wide generative AI rollout (tech selection, usage rules), AI hazard detection in factories, factory IoT, core-system renewal, integrated IT platform, sales-process DX",
+     "Integral GlobalTech Partners (2025) liaises with DX office on frontier tech"
+    ],
+    "group_purchasing": null,
+    "named_operating_partners": [
+     {
+      "name": "松田 貴成 (Takanari Matsuda)",
+      "title": "Executive Director, Principal Engineer, DX推進室 (ex-US semiconductor maker, APAC datacenter cloud tech lead)",
+      "source_id": "S-B7-004"
+     }
+    ],
+    "source_ids": [
+     "S-B7-004"
+    ]
+   },
+   "key_people_japac": [
+    {
+     "name": "Reijiro Yamamoto (山本 礼二郎)",
+     "title": "Representative Director & Partner",
+     "source_id": "S-B7-005"
+    },
+    {
+     "name": "Yoshihiro Hemmi (辺見 芳弘)",
+     "title": "Director & Partner",
+     "source_id": "S-B7-005"
+    },
+    {
+     "name": "Kensaku Mizutani (水谷 謙作)",
+     "title": "Director & Partner",
+     "source_id": "S-B7-005"
+    },
+    {
+     "name": "Makiko Hayase (早瀬 真紀子)",
+     "title": "Director & Partner",
+     "source_id": "S-B7-005"
+    },
+    {
+     "name": "Nobuo Sayama (佐山 展生)",
+     "title": "Partner (co-founded Unison Capital in 1999)",
+     "source_id": "S-B7-005"
+    },
+    {
+     "name": "Yasuaki Sumikawa (澄川 恭章)",
+     "title": "CFO & Controller",
+     "source_id": "S-B7-003"
+    }
+   ],
+   "notes": "Listed (TSE Growth 5842). Oct 2026 moved to a holding structure: listed parent renamed Integral Group Corporation; PE business carried on by successor Integral Corporation. Fund I (¥11.2bn) is liquidated and omitted from japac_funds. FE-AUM ¥359.2bn (2026-09-30). Global AUM in USD not disclosed (all AUM is Japan-focused, so japac_aum = total). Status of each holding taken from the Q1 FY2026 deck's 投資・Exit状況 table (as of 2026-04-30), which separates Fund vs Principal holdings, updated with the Q3 FY2026 release (Nov 2026). One Fund V holding described only as 'DX化を推進するソリューションプロバイダー' could not be identified and is not recorded. GlobalTech JV with Granite Asia: Granite-Integral Capital Pte. Ltd. (Singapore); its non-JAPAC deals (Omio, Daloopa, Universal Quantum, R3 Lithium) are excluded."
+  },
+  {
+   "firm_id": "F-UNISON",
+   "name": "Unison Capital",
+   "aliases": [
+    "ユニゾン・キャピタル",
+    "Unison Capital, Inc.",
+    "UCK Partners (Korea)",
+    "Unison Capital Korea"
+   ],
+   "hq_country": "JP",
+   "firm_type": "country-specialist",
+   "japac_offices": [
+    "Tokyo",
+    "Seoul"
+   ],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": "D",
+    "confidence": "high"
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": "JPY",
+    "unit": "bn",
+    "definition": "not disclosed on firm site",
+    "as_of": null,
+    "source_id": null,
+    "basis": "D",
+    "confidence": "high"
+   },
+   "japac_funds": [
+    {
+     "fund_id": "UNISON-JP-IV",
+     "name": "Unison Capital Partners IV (LPS / (F) L.P.)",
+     "vintage": 2015,
+     "size": 70.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "harvesting",
+     "source_id": "S-B7-049"
+    },
+    {
+     "fund_id": "UNISON-JP-V",
+     "name": "Unison Capital Partners V",
+     "vintage": 2021,
+     "size": 71.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "unknown",
+     "source_id": "S-B7-049"
+    },
+    {
+     "fund_id": "UNISON-JP-COINV",
+     "name": "Unison Co-Investment Fund",
+     "vintage": 2022,
+     "size": 30.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "other",
+     "status": "unknown",
+     "source_id": "S-B7-049"
+    },
+    {
+     "fund_id": "UNISON-JP-VI",
+     "name": "Unison Capital Partners VI, LPS (+ VI (F), L.P.) — target ¥80bn, first close 2025-08",
+     "vintage": 2025,
+     "size": 80.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "fundraising",
+     "source_id": "S-B7-051"
+    },
+    {
+     "fund_id": "UNISON-KR-I",
+     "name": "Unison Capital Korea Fund I (UCK Partners)",
+     "vintage": 2015,
+     "size": 308.0,
+     "currency": "KRW",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "unknown",
+     "source_id": "S-B7-049"
+    },
+    {
+     "fund_id": "UNISON-KR-II",
+     "name": "Unison Capital Korea Fund II (UCK Partners)",
+     "vintage": 2019,
+     "size": 500.0,
+     "currency": "KRW",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "unknown",
+     "source_id": "S-B7-049"
+    },
+    {
+     "fund_id": "UNISON-KR-III",
+     "name": "Unison Capital Korea Fund III (UCK Partners)",
+     "vintage": 2023,
+     "size": 1065.0,
+     "currency": "KRW",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "investing",
+     "source_id": "S-B7-049"
+    }
+   ],
+   "asset_classes_japac": [
+    "buyout"
+   ],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": true,
+    "description": "Healthcare operating platform: group company Community Healthcare Coordination Platform, Inc. (CHCP, est. 2017) provides operating support to Unison's healthcare portfolio (hospitals, pharmacies, home nursing, dental) and runs the CHCP-* platform companies. Firm lists 'Digitalization' among its value-creation approaches; individual deals cite data-driven management (Kurumeshi) and AI integration into operations (Vision Craft). No dedicated digital/AI value-creation team or group purchasing programme found on the firm site.",
+    "digital_ai_programs": [
+     "'Digitalization' listed as a value-creation approach (About page)",
+     "Kurumeshi: Unison supports growth via 'Data-driven Management'",
+     "Vision Craft: thesis includes 'integrating AI into operations'"
+    ],
+    "group_purchasing": null,
+    "named_operating_partners": [
+     {
+      "name": "国沢 勉 (Tsutomu Kunisawa)",
+      "title": "Representative Director & President, CHCP (Unison Representative Director until 2025-12-31)",
+      "source_id": "S-B7-057"
+     }
+    ],
+    "source_ids": [
+     "S-B7-049",
+     "S-B7-050",
+     "S-B7-047",
+     "S-B7-055",
+     "S-B7-057"
+    ]
+   },
+   "key_people_japac": [
+    {
+     "name": "Tatsuya Hayashi",
+     "title": "Representative Director, Unison Capital Inc.",
+     "source_id": "S-B7-049"
+    },
+    {
+     "name": "Teppei J. Kono",
+     "title": "Partner (IR; founding member of Seoul office)",
+     "source_id": "S-B7-049"
+    },
+    {
+     "name": "Hitoshi Yamaguchi",
+     "title": "Partner (finance, operations, fund administration)",
+     "source_id": "S-B7-049"
+    },
+    {
+     "name": "Daimon Punjabi",
+     "title": "Partner",
+     "source_id": "S-B7-049"
+    },
+    {
+     "name": "Reo Goto",
+     "title": "Partner",
+     "source_id": "S-B7-049"
+    }
+   ],
+   "notes": "Founded 1998 (Tokyo). Japan funds managed by Unison Capital, Inc.; Korea funds by UCK Partners, Inc. (Seoul). Fund sizes from firm history (commitments). Fund I ¥38bn (1999), Fund II ¥75bn (2004), Fund III ¥140bn (2009) and 2007 stand-by facility ¥60bn are legacy and omitted. AUM not disclosed. Fund VI final close not found on the news page (as of 2026-11). Korea team names not captured."
+  },
+  {
+   "firm_id": "F-NSSK",
+   "name": "Nippon Sangyo Suishin Kiko (NSSK)",
+   "aliases": [
+    "日本産業推進機構",
+    "NSSK",
+    "Nippon Sangyo Suishin Kiko Ltd.",
+    "日本産業推進機構グループ"
+   ],
+   "hq_country": "JP",
+   "firm_type": "country-specialist",
+   "japac_offices": [
+    "Tokyo"
+   ],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": "D",
+    "confidence": "high"
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": "JPY",
+    "unit": "bn",
+    "definition": "not disclosed on firm site",
+    "as_of": null,
+    "source_id": null,
+    "basis": "D",
+    "confidence": "high"
+   },
+   "japac_funds": [
+    {
+     "fund_id": "NSSK-I",
+     "name": "Nippon Sangyo Suishin Kiko I Investment L.P.",
+     "vintage": 2015,
+     "size": null,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "harvesting",
+     "source_id": "S-B7-070"
+    },
+    {
+     "fund_id": "NSSK-II",
+     "name": "NSSK II (日本産業推進機構2号LPS / NSSK II (INTL) Investment L.P. / NSSK Maples 2017 L.P.)",
+     "vintage": 2016,
+     "size": 60.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "harvesting",
+     "source_id": "S-B7-074"
+    },
+    {
+     "fund_id": "NSSK-III",
+     "name": "NSSK III (INTL) Investment L.P. and parallel LPS (NSSK 3号)",
+     "vintage": 2021,
+     "size": 100.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "investing",
+     "source_id": "S-B7-075"
+    },
+    {
+     "fund_id": "NSSK-IV",
+     "name": "NSSK IV (NSSK 4号)",
+     "vintage": 2026,
+     "size": 250.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "investing",
+     "source_id": "S-B7-076"
+    },
+    {
+     "fund_id": "NSSK-RIF",
+     "name": "Regional Impact Funds (5 funds incl. Chubu/Hokuriku Vitalization Investment L.P. 2016; Region Vitalization/Business Succession Advancement Investment L.P. 2020)",
+     "vintage": 2016,
+     "size": null,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "impact",
+     "status": "unknown",
+     "source_id": "S-B7-070"
+    }
+   ],
+   "asset_classes_japac": [
+    "buyout"
+   ],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": true,
+    "description": "NSSK Value-Up Program (NVP) delivered by in-house NVP support teams (Operations Group / NVP & Business Support Team) covering management systems & KPI monitoring, sales & marketing, HR, balance-sheet optimisation, productivity, and 'other management tools' incl. Big Data usage and AI usage; plus NSSK Philosophy Program (corporate philosophy, led by CPO Yoshihito Ohta, ex-Kyocera) and NSSK Globalization Program (overseas expansion). NSSK partners frequently take executive roles at portfolio companies (e.g., Akio Ishida is President of With us and Representative Director of ASSETIA). Buy-and-build team exists.",
+    "digital_ai_programs": [
+     "NVP 'Other management tools': Big Data usage, AI usage, SNS, loyalty programs",
+     "Portfolio support cited in exits/deals: digital marketing strengthening and KPI visualisation (MeLife), KPI visualisation (Nichiei Intec)"
+    ],
+    "group_purchasing": null,
+    "named_operating_partners": [
+     {
+      "name": "Shohei Akiyama",
+      "title": "Partner, Managing Director, Head of NVP and Business Support Team",
+      "source_id": "S-B7-073"
+     },
+     {
+      "name": "Makoto Iwami",
+      "title": "Partner, Managing Director, Head of Value Creation Buy & Build Team",
+      "source_id": "S-B7-073"
+     },
+     {
+      "name": "Mamoru Sato",
+      "title": "Director, Value Creation and Exit Committee (VCEC), Operations Group",
+      "source_id": "S-B7-073"
+     },
+     {
+      "name": "Yoshihito Ohta",
+      "title": "Executive Advisor, Chief Corporate Philosophy Officer",
+      "source_id": "S-B7-073"
+     }
+    ],
+    "source_ids": [
+     "S-B7-072",
+     "S-B7-073",
+     "S-B7-080",
+     "S-B7-083"
+    ]
+   },
+   "key_people_japac": [
+    {
+     "name": "Jun Tsusaka (津坂 純)",
+     "title": "Representative; CEO, CIO, Chairman of ESG Committee",
+     "source_id": "S-B7-073"
+    },
+    {
+     "name": "Akio Ishida (石田 昭夫)",
+     "title": "Senior Partner, Senior Managing Director, Vice Chairman",
+     "source_id": "S-B7-073"
+    },
+    {
+     "name": "Kazuaki Tokuyama",
+     "title": "Senior Partner, Senior Managing Director",
+     "source_id": "S-B7-073"
+    },
+    {
+     "name": "Ryoji Kanamori",
+     "title": "Partner, Managing Director, Head of Investment Team",
+     "source_id": "S-B7-073"
+    },
+    {
+     "name": "Yasuhiko Matsunaga",
+     "title": "Partner, Managing Director (Regional Impact Fund)",
+     "source_id": "S-B7-073"
+    }
+   ],
+   "notes": "Founded Nov 2014, Tokyo (Atago Green Hills MORI Tower). Fund sizes are commitments from closing releases: NSSK II '約600億円', NSSK III '1,000億円超' (recorded as 100 = lower bound), NSSK IV ¥250bn final close (Apr 2026, 100+ LPs). AUM not disclosed. Portfolio page statuses are partly stale (MeLife still shown 'Currently invested' though sold Aug 2026; Care Medical shown under NSSK II though moved to NSSK III Aug 2026) — corrected from news. Also re-proposed take-private of Makino Milling (June 2026 press reports; no deal) — not a holding."
+  },
+  {
+   "firm_id": "F-JIC",
+   "name": "Japan Investment Corporation (JIC) — JIC Capital",
+   "aliases": [
+    "株式会社産業革新投資機構",
+    "JIC",
+    "JICキャピタル株式会社",
+    "JIC Capital, Ltd.",
+    "JICC"
+   ],
+   "hq_country": "JP",
+   "firm_type": "government-backed",
+   "japac_offices": [
+    "Tokyo"
+   ],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": "D",
+    "confidence": "high"
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": "JPY",
+    "unit": "bn",
+    "definition": "AUM not disclosed; see notes for commitments",
+    "as_of": null,
+    "source_id": null,
+    "basis": "D",
+    "confidence": "high"
+   },
+   "japac_funds": [
+    {
+     "fund_id": "JICC-PEF1",
+     "name": "JIC PEF1 Limited Partnership (JIC PE Fund 1)",
+     "vintage": 2020,
+     "size": 200.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "unknown",
+     "source_id": "S-B7-102"
+    },
+    {
+     "fund_id": "JICC-PEFJ1",
+     "name": "JIC PEFJ1 Limited Partnership (JIC PE Co-investment Fund 1)",
+     "vintage": 2020,
+     "size": 900.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "unknown",
+     "source_id": "S-B7-102"
+    },
+    {
+     "fund_id": "JICC-PEF2",
+     "name": "JIC PEF2 Limited Partnership (JIC PE Fund 2)",
+     "vintage": 2025,
+     "size": 600.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "investing",
+     "source_id": "S-B7-108"
+    },
+    {
+     "fund_id": "JICC-PEFJ2",
+     "name": "JIC PEFJ2 Limited Partnership (JIC PE Co-investment Fund 2, for large deals)",
+     "vintage": 2025,
+     "size": 200.0,
+     "currency": "JPY",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "investing",
+     "source_id": "S-B7-108"
+    }
+   ],
+   "asset_classes_japac": [
+    "buyout",
+    "growth"
+   ],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": "JIC Capital states it provides 'hands-on support for value enhancement' with resources tailored to each portfolio company, drawing on INCJ experience, and leverages government/industry networks. No dedicated operating-partner, digital/AI value-creation or group-purchasing programme is described on the JICC site. JICC invests in large carve-outs/take-privates (often with strategic co-investors or KKR), so influence over tech choices is likely board-level only; stakes range from 20% minority (Astemo) to control (JSR, Shinko).",
+    "digital_ai_programs": [
+     "Mandate includes DX promotion / Society 5.0 (policy objective), not a portfolio programme"
+    ],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": [
+     "S-B7-102",
+     "S-B7-104"
+    ]
+   },
+   "key_people_japac": [
+    {
+     "name": "瀬口 二郎 (Jiro Seguchi)",
+     "title": "Representative Director, President & CEO, JIC (as of Nov 2026)",
+     "source_id": "S-B7-101"
+    },
+    {
+     "name": "Shogo Ikeuchi (池内 省五)",
+     "title": "President & CEO, JIC Capital",
+     "source_id": "S-B7-102"
+    },
+    {
+     "name": "Osamu Itabashi (板橋 理)",
+     "title": "Managing Director, JIC Capital",
+     "source_id": "S-B7-102"
+    },
+    {
+     "name": "Yasutaka Nukina (貫名 保宇)",
+     "title": "Managing Director, JIC Capital",
+     "source_id": "S-B7-102"
+    },
+    {
+     "name": "Fumikazu Ito (伊藤 文一)",
+     "title": "Managing Director, JIC Capital",
+     "source_id": "S-B7-102"
+    },
+    {
+     "name": "Keisuke Ohnishi (大西 圭介)",
+     "title": "Managing Director, JIC Capital",
+     "source_id": "S-B7-102"
+    }
+   ],
+   "notes": "Scope per brief: JIC's own buyout/growth arm JIC Capital (est. Sept 2020). Excluded: JIC's LP commitments to private funds (JIC reports total commitments of ¥2,600.5bn to 67 funds incl. 7 JIC-subsidiary GP funds of ¥2,259.2bn, as of 2026-03-31 — commitments, not AUM) and JIC Venture Growth Investments (JIC VGI) VC/growth-stage stakes (not individually reviewed). INCJ (former JIC subsidiary) is wound up (final report Jan 2026). JICC's planned Toyo Aluminium/UACJ Foil integration (80% stake) was cancelled in Oct 2024 and never held. Romanisation of JIC CEO name is ours (source gives 瀬口 二郎 only)."
+  }
+ ],
+ "portcos": [
+  {
+   "local_id": "B7-0001",
+   "name": "Yohji Yamamoto Inc.",
+   "aliases": [
+    "株式会社ヨウジヤマモト"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.yohjiyamamoto.co.jp/",
+   "description": "Luxury fashion house (designers Yohji Yamamoto, Limi Yamamoto); design, production, retail, licensing.",
+   "sector_hint": "consumer — luxury apparel",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Integral principal (Fund I exited)",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2009,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Fund I exited; Integral principal investment shown as 投資中 (held) at 2026-04-30."
+  },
+  {
+   "local_id": "B7-0002",
+   "name": "QB Net Holdings Co., Ltd.",
+   "aliases": [
+    "キュービーネットホールディングス株式会社",
+    "QB HOUSE"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "HK",
+    "TW",
+    "SG"
+   ],
+   "website": "https://www.qbnet.jp/",
+   "description": "10-minute low-price haircut chain QB HOUSE (~600 shops incl. Asia).",
+   "sector_hint": "consumer services — haircut chain",
+   "business_model_hint": "B2C",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Integral principal (Fund II exited)",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2014,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 3243,
+    "as_of": "2026-06",
+    "basis": "D",
+    "source_id": "S-B7-014"
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "TSE:6571"
+   },
+   "executives": [
+    {
+     "name": "北野 泰男",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-014"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Fund II exited (IPO 2018 and subsequent sales); Integral principal stake shown as held at 2026-04-30."
+  },
+  {
+   "local_id": "B7-0003",
+   "name": "Itokin Co., Ltd.",
+   "aliases": [
+    "イトキン株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "TW"
+   ],
+   "website": "https://www.itokin.com/",
+   "description": "Women's/men's apparel brands design and retail (21 brands, ~1,000 shops).",
+   "sector_hint": "consumer — apparel",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Integral principal (Fund II stake transferred 2024)",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2016,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1378,
+    "as_of": "2026-01",
+    "basis": "D",
+    "source_id": "S-B7-015"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "前田 和久",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-015"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Fund II interest transferred via 2024 recapitalisation transaction; Integral principal shown as 投資中 at 2026-04-30. Employee count is domestic only."
+  },
+  {
+   "local_id": "B7-0004",
+   "name": "Aderans Co., Ltd.",
+   "aliases": [
+    "株式会社アデランス"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "US"
+   ],
+   "website": "https://www.aderans.co.jp/",
+   "description": "Hair-related business (wigs, hair-addition, hair transplant) in 17 countries/regions; #1 in Japan and US wigs.",
+   "sector_hint": "consumer/healthcare — hair & wigs",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund II Series",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2016,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": 79359,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2026/02",
+    "basis": "D",
+    "source_id": "S-B7-016",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "鈴木 洋昌",
+     "title": "代表取締役社長 グループCEO (President & Group CEO)",
+     "source_id": "S-B7-017"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Taken private by Integral-backed MBO tender offer (2016-11); Fund II still 投資中 at 2026-04-30."
+  },
+  {
+   "local_id": "B7-0005",
+   "name": "Direct Marketing MiX Inc.",
+   "aliases": [
+    "株式会社ダイレクトマーケティングミックス",
+    "DmMiX",
+    "CRTM Holdings"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://dmix.co.jp/",
+   "description": "Sales/marketing solutions provider: consulting, sales BPO, staffing.",
+   "sector_hint": "business services — sales outsourcing/BPO",
+   "business_model_hint": "B2B",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund III Series (partial exit) + Integral principal",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2017,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": 22690,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2025",
+    "basis": "D",
+    "source_id": "S-B7-018",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 5000,
+    "as_of": "2025-12",
+    "basis": "D",
+    "source_id": "S-B7-018"
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "TSE:7354"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "IPO 2020; Fund III 部分Exit, principal 投資中 at 2026-04-30. Employees approx. ('約5,000名', group)."
+  },
+  {
+   "local_id": "B7-0006",
+   "name": "SDRS Corporation",
+   "aliases": [
+    "ＳＤＲＳ株式会社",
+    "Sanden Retail Systems",
+    "サンデン・リテールシステム"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.sdrs.inc/",
+   "description": "Retail equipment maker: vending machines, refrigerated/frozen showcases, coffee machines (carve-out from Sanden).",
+   "sector_hint": "industrial — commercial refrigeration/vending",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund III Series",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2019,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": 89000,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2025",
+    "basis": "D",
+    "source_id": "S-B7-019",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 1507,
+    "as_of": "FY2025",
+    "basis": "D",
+    "source_id": "S-B7-019"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "森 益哉",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-019"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Carve-out of Sanden Retail Systems (2019-10). Revenue '890億円 (2025年度：連結)'."
+  },
+  {
+   "local_id": "B7-0007",
+   "name": "JRC Co., Ltd.",
+   "aliases": [
+    "株式会社JRC"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://corp.jrcnet.co.jp/",
+   "description": "Conveyor-belt roller/pulley maker (~50% share) and robot system integrator.",
+   "sector_hint": "industrial — conveyor parts & robotics SI",
+   "business_model_hint": "B2B",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Integral principal (Fund III exited)",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2020,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "TSE:6224"
+   },
+   "executives": [
+    {
+     "name": "浜口 稔",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-020"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "IPO 2023; Fund III exited 2024 (buyback/founder sale); Integral principal shown 投資中 at 2026-04-30."
+  },
+  {
+   "local_id": "B7-0008",
+   "name": "Primo Global Holdings Co., Ltd.",
+   "aliases": [
+    "プリモグローバルホールディングス株式会社",
+    "Primo Japan",
+    "I-PRIMO"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "TW",
+    "HK",
+    "CN"
+   ],
+   "website": "https://www.primoghd.co.jp/",
+   "description": "Japan's largest bridal-jewellery specialty retailer; also Taiwan, HK, mainland China.",
+   "sector_hint": "consumer — bridal jewellery retail",
+   "business_model_hint": "B2C",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund III Series (partial exits) + Integral principal",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": 31571,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2026/08",
+    "basis": "D",
+    "source_id": "S-B7-021",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 1108,
+    "as_of": "2026-08",
+    "basis": "D",
+    "source_id": "S-B7-021"
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "澤野 直樹",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-021"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-003",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "IPO June 2025; Fund III sold further shares off-market to operating companies in Oct 2026 (Q3 release). Principal still 投資中 at 2026-04-30. Ticker not captured."
+  },
+  {
+   "local_id": "B7-0009",
+   "name": "Kitamura Holdings Co., Ltd.",
+   "aliases": [
+    "株式会社キタムラ・ホールディングス",
+    "Camera no Kitamura",
+    "Studio Mario",
+    "Shimauma Print"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://kitamura-group.co.jp/",
+   "description": "New/used camera retail (Camera no Kitamura), photo studios (Studio Mario), online/in-store photo printing.",
+   "sector_hint": "consumer — camera retail & photo services",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund IV Series",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 7063,
+    "as_of": "2026-03",
+    "basis": "D",
+    "source_id": "S-B7-022"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "福本 和宏",
+     "title": "代表取締役 社長執行役員 CEO",
+     "source_id": "S-B7-022"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Integral acquired part of the shares in 2021-06 ('一部株式譲受'); stake size not disclosed. Employees incl. 3,841 part-timers. Acquired E2 Care Holdings in 2025."
+  },
+  {
+   "local_id": "B7-0010",
+   "name": "Oliver Corporation",
+   "aliases": [
+    "株式会社オリバー"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.oliverinc.co.jp/",
+   "description": "Contract (commercial) wooden furniture, interior design and fit-out for non-residential facilities.",
+   "sector_hint": "industrial/B2B — contract furniture & interiors",
+   "business_model_hint": "B2B",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Integral principal (Fund IV fully exited Oct 2026)",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-003"
+    }
+   ],
+   "revenue": {
+    "value": 35003,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2025/12",
+    "basis": "D",
+    "source_id": "S-B7-023",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 634,
+    "as_of": "2026-04",
+    "basis": "D",
+    "source_id": "S-B7-023"
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "浦隅 明弘",
+     "title": "代表取締役社長CEO",
+     "source_id": "S-B7-023"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Showroom area built experimentally using generative AI for space design.",
+     "source_id": "S-B7-024"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B7-003",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Re-listed on TSE Standard Sept 2026 (s:S-B7-011); Fund IV sold part at IPO and the rest via greenshoe (Q3 release). Integral principal was 投資中 at 2026-04-30; whether principal stake remains after IPO is not confirmed."
+  },
+  {
+   "local_id": "B7-0011",
+   "name": "Tekscend Photomask Corp.",
+   "aliases": [
+    "テクセンドフォトマスク株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.photomask.com/",
+   "description": "Semiconductor photomask maker, global #1 in merchant market (carve-out from TOPPAN).",
+   "sector_hint": "technology — semiconductor photomasks",
+   "business_model_hint": "B2B",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Integral principal (Fund IV exited)",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1944,
+    "as_of": "2026-03",
+    "basis": "D",
+    "source_id": "S-B7-025"
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Teruo Ninomiya",
+     "title": "Representative Director, President & CEO",
+     "source_id": "S-B7-025"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "CEO message: 'actively embrace new technologies and AI and digitalization' to raise productivity.",
+     "source_id": "S-B7-026"
+    }
+   ],
+   "cloud_signals": [
+    {
+     "provider": "other",
+     "text": "Uses Microsoft 365 for e-mail (public notice of a Microsoft 365 outage, Nov 2026).",
+     "source_id": "S-B7-027"
+    }
+   ],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "TSE IPO Oct 2025. TOPPAN Holdings holds 46.55% (overview page). Q1 FY2026 deck shows Fund IV = Exit, Integral principal = 投資中. Ticker not captured; overseas sites not itemised (operating_countries limited to JP)."
+  },
+  {
+   "local_id": "B7-0012",
+   "name": "Shinoken Group Co., Ltd.",
+   "aliases": [
+    "株式会社シノケングループ"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.shinoken.co.jp/",
+   "description": "Investment apartment development and sales, rental management, energy retail, elderly care.",
+   "sector_hint": "real-estate services — investment apartments & property management",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund IV Series",
+     "stake_type": "co-control",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": 130975,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2025/12",
+    "basis": "D",
+    "source_id": "S-B7-028",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 1224,
+    "as_of": "2025-12",
+    "basis": "D",
+    "source_id": "S-B7-028"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "玉置 貴史",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-028"
+    },
+    {
+     "name": "篠原 英明",
+     "title": "代表取締役会長 (Chairman, founder)",
+     "source_id": "S-B7-028"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Launched a generative-AI avatar answering company/product/real-estate-investment questions online 24h (claimed industry first).",
+     "source_id": "S-B7-029"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "MBO take-private with founder (2022-10). Operating company (not a property asset), so included."
+  },
+  {
+   "local_id": "B7-0013",
+   "name": "Daiohs Corporation",
+   "aliases": [
+    "株式会社ダイオーズ"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "US"
+   ],
+   "website": "https://www.daiohs.co.jp/",
+   "description": "Office coffee/water services, hygiene product rental, cleaning; office coffee pioneer in Japan, US and 8 other regions.",
+   "sector_hint": "business services — office coffee & facility services",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund IV Series",
+     "stake_type": "co-control",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "大久保 洋",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-030"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "MBO take-private (2022-10)."
+  },
+  {
+   "local_id": "B7-0014",
+   "name": "United Precision Technologies Co., Ltd.",
+   "aliases": [
+    "ユナイテッド・プレシジョン・テクノロジーズ株式会社",
+    "UPT"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://upt-co.com/",
+   "description": "Precision metal parts: global top share in smartphone OIS springs; conductive test parts for semiconductor/electronics testing.",
+   "sector_hint": "industrial — precision metal processing",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund IV Series",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1148,
+    "as_of": "FY2025-end",
+    "basis": "D",
+    "source_id": "S-B7-031"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "後藤 英恒",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-031"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Employees = 245 domestic + 903 overseas (UPT group, incl. temporary staff). Overseas locations not captured."
+  },
+  {
+   "local_id": "B7-0015",
+   "name": "TCS Holdings Co., Ltd.",
+   "aliases": [
+    "TCSホールディングス株式会社",
+    "TCS Group",
+    "Marble Inc. (株式会社マーブル)"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.tcs-hd.jp/",
+   "description": "IT services group (8,000+ IT staff): system design, build, operation; also chemicals trading and precision machinery.",
+   "sector_hint": "technology — IT services/SI",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund IV Series",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 8000,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-B7-001"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "都築 啓",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-032"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "2023-08 capital & business alliance with Integral (stake not disclosed). Employees = '8,000以上のIT人材' per Integral page. TCS-1..4 funds acquired MUTOH Holdings by TOB (2024-12) and sold it via TOB in 2026-03. Group companies merged into Marble Inc. in Oct 2024."
+  },
+  {
+   "local_id": "B7-0016",
+   "name": "MiraiVets Partners Co., Ltd.",
+   "aliases": [
+    "MiraiVets Partners株式会社",
+    "Japan Animal Care Holdings",
+    "ANCHORS",
+    "JPAC",
+    "Buddy Holdings"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.miraivets.co.jp/",
+   "description": "Japan's largest animal-hospital group (roll-up of leading vet hospital groups; 50 facilities in 15 prefectures).",
+   "sector_hint": "healthcare — veterinary hospitals",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund IV Series",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1000,
+    "as_of": "2024-11",
+    "basis": "D",
+    "source_id": "S-B7-001"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "早瀬 真紀子",
+     "title": "代表者 (Representative; Integral partner)",
+     "source_id": "S-B7-034"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-003",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Formed 2024-11 from 3 hospital groups; add-ons through 2026 (P&V, IDC, Kumachan, eye clinic, Vets Proof); Lifemate joining agreed 2026-11-17 (S-B7-033). Employees '約1000名' at formation."
+  },
+  {
+   "local_id": "B7-0017",
+   "name": "Yamane Holdings Co., Ltd.",
+   "aliases": [
+    "株式会社ヤマネホールディングス",
+    "山根鐵工"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.yamanetekkou.co.jp/",
+   "description": "S-grade structural steel fabricator for high-rise buildings.",
+   "sector_hint": "industrial — structural steel fabrication",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund IV Series",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": 21200,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2025/03",
+    "basis": "D",
+    "source_id": "S-B7-035",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 451,
+    "as_of": "2025-04",
+    "basis": "D",
+    "source_id": "S-B7-035"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "藤本 勝治",
+     "title": "代表取締役 (Representative Director)",
+     "source_id": "S-B7-035"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Business-succession deal (2025-01)."
+  },
+  {
+   "local_id": "B7-0018",
+   "name": "Medicom Toy",
+   "aliases": [
+    "株式会社メディコム・トイ",
+    "BE@RBRICK"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.medicomtoy.co.jp/",
+   "description": "Character/art toys incl. BE@RBRICK, MAFEX, UDF; brand/IP collaborations.",
+   "sector_hint": "consumer — toys/collectibles",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund IV Series",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "赤司 竜彦",
+     "title": "代表取締役 (Representative Director)",
+     "source_id": "S-B7-036"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Capital participation announced 2025-10; stake not disclosed."
+  },
+  {
+   "local_id": "B7-0019",
+   "name": "Asahi Kasei Medical Co., Ltd.",
+   "aliases": [
+    "旭化成メディカル株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.asahi-kasei.co.jp/medical/",
+   "description": "Blood purification products (dialysis, apheresis), carved out from Asahi Kasei.",
+   "sector_hint": "healthcare — medical devices (blood purification)",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund V Series",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1500,
+    "as_of": "2025-04",
+    "basis": "D",
+    "source_id": "S-B7-037"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "稲留 秀一郎",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-037"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Carve-out of blood purification business, completed 2025-04-01. Employees approx. ('約1,500名', consolidated). Overseas operations exist but countries not captured."
+  },
+  {
+   "local_id": "B7-0020",
+   "name": "Golf Digest Online Inc.",
+   "aliases": [
+    "株式会社ゴルフダイジェスト・オンライン",
+    "GDO"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "US"
+   ],
+   "website": "https://company.golfdigest.co.jp/",
+   "description": "Golf e-commerce, tee-time booking, ranges in Japan; golf lessons (GOLFTEC), launch monitors in US.",
+   "sector_hint": "consumer internet — golf services",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund V Series",
+     "stake_type": "co-control",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "石坂 信也",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-038"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-002",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "MBO take-private (TOB completed 2025-07)."
+  },
+  {
+   "local_id": "B7-0021",
+   "name": "Yasojima Proceed Co., Ltd.",
+   "aliases": [
+    "八十島プロシード株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.yasojima.co.jp/",
+   "description": "High-performance engineering-plastic machining for semiconductor equipment and medical devices.",
+   "sector_hint": "industrial — precision plastics machining",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund V Series",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 200,
+    "as_of": "2026-05",
+    "basis": "D",
+    "source_id": "S-B7-039"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "河野 浩之",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-039"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-003",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0022",
+   "name": "At Home Holdings Inc.",
+   "aliases": [
+    "アットホームホールディングス株式会社",
+    "At Home Co., Ltd.",
+    "アットホーム株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.athome.co.jp/corporate/",
+   "description": "Real-estate information services: B2B listing network ATBB, consumer portal 'at home', SaaS for real-estate agents.",
+   "sector_hint": "internet/software — real-estate information platform",
+   "business_model_hint": "B2B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund V Series",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": 35915,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "Jun 2025–May 2026",
+    "basis": "D",
+    "source_id": "S-B7-040",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 1841,
+    "as_of": "2026-10",
+    "basis": "D",
+    "source_id": "S-B7-040"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "鶴森 康史",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-040"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-003",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Share acquisition announced 2026-05-29 (business succession / regrowth). Revenue is '年商' on the At Home outline page (entity scope as stated there)."
+  },
+  {
+   "local_id": "B7-0023",
+   "name": "STPR Inc.",
+   "aliases": [
+    "株式会社STPR"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://stprcorp.com/",
+   "description": "'2.5-dimensional idol' entertainment producer: group management, live events, merchandise, licensing.",
+   "sector_hint": "media & entertainment — idol/IP production",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Fund V Series",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-001"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 115,
+    "as_of": "2025-08",
+    "basis": "D",
+    "source_id": "S-B7-041"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "秋田 堅司",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-041"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-003",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "'Strategic partnership' / capital contribution by Fund V (2026-06); stake size and control not disclosed."
+  },
+  {
+   "local_id": "B7-0024",
+   "name": "Notta Inc.",
+   "aliases": [
+    "Notta"
+   ],
+   "hq_country": null,
+   "operating_countries": [],
+   "website": "https://www.notta.ai/",
+   "description": "AI meeting-minutes / transcription SaaS (58 languages; 5,000 companies, 15m+ users).",
+   "sector_hint": "software — AI speech/transcription SaaS",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Granite-Integral (JV with Granite Asia) fund",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-012"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Ryan Zhang Li",
+     "title": "CEO",
+     "source_id": "S-B7-012"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Core product is proprietary speech AI/NLP for transcription and summarisation.",
+     "source_id": "S-B7-012"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-012",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Granite-Integral led a US$15m Series B (2025-12). Included via Asia/Japan fund rule (Granite-Integral 'Japan Nexus' strategy); HQ country not confirmed from a primary source, left null. Co-investor Granite Asia (X-GraniteAsia) is the JV partner."
+  },
+  {
+   "local_id": "B7-0025",
+   "name": "Craif Inc.",
+   "aliases": [
+    "Craif株式会社",
+    "CRAIF Inc."
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://craif.com/",
+   "description": "Bio-AI start-up: urine microRNA AI analysis for multi-cancer risk testing ('miSignal').",
+   "sector_hint": "healthcare — AI diagnostics",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Granite-Integral (JV with Granite Asia) fund",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-013"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "小野瀨 隆一",
+     "title": "CEO",
+     "source_id": "S-B7-013"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "AI analysis of urinary microRNA to estimate risk for 10 cancer types.",
+     "source_id": "S-B7-013"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-013",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Granite-Integral led US$15m Series D (2026-08)."
+  },
+  {
+   "local_id": "B7-0026",
+   "name": "Kadoya Sesame Mills Inc.",
+   "aliases": [
+    "かどや製油株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "US"
+   ],
+   "website": "https://www.kadoya.com/",
+   "description": "Sesame-oil maker (#1 in Japan ~40% share; ~20% US share via Kadoya America).",
+   "sector_hint": "consumer staples — food manufacturing",
+   "business_model_hint": "B2B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Integral group + managed funds via ITG-G Holdings (with founding Ozawa family)",
+     "stake_type": "co-control",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-008"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 407,
+    "as_of": "2026-03",
+    "basis": "D",
+    "source_id": "S-B7-044"
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "TSE:2612"
+   },
+   "executives": [
+    {
+     "name": "北川 淳一",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-045"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B7-009",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "PENDING ACQUISITION, NOT YET HELD: take-private TOB launched 2026-09-14 (original period to 2026-10-30); contested by a competing proposal ('C社'); Integral raised price to ¥2,655 on 2026-11-06 and target board still recommends Integral's TOB (EDINET 2026-11-11). Outcome unknown at 2026-11-28."
+  },
+  {
+   "local_id": "B7-0027",
+   "name": "I-ne Co., Ltd.",
+   "aliases": [
+    "株式会社Ｉ－ｎｅ",
+    "SALONIA",
+    "BOTANIST",
+    "YOLU"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://i-ne.co.jp/",
+   "description": "Consumer brands: beauty appliances SALONIA, haircare BOTANIST, YOLU; skincare, health foods.",
+   "sector_hint": "consumer — beauty & personal care brands",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-INTEGRAL",
+     "fund": "Integral group + managed funds via Jumbo K.K. (MBO)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-010"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "TSE:4933"
+   },
+   "executives": [
+    {
+     "name": "大西 洋平",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-046"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B7-010",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "PENDING ACQUISITION, NOT YET HELD: MBO tender offer 2026-11-24 to 2027-01-08; target board supportive but neutral on tendering."
+  },
+  {
+   "local_id": "B7-0028",
+   "name": "CHCP Hospital Partners, Inc.",
+   "aliases": [
+    "株式会社CHCPホスピタルパートナーズ",
+    "CHCP-HP, Inc."
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.chcp.jp/",
+   "description": "Operational-support provider for Unison's portfolio hospitals (alliances with leading hospitals).",
+   "sector_hint": "healthcare — hospital management support",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2019,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "国沢 勉",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-057"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "CHCP group notice: certification under the Next-Generation Medical Infrastructure Act obtained by the Medical AI promotion organisation (医療AI推進機構) — corporate news 2026-05-27.",
+     "source_id": "S-B7-058"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Part of the CHCP platform (parent: Community Healthcare Coordination Platform, Inc.). Underlying hospitals not individually named."
+  },
+  {
+   "local_id": "B7-0029",
+   "name": "CHCP Pharmacy, Inc.",
+   "aliases": [
+    "株式会社CHCPファーマシー",
+    "CHCP-P, Inc."
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.chcp.jp/",
+   "description": "Roll-up platform acquiring and operating small community pharmacies.",
+   "sector_hint": "healthcare — community pharmacies",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2017,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "国沢 勉",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-057"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "CHCP platform company."
+  },
+  {
+   "local_id": "B7-0030",
+   "name": "CHCP Home Nursing, Inc.",
+   "aliases": [
+    "株式会社CHCPホームナーシング"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.chcp.jp/",
+   "description": "Platform acquiring and operating home-visit nursing providers.",
+   "sector_hint": "healthcare — home-visit nursing",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "国沢 勉",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-057"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "CHCP platform company."
+  },
+  {
+   "local_id": "B7-0031",
+   "name": "CHCP Dental, Inc.",
+   "aliases": [
+    "株式会社CHCPデンタル"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.chcp.jp/",
+   "description": "Operational-support provider/roll-up for dental clinics.",
+   "sector_hint": "healthcare — dental clinics support",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "国沢 勉",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-057"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "CHCP platform company."
+  },
+  {
+   "local_id": "B7-0032",
+   "name": "LTL Pharma Co., Ltd.",
+   "aliases": [
+    "LTLファーマ"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.ltl-pharma.com/",
+   "description": "Pharma company acquiring and supplying off-patent long-listed products (26 products from Astellas, Sanofi, Chugai, Teijin).",
+   "sector_hint": "healthcare — pharmaceuticals (long-listed products)",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "Unison Capital Partners VI (via SPC jointly funded with Oji HD)",
+     "stake_type": "co-control",
+     "stake_pct": null,
+     "entry_year": 2016,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-054"
+    },
+    {
+     "firm_id": "X-OjiHD",
+     "fund": null,
+     "stake_type": "co-control",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-054"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 80,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-B7-059"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "伊藤 哲郎",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-059"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-054",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Established by Unison (Fund IV) Aug 2016; Feb 2026 Fund IV sold to an SPC jointly funded by Oji Holdings and Unison Fund VI (continuation-style reinvestment). Strategic co-owner Oji Holdings (not PE)."
+  },
+  {
+   "local_id": "B7-0033",
+   "name": "Krispy Kreme Doughnut Japan Co., Ltd.",
+   "aliases": [
+    "クリスピー・クリーム・ドーナツ"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://krispykreme.jp/",
+   "description": "Exclusive master franchisee of Krispy Kreme in Japan (shops + retail fresh-delivery points).",
+   "sector_hint": "consumer — QSR / doughnut chain",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "Unison Capital Partners VI",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-053"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "若月 貴子",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-060"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-053",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Acquired from Krispy Kreme Doughnut Corporation, completed 2026-03-02."
+  },
+  {
+   "local_id": "B7-0034",
+   "name": "TASAKI",
+   "aliases": [],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.tasaki.co.jp/",
+   "description": "Japanese luxury jeweller (pearls, diamonds), own manufacturing and global retail.",
+   "sector_hint": "consumer — luxury jewellery",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    },
+    {
+     "firm_id": "X-FountainVest",
+     "fund": null,
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Co-investment with FountainVest Partners (Nov 2024). Company site returned 503 during fetch; no revenue/exec captured."
+  },
+  {
+   "local_id": "B7-0035",
+   "name": "All Hearts Company Co., Ltd.",
+   "aliases": [
+    "オールハーツカンパニー",
+    "All Hearts Company's"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Bakery and confectionery brand operator.",
+   "sector_hint": "consumer — bakery/confectionery",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2020,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Website not identified."
+  },
+  {
+   "local_id": "B7-0036",
+   "name": "PYURU Co., Ltd.",
+   "aliases": [
+    "株式会社ピュール",
+    "Rishiri Hair Color"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.pyuru.co.jp/",
+   "description": "Clean-beauty cosmetics D2C; leading gray-hair colour treatment brand 'Rishiri Hair Color'; OEM.",
+   "sector_hint": "consumer — cosmetics D2C",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2019,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 192,
+    "as_of": "2025-03",
+    "basis": "D",
+    "source_id": "S-B7-061"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "井上 一郎",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-061"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0037",
+   "name": "Vision Craft Inc.",
+   "aliases": [
+    "Vision Craft株式会社",
+    "G&G Holdings",
+    "Techno Human Power"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Buy-and-build platform consolidating frontline staffing and outsourcing firms (e.g., G&G Holdings, Techno Human Power).",
+   "sector_hint": "business services — staffing/outsourcing",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "Unison Capital Partners VI",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-052"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Investment thesis includes 'integrating AI into operations' to raise workforce productivity.",
+     "source_id": "S-B7-047"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-052",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0038",
+   "name": "千手ホールディングス",
+   "aliases": [
+    "Senju Holdings (romanisation unverified)"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Japan's largest operator of Type-A employment continuation support (off-site work for people with disabilities).",
+   "sector_hint": "social services — disability employment support",
+   "business_model_hint": "B2B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Invested July 2026. Website not identified."
+  },
+  {
+   "local_id": "B7-0039",
+   "name": "W4Partners Inc.",
+   "aliases": [
+    "株式会社W4Partners"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://w4partners.co.jp/",
+   "description": "Holding/platform company rolling up SME digital-marketing agencies via M&A.",
+   "sector_hint": "marketing services — digital marketing roll-up",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "川上 宗一 (Soichi Kawakami)",
+     "title": "Group CEO (ex-President, Dentsu Digital)",
+     "source_id": "S-B7-063"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Established July 2025 as a Unison platform. CEO name taken from the company's own recruiting post."
+  },
+  {
+   "local_id": "B7-0040",
+   "name": "Kurumeshi Inc.",
+   "aliases": [
+    "株式会社くるめし",
+    "Kurumeshi Bento",
+    "Chef Colle"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.kurumeshi.co.jp/",
+   "description": "B2B food-delivery/EC mall for corporate boxed lunches and catering ('Kurumeshi Bento', 'Chef Colle').",
+   "sector_hint": "internet — B2B food delivery marketplace",
+   "business_model_hint": "marketplace",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 209,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-B7-064"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "小林 篤昌",
+     "title": "代表取締役 (Representative Director)",
+     "source_id": "S-B7-064"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Company states it uses accumulated big data and AI to match restaurants and customers.",
+     "source_id": "S-B7-064"
+    },
+    {
+     "text": "Unison supports growth through 'Data-driven Management'.",
+     "source_id": "S-B7-047"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0041",
+   "name": "Kids Corporation Holdings",
+   "aliases": [
+    "キッズ・コーポレーション",
+    "株式会社キッズ・コーポレーション"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.kidscorp.co.jp/",
+   "description": "Childcare services: outsourced on-site daycare in hospitals/corporates, plus childcare-worker information portals.",
+   "sector_hint": "education/social services — childcare",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "酒井 隆幸",
+     "title": "代表取締役社長 (President, Kids Corporation)",
+     "source_id": "S-B7-065"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Employee figure on site (20, Aug 2026) appears to be HQ/entity-only and is not recorded."
+  },
+  {
+   "local_id": "B7-0042",
+   "name": "Sulbing",
+   "aliases": [
+    "sulbingcafe"
+   ],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": null,
+   "description": "Leading Korean shaved-ice dessert franchise (600+ stores).",
+   "sector_hint": "consumer — dessert café franchise",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Brand name used; operating entity's legal name not stated on Unison page."
+  },
+  {
+   "local_id": "B7-0043",
+   "name": "Osstem Implant Co., Ltd.",
+   "aliases": [],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": "https://www.osstem.com/",
+   "description": "Global dental implant developer/manufacturer, sold in 90+ countries.",
+   "sector_hint": "healthcare — dental implants",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": null,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Unison page: 'Invested in February 2023', supports governance and global expansion. Co-investors and stake not stated on the page (not captured). Listing status not verified."
+  },
+  {
+   "local_id": "B7-0044",
+   "name": "DHOLIC Commerce",
+   "aliases": [
+    "DHOLIC",
+    "ディーホリック"
+   ],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR",
+    "JP"
+   ],
+   "website": "https://www.dholic.co.jp/",
+   "description": "Korean fashion & beauty online retailer serving Japan (Japan's top Korean fashion e-commerce platform).",
+   "sector_hint": "consumer internet — cross-border fashion e-commerce",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0045",
+   "name": "Umji Food",
+   "aliases": [],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": null,
+   "description": "Korean prepared frozen foods maker (frozen dumplings, fried rice).",
+   "sector_hint": "consumer staples — frozen food manufacturing",
+   "business_model_hint": "B2B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Invested March 2022 (JP page)."
+  },
+  {
+   "local_id": "B7-0046",
+   "name": "Haksan (TERAROSA)",
+   "aliases": [
+    "TERAROSA",
+    "테라로사"
+   ],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": "https://www.terarosa.com/",
+   "description": "Specialty coffee importer/roaster with TERAROSA cafés and online/offline bean distribution.",
+   "sector_hint": "consumer — specialty coffee",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0047",
+   "name": "Oasis Market",
+   "aliases": [
+    "Oasis",
+    "오아시스마켓"
+   ],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": "https://www.oasis.co.kr/",
+   "description": "Omni-channel organic fresh-produce platform (1m online subscribers, ~100 stores in Seoul metro).",
+   "sector_hint": "consumer internet — online grocery",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Invested Aug and Dec 2021; stake size not stated on Unison page."
+  },
+  {
+   "local_id": "B7-0048",
+   "name": "Topes",
+   "aliases": [],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": null,
+   "description": "Leading Korean traffic-enforcement and intelligent traffic systems provider (strength in automation/AI) serving National Police Agency and municipalities.",
+   "sector_hint": "technology — traffic enforcement systems",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Unison (JP page) describes Topes as having strengths in automation and AI (自動化やAIに強み).",
+     "source_id": "S-B7-048"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0049",
+   "name": "SCBH Holdings",
+   "aliases": [
+    "Brooklyn the Burger Joint",
+    "Hyodo Chicken"
+   ],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": null,
+   "description": "Premium burger and fried-chicken restaurant chains.",
+   "sector_hint": "consumer — restaurant chains",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0050",
+   "name": "Sappun",
+   "aliases": [
+    "사뿐"
+   ],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": "https://www.sappun.co.kr/",
+   "description": "Women's shoes retailer (20s–30s) strong in online distribution and data-driven marketing.",
+   "sector_hint": "consumer — footwear e-commerce",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2019,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Unison supports 'data-oriented marketing initiatives'.",
+     "source_id": "S-B7-047"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0051",
+   "name": "Medit Corp.",
+   "aliases": [
+    "Medit"
+   ],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": null,
+   "description": "Dental 3D intra-oral and lab scanner maker.",
+   "sector_hint": "healthcare — dental 3D scanners",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    },
+    {
+     "firm_id": "F-MBK",
+     "fund": null,
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Unison invested Dec 2019, sold to MBK Partners in March 2023, then reinvested in Aug 2023 (Unison page). Unison is a reinvesting (non-control) holder after selling to MBK; exact stakes not disclosed."
+  },
+  {
+   "local_id": "B7-0052",
+   "name": "FNDNET",
+   "aliases": [],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": null,
+   "description": "Health supplements distributor (70+ products, 6,000+ accounts; #1 in maternity/children supplements).",
+   "sector_hint": "consumer health — supplements",
+   "business_model_hint": "B2B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2017,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Held since 2017 per firm page (still described in present tense)."
+  },
+  {
+   "local_id": "B7-0053",
+   "name": "P2P Systems",
+   "aliases": [
+    "TOZ"
+   ],
+   "hq_country": "KR",
+   "operating_countries": [
+    "KR"
+   ],
+   "website": null,
+   "description": "Space/facility services: 400+ 'TOZ' meeting rooms, shared offices, study centres.",
+   "sector_hint": "consumer/business services — flexible space",
+   "business_model_hint": "B2B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-UNISON",
+     "fund": "UCK Partners (Korea fund)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2016,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-047"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-047",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Held since 2016 per firm page (still described in present tense)."
+  },
+  {
+   "local_id": "B7-0054",
+   "name": "Japan Professional Golf Tour Co., Ltd.",
+   "aliases": [
+    "株式会社ジャパン・プロゴルフツアー",
+    "J-TOUR"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.j-tour.com/",
+   "description": "Commercial arm of Japan's men's professional golf tour (from JGTO): tour operation, sponsorship, content, fan engagement.",
+   "sector_hint": "media & sports — sports content",
+   "business_model_hint": "B2B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK IV",
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Deal type: business succession / special situation (firm page). Entry year from portfolio record date (2026-09)."
+  },
+  {
+   "local_id": "B7-0055",
+   "name": "WEWORLD Co., Ltd.",
+   "aliases": [
+    "株式会社WEWORLD",
+    "WEWORLDグループ",
+    "長野外語アカデミー"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.weworld.co.jp/",
+   "description": "Japanese-language school group (~13,000 student capacity), universities/vocational schools, prep school for international students, recruitment.",
+   "sector_hint": "education — Japanese language schools",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK IV (acquired from NSSK II, secondary)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-082"
+    }
+   ],
+   "revenue": {
+    "value": 8800,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2026/03",
+    "basis": "D",
+    "source_id": "S-B7-086",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "荻野 正昭",
+     "title": "代表取締役 (Representative Director)",
+     "source_id": "S-B7-086"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-082",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Revenue '88億円（グループ全体・2026年3月期業績）'. NSSK II originally invested (year not stated); NSSK IV bought from NSSK II in May 2026."
+  },
+  {
+   "local_id": "B7-0056",
+   "name": "Nichiei Intec Co., Ltd.",
+   "aliases": [
+    "日栄インテック株式会社",
+    "有限会社エクセレンス"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "CN",
+    "VN"
+   ],
+   "website": "https://www.nichieiintec.jp/",
+   "description": "Pipe-support hardware and building-equipment products; mechanical parking, solar mounting, agri-tech (indoor farming, biological pest control).",
+   "sector_hint": "industrial — building equipment components",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK III",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-083"
+    }
+   ],
+   "revenue": {
+    "value": 21475,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2026/02 (non-consolidated)",
+    "basis": "D",
+    "source_id": "S-B7-087",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 528,
+    "as_of": "2026-02",
+    "basis": "D",
+    "source_id": "S-B7-087"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "西川 嘉俊",
+     "title": "代表取締役 (Representative Director)",
+     "source_id": "S-B7-087"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-083",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "NSSK acquired all shares of holding company Excellence (有限会社エクセレンス), April 2026."
+  },
+  {
+   "local_id": "B7-0057",
+   "name": "With us Corporation",
+   "aliases": [
+    "株式会社ウィザス",
+    "Daiichi Gakuin High School"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.with-us.co.jp/",
+   "description": "Education group: Daiichi Gakuin distance-learning high school, cram schools (Kansai), Japanese-language schools, translation, ICT training tools.",
+   "sector_hint": "education — schools & cram schools",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK III",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1059,
+    "as_of": "2026-03",
+    "basis": "D",
+    "source_id": "S-B7-088"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "石田 昭夫",
+     "title": "代表取締役社長 (President; NSSK Senior Partner)",
+     "source_id": "S-B7-088"
+    },
+    {
+     "name": "竹下 淳司",
+     "title": "代表取締役副社長",
+     "source_id": "S-B7-088"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Take-private (firm page type: Privatization); formerly TSE-listed. Employee figure = regular employees incl. subsidiaries."
+  },
+  {
+   "local_id": "B7-0058",
+   "name": "TECHNOTECH., Ltd.",
+   "aliases": [
+    "株式会社テクノテック"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.technotech.co.jp/",
+   "description": "Washing-machine drain pans and drainage traps for residential water control (Bunkyo-ku, Tokyo).",
+   "sector_hint": "industrial — home improvement products",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK III (secondary)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "渡邉 敦",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-089"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0059",
+   "name": "ASSETIA Co., Ltd.",
+   "aliases": [
+    "株式会社ASSETIA"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.assetia.co.jp/",
+   "description": "Nationwide property management and subleasing for income real estate; brokerage and renovation services.",
+   "sector_hint": "real-estate services — property management",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK III (carve-out / privatization)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "金勝 利之",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-090"
+    },
+    {
+     "name": "石田 昭夫",
+     "title": "代表取締役 (NSSK Senior Partner)",
+     "source_id": "S-B7-090"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Operating company (property manager), not a property asset."
+  },
+  {
+   "local_id": "B7-0060",
+   "name": "KiiT Co., Ltd.",
+   "aliases": [
+    "株式会社キート",
+    "らもーれ",
+    "NSSK-C1"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.kiitcorp.jp/",
+   "description": "Nursing homes / hospice for high medical-dependency residents (24 facilities, Aichi/Tokyo/Kanagawa) with home-visit nursing and care.",
+   "sector_hint": "healthcare — nursing homes & hospice",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK III",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 908,
+    "as_of": "2026",
+    "basis": "D",
+    "source_id": "S-B7-092"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "白瀧 征人",
+     "title": "代表取締役 CEO",
+     "source_id": "S-B7-091"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-079",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Platform for NSSK hospice roll-up: SPA (Sept 2026) to acquire 47 'Ishinkan' hospice facilities (West Japan) from AMVIS Holdings via NSSK-Altair1; closing subject to conditions. Parent NSSK-C1 also acquired Care Medical (Aug 2026). Employees 908 (427 full-time / 463 part-time)."
+  },
+  {
+   "local_id": "B7-0061",
+   "name": "Takagi Co., Ltd.",
+   "aliases": [
+    "株式会社タカギ"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "VN",
+    "AU"
+   ],
+   "website": "https://www.takagi.co.jp",
+   "description": "Faucets, water purifiers, water sprinklers, dies & molds; manufacturing base in Vietnam, sales office in Australia.",
+   "sector_hint": "consumer durables / industrial — water products",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK III",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Business succession deal."
+  },
+  {
+   "local_id": "B7-0062",
+   "name": "Craftz Co., Ltd.",
+   "aliases": [
+    "クラフツ株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "TH"
+   ],
+   "website": "http://www.craftz.co.jp/",
+   "description": "Flexible-packaging converter (food, confectionery, pet food, pharma) with 4 Japan and 2 Bangkok plants.",
+   "sector_hint": "industrial — flexible packaging",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK III",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0063",
+   "name": "Care Medical Co., Ltd.",
+   "aliases": [
+    "株式会社ケアメディカル"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://care-medical.co.jp/",
+   "description": "Serviced elderly housing (28 sites, Saitama) with home care, home nursing, pharmacy and welfare-equipment services.",
+   "sector_hint": "healthcare — elderly housing & care",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK III via NSSK-C1 (from Aug 2026; previously NSSK II via Japan Nursing & Hospice Care)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-081"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "日髙 幸恵",
+     "title": "代表取締役 (Representative Director)",
+     "source_id": "S-B7-093"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-081",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0064",
+   "name": "Nulan Culture Co., Ltd. / Jiangsu Nulan Culture Communication Co., Ltd.",
+   "aliases": [
+    "ニューライン教育株式会社",
+    "江蘇紐瀾文化伝有限公司"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "CN"
+   ],
+   "website": "http://www.newlineliuxue.com/",
+   "description": "Preparatory school programmes for Chinese students entering Japanese universities.",
+   "sector_hint": "education — study-abroad prep schools",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK II",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Preparatory-school business acquired (business succession); HQ set to JP based on Japanese entity — Chinese entity also in perimeter."
+  },
+  {
+   "local_id": "B7-0065",
+   "name": "Togen Group Inc.",
+   "aliases": [
+    "株式会社東言グループ"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Japanese-language schools for Chinese students targeting Japanese universities/graduate schools (~20-year track record).",
+   "sector_hint": "education — Japanese language schools",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK II",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0066",
+   "name": "The Kamogawa Grand Hotel, Ltd.",
+   "aliases": [
+    "株式会社鴨川グランドホテル"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.kamogawagrandhotel.ne.jp/",
+   "description": "Operator of seven properties incl. resort hotels (Kamogawa Grand Hotel, Hotel Nishinagato Resort), business hotels, condos.",
+   "sector_hint": "hospitality — resort hotels",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK II (business succession / privatization)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "鈴木 健史",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-094"
+    },
+    {
+     "name": "石田 昭夫",
+     "title": "代表取締役会長 (Chairman; NSSK Senior Partner)",
+     "source_id": "S-B7-094"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Hotel operating company (firm tags it 'Real Estate'); included as operating company, not a property SPV."
+  },
+  {
+   "local_id": "B7-0067",
+   "name": "Japan Nursing and Hospice Care Co., Ltd.",
+   "aliases": [
+    "株式会社日本ナーシング＆ホスピスケア",
+    "N&H",
+    "NB-V",
+    "Vati Co., Ltd. (subsidiary)"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://jpnhc.co.jp/",
+   "description": "Holding company of Vati (nursing care in serviced/assisted-living homes for the elderly).",
+   "sector_hint": "healthcare — elderly nursing care",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK II + Regional Impact Fund",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "牧野 透",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-095"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Sold subsidiary Care Medical to NSSK III vehicle in Aug 2026. Firm page separately lists Vati Co., Ltd. (an NSSK II deal) as Exited, while describing N&H as the holding company that owns Vati — relationship not fully clear; Vati not recorded separately."
+  },
+  {
+   "local_id": "B7-0068",
+   "name": "next innovation Co., Ltd.",
+   "aliases": [
+    "株式会社next innovation",
+    "S-Aqua"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://nxi.co.jp/",
+   "description": "Fabless maker of hair-beauty products (S-Aqua treatment, hair irons, digital perm machines).",
+   "sector_hint": "consumer — hair beauty products",
+   "business_model_hint": "B2B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK II",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0069",
+   "name": "Edge Innovation Co., Ltd.",
+   "aliases": [
+    "株式会社エッジイノベーション"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://edge-innovation.co.jp/",
+   "description": "Airsoft 'survival game' leisure facilities operator (Suita, Osaka).",
+   "sector_hint": "leisure — entertainment facilities",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK II",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0070",
+   "name": "EdulinX Corporation",
+   "aliases": [
+    "株式会社EdulinX"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.edulinx.co.jp/home/",
+   "description": "Ed-tech: personalised, video-on-demand, gamified/immersive learning solutions for talent development.",
+   "sector_hint": "education technology",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK II (carve-out)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0071",
+   "name": "ELSONIC Co., Ltd.",
+   "aliases": [
+    "エルソニック株式会社",
+    "Thank You Mart"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "http://www.elsonic.co.jp/",
+   "description": "390-yen variety goods retail chain 'Thank You Mart'.",
+   "sector_hint": "consumer — variety retail",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK II",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0072",
+   "name": "SOWA PROJECT Co., Ltd.",
+   "aliases": [
+    "創和プロジェクト株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.sowaproject.jp/",
+   "description": "Wedding banquet facilities and church in Sapporo (~1,000 weddings/yr).",
+   "sector_hint": "consumer services — bridal",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK II",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "永瀬 恒久",
+     "title": "代表取締役社長 (President)",
+     "source_id": "S-B7-096"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0073",
+   "name": "SORA GROUP Co., Ltd.",
+   "aliases": [
+    "株式会社SORA GROUP"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "http://www.sora-g.jp",
+   "description": "Multi-format restaurant operator (Japanese, pizzeria, ramen, bakery), mainly Nagoya.",
+   "sector_hint": "consumer — restaurants",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "Regional Impact Fund (Chubu)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-067"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": ""
+  },
+  {
+   "local_id": "B7-0074",
+   "name": "US.Mart Corporation",
+   "aliases": [
+    "ユーエスマート株式会社",
+    "Kid's US.LAND"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.usmart.co.jp/",
+   "description": "Indoor playgrounds 'Kid's US.LAND' in malls (3.6m visitors/yr) and 100-yen convenience-store franchise.",
+   "sector_hint": "leisure — indoor playgrounds",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK I",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2015,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-070"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 600,
+    "as_of": "2025-03",
+    "basis": "D",
+    "source_id": "S-B7-097"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-066",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Employees approx. ('約600名')."
+  },
+  {
+   "local_id": "B7-0075",
+   "name": "Broadmedia Corporation",
+   "aliases": [
+    "ブロードメディア株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.broadmedia.co.jp/",
+   "description": "Listed company with education, technology and studio-production businesses (per NSSK TOB release).",
+   "sector_hint": "education & technology services",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-NSSK",
+     "fund": "NSSK-managed LPS/ELP via NSSK-EPSILON1",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-077"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "TSE:4347"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B7-078",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "PENDING ACQUISITION, NOT YET HELD: board-supported TOB for all shares, 2026-10-30 to 2026-12-14."
+  },
+  {
+   "local_id": "B7-0076",
+   "name": "JSR Corporation",
+   "aliases": [
+    "JSR株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "KR"
+   ],
+   "website": "https://www.jsr.co.jp/",
+   "description": "Semiconductor materials (photoresists incl. EUV/MOR), digital-solutions materials; life-science business divested.",
+   "sector_hint": "materials — semiconductor photoresists",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-JIC",
+     "fund": "JIC Capital fund via JICC-02",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-110"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "堀 哲朗",
+     "title": "代表取締役 CEO 兼 社長執行役員",
+     "source_id": "S-B7-112"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "exit-announced",
+   "status_source_id": "S-B7-101",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Taken private June 2024 (TOB result Apr 2024). On 2026-11-09 JICC agreed to transfer all JSR shares to Mitsui Chemicals (with DBJ participation per release text; truncated) — exit announced, not completed. FY2026/03 core operating profit ¥62.3bn and net income ¥60.7bn (JIC release); revenue not captured. Operating countries limited to those in the JIC release (Korea MOR photoresist plant); global footprint not itemised."
+  },
+  {
+   "local_id": "B7-0077",
+   "name": "Shinko Electric Industries Co., Ltd.",
+   "aliases": [
+    "新光電気工業株式会社",
+    "SHINKO"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.shinko.co.jp/",
+   "description": "Semiconductor packaging (back-end) — IC substrates, lead frames, ceramic/glass components.",
+   "sector_hint": "technology — semiconductor packaging substrates",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-JIC",
+     "fund": "JIC Capital fund via JICC-04",
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-105"
+    },
+    {
+     "firm_id": "X-MitsuiChemicals",
+     "fund": null,
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-105"
+    },
+    {
+     "firm_id": "X-DNP",
+     "fund": null,
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-105"
+    },
+    {
+     "firm_id": "X-Hachijuni",
+     "fund": "Hachijuni Sustainability Fund 1",
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-105"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 5366,
+    "as_of": "2026-09",
+    "basis": "D",
+    "source_id": "S-B7-113"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "倉嶋 進",
+     "title": "代表取締役社長 CEO",
+     "source_id": "S-B7-113"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-103",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "TOB by JICC-04 (JICC fund + Hachijuni fund + Mitsui Chemicals + DNP) completed Mar 2025; squeeze-out mid-2025 (formerly TSE 6967, carved out from Fujitsu). JICC is lead/majority investor in JICC-04 per deal structure, exact % not captured. Employees: 4,663 non-consolidated / 5,366 consolidated. Overseas plants exist (not captured)."
+  },
+  {
+   "local_id": "B7-0078",
+   "name": "Topcon Corporation",
+   "aliases": [
+    "株式会社トプコン"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.topcon.co.jp/",
+   "description": "Eye-care diagnostics, positioning/surveying and smart-infrastructure solutions; ~80% overseas sales.",
+   "sector_hint": "technology — optical/positioning instruments & eye-care devices",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": "KKR fund via TK K.K.",
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-106"
+    },
+    {
+     "firm_id": "F-JIC",
+     "fund": "JIC Capital",
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-107"
+    }
+   ],
+   "revenue": {
+    "value": 222600,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2026/03",
+    "basis": "D",
+    "source_id": "S-B7-115",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 4909,
+    "as_of": "2026-03",
+    "basis": "D",
+    "source_id": "S-B7-115"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "江藤 隆志",
+     "title": "代表取締役社長 CEO",
+     "source_id": "S-B7-115"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Positions itself as a global solution provider solving 'medicine, food, housing' social issues through DX (company overview).",
+     "source_id": "S-B7-115"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-106",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "MBO led by CEO with KKR (tender offeror TK K.K., KKR fund) and JICC capital participation; TOB completed Sept 2025. Relative KKR/JICC stakes not captured. Overseas footprint (~80% of sales overseas) not itemised by country."
+  },
+  {
+   "local_id": "B7-0079",
+   "name": "Astemo, Ltd.",
+   "aliases": [
+    "Astemo株式会社",
+    "Hitachi Astemo",
+    "日立Astemo株式会社"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP",
+    "CN"
+   ],
+   "website": "https://www.astemo.com/",
+   "description": "Global automotive/motorcycle tier-1 supplier (powertrain, electrification, ADAS/AD, chassis) formed from Hitachi Automotive, Keihin, Showa, Nissin Kogyo.",
+   "sector_hint": "automotive — tier-1 components & software",
+   "business_model_hint": "B2B",
+   "asset_class": "other",
+   "owners": [
+    {
+     "firm_id": "F-JIC",
+     "fund": "JICC-01 Investment LPS",
+     "stake_type": "minority",
+     "stake_pct": 20,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B7-104"
+    }
+   ],
+   "revenue": {
+    "value": 2200000,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2026/03",
+    "basis": "D",
+    "source_id": "S-B7-117",
+    "confidence": "medium"
+   },
+   "employees": {
+    "value": 80000,
+    "as_of": "2026-03",
+    "basis": "D",
+    "source_id": "S-B7-117"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "井上 勝史",
+     "title": "代表取締役 社長&CEO",
+     "source_id": "S-B7-116"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B7-103",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Unlisted; JICC holds a non-control 20% stake (asset_class 'other'). JICC acquired 20% (Hitachi 40% / Honda 40% / JICC 20%) in Oct 2023 with IPO in view. No JICC exit release found as of 2026-11; current shareholding not re-verified (Astemo outline page does not list shareholders). Revenue and employees are approximations ('約2.2兆円', '約80,000名'). Company cites operations across the Americas, Asia, China and Europe; only JP/CN recorded."
+  }
+ ],
+ "exited": [
+  {
+   "name": "BPS Co., Ltd. (ビー・ピー・エス)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2021,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-001"
+  },
+  {
+   "name": "Ohizumi Mfg. (大泉製作所)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2021,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-001"
+  },
+  {
+   "name": "Convano (コンヴァノ)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2023,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-001"
+  },
+  {
+   "name": "Big Tree Technology & Consulting (ビッグツリーテクノロジー＆コンサルティング)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2023,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-001"
+  },
+  {
+   "name": "Nitto FC (日東エフシー)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2023,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-001"
+  },
+  {
+   "name": "Skymark Airlines (スカイマーク)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2024,
+   "exit_type": "secondary",
+   "source_id": "S-B7-001"
+  },
+  {
+   "name": "T-Garden",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2024,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-001"
+  },
+  {
+   "name": "Mamezo Digital Holdings (豆蔵デジタルホールディングス)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2024,
+   "exit_type": "IPO",
+   "source_id": "S-B7-001"
+  },
+  {
+   "name": "Open Stream Holdings (オープンストリームホールディングス)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2024,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-001"
+  },
+  {
+   "name": "M&I Co., Ltd. (formerly Mamezo K2TOP Holdings)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2026,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-003"
+  },
+  {
+   "name": "Toyo Engineering (東洋エンジニアリング)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2026,
+   "exit_type": "secondary",
+   "source_id": "S-B7-003"
+  },
+  {
+   "name": "MUTOH Holdings (via TCS funds)",
+   "firm_id": "F-INTEGRAL",
+   "exit_year": 2026,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-003"
+  },
+  {
+   "name": "SHiDAX (シダックス) — preferred shares sold to Oisix ra Daichi",
+   "firm_id": "F-UNISON",
+   "exit_year": 2022,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-047"
+  },
+  {
+   "name": "Rosen Food (Korea) — to S-Food",
+   "firm_id": "F-UNISON",
+   "exit_year": 2022,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-047"
+  },
+  {
+   "name": "DINAMIX (ダイナミクス)",
+   "firm_id": "F-UNISON",
+   "exit_year": 2023,
+   "exit_type": "unknown",
+   "source_id": "S-B7-047"
+  },
+  {
+   "name": "Kyowa Pharmaceutical Industry (共和薬品工業) — to J-Will Partners",
+   "firm_id": "F-UNISON",
+   "exit_year": 2024,
+   "exit_type": "secondary",
+   "source_id": "S-B7-047"
+  },
+  {
+   "name": "minacia (ミナシア) — to Star Asia Group",
+   "firm_id": "F-UNISON",
+   "exit_year": 2024,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-047"
+  },
+  {
+   "name": "Yuko Yuko (ゆこゆこ) — to Japanet Holdings",
+   "firm_id": "F-UNISON",
+   "exit_year": 2024,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-047"
+  },
+  {
+   "name": "Sukesan (資さん) — to Skylark Holdings",
+   "firm_id": "F-UNISON",
+   "exit_year": 2024,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-047"
+  },
+  {
+   "name": "DAYTONA INTERNATIONAL (デイトナ・インターナショナル) — to TSI Holdings",
+   "firm_id": "F-UNISON",
+   "exit_year": 2025,
+   "exit_type": "trade-sale",
+   "source_id": "S-B7-047"
+  },
+  {
+   "name": "MeLife group (ミライフ) — to Boost Capital SPC",
+   "firm_id": "F-NSSK",
+   "exit_year": 2026,
+   "exit_type": "secondary",
+   "source_id": "S-B7-080"
+  },
+  {
+   "name": "Sokan (壮関)",
+   "firm_id": "F-NSSK",
+   "exit_year": 2026,
+   "exit_type": "unknown",
+   "source_id": "S-B7-084"
+  },
+  {
+   "name": "Bestlife (ベストライフ)",
+   "firm_id": "F-NSSK",
+   "exit_year": 2026,
+   "exit_type": "unknown",
+   "source_id": "S-B7-084"
+  },
+  {
+   "name": "Sakura Pharmacy Group / KRAFT (さくら薬局グループ)",
+   "firm_id": "F-NSSK",
+   "exit_year": 2025,
+   "exit_type": "unknown",
+   "source_id": "S-B7-084"
+  },
+  {
+   "name": "Niwakyu (丹羽久)",
+   "firm_id": "F-NSSK",
+   "exit_year": 2025,
+   "exit_type": "unknown",
+   "source_id": "S-B7-084"
+  },
+  {
+   "name": "Moritaya (森田屋)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "KANTEC Group (カンテック)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "mighty myT (マイティ・マイティ)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "ISI Global",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "Japan Energy Components (日本エナジーコンポーネンツ)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "IIT/ORC Group (アイアイ・テー)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "Hakkoden (八光殿)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "DNS Inc.",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "Welfare Suzuran (Welfareすずらん)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "Tokaitenrei (東海典礼)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "Hotel Castle Inn Group",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "RAY Field (レイフィールド)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "Bunkasha Publishing (ぶんか社)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "Kantoku Global Corporation",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  },
+  {
+   "name": "Ise Meotoiwa Paradise (伊勢夫婦岩パラダイス)",
+   "firm_id": "F-NSSK",
+   "exit_year": null,
+   "exit_type": "unknown",
+   "source_id": "S-B7-067"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "S-B7-001",
+   "url": "https://www.integralkk.com/portfolio/",
+   "title": "投資先様紹介 (Investees)",
+   "publisher": "Integral Corporation",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-002",
+   "url": "https://www2.jpx.co.jp/disc/58420/140120260511522121.pdf",
+   "title": "FY2026Q1 決算プレゼンテーション (incl. 投資・Exit状況 as of 2026-04-30)",
+   "publisher": "Integral Corporation (via JPX TDnet)",
+   "date_published": "2026-05",
+   "date_accessed": "2026-11-28",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-B7-003",
+   "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261110/20261110571381.pdf",
+   "title": "Consolidated Financial Results for the Nine Months Ended September 30, 2026 (IFRS)",
+   "publisher": "Integral Group Corporation (TDnet mirror on Yahoo Finance)",
+   "date_published": "2026-11-10",
+   "date_accessed": "2026-11-28",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-B7-004",
+   "url": "https://www.integralkk.com/business/",
+   "title": "事業内容 (Business: i-Engine, DX支援)",
+   "publisher": "Integral Corporation",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-005",
+   "url": "https://www.integralkk.com/member/",
+   "title": "メンバー (Members)",
+   "publisher": "Integral Corporation",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-006",
+   "url": "https://www.integralkk.com/news/?year=2026",
+   "title": "ニュースリリース 2026",
+   "publisher": "Integral Corporation",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-007",
+   "url": "https://group.integralkk.com/40e2bd82-d2ca-46ba-8650-728406ac662b.pdf",
+   "title": "グローバルテック･グロース投資事業の開始およびファンドの設立に関するお知らせ",
+   "publisher": "Integral Corporation",
+   "date_published": "2025-03-31",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-008",
+   "url": "https://group.integralkk.com/2026/09/14/b39b288f96b1c497591aa7a36f2bbba7f21ef883.pdf",
+   "title": "かどや製油株式会社の非公開化のための公開買付けの開始について",
+   "publisher": "Integral Corporation",
+   "date_published": "2026-09-14",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-009",
+   "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZFF4.pdf",
+   "title": "かどや製油 意見表明報告書の訂正報告書 (competing proposal from 'C社'; Integral raised TOB price to ¥2,655)",
+   "publisher": "Kadoya Sesame Mills (EDINET)",
+   "date_published": "2026-11-11",
+   "date_accessed": "2026-11-28",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-B7-010",
+   "url": "https://group.integralkk.com/2026/11/20/ede79b03fa0c64c6615b62c697a1df16acb5d85c.pdf",
+   "title": "株式会社Ｉ－ｎｅのＭＢＯのための公開買付けの開始について",
+   "publisher": "Integral Group Corporation",
+   "date_published": "2026-11-20",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-011",
+   "url": "https://group.integralkk.com/2026/09/16/4367292af0493b034dc618540a2e13d5596d281d.pdf",
+   "title": "株式会社オリバーの株式上場に関するお知らせ",
+   "publisher": "Integral Corporation",
+   "date_published": "2026-09-16",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-012",
+   "url": "https://group.integralkk.com/b088db47-b715-47f6-8d58-9b99e06e4d92.pdf",
+   "title": "Granite-Integral AIを活用した音声議事録・文字起こしサービスを提供するスタートアップ Nottaに出資",
+   "publisher": "Integral / Granite-Integral",
+   "date_published": "2025-12-11",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-013",
+   "url": "https://group.integralkk.com/2026/08/17/14040a5152c23e4f338b4c81554df3079e0a302f.pdf",
+   "title": "Granite-Integral 尿によるがんリスク判定を行うバイオAIスタートアップ「Craif」に出資",
+   "publisher": "Integral / Granite-Integral",
+   "date_published": "2026-08-18",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-014",
+   "url": "https://www.qbnet.jp/company/about/",
+   "title": "会社概要",
+   "publisher": "QB Net Holdings",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-015",
+   "url": "https://www.itokin.com/company/profile.html",
+   "title": "会社概要 / Company Profile",
+   "publisher": "Itokin",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-016",
+   "url": "https://www.aderans.co.jp/corporate/company/profile/",
+   "title": "会社概要",
+   "publisher": "Aderans",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-017",
+   "url": "https://www.aderans.co.jp/corporate/company/",
+   "title": "企業情報",
+   "publisher": "Aderans",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-018",
+   "url": "https://dmix.co.jp/company/",
+   "title": "会社情報",
+   "publisher": "Direct Marketing MiX",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-019",
+   "url": "https://www.sdrs.inc/company/company.html",
+   "title": "会社概要",
+   "publisher": "SDRS",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-020",
+   "url": "https://corp.jrcnet.co.jp/company/outline/",
+   "title": "会社概要",
+   "publisher": "JRC",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-021",
+   "url": "https://www.primoghd.co.jp/company/outline/",
+   "title": "会社概要",
+   "publisher": "Primo Global Holdings",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-022",
+   "url": "https://kitamura-group.co.jp/company/",
+   "title": "会社概要",
+   "publisher": "Kitamura Holdings",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-023",
+   "url": "https://www.oliverinc.co.jp/company/outline.html",
+   "title": "会社概要",
+   "publisher": "Oliver",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-024",
+   "url": "https://www.oliverinc.co.jp/company/showroom.html",
+   "title": "ショールーム",
+   "publisher": "Oliver",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-025",
+   "url": "https://www.photomask.com/en/about/overview/",
+   "title": "Company Overview",
+   "publisher": "Tekscend Photomask",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-026",
+   "url": "https://www.photomask.com/en/about/message/",
+   "title": "CEO Message",
+   "publisher": "Tekscend Photomask",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-027",
+   "url": "https://www.photomask.com/",
+   "title": "Top page (notice on Microsoft 365 outage, 2026-11-11)",
+   "publisher": "Tekscend Photomask",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-028",
+   "url": "https://www.shinoken.co.jp/about/company/",
+   "title": "会社概要",
+   "publisher": "Shinoken Group",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-029",
+   "url": "https://www.shinoken.co.jp/about/history/",
+   "title": "沿革",
+   "publisher": "Shinoken Group",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-030",
+   "url": "https://www.daiohs.co.jp/company/president/",
+   "title": "グループ代表挨拶",
+   "publisher": "Daiohs",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-031",
+   "url": "https://upt-co.com/company/",
+   "title": "会社概要",
+   "publisher": "United Precision Technologies",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-032",
+   "url": "https://www.tcs-hd.jp/profile/message.html",
+   "title": "トップメッセージ",
+   "publisher": "TCS Holdings",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-033",
+   "url": "https://group.integralkk.com/2026/11/17/79abdc798ddf0105418aefb6e49af182c1ceb4b6.pdf",
+   "title": "ライフメイトのMiraiVets Partnersへの参画に関する合意について",
+   "publisher": "Integral Group",
+   "date_published": "2026-11-17",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-034",
+   "url": "https://www.miraivets.co.jp/",
+   "title": "MiraiVets Partners corporate site",
+   "publisher": "MiraiVets Partners",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-035",
+   "url": "https://www.yamanetekkou.co.jp/company/",
+   "title": "会社概要",
+   "publisher": "Yamane Tekkou / Yamane Holdings",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-036",
+   "url": "https://www.medicomtoy.co.jp/pages/company",
+   "title": "Company Profile",
+   "publisher": "Medicom Toy",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-037",
+   "url": "https://www.asahi-kasei.co.jp/medical/company/summary/",
+   "title": "会社概要",
+   "publisher": "Asahi Kasei Medical",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-038",
+   "url": "https://company.golfdigest.co.jp/corp/pr/2026111901.html",
+   "title": "Press release 2026-11-19",
+   "publisher": "Golf Digest Online",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-039",
+   "url": "https://www.yasojima.co.jp/company/outline/",
+   "title": "会社概要",
+   "publisher": "Yasojima Proceed",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-040",
+   "url": "https://www.athome.co.jp/corporate/company/outline/",
+   "title": "会社概要",
+   "publisher": "At Home",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-041",
+   "url": "https://stprcorp.com/about/company/",
+   "title": "会社概要",
+   "publisher": "STPR",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-042",
+   "url": "https://www.notta.ai/",
+   "title": "Notta website",
+   "publisher": "Notta",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-043",
+   "url": "https://craif.com/",
+   "title": "Craif corporate site",
+   "publisher": "Craif",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-044",
+   "url": "https://www.kadoya.com/company/overview/",
+   "title": "会社概要",
+   "publisher": "Kadoya Sesame Mills",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-045",
+   "url": "https://www.kadoya.com/company/message/",
+   "title": "トップメッセージ",
+   "publisher": "Kadoya Sesame Mills",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-046",
+   "url": "https://i-ne.co.jp/company/message/",
+   "title": "メッセージ",
+   "publisher": "I-ne",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-047",
+   "url": "https://www.unisoncap.com/en/investments/",
+   "title": "Investments (Japan / Korea)",
+   "publisher": "Unison Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-048",
+   "url": "https://www.unisoncap.com/jp/investments/",
+   "title": "投資実績 (Japanese)",
+   "publisher": "Unison Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-049",
+   "url": "https://www.unisoncap.com/en/about/",
+   "title": "About (history, funds, team)",
+   "publisher": "Unison Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-050",
+   "url": "https://www.unisoncap.com/en/corporate/",
+   "title": "Corporate (group companies)",
+   "publisher": "Unison Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-051",
+   "url": "https://www.unisoncap.com/en/news/217.html",
+   "title": "First Closing of Unison Capital Partners VI, LPS",
+   "publisher": "Unison Capital",
+   "date_published": "2025-08-29",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-052",
+   "url": "https://www.unisoncap.com/en/news/251.html",
+   "title": "Notice Regarding Acquisition of Vision Craft Inc.",
+   "publisher": "Unison Capital",
+   "date_published": "2026-10-16",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-053",
+   "url": "https://www.unisoncap.com/en/news/242.html",
+   "title": "Notice Regarding Acquisition of Krispy Kreme Doughnut Japan Co., Ltd.",
+   "publisher": "Unison Capital",
+   "date_published": "2026-03-02",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-054",
+   "url": "https://www.unisoncap.com/en/news/235.html",
+   "title": "Notice Regarding Transfer of Shares of LTL Pharma Co., Ltd.",
+   "publisher": "Unison Capital",
+   "date_published": "2026-02-20",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-055",
+   "url": "https://www.unisoncap.com/en/news/228.html",
+   "title": "Notice Regarding Changes in Appointment of Representative Directors",
+   "publisher": "Unison Capital",
+   "date_published": "2025-12-31",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-056",
+   "url": "https://www.unisoncap.com/en/news/",
+   "title": "News",
+   "publisher": "Unison Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-057",
+   "url": "https://www.chcp.jp/about/",
+   "title": "CHCPとは / CHCPグループ一覧 (officers)",
+   "publisher": "Community Healthcare Coordination Platform (CHCP)",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-058",
+   "url": "https://chcp.jp/",
+   "title": "CHCP top page (news)",
+   "publisher": "CHCP",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-059",
+   "url": "https://www.ltl-pharma.com/about/company/",
+   "title": "会社概要",
+   "publisher": "LTL Pharma",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-060",
+   "url": "https://krispykreme.jp/companyprofile/",
+   "title": "会社概要",
+   "publisher": "Krispy Kreme Doughnut Japan",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-061",
+   "url": "https://www.pyuru.co.jp/company",
+   "title": "会社概要",
+   "publisher": "PYURU",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-062",
+   "url": "https://w4partners.co.jp/",
+   "title": "W4Partners corporate site",
+   "publisher": "W4Partners",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-063",
+   "url": "https://www.wantedly.com/companies/company_3119481/post_articles/1025073",
+   "title": "W4Partners recruiting article (CEO profile)",
+   "publisher": "W4Partners (Wantedly)",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-064",
+   "url": "https://www.kurumeshi.co.jp/company/",
+   "title": "会社概要",
+   "publisher": "Kurumeshi",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-065",
+   "url": "https://www.kidscorp.co.jp/companyprofile.html",
+   "title": "会社概要",
+   "publisher": "Kids Corporation",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-066",
+   "url": "https://nsskjapan.com/en/portfolio/",
+   "title": "Portfolio Companies (status filter: Currently invested / Exited)",
+   "publisher": "Nippon Sangyo Suishin Kiko (NSSK)",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-067",
+   "url": "https://nsskjapan.com/wp-json/wp/v2/portfolio?per_page=100",
+   "title": "Portfolio records (site data feed: name, fund, type, status 投資中/エグジット済)",
+   "publisher": "NSSK (website REST feed)",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-068",
+   "url": "https://nsskjapan.com/portfolio/",
+   "title": "投資先企業 (Japanese portfolio page incl. company website links)",
+   "publisher": "NSSK",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-069",
+   "url": "https://nsskjapan.com/en/company/profile/",
+   "title": "About NSSK (company profile)",
+   "publisher": "NSSK",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-070",
+   "url": "https://nsskjapan.com/en/business/investment-vehicles/",
+   "title": "Investment Vehicles",
+   "publisher": "NSSK",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-071",
+   "url": "https://nsskjapan.com/en/company/history/",
+   "title": "History",
+   "publisher": "NSSK",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-072",
+   "url": "https://nsskjapan.com/en/business/approach/",
+   "title": "Our value proposition (NVP / NPP / NGP)",
+   "publisher": "NSSK",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-073",
+   "url": "https://nsskjapan.com/en/team/",
+   "title": "Team",
+   "publisher": "NSSK",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-074",
+   "url": "https://nsskjapan.com/283/",
+   "title": "NSSK II 私募の完了に関するお知らせ (~¥60bn)",
+   "publisher": "NSSK",
+   "date_published": "2017-09-27",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-075",
+   "url": "https://nsskjapan.com/982/",
+   "title": "NSSK 3号募集完了のお知らせ (>¥100bn)",
+   "publisher": "NSSK",
+   "date_published": "2023-10-17",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-076",
+   "url": "https://nsskjapan.com/1583/",
+   "title": "NSSK IV（NSSK 4号）募集完了のお知らせ (¥250bn final close)",
+   "publisher": "NSSK",
+   "date_published": "2026-04-01",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-077",
+   "url": "https://nsskjapan.com/1711/",
+   "title": "ブロードメディア株式会社（4347）の株券を対象とする公開買付け開始に関するお知らせ",
+   "publisher": "NSSK",
+   "date_published": "2026-10-29",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-078",
+   "url": "https://nsskjapan.com/wp2023/wp-content/uploads/2026/10/NSSK_JP_1029.pdf",
+   "title": "Broadmedia TOB release PDF (TOB period 2026-10-30 to 2026-12-14)",
+   "publisher": "NSSK",
+   "date_published": "2026-10-29",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-079",
+   "url": "https://nsskjapan.com/1681/",
+   "title": "キートを中核とするNSSK支援先のホスピス事業拡大…「医心館」47施設の取得に関する株式譲渡契約締結",
+   "publisher": "NSSK",
+   "date_published": "2026-09-28",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-080",
+   "url": "https://nsskjapan.com/1662/",
+   "title": "NSSK IIIによるミライフグループの株式譲渡について",
+   "publisher": "NSSK",
+   "date_published": "2026-08-19",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-081",
+   "url": "https://nsskjapan.com/1656/",
+   "title": "NSSK3号ファンドによる株式会社ケアメディカルの株式譲受けについて",
+   "publisher": "NSSK",
+   "date_published": "2026-08-04",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-082",
+   "url": "https://nsskjapan.com/1617/",
+   "title": "WEWORLDグループのNSSK4号ファンドによる株式譲受けについて",
+   "publisher": "NSSK",
+   "date_published": "2026-05-15",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-083",
+   "url": "https://nsskjapan.com/1605/",
+   "title": "日栄インテックグループとNSSKとの資本業務提携について",
+   "publisher": "NSSK",
+   "date_published": "2026-04-28",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-084",
+   "url": "https://nsskjapan.com/",
+   "title": "NSSK top page (news list)",
+   "publisher": "NSSK",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-085",
+   "url": "https://nsskjapan.com/1643/",
+   "title": "当社提案に関する一部報道について (Makino Milling proposal)",
+   "publisher": "NSSK",
+   "date_published": "2026-06-25",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-086",
+   "url": "https://www.weworld.co.jp/about/profile/",
+   "title": "会社概要",
+   "publisher": "WEWORLD",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-087",
+   "url": "https://www.nichieiintec.jp/corporation/overview/",
+   "title": "会社概要",
+   "publisher": "Nichiei Intec",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-088",
+   "url": "https://www.with-us.co.jp/company/outline/",
+   "title": "会社概要",
+   "publisher": "With us",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-089",
+   "url": "https://www.technotech.co.jp/pages/83/",
+   "title": "会社概要",
+   "publisher": "Technotech",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-090",
+   "url": "https://www.assetia.co.jp/company/",
+   "title": "会社概要",
+   "publisher": "ASSETIA",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-091",
+   "url": "https://www.kiitcorp.jp/about/",
+   "title": "会社概要",
+   "publisher": "KiiT",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-092",
+   "url": "https://www.kiitcorp.jp/",
+   "title": "KiiT top page",
+   "publisher": "KiiT",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-093",
+   "url": "https://care-medical.co.jp/company",
+   "title": "会社概要",
+   "publisher": "Care Medical",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-094",
+   "url": "https://www.kamogawagrandhotel.ne.jp/company/",
+   "title": "会社概要",
+   "publisher": "Kamogawa Grand Hotel",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-095",
+   "url": "https://jpnhc.co.jp/company/",
+   "title": "会社概要",
+   "publisher": "Japan Nursing & Hospice Care",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-096",
+   "url": "https://www.sowaproject.jp/about-us/",
+   "title": "About us",
+   "publisher": "SOWA PROJECT",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-097",
+   "url": "https://www.usmart.co.jp/",
+   "title": "US.Mart top page (company data)",
+   "publisher": "US.Mart",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-098",
+   "url": "https://www.broadmedia.co.jp/",
+   "title": "Broadmedia corporate site",
+   "publisher": "Broadmedia",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-099",
+   "url": "https://www.j-ic.co.jp/jp/about/info",
+   "title": "会社概要 / JICグループ (JIC Capital, JIC VGI)",
+   "publisher": "Japan Investment Corporation (JIC)",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-100",
+   "url": "https://www.j-ic.co.jp/jp/performance",
+   "title": "JICの投資実績 (commitments to funds, as of 2026-03-31)",
+   "publisher": "JIC",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-101",
+   "url": "https://www.j-ic.co.jp/jp/news/20261109-jic-jicc-pressrelease",
+   "title": "JSR株式会社の株式譲渡に関するお知らせ",
+   "publisher": "JIC / JIC Capital",
+   "date_published": "2026-11-09",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-102",
+   "url": "https://www.jiccapital.co.jp/en/",
+   "title": "JIC Capital (company overview, funds under management, team, news room)",
+   "publisher": "JIC Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-103",
+   "url": "https://www.jiccapital.co.jp/news/",
+   "title": "ニュースルーム (full release list)",
+   "publisher": "JIC Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-104",
+   "url": "https://www.jiccapital.co.jp/news/.assets/20231016_JICC_PressRelease_J.pdf",
+   "title": "日立Astemo株式会社への出資完了のお知らせ (JICC-01 acquires 20%)",
+   "publisher": "JIC Capital",
+   "date_published": "2023-10-16",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-105",
+   "url": "https://www.jiccapital.co.jp/news/.assets/20250319_JIC_JICC_PressRelease.pdf",
+   "title": "JICC-04による新光電気工業に対する公開買付けの結果に関するお知らせ",
+   "publisher": "JIC / JIC Capital",
+   "date_published": "2025-03-19",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-106",
+   "url": "https://www.jiccapital.co.jp/news/.assets/20250911_JIC_JICC_PressRelease.pdf",
+   "title": "トプコンの株式取得を目的とするTK株式会社による公開買付けの結果に関するお知らせ (MBO with KKR)",
+   "publisher": "JIC / JIC Capital",
+   "date_published": "2025-09-11",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-107",
+   "url": "https://www.jiccapital.co.jp/news/.assets/20250328_JICC_PressRelease.pdf",
+   "title": "株式会社トプコンにおける、KKRと共同での資本参加（MBO）に関するお知らせ",
+   "publisher": "JIC Capital",
+   "date_published": "2025-03-28",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-108",
+   "url": "https://www.jiccapital.co.jp/news/.assets/20251031_JIC_JICC_PressRelease.pdf",
+   "title": "新たなPEファンド（JIC PE2）を組成 (¥800bn: PEF2 ¥600bn + PEFJ2 ¥200bn)",
+   "publisher": "JIC / JIC Capital",
+   "date_published": "2025-10-31",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-109",
+   "url": "https://www.jiccapital.co.jp/news/.assets/20241031_JICC_PressRelease.pdf",
+   "title": "東洋アルミニウムとUACJ製箔との経営統合の中止に関するお知らせ",
+   "publisher": "Toyo Aluminium / UACJ Foil / JIC Capital et al.",
+   "date_published": "2024-10-31",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-110",
+   "url": "https://www.jiccapital.co.jp/news/.assets/20240417_JIC_JICC_PressRelease.pdf",
+   "title": "JICC-02によるJSRに対する公開買付けの結果に関するお知らせ",
+   "publisher": "JIC / JIC Capital",
+   "date_published": "2024-04-17",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B7-111",
+   "url": "https://www.j-ic.co.jp/jp/incj-archive",
+   "title": "INCJアーカイブ (INCJ final report 2026-01-05)",
+   "publisher": "JIC",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B7-112",
+   "url": "https://www.jsr.co.jp/company/officer.html",
+   "title": "役員一覧",
+   "publisher": "JSR",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-113",
+   "url": "https://www.shinko.co.jp/corporate/profile/",
+   "title": "会社概要",
+   "publisher": "Shinko Electric Industries",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-114",
+   "url": "https://www.shinko.co.jp/corporate/message/",
+   "title": "トップメッセージ",
+   "publisher": "Shinko Electric Industries",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-115",
+   "url": "https://www.topcon.co.jp/about/overview/",
+   "title": "会社概要",
+   "publisher": "Topcon",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-116",
+   "url": "https://www.astemo.com/jp/corporate/outline/",
+   "title": "会社概要",
+   "publisher": "Astemo",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B7-117",
+   "url": "https://www.astemo.com/jp/corporate/numbers/",
+   "title": "数字で見るAstemo",
+   "publisher": "Astemo",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  }
+ ],
+ "coverage": [
+  {
+   "firm_id": "F-INTEGRAL",
+   "portfolio_page_url": "https://www.integralkk.com/portfolio/",
+   "portfolio_page_fetched": true,
+   "japac_holdings_listed_by_firm": 39,
+   "japac_holdings_captured": 24,
+   "revenue_found": 8,
+   "exec_found": 25,
+   "gaps": "Firm page lists 39 investees (current + exited) without status; status taken from Q1 FY2026 deck table (as of 2026-04-30) + Q3 release. One Fund V holding ('DX solution provider') unidentified. PixAI operator (Granite-Integral, 2026-03) not recorded: operator entity/HQ unverified. Revenue missing for Yohji Yamamoto, QB Net, Itokin, JRC, Kitamura, Daiohs, UPT, TCS, MiraiVets, Medicom Toy, Asahi Kasei Medical, GDO, Yasojima, STPR, Tekscend (listed; IR not parsed). Stake sizes mostly undisclosed. Kadoya and I-ne are pending tender offers (status unverified)."
+  },
+  {
+   "firm_id": "F-UNISON",
+   "portfolio_page_url": "https://www.unisoncap.com/en/investments/",
+   "portfolio_page_fetched": true,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 26,
+   "revenue_found": 0,
+   "exec_found": 10,
+   "gaps": "Firm page mixes current and exited holdings (status inferred from 'sold to…'/'concluded' wording). No revenue figures found for any Unison holding (private companies; not on company pages fetched). Korea holdings: no exec/revenue/websites captured (Korean sites not parsed); fund attribution by Korea fund vintage unknown. TASAKI site 503. Osstem co-investor and listing status need confirmation."
+  },
+  {
+   "firm_id": "F-NSSK",
+   "portfolio_page_url": "https://nsskjapan.com/en/portfolio/",
+   "portfolio_page_fetched": true,
+   "japac_holdings_listed_by_firm": 21,
+   "japac_holdings_captured": 21,
+   "revenue_found": 2,
+   "exec_found": 10,
+   "gaps": "Firm site flags 21 'currently invested' of 42 records (one, MeLife, stale — sold Aug 2026). Entry years mostly unavailable (site record dates reflect a 2023 site migration). Revenue found only for WEWORLD and Nichiei Intec; most holdings are private SMEs. No AI/cloud signals captured at portfolio level. Exit years for older exits not captured. Broadmedia TOB pending."
+  },
+  {
+   "firm_id": "F-JIC",
+   "portfolio_page_url": "https://www.jiccapital.co.jp/news/",
+   "portfolio_page_fetched": true,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 4,
+   "revenue_found": 2,
+   "exec_found": 4,
+   "gaps": "JIC Capital has no portfolio page; holdings reconstructed from its full newsroom (2020–2026). No new JIC PE2 deals found in newsroom as of 2026-11. JIC VGI growth/VC stakes and JIC LP fund commitments excluded per brief. Revenue not captured for JSR and Shinko. Astemo current stake not re-verified. No JICC exits completed to date (JSR exit announced Nov 2026); cancelled Toyo Aluminium deal noted in firm notes, not listed as an exit."
+  }
+ ]
+}

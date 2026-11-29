@@ -1,0 +1,4311 @@
+{
+ "batch": "E2",
+ "enrich": {
+  "abano healthcare": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 2500,
+    "as_of": "2026-11 (website; 'over 2,500')",
+    "basis": "D",
+    "source_id": "S-E2-001"
+   },
+   "executives": [
+    {
+     "name": "Natalie Duve",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-002"
+    },
+    {
+     "name": "Gareth Rossiter",
+     "title": "Chief Information Officer",
+     "source_id": "S-E2-002"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Employs 'over 2,500' team members and partners with 700+ dentists/OHTs/hygienists; HQ Melbourne with offices in Brisbane, Sydney, Auckland."
+  },
+  "advanced navigation": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Chris Shaw",
+     "title": "CEO & Co-Founder",
+     "source_id": "S-E2-003"
+    },
+    {
+     "name": "Pawel Michalak",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E2-003"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "About page: 'We specialize in inertial navigation, robotics, photonics, quantum sensing, artificial intelligence, underwater acoustics, and GNSS/GPS technologies'; CSIRO partnership on photonic ICs advancing autonomy capabilities across artificial intelligence and big data.",
+     "source_id": "S-E2-003"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Offices across America, APAC and EMEA regions per About page."
+  },
+  "advara heartcare": {
+   "website": "https://advaraheartcare.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Dr David O’Donnell",
+     "title": "CEO and Electrophysiologist",
+     "source_id": "S-E2-004"
+    },
+    {
+     "name": "Dr Daniel Cehic",
+     "title": "Chief Medical Officer",
+     "source_id": "S-E2-004"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Listed website advaraheartcare.com.au failed (proxy 502); live site is advaraheartcare.com. Centres in NSW, VIC, QLD, WA, SA."
+  },
+  "aidacare": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "United Kingdom",
+    "New Zealand"
+   ],
+   "notes": "About page: showrooms in every Australian state/territory and 'a growing presence in the United Kingdom and New Zealand'; 100+ showroom locations plus 80+ independent Network Partner sites; DCs in all states. [website/operating_countries/notes source: S-E2-111]"
+  },
+  "airlock digital": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Kevin Dunne",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-005"
+    },
+    {
+     "name": "Peter Baussmann",
+     "title": "Chief Technology Officer & Chief Security Officer",
+     "source_id": "S-E2-005"
+    },
+    {
+     "name": "David Cottingham",
+     "title": "Co-founder & Chief Product Officer",
+     "source_id": "S-E2-005"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Airlock Digital v7.1 (17 Nov 2026) adds 'Agentic Control' to govern what AI agents can do on endpoints, plus Trust Builder with optional AI explanations.",
+     "source_id": "S-E2-006"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "apac hr tech": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Fiona Rose",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-007"
+    },
+    {
+     "name": "Matthew Travers",
+     "title": "Chief Product & Technology Officer",
+     "source_id": "S-E2-007"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Fitness Passport About: 550,000+ members, 2,300+ facilities (incl. 243 in NZ), 950+ employers, 24M+ visits in 2025."
+  },
+  "ambrose construct": {
+   "website": "https://www.ambroseconstruct.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Brett Ambrose",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-109"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Formed 2022 combining Ambrose Building, Construct Services, Marshall Restorations, FEN Australia, Xtreme Clean and Scope IT Services with CPE Capital; builds own internal software and apps (Tradies App, Estimators App, RepairHub). Parent: Insurance Building Australia Holdings Pty Ltd (MSS 2025 approved 20 Nov 2025)."
+  },
+  "apiam animal health": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1219,
+    "as_of": "2026-11 (website)",
+    "basis": "D",
+    "source_id": "S-E2-008"
+   },
+   "executives": [
+    {
+     "name": "Chris Richards",
+     "title": "CEO",
+     "source_id": "S-E2-009"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "About page: 78 business sites incl. 73 veterinary clinics and 332 veterinarians, 'a team of 1219 dedicated professionals'."
+  },
+  "apm": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Michael Anghie",
+     "title": "Group Chief Executive Officer",
+     "source_id": "S-E2-010"
+    },
+    {
+     "name": "Megan Wynne",
+     "title": "Founder and Executive Chair",
+     "source_id": "S-E2-010"
+    },
+    {
+     "name": "Anthony Allcock",
+     "title": "Chief Information Officer (listed in United Kingdom executive team)",
+     "source_id": "S-E2-010"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "APM Group supports 2.9 million+ people a year across 11 countries (employment, disability, health, rehabilitation, community services); operates digital platforms Employable Me and Mobility."
+  },
+  "as colour": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand",
+    "Australia",
+    "United States",
+    "United Kingdom",
+    "Netherlands"
+   ],
+   "notes": "About page: established 2005 in Auckland; 31 retail locations and six distribution facilities across Europe, US, UK, Australia and NZ (warehouses incl. Truganina/Melbourne, Amsterdam, Westgate/Auckland). [website/operating_countries/notes source: S-E2-112]"
+  },
+  "aspen pharmacare australia": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 600,
+    "as_of": "2026-11 (website; '~600 employees across Australia and New Zealand')",
+    "basis": "D",
+    "source_id": "S-E2-011"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Established 2001; expanded into NZ 2003; 150+ Rx and OTC brands; GMP-licensed Dandenong manufacturing site serving domestic and export markets."
+  },
+  "atom": {
+   "website": "https://www.atom.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "ATOM Group brings together ATOM, SFI Australia, Integrated Industrial and HoseCo; national distribution and export capability incl. offshore/remote locations. [website/operating_countries/notes source: S-E2-113]"
+  },
+  "australian venue": {
+   "website": "https://www.ausvenueco.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 8300,
+    "as_of": "2026-11 (website; 'more than 8,300 employees')",
+    "basis": "D",
+    "source_id": "S-E2-012"
+   },
+   "executives": [
+    {
+     "name": "Paul Waterson",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-013"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Operates 200+ venues; NZ venues run via New Zealand Venue Co (NZVC) sub-division."
+  },
+  "bastion security": {
+   "website": "https://www.bastionsecurity.co.nz/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 150,
+    "as_of": "2026-11 (website; 'over 150 cyber security professionals')",
+    "basis": "D",
+    "source_id": "S-E2-014"
+   },
+   "executives": [
+    {
+     "name": "Eugene Gibney",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-015"
+    },
+    {
+     "name": "Andrew Simkin",
+     "title": "Managing Director - NZ",
+     "source_id": "S-E2-015"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Offers an 'Artificial Intelligence (AI) Readiness Assessment' and an 'Artificial Intelligence (AI) Penetration Test' service.",
+     "source_id": "S-E2-016"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand",
+    "Australia"
+   ],
+   "notes": "Group integrates Quantum Security, ZX Security, Helix Security, Cassini and Cythera."
+  },
+  "be campbell": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Alex Campbell",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-017"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Alex Campbell became CEO in late 2024; Ted Campbell (former CEO) now Chairman."
+  },
+  "birch and waite": {
+   "website": "https://birchandwaite.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 150,
+    "as_of": "2026-11 (website; 'over 150 talented people')",
+    "basis": "D",
+    "source_id": "S-E2-018"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "birchandwaite.com.au redirects to birchandwaite.com."
+  },
+  "carlisle health": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 500,
+    "as_of": "2026-11 (website counter '500+ Staff')",
+    "basis": "D",
+    "source_id": "S-E2-019"
+   },
+   "executives": [
+    {
+     "name": "Amit Yadav",
+     "title": "Chief Executive Officer (CEO)",
+     "source_id": "S-E2-020"
+    },
+    {
+     "name": "Tim Goodman",
+     "title": "IT Director",
+     "source_id": "S-E2-020"
+    },
+    {
+     "name": "Jason Nagy",
+     "title": "Founder and Director",
+     "source_id": "S-E2-020"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Homepage counters: 28+ radiology clinics, 70+ radiologists, 500+ staff."
+  },
+  "circuitwise": {
+   "website": "https://circuitwise.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Serena Ross",
+     "title": "Circuitwise Group Chief Executive (CEO)",
+     "source_id": "S-E2-021"
+    },
+    {
+     "name": "Dimitrije Grasar",
+     "title": "Circuitwise Electronics Chief Executive (CEO)",
+     "source_id": "S-E2-021"
+    },
+    {
+     "name": "Jon Eggins",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E2-021"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Names published in upper case on site (SERENA ROSS etc.). Manufactures at Bella Vista (Sydney); acquired Christchurch-based Assembly Specialists Limited (ASL)."
+  },
+  "cleanaway waste management": {
+   "website": "https://www.cleanaway.com.au/",
+   "revenue": {
+    "value": 3736.7,
+    "currency": "AUD",
+    "unit": "m",
+    "fiscal_year": "FY2026 (June YE)",
+    "basis": "D",
+    "source_id": "S-E2-022",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 9700,
+    "as_of": "2026-11 (website; 'over 9,700+ dedicated people')",
+    "basis": "D",
+    "source_id": "S-E2-023"
+   },
+   "executives": [
+    {
+     "name": "Mark Schubert",
+     "title": "CEO & MD",
+     "source_id": "S-E2-022"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "FY26 results: HSE program deploying 'latest generation AI pedestrian detection system' on yellow gear; Blueprint 2030 2.0 pillar to accelerate growth through investments in technology, automation and data & analytics.",
+     "source_id": "S-E2-022"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Revenue is underlying net revenue (excludes landfill levies), ASX: CWY FY26 results presentation."
+  },
+  "climate friendly": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 100,
+    "as_of": "2026-04 ('more than one hundred specialists')",
+    "basis": "D",
+    "source_id": "S-E2-024"
+   },
+   "executives": [
+    {
+     "name": "Skye Glenday",
+     "title": "CEO and Executive Director",
+     "source_id": "S-E2-024"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Apr 2026: moved from Co-CEO to single-CEO structure; Josh Harris remains a Director. Team grew from 40 to 100+ specialists. 27M+ ACCUs issued to supported projects."
+  },
+  "compass education": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 270,
+    "as_of": "2026-11 (website; '270+ staff in Australia')",
+    "basis": "D",
+    "source_id": "S-E2-025"
+   },
+   "executives": [
+    {
+     "name": "John de la Motte",
+     "title": "Co-Founder, CEO",
+     "source_id": "S-E2-025"
+    },
+    {
+     "name": "Blake Garrett",
+     "title": "Chief Product Officer",
+     "source_id": "S-E2-025"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "United Kingdom",
+    "Ireland"
+   ],
+   "notes": "5,000+ schools and 5M users; launched Ireland 2016 and England 2021; staff figure covers Australia only."
+  },
+  "connetico": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Damian Coyne",
+     "title": "CEO",
+     "source_id": "S-E2-026"
+    },
+    {
+     "name": "Chris Padgett",
+     "title": "CEO & Co-Founder",
+     "source_id": "S-E2-026"
+    },
+    {
+     "name": "David Lee",
+     "title": "CTO & Co-Founder",
+     "source_id": "S-E2-026"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Group delivers 'data and AI' solutions incl. modern data platforms and generative AI; brand Arinco is short for 'Artificial Intelligence Company'.",
+     "source_id": "S-E2-027"
+    }
+   ],
+   "cloud_signals": [
+    {
+     "provider": "AWS",
+     "text": "Cevo is a 'born-in-the-cloud AWS Premier Consulting Partner' and achieved AWS Financial Services Competency.",
+     "source_id": "S-E2-027"
+    },
+    {
+     "provider": "Microsoft Azure",
+     "text": "Arinco is a Microsoft specialised partner; group delivers cloud migration/modernisation leveraging Microsoft and AWS technologies.",
+     "source_id": "S-E2-027"
+    }
+   ],
+   "operating_countries": [],
+   "notes": "About page lists both 'Damian Coyne | CEO' and 'Chris Padgett | CEO & Co-Founder' without brand labels (likely group vs brand CEO)."
+  },
+  "ecoware": {
+   "website": "https://www.ecoware.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "ecoware by PAC Trading; trans-Tasman distribution network in Sydney, Melbourne, Brisbane, Perth, Auckland, Wellington and Christchurch. [website/operating_countries/notes source: S-E2-114]"
+  },
+  "emm consulting": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Liz Webb",
+     "title": "CEO",
+     "source_id": "S-E2-028"
+    },
+    {
+     "name": "Jessica Butts",
+     "title": "Managing Director – Canada",
+     "source_id": "S-E2-029"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "Canada",
+    "New Zealand"
+   ],
+   "notes": "Nine offices across Australia and Canada; Mitchell Daysh partnership in New Zealand."
+  },
+  "endgame analytics": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Oliver Nunn",
+     "title": "Managing Director",
+     "source_id": "S-E2-030"
+    },
+    {
+     "name": "Brett Gebert",
+     "title": "Director of Software Services",
+     "source_id": "S-E2-030"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Price Projection service 'leverages advanced mathematical models and machine learning to generate comprehensive analyses and forecasts'; podcasts on machine learning forecasts for the NEM.",
+     "source_id": "S-E2-031"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "Japan"
+   ],
+   "notes": "Has a Japan Country Head (Hayato Ono); acquired pdView in 2025."
+  },
+  "energy bay": {
+   "website": "https://energybay.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 137,
+    "as_of": "2026-06-30",
+    "basis": "D",
+    "source_id": "S-E2-032"
+   },
+   "executives": [
+    {
+     "name": "Ryan Warburton",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-033"
+    },
+    {
+     "name": "James Doyle",
+     "title": "Chief Commercial Officer (Co-founder)",
+     "source_id": "S-E2-033"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Homepage stats as of 30 Jun 2026: 78 operational embedded networks, 35K meters, 228MWp solar PV, 42MVA BESS, 137 employees across Energy Bay Group."
+  },
+  "estimateone": {
+   "website": "https://estimateone.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Michael Ashcroft",
+     "title": "Joint Founder",
+     "source_id": "S-E2-034"
+    },
+    {
+     "name": "Andrew Ritchie",
+     "title": "Joint Founder",
+     "source_id": "S-E2-034"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "'Quote Analysis. AI-enabled, Estimator-led.' — AI-powered quote analysis included in Builder Business & Enterprise plans (consolidates quotes, flags scope/price discrepancies, generates clarification lists).",
+     "source_id": "S-E2-035"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Rebranded E1 (formerly EstimateOne), founded 2009 Melbourne; site has AU and GB regions; 900+ builders on platform. Current CEO not listed on About page."
+  },
+  "evnex": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Ed Harvey",
+     "title": "Founder & CEO",
+     "source_id": "S-E2-036"
+    },
+    {
+     "name": "Jason Orchard",
+     "title": "Head of Engineering",
+     "source_id": "S-E2-036"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand",
+    "Australia"
+   ],
+   "notes": "HQ 110 Wrights Road, Addington, Christchurch; separate NZ and AU sites; installs chargers throughout AU and NZ."
+  },
+  "evolution surgical": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Jack Lancaster",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-037"
+    },
+    {
+     "name": "Dominic Langford",
+     "title": "Managing Director",
+     "source_id": "S-E2-037"
+    },
+    {
+     "name": "Josh Rubin",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E2-037"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": ""
+  },
+  "firstcape": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Malcolm Jackson",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-038"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand"
+   ],
+   "notes": "Homepage: 3 client-facing businesses (JBWere NZ, Harbour Asset Management, Consilium), 15 offices across NZ, NZ$73B funds under management and advice, 120+ investment advisers. Uses FNZ as long-standing technology/wealth platform provider across businesses."
+  },
+  "fitness and lifestyle": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 6000,
+    "as_of": "2026-11 (website counter '6k+ employees')",
+    "basis": "D",
+    "source_id": "S-E2-039"
+   },
+   "executives": [
+    {
+     "name": "Greg Oliver",
+     "title": "CEO & Managing Director",
+     "source_id": "S-E2-040"
+    },
+    {
+     "name": "Rob Waldron",
+     "title": "Chief Technology & Security Officer",
+     "source_id": "S-E2-040"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [
+    {
+     "provider": "Workday",
+     "text": "Launched Workday Human Capital Management (HCM) across Australia and NZ for 5,000+ team members, replacing legacy systems; Workday Financial Management to follow as part of digital transformation.",
+     "source_id": "S-E2-041"
+    }
+   ],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "Thailand",
+    "Singapore"
+   ],
+   "notes": "Homepage counters: 4 countries, 5 brands, 330+ locations, 585k+ members, 6k+ employees."
+  },
+  "five good friends": {
+   "website": "https://www.fivegoodfriends.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Homepage 'Assisted by AI': 'Our AI plan builder shows you what a help plan could look like with your funding.'",
+     "source_id": "S-E2-042"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Homepage stats: 3 million+ hours of care delivered, 30,000+ visits/month, 9,100+ families helped."
+  },
+  "fmh": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 3000,
+    "as_of": "2026-11 (website counter '3000+ Employees')",
+    "basis": "D",
+    "source_id": "S-E2-043"
+   },
+   "executives": [
+    {
+     "name": "Saul Resnick",
+     "title": "Chief Executive Officer, FMH Group",
+     "source_id": "S-E2-044"
+    },
+    {
+     "name": "Darren Thomas",
+     "title": "Chief Information Officer, FMH Group",
+     "source_id": "S-E2-044"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Homepage counters: 7 companies, 3,000+ employees, ~100,000 m warehousing. Board section still lists Simon Slagter as 'Group CEO | Executive Director' while Leadership section lists Saul Resnick as CEO; board includes SingPost executives (SingPost-owned). Names published in caps."
+  },
+  "forhealth": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 2947,
+    "as_of": "FY2025 (end of FY25, June 2025)",
+    "basis": "D",
+    "source_id": "S-E2-045"
+   },
+   "executives": [
+    {
+     "name": "Andrew Cohen",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-046"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "FY25 Modern Slavery Statement: ~2,947 staff nationally (FT, PT and casual); facilities/services to 1,090+ practitioners. Exec page mentions implementing a new technology platform over next 12 months."
+  },
+  "fusion5": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Deepak Nangia",
+     "title": "Group CEO",
+     "source_id": "S-E2-047"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "30 Oct 2026: Fusion5 named an OpenAI Select Partner for ANZ, giving direct access to OpenAI models and technical capabilities for customers.",
+     "source_id": "S-E2-047"
+    },
+    {
+     "text": "Launched an 'Agent Operations Centre' for AI (agentic AI operations service); publishes AI Operating Model whitepaper and Microsoft Copilot adoption services.",
+     "source_id": "S-E2-048"
+    }
+   ],
+   "cloud_signals": [
+    {
+     "provider": "AWS",
+     "text": "AWS listed as a strategic partner and cloud platform offered (cloud advisory, engineering, migration).",
+     "source_id": "S-E2-048"
+    },
+    {
+     "provider": "Microsoft Azure",
+     "text": "Microsoft strategic partner offering Azure, Dynamics 365 and Microsoft Copilot.",
+     "source_id": "S-E2-048"
+    },
+    {
+     "provider": "Oracle Cloud Infrastructure",
+     "text": "Oracle Cloud Infrastructure listed among cloud platforms offered.",
+     "source_id": "S-E2-048"
+    }
+   ],
+   "operating_countries": [
+    "New Zealand",
+    "Australia"
+   ],
+   "notes": ""
+  },
+  "george clinical": {
+   "website": "https://emeraldclinical.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1000,
+    "as_of": "2026-10 ('more than 1,000 professionals' after Hongyi acquisition)",
+    "basis": "D",
+    "source_id": "S-E2-049"
+   },
+   "executives": [
+    {
+     "name": "Michael Stibilj",
+     "title": "Chief Executive Officer (effective 1 October 2026)",
+     "source_id": "S-E2-049"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "George Clinical rebranded as Emerald Clinical Trials in 2025 (georgeclinical.com redirects to emeraldclinical.com). After acquiring Hongyi Clinical Development Services: 1,000+ professionals across 40+ countries and 70+ locations."
+  },
+  "gull new zealand": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand"
+   ],
+   "notes": "About page: 90 million litre terminal at Mount Maunganui (built 1998); 122+ sites across NZ; sells 500+ megalitres of fuel a year (~8% market share). [website/operating_countries/notes source: S-E2-115]"
+  },
+  "healthe care": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 4600,
+    "as_of": "2026-11 (website counter '4,600 Staff')",
+    "basis": "D",
+    "source_id": "S-E2-050"
+   },
+   "executives": [
+    {
+     "name": "Matt Hanrahan",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-051"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Homepage: 17 hospitals and facilities (NSW, VIC, TAS), 4,600 staff, 1,500 hospital beds, 3,600 accredited doctors; site carries FAQs for Healthscope staff/VMOs (transferred hospitals)."
+  },
+  "healthia": {
+   "website": "https://healthia.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "About: 'Australia and New Zealand’s largest allied health network'; listed ASX Sep 2018, hit 300 clinics Feb 2022, delisted 11 Dec 2023. [website/operating_countries/notes source: S-E2-116]"
+  },
+  "heritage lifecare": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Brent Pattison",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-052"
+    },
+    {
+     "name": "Tamsin Renwick",
+     "title": "Chief Strategy and Transformation Officer (leads technology and innovation)",
+     "source_id": "S-E2-052"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand"
+   ],
+   "notes": "Brent Pattison joined as CEO in 2025 (ex-CEO Oceania). Homes and villages across NZ housing 2,200+ residents."
+  },
+  "herron todd white": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Peter Maloney",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-053"
+    },
+    {
+     "name": "Jesse Dumoff",
+     "title": "Chief Information Officer",
+     "source_id": "S-E2-053"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": ""
+  },
+  "icon": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "United Kingdom"
+   ],
+   "notes": "Now branded 'Icon Oncology Group'; homepage: care 'across Australia, New Zealand, Asia and the United Kingdom'. Site returned HTTP 403 to curl (homepage content only). [website/operating_countries/notes source: S-E2-117]"
+  },
+  "infomedia": {
+   "website": "https://www.infomedia.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Products include 'Microcat AI' (automatic validation of part numbers in repair estimates/orders), AI Assistants / Intelligence Centre and Intellegam Voice Assistant; About: 'Our innovative SaaS, DaaS, and AI solutions…' and AI-powered knowledge-management tools.",
+     "source_id": "S-E2-054"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "About page: 35+ years, 250K users, 186 countries, 50 OEM brands, 40+ languages. Acquired Veact (per homepage news)."
+  },
+  "inova pharmaceuticals": {
+   "website": "https://inovapharma.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Shumit Kapoor",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-055"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Singapore",
+    "Australia",
+    "Egypt",
+    "Hong Kong",
+    "Indonesia",
+    "Ireland",
+    "Japan",
+    "Malaysia",
+    "New Zealand",
+    "Philippines",
+    "South Africa",
+    "Switzerland",
+    "Thailand",
+    "United Arab Emirates"
+   ],
+   "notes": "Global head office in Singapore; offices in 14 markets; products available in 75 markets."
+  },
+  "intellihub": {
+   "website": "https://www.intellihub.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 498,
+    "as_of": "FY2023-24 (Modern Slavery Statement; 'over 498 people')",
+    "basis": "D",
+    "source_id": "S-E2-056"
+   },
+   "executives": [
+    {
+     "name": "Wes Ballantine",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-057"
+    },
+    {
+     "name": "Jonathan Hammond",
+     "title": "Chief Executive Officer, New Zealand",
+     "source_id": "S-E2-057"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [
+    {
+     "provider": "unspecified",
+     "text": "Modern Slavery Statement: 'Through our cloud-based DER (Distributed Energy Resources) software we provide the control and data management required for VPP participation' (no provider named).",
+     "source_id": "S-E2-056"
+    }
+   ],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Homepage: #1 smart metering provider in ANZ, 3.4 million advanced meters under management, 40,000+ new smart meters installed per month (2025), 50+ energy retailers. Acquired Taggle (digital water). Offices Sydney, Melbourne, Brisbane, Auckland, Hamilton, Tauranga."
+  },
+  "jaybro": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Paul Dumbrell",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-058"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Group site jaybrogroup.com.au: 30+ years supplying infrastructure industry across Australia and New Zealand."
+  },
+  "johns lyng": {
+   "website": null,
+   "revenue": {
+    "value": 1179.9,
+    "currency": "AUD",
+    "unit": "m",
+    "fiscal_year": "FY2025 (June YE)",
+    "basis": "D",
+    "source_id": "S-E2-059",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 2600,
+    "as_of": "FY2025 ('over 2,600 employees')",
+    "basis": "D",
+    "source_id": "S-E2-059"
+   },
+   "executives": [
+    {
+     "name": "Scott Didier AM",
+     "title": "CEO Johns Lyng Group",
+     "source_id": "S-E2-059"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "United States"
+   ],
+   "notes": "FY25 Modern Slavery Statement (approved 12 Dec 2025): group revenue FY25 $1,179.9M; 2,600+ employees and 16,000+ subcontractors; Sherwood Bid Co (PEP-controlled) acquired 100% after Oct 2025 scheme vote. 52+ offices in Australia; Johns Lyng USA HQ Denver."
+  },
+  "junior adventures": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Gael",
+     "title": "Group CEO (appointed February 2024; first name only published)",
+     "source_id": "S-E2-060"
+    },
+    {
+     "name": "Melinda",
+     "title": "CEO Australia (first name only published)",
+     "source_id": "S-E2-060"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "United Kingdom",
+    "Ireland",
+    "New Zealand"
+   ],
+   "notes": "Site publishes leadership by first name only. Separate leadership teams for Australia, UK, Ireland and New Zealand; brands include OSHClub, Helping Hands Network."
+  },
+  "laurent": {
+   "website": "https://www.laurent.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 500,
+    "as_of": "2026-11 (website; 'over 500 hardworking employees')",
+    "basis": "D",
+    "source_id": "S-E2-061"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Laurent Bakery: 16 retail locations across Melbourne plus wholesale."
+  },
+  "lms energy": {
+   "website": "https://www.lms.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 300,
+    "as_of": "2025-12 (Modern Slavery Statement; '~300')",
+    "basis": "D",
+    "source_id": "S-E2-062"
+   },
+   "executives": [
+    {
+     "name": "James McLeay",
+     "title": "Co-Chief Executive Officer",
+     "source_id": "S-E2-063"
+    },
+    {
+     "name": "Matthew Falzon",
+     "title": "Co-Chief Executive Officer",
+     "source_id": "S-E2-063"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "United States"
+   ],
+   "notes": "Homepage: 70+ sites capturing methane (68 in Australia); 70 Mt CO2e abated since 1996."
+  },
+  "made": {
+   "website": "https://www.madegroup.com.au/",
+   "revenue": {
+    "value": 300,
+    "currency": "EUR",
+    "unit": "m",
+    "fiscal_year": "FY2026 (June YE)",
+    "basis": "R",
+    "source_id": "S-E2-064",
+    "confidence": "medium"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Amanda Butler",
+     "title": "MADE Group Chief Executive Officer",
+     "source_id": "S-E2-064"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Danone release (Nov 2026, completion of acquisition): 'sales of more than €300 million for the fiscal year ending June 2026' (lower bound); significant presence in Australia, New Zealand and Southeast Asia. Brands incl. high-protein RTD, gut-health yoghurts, coconut products (e.g. Cocobella, Rokeby). Website madegroup.com.au resolves (title \"theMADEgroup.\", minimal content)."
+  },
+  "magentus": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Rachael Powell",
+     "title": "CEO",
+     "source_id": "S-E2-065"
+    },
+    {
+     "name": "Damon Pezaro",
+     "title": "Chief Product Officer",
+     "source_id": "S-E2-065"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Magentus enabled integration of AI into radiology at Dartford and Gravesham NHS Trust, integrating Behold.ai's red dot prioritisation with its RIS workflow; UK customer survey: 85% highlighted benefit of AI integration with RIS.",
+     "source_id": "S-E2-066"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "United Kingdom"
+   ],
+   "notes": "Separate MDs for Clinical Diagnostics EMEA and APAC; site regions UK & Europe, Australia & NZ."
+  },
+  "mason stevens": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 80,
+    "as_of": "2026-11 (website; 'Over 80 staff nationally')",
+    "basis": "D",
+    "source_id": "S-E2-067"
+   },
+   "executives": [
+    {
+     "name": "Tim Yule",
+     "title": "Chief Executive Officer & Executive Director",
+     "source_id": "S-E2-067"
+    },
+    {
+     "name": "Vien Luong",
+     "title": "Chief Platform Officer",
+     "source_id": "S-E2-067"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": ""
+  },
+  "metlifecare": {
+   "website": null,
+   "revenue": {
+    "value": 270.7,
+    "currency": "NZD",
+    "unit": "m",
+    "fiscal_year": "FY2026 (June YE)",
+    "basis": "D",
+    "source_id": "S-E2-068",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 2500,
+    "as_of": "FY2026 (annual report '~2,500 Employees')",
+    "basis": "D",
+    "source_id": "S-E2-068"
+   },
+   "executives": [
+    {
+     "name": "Earl Gasparich",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-068"
+    },
+    {
+     "name": "Tim Aynsley",
+     "title": "Chief Information Officer",
+     "source_id": "S-E2-068"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Annual Report 2026: four-pillar AI framework incl. deploying AI assistants for staff and piloting AI clinical scribe 'Heidi' in care, producing real-time records.",
+     "source_id": "S-E2-068"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand"
+   ],
+   "notes": "Revenue is operating revenue (up 11.4% to NZ$270.7m) per Chair & CEO report; owner EQT."
+  },
+  "microgrid power": {
+   "website": "https://www.microgridpower.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "100% Australian owned and operated renewable energy technology and retail electricity provider (solar microgrids, behind-the-meter PPAs); Microgrid Power Group ABN 93 628 991 131. [website/operating_countries/notes source: S-E2-118]"
+  },
+  "modern star": {
+   "website": "https://www.modernstar.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Karen Bozic",
+     "title": "Group Chief Executive Officer",
+     "source_id": "S-E2-069"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Karen Bozic joined as CEO in 2025; brands Modern Teaching Aids, Zart, Kesco, CleverPatch; Modern Brands toy distribution; has a GM Modern Star New Zealand. modernstar.com.au redirects to modernstar.com."
+  },
+  "navitas": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 5000,
+    "as_of": "FY2025 (Impact Report; 'nearly 5000 staff members')",
+    "basis": "D",
+    "source_id": "S-E2-070"
+   },
+   "executives": [
+    {
+     "name": "Scott Jones",
+     "title": "Group Chief Executive Officer",
+     "source_id": "S-E2-071"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Impact Report FY25: ACAP (Navitas) introduced an AI-powered Careers and Employability Assistant, 'Ebi', for students.",
+     "source_id": "S-E2-070"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "Canada",
+    "Germany",
+    "Indonesia",
+    "New Zealand",
+    "Netherlands",
+    "Singapore",
+    "Sri Lanka",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States"
+   ],
+   "notes": "About page: 100+ colleges and campuses across 18 countries; country list is the site's study-destinations menu. Headcount is 'nearly 5000'."
+  },
+  "new zealand health": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 10000,
+    "as_of": "2026-11 (website; 'team of over 10,000')",
+    "basis": "D",
+    "source_id": "S-E2-072"
+   },
+   "executives": [
+    {
+     "name": "Mike Peters",
+     "title": "Chief Executive",
+     "source_id": "S-E2-073"
+    },
+    {
+     "name": "Peter Radich",
+     "title": "Chief Digital Officer",
+     "source_id": "S-E2-073"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand"
+   ],
+   "notes": "Supports over 30,000 people across NZ (home and community health, disability, wellbeing)."
+  },
+  "nitro software": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Product suite includes Nitro Smart Redact ('powered by Nitro AI'), Nitro Automate (intelligent document processing across AI agents and workflows), a Knowledge Assistant AI (beta) and 'Nitro MCP with Claude' integration.",
+     "source_id": "S-E2-074"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "United States",
+    "Australia"
+   ],
+   "notes": "About page: hubs across North America, Europe and Australia; customers in 190 countries; serves 67%+ of the Fortune 500; San Francisco address listed."
+  },
+  "opal healthcare": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 22600,
+    "as_of": "CY2025 (Modern Slavery Statement; 'approximately 22,600 team members')",
+    "basis": "D",
+    "source_id": "S-E2-075"
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Website hosts an AI assistant ('Your AI Assistant… I’m Frankie') that helps visitors find a Care Community, explains care types and costs, and points to careers.",
+     "source_id": "S-E2-076"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "2025 MSS: ~78% of team members in clinical/nursing/resident-facing roles; all group companies operate in Australia only."
+  },
+  "pageup": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Eric Lochner",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-077"
+    },
+    {
+     "name": "Brad Barnett",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E2-077"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Markets an 'AI-powered talent acquisition platform' incl. PageUp AI, 'Paige Agentic AI' (agentic hiring assistant, named a 2026 Top HR Product of the Year) and an AI 'Candidate Agent' for career sites.",
+     "source_id": "S-E2-078"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "About: suite used by organisations across North America, Europe and Asia-Pacific (includes eArcu and Clinch)."
+  },
+  "partnered health": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1250,
+    "as_of": "CY2025 (Modern Slavery Statement, period 1 Jan–31 Dec 2025)",
+    "basis": "D",
+    "source_id": "S-E2-079"
+   },
+   "executives": [
+    {
+     "name": "Dr Malcolm Parmenter",
+     "title": "Managing Director/CEO",
+     "source_id": "S-E2-079"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "MSS approved 18 June 2026; business units Corporate Health and Primary Care (medical centres)."
+  },
+  "pickles auctions": {
+   "website": "https://www.pickles.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 850,
+    "as_of": "2026-11 (website; 'over 850 specialist employees')",
+    "basis": "D",
+    "source_id": "S-E2-080"
+   },
+   "executives": [
+    {
+     "name": "Bruce Maclennan",
+     "title": "CEO",
+     "source_id": "S-E2-081"
+    },
+    {
+     "name": "Simon Meyrick",
+     "title": "Chief Digital Officer (Technology, Marketing, Data & Analytics, Innovation)",
+     "source_id": "S-E2-081"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Since 1964; national branch footprint; employee figure relates to Australia."
+  },
+  "propertyme": {
+   "website": "https://www.propertyme.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Brian Donn",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-082"
+    },
+    {
+     "name": "Richard Banks",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E2-082"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "'Introducing AiMe, industry-leading AI, built into the PropertyMe platform' — AiMe Connect, Reply with AiMe, AiMe Comply; 'AI-powered productivity built into every workflow'.",
+     "source_id": "S-E2-083"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Homepage: 35,000+ real estate professionals; 1.9 million properties managed across Australia and New Zealand."
+  },
+  "pushpay": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Kenny Wyatt",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-084"
+    },
+    {
+     "name": "Gruia Pitigoi-Aron",
+     "title": "Chief Product Officer",
+     "source_id": "S-E2-084"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Offers 'AI Solutions for Churches' product line and a free AI Policy Generator for churches.",
+     "source_id": "S-E2-085"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Founded 2012 in Auckland; 14,000+ churches; acquired Nurture (pastoral care platform)."
+  },
+  "qantm intellectual property": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Gerard Delaney",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-086"
+    },
+    {
+     "name": "Andrew Pritchett",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E2-086"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Group offers an 'AI-Powered IP Management' platform that enhances strategic portfolio control and decision-making for IP professionals.",
+     "source_id": "S-E2-086"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "Malaysia",
+    "Singapore"
+   ],
+   "notes": "Acquired 100% of Henry Goh Sdn Bhd and Henry Goh (S) Pte Ltd (Malaysia/Singapore); business development presence in Japan, China and Korea. Claire Foggo listed as 'CEO & Co-Founder' (Auckland), likely of an NZ unit."
+  },
+  "retail zoo": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 10000,
+    "as_of": "2026-11 (website; '10,000+ Team Members', likely incl. franchise network)",
+    "basis": "D",
+    "source_id": "S-E2-087"
+   },
+   "executives": [
+    {
+     "name": "Chris Garlick",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-087"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Homepage: 1,000+ stores in 13 countries; brands Boost Juice, Betty’s Burgers, Salsas; franchise model."
+  },
+  "rex software": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 300,
+    "as_of": "2026-11 (website; 'a team of over 300')",
+    "basis": "D",
+    "source_id": "S-E2-088"
+   },
+   "executives": [
+    {
+     "name": "Davin Miller",
+     "title": "CEO",
+     "source_id": "S-E2-088"
+    },
+    {
+     "name": "Liron Nehmadi",
+     "title": "Chief Product & Technology Officer",
+     "source_id": "S-E2-088"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Positions as 'AI-first real estate software'; Rex AI ('Purposeful Real Estate AI') and AI Assist features within the CRM.",
+     "source_id": "S-E2-089"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "United Kingdom"
+   ],
+   "notes": ""
+  },
+  "rite bite": {
+   "website": "https://ritebitegroup.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "James Ajaka",
+     "title": "CEO, Darrell Lea (Rite Bite Group business)",
+     "source_id": "S-E2-090"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "United States"
+   ],
+   "notes": "Homepage: 'Over 600 employees across Australia, NZ and USA'; Sydney (Ingleburn) factory described as largest liquorice manufacturing site in the world. Exec title is Darrell Lea CEO per news item; group CEO not separately listed."
+  },
+  "scyne advisory": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "John Ball",
+     "title": "Chief Executive Officer (joined 5 November 2024)",
+     "source_id": "S-E2-091"
+    },
+    {
+     "name": "GARY DENMAN",
+     "title": "Chief AI Officer",
+     "source_id": "S-E2-091"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Leadership team includes a Chief AI Officer (Gary Denman); publishes 'AI Jump Start' guidance on AI adoption and AI governance and AI insights for public-sector clients.",
+     "source_id": "S-E2-091"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Name 'GARY DENMAN' published in capitals. About page still also carries an outdated Interim CEO bio (Richard Gwilym)."
+  },
+  "soprano design": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 240,
+    "as_of": "FY2025 (Modern Slavery Statement approved 3 Dec 2025; 'approximately 240 employees worldwide')",
+    "basis": "D",
+    "source_id": "S-E2-110"
+   },
+   "executives": [
+    {
+     "name": "Dr. Richard Favero, Ph. D.",
+     "title": "Founder & Executive Chairman",
+     "source_id": "S-E2-092"
+    },
+    {
+     "name": "Mohamed Odah",
+     "title": "Chief Technical Officer",
+     "source_id": "S-E2-092"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Offers an 'AI Chatbot' product and conversational AI guidance ('From Friction to Flow: How Brands Are Using Conversational AI to Improve CX').",
+     "source_id": "S-E2-093"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "United Kingdom",
+    "Belgium",
+    "Spain",
+    "Romania",
+    "United States",
+    "Brazil",
+    "Colombia",
+    "Chile",
+    "Singapore",
+    "Malaysia",
+    "Philippines"
+   ],
+   "notes": "About page offices: Europe (Manchester, Brussels, Barcelona, Cluj-Napoca, Bucharest), North America (Seattle, Atlanta, Dallas, San Diego), South America (Sao Paulo, Medellin, Bogotá, Santiago), Asia (Singapore, Kuala Lumpur, Manila), ANZ (Sydney, Melbourne, Auckland)."
+  },
+  "southern star research": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Lloyd Prescott",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-094"
+    },
+    {
+     "name": "Dr Tracey Frear",
+     "title": "Director & Founder",
+     "source_id": "S-E2-094"
+    },
+    {
+     "name": "Pramod Kashid",
+     "title": "Managing Director – Asia",
+     "source_id": "S-E2-094"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "stand": {
+   "website": "https://www.standforestry.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Marcus Musson",
+     "title": "Stand Forestry COO",
+     "source_id": "S-E2-095"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand",
+    "Australia"
+   ],
+   "notes": "Stand Forestry formed by merger of PF Olsen (NZ & AU) and Forest360; legacy sites still operate. Stand group CEO not stated on the holding page (PF Olsen's own site lists Ross Larcombe as PF Olsen CEO; PF Olsen pre-merger had 180+ staff across NZ and AU)."
+  },
+  "storypark": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 100,
+    "as_of": "2026-11 (website; 'A global team of over 100 people')",
+    "basis": "D",
+    "source_id": "S-E2-096"
+   },
+   "executives": [
+    {
+     "name": "Jamie MacDonald",
+     "title": "CEO, founder, board of directors",
+     "source_id": "S-E2-096"
+    },
+    {
+     "name": "Ben Salt",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E2-096"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "'Storypark Assist' (AI at Storypark) helps educators document, reflect on and communicate children’s learning; site publishes a Responsible AI page.",
+     "source_id": "S-E2-097"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "11,850+ early childhood services and 1.1M+ family members use Storypark."
+  },
+  "symbos": {
+   "website": "https://symbos.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 2000,
+    "as_of": "2026-11 (website counter '2000+ staff worldwide across five delivery locations')",
+    "basis": "D",
+    "source_id": "S-E2-098"
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Homepage positioning: 'Innovative, Digitally-Powered Solutions | AI-led human experiences.'",
+     "source_id": "S-E2-098"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "Philippines",
+    "Fiji",
+    "South Africa",
+    "United Kingdom"
+   ],
+   "notes": "Counter values read from page data attributes (30+ years, 250+ clients, 12+ yrs avg tenure, 50+ awards, 2000+ staff). symbos.com.au redirects to symbos.com. 2025 MSS: Symbos TopCo HQ Victoria; operates in Australia, NZ, Fiji, Philippines and UK (website delivery locations list South Africa instead of UK). [MSS source: S-E2-119]"
+  },
+  "tdg environmental": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Jochen Behr",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-099"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Established 1989; services across NSW, VIC, QLD, SA and NZ (Auckland, Whangarei, Wellington, South Island); offers UtilityTrack GIS asset mapping."
+  },
+  "team global express": {
+   "website": "https://teamglobalexp.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 8500,
+    "as_of": "2026-11 (website; 'employ over 8,500 people')",
+    "basis": "D",
+    "source_id": "S-E2-100"
+   },
+   "executives": [
+    {
+     "name": "Christine Holgate AM",
+     "title": "Group Executive Chair",
+     "source_id": "S-E2-101"
+    },
+    {
+     "name": "Jim Kafanelis",
+     "title": "Chief Executive Officer - Freight",
+     "source_id": "S-E2-101"
+    },
+    {
+     "name": "Lachlan Powell",
+     "title": "Chief Executive Officer - Parcels",
+     "source_id": "S-E2-101"
+    },
+    {
+     "name": "Danny Gravell",
+     "title": "Chief Innovation Officer",
+     "source_id": "S-E2-101"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "About: 8,500+ employees, 5,000+ delivery partners, 650+ sites. teamglobalexp.com is the live domain (www variant redirected to an unresolvable http host)."
+  },
+  "teeg": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Sonaal Chopra",
+     "title": "Group CEO",
+     "source_id": "S-E2-102"
+    },
+    {
+     "name": "Anhul Chauhan",
+     "title": "Group Managing Director",
+     "source_id": "S-E2-102"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "Singapore",
+    "Indonesia",
+    "Philippines",
+    "India",
+    "Vietnam"
+   ],
+   "notes": "Our Story: 350+ family entertainment centres in 7 countries (Timezone, Kingpin, Zone Bowling, Play 'N' Learn); JV partners in Indonesia, Philippines, Vietnam; TEEG owns 100% of Indonesia business since Apr 2023."
+  },
+  "tgi sport": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 370,
+    "as_of": "2026-11 (website counter '370+ Total Employees Globally')",
+    "basis": "D",
+    "source_id": "S-E2-103"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "About counters: 3,500 events/year, 20 city presence, 150+ international clients, 370+ employees, 50+ countries operated in."
+  },
+  "tsa riley": {
+   "website": null,
+   "revenue": {
+    "value": 240,
+    "currency": "AUD",
+    "unit": "m",
+    "fiscal_year": "FY2026 (June YE)",
+    "basis": "D",
+    "source_id": "S-E2-104",
+    "confidence": "medium"
+   },
+   "employees": {
+    "value": 1000,
+    "as_of": "FY2026 ('approximately 1,000 employees globally')",
+    "basis": "D",
+    "source_id": "S-E2-104"
+   },
+   "executives": [
+    {
+     "name": "Andrew Tompson",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-105"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "Canada",
+    "New Zealand",
+    "United Kingdom",
+    "Ireland"
+   ],
+   "notes": "FY26 Modern Slavery Statement: group-wide ~1,000 employees and 'annual revenue of approximately $240m' (approximate; currency assumed AUD as Australian statement). Locations also include South East Asia; D2 rebranded as TSA Riley."
+  },
+  "up education": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Mark Rushworth",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-106"
+    },
+    {
+     "name": "Tessa Tierney",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E2-106"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand",
+    "Australia"
+   ],
+   "notes": "About: leading private education provider across Australia and New Zealand (incl. university pathway programs and online learning)."
+  },
+  "vetpartners": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 5000,
+    "as_of": "2026-11 (website; 'community of 5000+ passionate people')",
+    "basis": "D",
+    "source_id": "S-E2-107"
+   },
+   "executives": [
+    {
+     "name": "Sinead Ryan",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E2-107"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "Singapore"
+   ],
+   "notes": "1,000+ vets in 270+ practices and specialty hospitals across Australia, NZ and Singapore."
+  },
+  "waste services": {
+   "website": "https://wsgrp.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "David Surveyor",
+     "title": "Chief Executive Officer, WSG",
+     "source_id": "S-E2-108"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Waste Services Group (WSG); wasteservicesgroup.com.au redirects to wsgrp.com.au."
+  },
+  "legend": {
+   "website": "https://www.legend.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 300,
+    "as_of": "2026-11 (sponsor portfolio page; 'over 300 people')",
+    "basis": "R",
+    "source_id": "S-E2-120"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "Adamantem portfolio page: employs 300+ people across Australia and New Zealand in manufacturing facilities, testing labs, offices and warehouses; 30,000+ SKUs. Listed website legendcorp.com.au unreachable; sponsor links legend.com.au."
+  },
+  "edge zero": {
+   "website": "https://edgezero.co/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Richard McIndoe",
+     "title": "Executive chairman",
+     "source_id": "S-E2-121"
+    },
+    {
+     "name": "Nathan Oxley",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E2-121"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "EdgeConnected Platform provides real-time tracking and predictive analytics for low-voltage grid data.",
+     "source_id": "S-E2-122"
+    }
+   ],
+   "cloud_signals": [
+    {
+     "provider": "AWS",
+     "text": "EdgeConnected Platform: 'Unify all your data with real-time tracking and predictive analytics hosted on the AWS Cloud.'",
+     "source_id": "S-E2-122"
+    }
+   ],
+   "operating_countries": [],
+   "notes": "Listed domain edgezero.com.au is parked; sponsor (Adamantem) links edgezero.co. Australia-based with global engineering/software team; markets to US utility segments (IOUs, munis/coops)."
+  },
+  "nak hair": {
+   "website": "https://nakhair.com.au/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Listed www.nakhair.com resets connections; sponsor (Adamantem) portfolio page links nakhair.com.au, which serves the NAK Hair store. [website source: sponsor page]"
+  },
+  "fantastic furniture": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 1000,
+    "as_of": "2026-05 (sponsor release; 'employing more than 1,000 people')",
+    "basis": "R",
+    "source_id": "S-E2-125"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia"
+   ],
+   "notes": "Allegro release (4 May 2026): 85 stores, four distribution centres, 1,000+ employees, omni-channel platform; company site is a JS-only app (no text via curl)."
+  },
+  "agright": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand"
+   ],
+   "notes": "PEP Secure Assets page: 'industry-leading poultry grower in Australia and New Zealand' with in-house design & construct; facilities to be powered by renewables (solar and battery). PEP investment July 2022 (SAF I). No company website found. [source: S-E2-126]"
+  },
+  "sg fleet": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "Australia",
+    "New Zealand",
+    "United Kingdom"
+   ],
+   "notes": "PEP page: integrated mobility, fleet management and leasing across Australia, NZ and UK; established 2004; PEP public-to-private April 2025. sgfleet.com root loops redirects; /au works. [source: S-E2-127]"
+  },
+  "tenpeaks data centres": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "PEP: TenPeaks is 'designing developments to support high-density, next-generation cloud and AI workloads' and supports NZ demand for cloud computing and artificial intelligence; targets 100% renewable electricity.",
+     "source_id": "S-E2-126"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "New Zealand"
+   ],
+   "notes": "PEP investment January 2026 (Secure Assets fund II). Company site tenpeaks.co.nz is a JS-only app."
+  }
+ },
+ "sources": [
+  {
+   "source_id": "S-E2-001",
+   "url": "https://abanohealthcare.com/about-us/what-we-do/",
+   "title": "What We Do | Abano Healthcare Group",
+   "publisher": "Abano Healthcare",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-002",
+   "url": "https://abanohealthcare.com/about-us/our-team/",
+   "title": "Our Team | Abano Healthcare Group",
+   "publisher": "Abano Healthcare",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-003",
+   "url": "https://www.advancednavigation.com/about/",
+   "title": "Global Manufacturer of Navigation Systems | Advanced Navigation (About)",
+   "publisher": "Advanced Navigation",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-004",
+   "url": "https://advaraheartcare.com/about-us/",
+   "title": "About Advara HeartCare - Australia's Largest Cardiology Provider",
+   "publisher": "Advara HeartCare",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-005",
+   "url": "https://www.airlockdigital.com/leadership",
+   "title": "The Airlock Digital Leadership Team",
+   "publisher": "Airlock Digital",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-006",
+   "url": "https://www.airlockdigital.com/airlock-blog/v7.1-native-application-control-for-your-agentic-ai-workforce",
+   "title": "Airlock Digital v7.1: Native Application Control for Your Agentic AI Workforce",
+   "publisher": "Airlock Digital",
+   "date_published": "2026-11-17",
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E2-007",
+   "url": "https://www.fitnesspassport.com.au/about/",
+   "title": "About - Fitness Passport",
+   "publisher": "Fitness Passport",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-008",
+   "url": "https://www.apiam.com.au/about/",
+   "title": "About | Apiam Animal Health",
+   "publisher": "Apiam Animal Health",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-009",
+   "url": "https://www.apiam.com.au/",
+   "title": "Apiam Animal Health | Veterinary Clinics Across Australia (homepage news)",
+   "publisher": "Apiam Animal Health",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-010",
+   "url": "https://apm.net.au/apm-group/leadership-and-governance",
+   "title": "Leadership & Governance | APM",
+   "publisher": "APM",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-011",
+   "url": "https://www.aspenpharma.com.au/",
+   "title": "Aspen Pharmacare Australia (homepage)",
+   "publisher": "Aspen Pharmacare Australia",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-012",
+   "url": "https://www.ausvenueco.com.au/about/",
+   "title": "Learn More About Australian Venue Co - 200+ Venues Australia-Wide",
+   "publisher": "Australian Venue Co",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-013",
+   "url": "https://www.ausvenueco.com.au/our-team/",
+   "title": "Executive Team | Australian Venue Co.",
+   "publisher": "Australian Venue Co",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-014",
+   "url": "https://www.bastionsecurity.co.nz/about-us",
+   "title": "About Us – NZ's Trusted Cybersecurity Experts | Bastion Security",
+   "publisher": "Bastion Security",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-015",
+   "url": "https://www.bastionsecurity.co.nz/leadership",
+   "title": "Meet Our Cybersecurity Leadership Team | Bastion Security",
+   "publisher": "Bastion Security",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-016",
+   "url": "https://www.bastionsecurity.co.nz/",
+   "title": "Bastion Security | New Zealand's Leading Cybersecurity Experts",
+   "publisher": "Bastion Security",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-017",
+   "url": "https://www.becampbell.com.au/about-us/team/",
+   "title": "Our Team | BE Campbell",
+   "publisher": "BE Campbell",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-018",
+   "url": "https://birchandwaite.com/about-us/careers/",
+   "title": "Careers – Birch & Waite",
+   "publisher": "Birch & Waite",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-019",
+   "url": "https://carlislehealth.com.au/",
+   "title": "Carlisle Health – Building a Medical Imaging Network",
+   "publisher": "Carlisle Health",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-020",
+   "url": "https://carlislehealth.com.au/our-team/",
+   "title": "Our Team – Carlisle Health",
+   "publisher": "Carlisle Health",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-021",
+   "url": "https://circuitwise.com.au/about-circuitwise/",
+   "title": "About Circuitwise - Circuitwise Electronics Manufacturing",
+   "publisher": "Circuitwise",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-022",
+   "url": "https://cleanaway.bynder.com/asset/d186934f-7d52-4fd8-878c-e2e0891ed18e/FY26-Full-Year-Results-Investor-Presentation-Slides.pdf",
+   "title": "Cleanaway FY26 Full Year Results Investor Presentation - Slides",
+   "publisher": "Cleanaway Waste Management Ltd (ASX: CWY)",
+   "date_published": "2026-08",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-023",
+   "url": "https://www.cleanaway.com.au/our-company",
+   "title": "Our Company | Cleanaway",
+   "publisher": "Cleanaway",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-024",
+   "url": "https://www.climatefriendly.com/news/changes-to-climate-friendlys-leadership-structure-to-support-growth-and-impact/",
+   "title": "Changes to Climate Friendly’s leadership structure to support growth and impact",
+   "publisher": "Climate Friendly",
+   "date_published": "2026-04-21",
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E2-025",
+   "url": "https://www.compass.education/about-compass/",
+   "title": "About Compass | Compass Education AU",
+   "publisher": "Compass Education",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-026",
+   "url": "https://connetico.com/about-us/",
+   "title": "About Us – Connetico",
+   "publisher": "Connetico",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-027",
+   "url": "https://connetico.com/",
+   "title": "Connetico (homepage)",
+   "publisher": "Connetico",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-028",
+   "url": "https://www.emmconsulting.com.au/about/our-company/leadership",
+   "title": "Leadership | EMM Consulting",
+   "publisher": "EMM Consulting",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-029",
+   "url": "https://www.emmconsulting.com.au/",
+   "title": "Home | EMM Consulting (news)",
+   "publisher": "EMM Consulting",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-030",
+   "url": "https://www.endgameanalytics.com.au/about/team/",
+   "title": "Team - Endgame Analytics",
+   "publisher": "Endgame Analytics",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-031",
+   "url": "https://www.endgameanalytics.com.au/",
+   "title": "Home - Endgame Analytics",
+   "publisher": "Endgame Analytics",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-032",
+   "url": "https://energybay.com/",
+   "title": "Energy Bay (homepage)",
+   "publisher": "Energy Bay",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-033",
+   "url": "https://energybay.com/about-us/",
+   "title": "About Us - Energy Bay",
+   "publisher": "Energy Bay",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-034",
+   "url": "https://estimateone.com/about-us/",
+   "title": "About E1 - E1 (EstimateOne)",
+   "publisher": "E1 (EstimateOne)",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-035",
+   "url": "https://estimateone.com/quote-analysis-ai/",
+   "title": "Quote Analysis (AI) | E1 (EstimateOne)",
+   "publisher": "E1 (EstimateOne)",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-036",
+   "url": "https://www.evnex.com/nz/about",
+   "title": "The leading smart EV charging company | Evnex (About)",
+   "publisher": "Evnex",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-037",
+   "url": "https://evolutionsurgical.com.au/our-team/",
+   "title": "Our Team - Evolution Surgical",
+   "publisher": "Evolution Surgical",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-038",
+   "url": "https://www.firstcape.co.nz/our-people",
+   "title": "Our people | FirstCape",
+   "publisher": "FirstCape",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-039",
+   "url": "https://www.fitlg.com/",
+   "title": "Fitness & Lifestyle Group (homepage)",
+   "publisher": "Fitness & Lifestyle Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-040",
+   "url": "https://www.fitlg.com/about",
+   "title": "About Us - Fitness and Lifestyle Group",
+   "publisher": "Fitness & Lifestyle Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-041",
+   "url": "https://www.fitlg.com/blog-posts/flg-unifies-people-systems-with-workday-hcm-launch",
+   "title": "FLG unifies people systems with Workday HCM launch",
+   "publisher": "Fitness & Lifestyle Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E2-042",
+   "url": "https://www.fivegoodfriends.com.au/",
+   "title": "Home Care Providers for Aged Care & NDIS | Five Good Friends",
+   "publisher": "Five Good Friends",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-043",
+   "url": "https://fmhgroup.com.au/",
+   "title": "Home | FMH Group",
+   "publisher": "FMH Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-044",
+   "url": "https://fmhgroup.com.au/our-leadership-team/",
+   "title": "Who We Are | FMH Group",
+   "publisher": "FMH Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-045",
+   "url": "https://www.forhealth.com.au/wp-content/uploads/sites/126/2025/11/FINAL-Modern-Slavery-Statement-FY25-Board-Approved-13.11.251417359.1.pdf",
+   "title": "ForHealth Modern Slavery Statement FY2025",
+   "publisher": "ForHealth",
+   "date_published": "2025-11",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-046",
+   "url": "https://www.forhealth.com.au/about-us/executive-leadership-team/",
+   "title": "Executive Leadership Team | ForHealth",
+   "publisher": "ForHealth",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-047",
+   "url": "https://www.fusion5.com/nz/news/fusion5-openai-select-partner",
+   "title": "Fusion5 Named OpenAI Select Partner for ANZ",
+   "publisher": "Fusion5",
+   "date_published": "2026-10-30",
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E2-048",
+   "url": "https://www.fusion5.com/nz",
+   "title": "Unleash the Power of Connected Technology | Fusion5",
+   "publisher": "Fusion5",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-049",
+   "url": "https://emeraldclinical.com/insights/news/emerald-appoint-michael-stibilj-ceo/",
+   "title": "Emerald Clinical Trials Appoints Michael Stibilj as Chief Executive Officer",
+   "publisher": "Emerald Clinical Trials",
+   "date_published": "2026-10",
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E2-050",
+   "url": "https://www.healthecare.com.au/",
+   "title": "Homepage — Healthe Care",
+   "publisher": "Healthe Care",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-051",
+   "url": "https://www.healthecare.com.au/about-us/management-team",
+   "title": "Management Team — Healthe Care",
+   "publisher": "Healthe Care",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-052",
+   "url": "https://www.heritagelifecare.co.nz/about-us/leadership-team",
+   "title": "Leadership Team | Heritage Lifecare",
+   "publisher": "Heritage Lifecare",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-053",
+   "url": "https://htw.com.au/about/leadership",
+   "title": "Leadership | Herron Todd White",
+   "publisher": "Herron Todd White",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-054",
+   "url": "https://www.infomedia.com.au/company/about/",
+   "title": "About Infomedia",
+   "publisher": "Infomedia",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-055",
+   "url": "https://inovapharma.com/about/executive-team/",
+   "title": "Executive Team - iNova Pharmaceuticals",
+   "publisher": "iNova Pharmaceuticals",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-056",
+   "url": "https://www.intellihub.com.au/wp-content/uploads/2026/06/Intellihub_Modern-Slavery-Statement-2023.pdf",
+   "title": "Intellihub Modern Slavery Statement 2023 (FY2023-24)",
+   "publisher": "Intellihub Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-057",
+   "url": "https://www.intellihub.com.au/about-us/",
+   "title": "About us | Intellihub",
+   "publisher": "Intellihub",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-058",
+   "url": "https://jaybrogroup.com.au/leadership/",
+   "title": "Leadership | Jaybro Group",
+   "publisher": "Jaybro Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-059",
+   "url": "https://johnslyng.com.au/wp-content/uploads/2025/12/johns-lyng-group-modern-slavery-statement.pdf",
+   "title": "Johns Lyng Group Modern Slavery Statement FY25",
+   "publisher": "Johns Lyng Group",
+   "date_published": "2025-12-12",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-060",
+   "url": "https://www.junioradventuresgroup.com/our-teams/australia/",
+   "title": "Our Team - Australia | Junior Adventures Group",
+   "publisher": "Junior Adventures Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-061",
+   "url": "https://www.laurent.com.au/pages/about-us",
+   "title": "About Us | Laurent Bakery",
+   "publisher": "Laurent Bakery",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-062",
+   "url": "https://www.lms.com.au/wp-content/uploads/2026/05/modern-slavery-statement-Dec-2025.pdf",
+   "title": "LMS Energy Modern Slavery Statement (Dec 2025)",
+   "publisher": "LMS Energy",
+   "date_published": "2025-12",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-063",
+   "url": "https://www.lms.com.au/about/leadership/",
+   "title": "Leadership | LMS Energy",
+   "publisher": "LMS Energy",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-064",
+   "url": "https://www.danone.com/newsroom/press-releases/danone-acquires-made-group.html",
+   "title": "Danone completes its acquisition of MADE Group, expanding its presence in the fast-growing healthy nutrition space in Asia Pacific",
+   "publisher": "Danone",
+   "date_published": "2026-11-12",
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E2-065",
+   "url": "https://www.magentus.com/our-team/",
+   "title": "Our Team | Magentus",
+   "publisher": "Magentus",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-066",
+   "url": "https://www.magentus.com/newsroom/news/magentus-accelerates-introduction-of-ai-in-radiology-at-dartford-and-gravesham-nhs-trust/",
+   "title": "Magentus accelerates introduction of AI in radiology at Dartford and Gravesham NHS Trust",
+   "publisher": "Magentus",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E2-067",
+   "url": "https://masonstevens.com.au/about-us/",
+   "title": "About | Mason Stevens",
+   "publisher": "Mason Stevens",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-068",
+   "url": "https://cdn.sanity.io/files/hss7u6go/production/fc6a603eb57fea598009afb0ffd256552916425a.pdf",
+   "title": "Metlifecare Annual Report 2026",
+   "publisher": "Metlifecare",
+   "date_published": "2026-08",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-069",
+   "url": "https://www.modernstar.com/our-story/",
+   "title": "Our Story - Modern Star",
+   "publisher": "Modern Star",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-070",
+   "url": "https://www.navitas.com/wp-content/uploads/2026/02/Navitas-Impact-Report-FY25.pdf",
+   "title": "Navitas Impact Report FY25",
+   "publisher": "Navitas",
+   "date_published": "2026-02",
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-071",
+   "url": "https://www.navitas.com/about/leadership/",
+   "title": "Navitas leadership",
+   "publisher": "Navitas",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-072",
+   "url": "https://www.nzhealthgroup.com/our-story/",
+   "title": "Our Story | New Zealand Health Group",
+   "publisher": "New Zealand Health Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-073",
+   "url": "https://www.nzhealthgroup.com/",
+   "title": "New Zealand Health Group Limited (homepage)",
+   "publisher": "New Zealand Health Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-074",
+   "url": "https://www.gonitro.com/",
+   "title": "PDF & eSign Software | Smart Document Solutions | Nitro Software",
+   "publisher": "Nitro Software",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-075",
+   "url": "https://cdn.opalhealthcare.com.au/public/documents/2026.06.17-OHC-2025-Modern-Slavery-Statement.pdf",
+   "title": "Opal HealthCare 2025 Modern Slavery Statement",
+   "publisher": "Opal HealthCare",
+   "date_published": "2026-06-17",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-076",
+   "url": "https://www.opalhealthcare.com.au/",
+   "title": "Opal HealthCare | Residential Aged Care",
+   "publisher": "Opal HealthCare",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-077",
+   "url": "https://www.pageuppeople.com/about-us/",
+   "title": "About Us - PageUp",
+   "publisher": "PageUp",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-078",
+   "url": "https://www.pageuppeople.com/",
+   "title": "The Best Enterprise Talent Acquisition Software - PageUp",
+   "publisher": "PageUp",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-079",
+   "url": "https://partneredhealth.com.au/wp-content/uploads/Partnered-Health-Modern-Slavery-Statement.pdf",
+   "title": "Partnered Health Modern Slavery Statement (CY2025)",
+   "publisher": "Partnered Health",
+   "date_published": "2026-06-18",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-080",
+   "url": "https://www.pickles.com.au/about",
+   "title": "About Pickles",
+   "publisher": "Pickles",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-081",
+   "url": "https://www.pickles.com.au/about/executive-committee",
+   "title": "Executive Committee | Pickles AU",
+   "publisher": "Pickles",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-082",
+   "url": "https://www.propertyme.com.au/about",
+   "title": "About | PropertyMe",
+   "publisher": "PropertyMe",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-083",
+   "url": "https://www.propertyme.com.au/",
+   "title": "PropertyMe - Online Property Management Software",
+   "publisher": "PropertyMe",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-084",
+   "url": "https://pushpay.com/about-us/",
+   "title": "About Us | Pushpay",
+   "publisher": "Pushpay",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-085",
+   "url": "https://pushpay.com/",
+   "title": "Pushpay - Church Engagement Platform | 14,000+ Churches",
+   "publisher": "Pushpay",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-086",
+   "url": "https://qantmip.com/",
+   "title": "QANTM INTELLECTUAL PROPERTY (homepage)",
+   "publisher": "QANTM Intellectual Property",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-087",
+   "url": "https://www.retailzoo.com.au/",
+   "title": "Retail Zoo | Boost Juice, Betty’s Burgers & Salsas",
+   "publisher": "Retail Zoo",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-088",
+   "url": "https://www.rexsoftware.com/about",
+   "title": "About us — Rex Software",
+   "publisher": "Rex Software",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-089",
+   "url": "https://www.rexsoftware.com/",
+   "title": "The All-in-one Real Estate Software Platform — Rex Software",
+   "publisher": "Rex Software",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-090",
+   "url": "https://ritebitegroup.com/latest-news/",
+   "title": "Latest News | Rite Bite Group",
+   "publisher": "Rite Bite Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-091",
+   "url": "https://www.scyne.com.au/about",
+   "title": "Who we are | Scyne",
+   "publisher": "Scyne Advisory",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-092",
+   "url": "https://www.sopranodesign.com/company/about/",
+   "title": "About | Soprano Design",
+   "publisher": "Soprano Design",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-093",
+   "url": "https://www.sopranodesign.com/",
+   "title": "Soprano Design | Enterprise Messaging Platform",
+   "publisher": "Soprano Design",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-094",
+   "url": "https://southernstarresearch.com/leadership/",
+   "title": "Leadership | Southern Star Research",
+   "publisher": "Southern Star Research",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-095",
+   "url": "https://www.standforestry.com/assets/docs/Stand-November-Market-Update-2026.pdf",
+   "title": "Stand November Market Update 2026",
+   "publisher": "Stand Forestry",
+   "date_published": "2026-11",
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-096",
+   "url": "https://www.storypark.com/about",
+   "title": "About Storypark",
+   "publisher": "Storypark",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-097",
+   "url": "https://www.storypark.com/lp/ai-at-storypark",
+   "title": "Storypark Assist (AI at Storypark)",
+   "publisher": "Storypark",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-098",
+   "url": "https://symbos.com.au/",
+   "title": "Customer Experience Managed Services | Symbos",
+   "publisher": "Symbos",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-099",
+   "url": "https://tdgenvironmental.com/who-we-are/leadership-team/",
+   "title": "Leadership Team | TDG Environmental",
+   "publisher": "TDG Environmental",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-100",
+   "url": "https://teamglobalexp.com/about-us",
+   "title": "About us | Team Global Express",
+   "publisher": "Team Global Express",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-101",
+   "url": "https://teamglobalexp.com/our-leadership-team",
+   "title": "Our leadership team | Team Global Express",
+   "publisher": "Team Global Express",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-102",
+   "url": "https://www.teeg.com/meet-our-team/",
+   "title": "Meet our Team | TEEG",
+   "publisher": "TEEG",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-103",
+   "url": "https://tgisport.com/about/",
+   "title": "About - TGI Sport",
+   "publisher": "TGI Sport",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-104",
+   "url": "https://www.tsariley.com/documents/4677/TSA_Riley_Modern_Slavery_Statement.pdf",
+   "title": "TSA Riley Modern Slavery Statement FY2025-26",
+   "publisher": "TSA Riley",
+   "date_published": "2026",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-105",
+   "url": "https://www.tsariley.com/our-global-leadership-team/",
+   "title": "Our Global Leadership Team | TSA Riley",
+   "publisher": "TSA Riley",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-106",
+   "url": "https://www.up.education/about-us/executive-management-team",
+   "title": "Executive Management | UP Corporate",
+   "publisher": "UP Education",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-107",
+   "url": "https://vet.partners/about-us/",
+   "title": "About Us / Leadership Team | VetPartners",
+   "publisher": "VetPartners",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-108",
+   "url": "https://wsgrp.com.au/leadership-team/",
+   "title": "Leadership Team | Waste Services Group (WSG)",
+   "publisher": "Waste Services Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-109",
+   "url": "https://ambroseconstruct.com.au/files/ACG-Modern-Slavery-Statement.pdf",
+   "title": "Ambrose Construct Group Modern Slavery Statement 2025",
+   "publisher": "Insurance Building Australia Holdings / Ambrose Construct Group",
+   "date_published": "2025-11-20",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-110",
+   "url": "https://www.sopranodesign.com/legal-resources/fy25-modern-slavery-statement-final.pdf",
+   "title": "Soprano Design FY25 Modern Slavery Statement",
+   "publisher": "Soprano Design",
+   "date_published": "2025-12-03",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-111",
+   "url": "https://www.aidacare.com.au/about-aidacare/",
+   "title": "About | Aidacare",
+   "publisher": "Aidacare",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-112",
+   "url": "https://www.ascolour.com.au/about-us",
+   "title": "About Us | AS Colour AU",
+   "publisher": "AS Colour",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-113",
+   "url": "https://www.atom.com.au/pages/about-atom",
+   "title": "ATOM | About ATOM",
+   "publisher": "ATOM",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-114",
+   "url": "https://www.ecoware.com.au/about/",
+   "title": "about - ecoware | PAC Trading",
+   "publisher": "ecoware (PAC Trading)",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-115",
+   "url": "https://gull.nz/about-us",
+   "title": "About Us » Gull NZ",
+   "publisher": "Gull New Zealand",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-116",
+   "url": "https://healthia.com.au/about-us/",
+   "title": "About Us | Healthia",
+   "publisher": "Healthia",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-117",
+   "url": "https://icongroup.global/en/",
+   "title": "Icon Oncology Group – Leading cancer care provider",
+   "publisher": "Icon Oncology Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-118",
+   "url": "https://www.microgridpower.com.au/about",
+   "title": "About | Microgrid Power",
+   "publisher": "Microgrid Power",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-119",
+   "url": "https://symbos.com/wp-content/uploads/2026/04/Symbos-Modern-Slavery-Statement-Final-2025.pdf",
+   "title": "Symbos Modern Slavery Statement 2025",
+   "publisher": "Symbos",
+   "date_published": "2026-04",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E2-120",
+   "url": "https://adamantem.com.au/portfolio/legend/",
+   "title": "Legend – Portfolio – Adamantem Capital",
+   "publisher": "Adamantem Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-121",
+   "url": "https://edgezero.co/why-us/our-team/",
+   "title": "Our Team | Edge Zero",
+   "publisher": "Edge Zero",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-122",
+   "url": "https://edgezero.co/",
+   "title": "Distribution Grid Monitoring | Edge Zero",
+   "publisher": "Edge Zero",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-123",
+   "url": "https://adamantem.com.au/portfolio/edgezero/",
+   "title": "Edge Zero – Portfolio – Adamantem Capital",
+   "publisher": "Adamantem Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-124",
+   "url": "https://adamantem.com.au/portfolio/nak-hair/",
+   "title": "NAK Hair – Portfolio – Adamantem Capital",
+   "publisher": "Adamantem Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-125",
+   "url": "https://allegrofunds.com.au/news/allegro-acquires-fantastic-furniture-marking-sixth-investment-for-fund-iv",
+   "title": "Allegro Acquires Fantastic Furniture, Marking Sixth Investment for Fund IV",
+   "publisher": "Allegro Funds",
+   "date_published": "2026-05-04",
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E2-126",
+   "url": "https://www.pep.com.au/investments/secure-assets/",
+   "title": "Secure Assets – Investments | Pacific Equity Partners",
+   "publisher": "Pacific Equity Partners",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E2-127",
+   "url": "https://www.pep.com.au/investments/private-equity/",
+   "title": "Private Equity – Investments | Pacific Equity Partners",
+   "publisher": "Pacific Equity Partners",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  }
+ ]
+}

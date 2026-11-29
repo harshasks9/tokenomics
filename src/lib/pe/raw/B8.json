@@ -1,0 +1,1914 @@
+{
+  "batch": "B8",
+  "generated": "2026-11-28",
+  "fetch_status": {
+    "webfetch_ok": false,
+    "notes": "WebFetch failed with DNS ENOTFOUND for www.mbkpartnerslp.com and www.hahnco.com (hosts outside the session's allowed network domains); per tool guidance no further sites were tried. Fell back to WebSearch result snippets (press, press releases, deal databases). After ~30 searches by this agent the WebSearch budget shared by all agents (200 calls per turn) was exhausted, so only MBK Partners was (partially) researched; Hahn & Co, IMM PE, VIG Partners and STIC have no verified data. To finish: allow the firm/press hosts in network settings and/or raise CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION, then re-run B8 for those four firms. Convention: owners[].entry_ev is in millions of entry_ev_currency and is press-reported deal value unless stated otherwise in notes."
+  },
+  "firms": [
+    {
+      "firm_id": "F-MBK",
+      "name": "MBK Partners",
+      "aliases": [
+        "MBK파트너스",
+        "MBKパートナーズ",
+        "MBK Partners HK",
+        "MBK Partners Special Situations (SS)"
+      ],
+      "hq_country": "KR",
+      "firm_type": "pan-asian",
+      "japac_offices": [
+        "Seoul",
+        "Hong Kong"
+      ],
+      "global_aum_usd_bn": {
+        "value": 30.0,
+        "as_of": "2023",
+        "source_id": "S-B8-005",
+        "basis": "R",
+        "confidence": "low"
+      },
+      "japac_aum": {
+        "value": 40,
+        "currency": "KRW",
+        "unit": "tn",
+        "definition": "Firm-wide AUM (MBK invests only in North Asia: Korea, Japan, Greater China), reported as KRW 40 trillion in 2024",
+        "as_of": "2024-03",
+        "source_id": "S-B8-004",
+        "basis": "R",
+        "confidence": "medium"
+      },
+      "japac_funds": [
+        {
+          "fund_id": "MBK-BO6",
+          "name": "MBK Partners Buyout Fund VI",
+          "vintage": 2023,
+          "size": 5.5,
+          "currency": "USD",
+          "unit": "bn",
+          "strategy": "buyout",
+          "status": "investing",
+          "source_id": "S-B8-001"
+        },
+        {
+          "fund_id": "MBK-BO5",
+          "name": "MBK Partners Fund V",
+          "vintage": null,
+          "size": 6.5,
+          "currency": "USD",
+          "unit": "bn",
+          "strategy": "buyout",
+          "status": "unknown",
+          "source_id": "S-B8-003"
+        },
+        {
+          "fund_id": "MBK-BO4",
+          "name": "MBK Partners Fund IV",
+          "vintage": null,
+          "size": null,
+          "currency": null,
+          "unit": null,
+          "strategy": "buyout",
+          "status": "unknown",
+          "source_id": "S-B8-046"
+        },
+        {
+          "fund_id": "MBK-JCV",
+          "name": "MBK Partners JC V, L.P.",
+          "vintage": null,
+          "size": null,
+          "currency": null,
+          "unit": null,
+          "strategy": "buyout",
+          "status": "unknown",
+          "source_id": "S-B8-038"
+        }
+      ],
+      "asset_classes_japac": [
+        "buyout",
+        "minority-listed",
+        "other"
+      ],
+      "japac_investment_headcount": {
+        "value": null,
+        "as_of": null,
+        "source_id": null
+      },
+      "operating_model": {
+        "has_japac_ops_team": null,
+        "description": null,
+        "digital_ai_programs": [],
+        "group_purchasing": null,
+        "named_operating_partners": [],
+        "source_ids": []
+      },
+      "key_people_japac": [
+        {
+          "name": "Michael ByungJu Kim (김병주)",
+          "title": "Chairman and co-founder",
+          "source_id": "S-B8-049"
+        },
+        {
+          "name": "Kim Kwang-il (김광일)",
+          "title": "Vice Chairman (부회장); board member at Nepa and Korea Zinc",
+          "source_id": "S-B8-050"
+        }
+      ],
+      "notes": "Fund VI: launched late 2023, first close USD 3.5bn by end-2023 (S-B8-001), ~USD 5bn at 2nd close Nov 2024 (S-B8-002), final close reported at USD 5.5bn in Nov 2025, below the USD 7bn target (S-B8-001); vintage recorded as 2023 = first-close year. Fund V closed at its USD 6.5bn hard cap (S-B8-003). 'MBK Partners JC V, L.P.' is the named owner of the Sharing Technology bid vehicle (S-B8-038); its relation to Fund V is not stated in sources. MBK also runs a Special Situations (SS) strategy (SS Fund II referenced in Korean press) used for Skinidea/Life&bio (S-B8-021). Global AUM: only a Wikipedia figure (USD 30bn, 2023) was retrievable in USD; Asiae reported KRW 40tn AUM in 2024 (S-B8-004) - as MBK is North-Asia-only, japac_aum = firm AUM. Context for GTM: Homeplus rehabilitation (filed Mar 2025) survived a July 2026 court termination that was reversed on 2026-07-21 (S-B8-054), and a plan was approved on 2026-09-02 (S-B8-006) and full cancellation of MBK's ~KRW 2.5tn common equity, ending its control (S-B8-007, S-B8-008). Korea's FSS reportedly decided a heavy 'job suspension' (직무정지) sanction on MBK in 2026 (S-B8-051). Korean press reports MBK paused Korean buyouts ~2 years and resumed in Sep 2026 (S-B8-021) while being very active in Japan. Siyanli (China) exit to Beauty Farm is dated 2025-10-15 by CB Insights (S-B8-047; deal terms S-B8-046). Failed deal: MBK withdrew its Makino Milling Machine tender after a Japanese FEFTA (government) recommendation to halt in Apr 2026 (S-B8-045). Japan/Tokyo and mainland-China office locations were not re-verified this session (search budget exhausted); Hong Kong listed because Korean press on the Korea Zinc dispute refers to staff of MBK's Hong Kong entity and deal databases name 'MBK Partners HK' as an acquirer; not confirmed on the firm site. Operating model (ops team, digital/AI programs, group purchasing) not researched - search budget exhausted."
+    },
+    {
+      "firm_id": "F-HAHN",
+      "name": "Hahn & Company",
+      "aliases": [
+        "한앤컴퍼니",
+        "Hahn & Co."
+      ],
+      "hq_country": "KR",
+      "firm_type": "country-specialist",
+      "japac_offices": [
+        "Seoul"
+      ],
+      "global_aum_usd_bn": {
+        "value": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_aum": {
+        "value": null,
+        "currency": null,
+        "unit": null,
+        "definition": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_funds": [],
+      "asset_classes_japac": [],
+      "japac_investment_headcount": {
+        "value": null,
+        "as_of": null,
+        "source_id": null
+      },
+      "operating_model": {
+        "has_japac_ops_team": null,
+        "description": null,
+        "digital_ai_programs": [],
+        "group_purchasing": null,
+        "named_operating_partners": [],
+        "source_ids": []
+      },
+      "key_people_japac": [],
+      "notes": "NOT RESEARCHED. WebFetch was blocked (DNS ENOTFOUND, host outside allowed network domains) and the WebSearch budget shared by all agents (200 calls/turn) ran out before this firm was reached. No holdings, funds, AUM or people are recorded because none could be verified this session (rule: do not rely on memory). Needs a re-run."
+    },
+    {
+      "firm_id": "F-IMM",
+      "name": "IMM Private Equity",
+      "aliases": [
+        "IMM PE",
+        "IMM프라이빗에쿼티"
+      ],
+      "hq_country": "KR",
+      "firm_type": "country-specialist",
+      "japac_offices": [
+        "Seoul"
+      ],
+      "global_aum_usd_bn": {
+        "value": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_aum": {
+        "value": null,
+        "currency": null,
+        "unit": null,
+        "definition": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_funds": [],
+      "asset_classes_japac": [],
+      "japac_investment_headcount": {
+        "value": null,
+        "as_of": null,
+        "source_id": null
+      },
+      "operating_model": {
+        "has_japac_ops_team": null,
+        "description": null,
+        "digital_ai_programs": [],
+        "group_purchasing": null,
+        "named_operating_partners": [],
+        "source_ids": []
+      },
+      "key_people_japac": [],
+      "notes": "NOT RESEARCHED. WebFetch was blocked (DNS ENOTFOUND, host outside allowed network domains) and the WebSearch budget shared by all agents (200 calls/turn) ran out before this firm was reached. No holdings, funds, AUM or people are recorded because none could be verified this session (rule: do not rely on memory). Needs a re-run."
+    },
+    {
+      "firm_id": "F-VIG",
+      "name": "VIG Partners",
+      "aliases": [
+        "VIG파트너스"
+      ],
+      "hq_country": "KR",
+      "firm_type": "country-specialist",
+      "japac_offices": [
+        "Seoul"
+      ],
+      "global_aum_usd_bn": {
+        "value": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_aum": {
+        "value": null,
+        "currency": null,
+        "unit": null,
+        "definition": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_funds": [],
+      "asset_classes_japac": [],
+      "japac_investment_headcount": {
+        "value": null,
+        "as_of": null,
+        "source_id": null
+      },
+      "operating_model": {
+        "has_japac_ops_team": null,
+        "description": null,
+        "digital_ai_programs": [],
+        "group_purchasing": null,
+        "named_operating_partners": [],
+        "source_ids": []
+      },
+      "key_people_japac": [],
+      "notes": "NOT RESEARCHED. WebFetch was blocked (DNS ENOTFOUND, host outside allowed network domains) and the WebSearch budget shared by all agents (200 calls/turn) ran out before this firm was reached. No holdings, funds, AUM or people are recorded because none could be verified this session (rule: do not rely on memory). Needs a re-run."
+    },
+    {
+      "firm_id": "F-STIC",
+      "name": "STIC Investments",
+      "aliases": [
+        "스틱인베스트먼트",
+        "STIC Investments, Inc."
+      ],
+      "hq_country": "KR",
+      "firm_type": "country-specialist",
+      "japac_offices": [
+        "Seoul"
+      ],
+      "global_aum_usd_bn": {
+        "value": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_aum": {
+        "value": null,
+        "currency": null,
+        "unit": null,
+        "definition": null,
+        "as_of": null,
+        "source_id": null,
+        "basis": null,
+        "confidence": null
+      },
+      "japac_funds": [],
+      "asset_classes_japac": [],
+      "japac_investment_headcount": {
+        "value": null,
+        "as_of": null,
+        "source_id": null
+      },
+      "operating_model": {
+        "has_japac_ops_team": null,
+        "description": null,
+        "digital_ai_programs": [],
+        "group_purchasing": null,
+        "named_operating_partners": [],
+        "source_ids": []
+      },
+      "key_people_japac": [],
+      "notes": "NOT RESEARCHED. WebFetch was blocked (DNS ENOTFOUND, host outside allowed network domains) and the WebSearch budget shared by all agents (200 calls/turn) ran out before this firm was reached. No holdings, funds, AUM or people are recorded because none could be verified this session (rule: do not rely on memory). Needs a re-run."
+    }
+  ],
+  "portcos": [
+    {
+      "local_id": "B8-0001",
+      "name": "Lotte Card",
+      "aliases": [
+        "롯데카드",
+        "Korea Retail Card Holdings (MBK SPC)"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean credit-card issuer (payments, consumer credit).",
+      "sector_hint": "financial services - credit cards",
+      "business_model_hint": "B2C",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": 59.8,
+          "entry_year": 2019,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-009"
+        },
+        {
+          "firm_id": "X-WooriBank",
+          "fund": null,
+          "stake_type": "minority",
+          "stake_pct": 20.0,
+          "entry_year": 2019,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-009"
+        },
+        {
+          "firm_id": "X-LotteShopping",
+          "fund": null,
+          "stake_type": "minority",
+          "stake_pct": 20.0,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-009"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B8-010",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "MBK holds 59.8% via SPC Korea Retail Card Holdings; Woori Bank and Lotte Shopping hold 20% each (S-B8-009, May 2025). Sale processes in 2022 (failed on price) and from Dec 2024 (UBS adviser) - no completed sale or buyer found as of Nov 2026. MBK's 2025 LP letter cited 2024 recapitalisations of Lotte Card and Golfzon County (S-B8-053). Aug 2026 Korean press lists Lotte Card as an MBK portfolio company facing a regulatory sanction tied to a large customer-data leak (S-B8-010) - relevant to cyber/data-security spend. Revenue, executives and tech signals not researched (search budget exhausted)."
+    },
+    {
+      "local_id": "B8-0002",
+      "name": "Osstem Implant",
+      "aliases": [
+        "오스템임플란트"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean dental-implant manufacturer.",
+      "sector_hint": "healthcare - dental devices",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "unknown",
+          "stake_pct": null,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-010"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": null,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B8-010",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Aug 2026 Korean press names Osstem Implant as an MBK investee (staff redeployment controversy); MBK says it is a shareholder and management decides operations (S-B8-010). Entry year, stake, co-investors and listing status were not re-verified this session (left null)."
+    },
+    {
+      "local_id": "B8-0003",
+      "name": "Korea Zinc",
+      "aliases": [
+        "고려아연"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean non-ferrous metals smelter (zinc, lead and other metals); listed.",
+      "sector_hint": "industrial - non-ferrous metals smelting",
+      "business_model_hint": "B2B",
+      "asset_class": "minority-listed",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": "MBK Partners Buyout Fund VI (per Korean press)",
+          "stake_type": "consortium",
+          "stake_pct": null,
+          "entry_year": 2024,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-011"
+        },
+        {
+          "firm_id": "X-YoungPoong",
+          "fund": null,
+          "stake_type": "consortium",
+          "stake_pct": null,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-011"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": true,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B8-012",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Contested-control situation, not a buyout: MBK + Young Poong jointly held 40.97% of issued shares / 46.7% of voting shares as of Dec 2024 (S-B8-011); MBK's own share of that is not split out. Investment reportedly made via Buyout Fund VI (S-B8-013). Litigation with Korea Zinc management continued in Oct 2026 (S-B8-012), so MBK remains a shareholder. MBK has no management control - do not treat as an MBK-controlled portco for GTM. Ticker not re-verified (left null)."
+    },
+    {
+      "local_id": "B8-0004",
+      "name": "Golfzon County",
+      "aliases": [
+        "골프존카운티"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean golf-course owner-operator.",
+      "sector_hint": "leisure - golf courses",
+      "business_model_hint": "B2C",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": 58.37,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-016"
+        },
+        {
+          "firm_id": "X-GolfzonHoldings",
+          "fund": null,
+          "stake_type": "minority",
+          "stake_pct": 41.63,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-016"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "exit-announced",
+      "status_source_id": "S-B8-014",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "MBK signed an SPA on 2026-10-28 to sell 100% to a Siena Group / CL Asset Management consortium, using a drag-along over Golfzon Holdings' stake; EV reported ~KRW 1.8tn (S-B8-014, S-B8-015). Golfzon Holdings disputes the drag-along and threatened legal action. Stake split conflicts across reports (58.37/41.63 per S-B8-016 vs 68.4/31.6 in another report). Not yet closed as of Nov 2026."
+    },
+    {
+      "local_id": "B8-0005",
+      "name": "Nepa",
+      "aliases": [
+        "네파"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean outdoor apparel brand.",
+      "sector_hint": "consumer - outdoor apparel",
+      "business_model_hint": "B2C",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2013,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-017"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "exit-announced",
+      "status_source_id": "S-B8-017",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "MBK acquired ~94.2% in 2013 for ~KRW 997bn (stake price, not EV) per S-B8-017. On 2026-09-22 K2 Korea Group signed to take over Nepa: MBK will not subscribe to a shareholder rights offering and K2 takes MBK's allotment, becoming largest shareholder (S-B8-017, S-B8-018). Completion not confirmed as of Nov 2026."
+    },
+    {
+      "local_id": "B8-0006",
+      "name": "ConnectWave",
+      "aliases": [
+        "커넥트웨이브"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean e-commerce services company (price-comparison / online shopping platforms); taken private by MBK.",
+      "sector_hint": "internet - e-commerce / price comparison",
+      "business_model_hint": "platform",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2022,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-020"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B8-019",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "MBK bought into ConnectWave in 2022 (~KRW 600bn) and ran a 2024 tender offer reaching ~86% of voting rights excl. treasury shares, moving to delist from KOSDAQ (S-B8-019, S-B8-020). Status 'unverified' only because no 2025-26 source confirming continued ownership was retrieved before the search budget ran out; no sale report was seen either."
+    },
+    {
+      "local_id": "B8-0007",
+      "name": "Skinidea",
+      "aliases": [
+        "스킨이데아",
+        "Medi-Peel (brand)",
+        "Derma Maison (brand)"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean K-beauty skincare company (brands Medi-Peel, Derma Maison).",
+      "sector_hint": "consumer - cosmetics / skincare",
+      "business_model_hint": "B2C",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": "MBK Partners Special Situations",
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-021"
+        }
+      ],
+      "revenue": {
+        "value": 104500,
+        "currency": "KRW",
+        "unit": "m",
+        "fiscal_year": 2025,
+        "basis": "R",
+        "source_id": "S-B8-021",
+        "confidence": "medium"
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B8-021",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "MBK Special Situations agreed (~2026-09-02/03) to buy control of Skinidea and Life&bio from Morgan Stanley PE as a package (~KRW 300bn reported) (S-B8-021, S-B8-022). 'Unverified' = signed, closing not confirmed as of Nov 2026. FY2025 sales KRW 104.5bn, EBITDA KRW 27.5bn (press-reported, S-B8-021). Existing management to be retained (S-B8-023)."
+    },
+    {
+      "local_id": "B8-0008",
+      "name": "Life&bio",
+      "aliases": [
+        "라이프앤바이오",
+        "Life and Bio"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean health-supplement (health functional food) manufacturer.",
+      "sector_hint": "consumer health - supplements manufacturing",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": "MBK Partners Special Situations",
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-021"
+        }
+      ],
+      "revenue": {
+        "value": 44200,
+        "currency": "KRW",
+        "unit": "m",
+        "fiscal_year": 2025,
+        "basis": "R",
+        "source_id": "S-B8-021",
+        "confidence": "medium"
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B8-021",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Bought with Skinidea from Morgan Stanley PE (signed Sep 2026; closing not confirmed). Consolidated FY2025 sales KRW 44.2bn, EBITDA KRW 6.9bn (press-reported, S-B8-021). business_model_hint B2B is an inference from 'supplement maker' (likely contract manufacturing) - not confirmed."
+    },
+    {
+      "local_id": "B8-0009",
+      "name": "AXIS-Y (Asia Master Trade)",
+      "aliases": [
+        "엑시스와이",
+        "아시아마스터트레이드",
+        "Asia Master Trade"
+      ],
+      "hq_country": "KR",
+      "operating_countries": [
+        "KR"
+      ],
+      "website": null,
+      "description": "Korean vegan skincare brand (founded 2019) selling mostly overseas (>90% of sales outside Korea).",
+      "sector_hint": "consumer - cosmetics / skincare (cross-border)",
+      "business_model_hint": "B2C",
+      "asset_class": "growth",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "minority",
+          "stake_pct": 40.0,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-024"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [
+        {
+          "text": "Company says proceeds of MBK's 40% investment will fund distribution expansion, new categories (hair care, beauty devices), strengthening AI and data capabilities, and talent hiring.",
+          "source_id": "S-B8-025"
+        }
+      ],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B8-024",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "MBK agreed (~2026-09-07) to buy 40% of operator Asia Master Trade for ~KRW 172bn at a ~KRW 430bn valuation (equity valuation, not EV); founder keeps 60% and control - growth minority deal (S-B8-024, S-B8-025). 'Unverified' = closing not confirmed. Explicit AI/data capability plan makes it a candidate AI-services target."
+    },
+    {
+      "local_id": "B8-0010",
+      "name": "Alinamin Pharmaceutical",
+      "aliases": [
+        "アリナミン製薬",
+        "ex-Takeda Consumer Healthcare"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese OTC drug and supplement maker (Alinamin brand), carved out of Takeda.",
+      "sector_hint": "consumer health - OTC pharmaceuticals",
+      "business_model_hint": "B2C",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2024,
+          "entry_ev": 350000,
+          "entry_ev_currency": "JPY",
+          "source_id": "S-B8-026"
+        },
+        {
+          "firm_id": "F-BX",
+          "fund": null,
+          "stake_type": "minority",
+          "stake_pct": null,
+          "entry_year": null,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-026"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B8-026",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Deal announced 2024-07-03: Blackstone selling to MBK; Blackstone to reinvest an indirect minority stake on closing (S-B8-026, S-B8-027). Deal size JPY 350bn per a Reuters source (undisclosed by parties; Korea Times said ~KRW 3tn) - recorded as entry_ev in JPY millions with that caveat. MBK plans: strengthen Japan retail, accelerate overseas expansion, grow direct-to-consumer (DTC) business (S-B8-026) - DTC growth is a data/e-commerce opportunity. Closing not confirmed in retrieved sources, hence 'unverified'."
+    },
+    {
+      "local_id": "B8-0011",
+      "name": "FICT",
+      "aliases": [
+        "FICT Limited",
+        "ex-Fujitsu Interconnect Technologies"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese maker of high-end printed circuit boards / substrates (ex-Fujitsu PCB business; boards used in supercomputers Fugaku and K).",
+      "sector_hint": "industrial tech - PCBs / semiconductor test substrates",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": 80.0,
+          "entry_year": 2025,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-028"
+        },
+        {
+          "firm_id": "X-FormFactor",
+          "fund": null,
+          "stake_type": "minority",
+          "stake_pct": 20.0,
+          "entry_year": 2025,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-028"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B8-028",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Announced Feb 2025: MBK (80%) and FormFactor (20%) to buy FICT from Advantage Partners (F-ADVANTAGE, seller), value reported ~JPY 100bn; FormFactor said it invests ~USD 60m (S-B8-028, S-B8-029). MBK cited AI data-centre demand as a growth driver (FICT is a supplier INTO AI infrastructure - not evidence of AI usage). Closing not confirmed in retrieved sources."
+    },
+    {
+      "local_id": "B8-0012",
+      "name": "HITOWA Holdings",
+      "aliases": [
+        "HITOWAホールディングス",
+        "おそうじ本舗 (Osoji Honpo)"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese elderly-care operator (~8,200 care recipients, 130+ facilities) with house-cleaning franchise (Osoji Honpo) and licensed childcare.",
+      "sector_hint": "healthcare services - elderly care; consumer services",
+      "business_model_hint": "B2C",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": 100.0,
+          "entry_year": 2023,
+          "entry_ev": 90000,
+          "entry_ev_currency": "JPY",
+          "source_id": "S-B8-030"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B8-032",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "Polaris Capital (F-POLARIS) agreed Dec 2023 to sell 100% to MBK (S-B8-030); deal ~JPY 90bn per deal databases / ~KRW 820bn per Asiae (S-B8-031) - entry_ev in JPY millions, press-reported. Sep 2026 reports describe HITOWA as an existing MBK investment whose house-cleaning business will be combined with Sharing Technology (S-B8-032)."
+    },
+    {
+      "local_id": "B8-0013",
+      "name": "Altemira Holdings",
+      "aliases": [
+        "ALTEMIRA",
+        "アルテミラ・ホールディングス"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP",
+        "VN"
+      ],
+      "website": null,
+      "description": "Pan-Asian aluminium packaging maker (cans, foil, rolled/extruded products), formed 2022 from Showa Denko (Resonac) and Mitsubishi Materials aluminium businesses.",
+      "sector_hint": "industrial - aluminium packaging / materials",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": 130000,
+          "entry_ev_currency": "JPY",
+          "source_id": "S-B8-033"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B8-033",
+      "status_as_of": "2026-11",
+      "confidence": "high",
+      "notes": "Apollo funds completed the sale of their interest to MBK in June 2026 (S-B8-033, S-B8-035); total cost incl. debt ~JPY 130bn per Nikkei (via S-B8-034), earlier reports ~JPY 117.5bn - entry_ev in JPY millions, press-reported. Cleared METI/MoF FEFTA review (~2 months) because some products supply lithium-ion battery materials (S-B8-036). Vietnam production facilities per S-B8-036."
+    },
+    {
+      "local_id": "B8-0014",
+      "name": "Sharing Technology",
+      "aliases": [
+        "シェアリングテクノロジー",
+        "暮らしの110番 (service)"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese online platform matching consumers with home/life-service providers ('Kurashi no 110-ban').",
+      "sector_hint": "internet - home-services marketplace",
+      "business_model_hint": "marketplace",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": "MBK Partners JC V, L.P. (via MP-2606)",
+          "stake_type": "majority",
+          "stake_pct": 85.74,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-037"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": true,
+        "ticker": "TSE:3989 (delisting via squeeze-out)"
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B8-037",
+      "status_as_of": "2026-11",
+      "confidence": "high",
+      "notes": "Tender offer by MP-2606 (owned by MBK Partners JC V, L.P. and Hippo Finance Ltd) at JPY 1,550/share ran 2026-09-10 to 10-27 (S-B8-038); succeeded, MP-2606 held 85.74% of voting rights from settlement 2026-11-04, squeeze-out to follow (S-B8-037). Deal ~JPY 37bn per Nikkei (S-B8-032). Service brand and take-private rationale: S-B8-052. MBK plans to combine HITOWA's house-cleaning business with the platform (S-B8-032). Digital marketplace - natural AI/data target; no specific AI/cloud evidence retrieved."
+    },
+    {
+      "local_id": "B8-0015",
+      "name": "Solasto",
+      "aliases": [
+        "ソラスト",
+        "Solasto Corporation"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese healthcare-services company (medical-office outsourcing and care services).",
+      "sector_hint": "healthcare services - medical BPO / care",
+      "business_model_hint": "B2B",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": "via MP-2605 (co-invested with management)",
+          "stake_type": "unknown",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-039"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": true,
+        "ticker": "TSE:6197 (delisting via squeeze-out)"
+      },
+      "executives": [
+        {
+          "name": "Toru Noda (野田亨)",
+          "title": "President & Representative Director (代表取締役社長)",
+          "source_id": "S-B8-041"
+        }
+      ],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "active",
+      "status_source_id": "S-B8-040",
+      "status_as_of": "2026-11",
+      "confidence": "medium",
+      "notes": "MBO: MP-2605, jointly funded by MBK Partners and current management, tendered at JPY 1,119/share 2026-03-25 to 05-11; result gave MP-2605 53.42% of voting rights, settlement from 2026-05-18, squeeze-out/delisting to follow (S-B8-039, S-B8-040). MBK's share within MP-2605 not disclosed in retrieved sources. Business description from general knowledge of the company, not re-verified this session (medical-office outsourcing is a BPO business where AI automation is directly relevant)."
+    },
+    {
+      "local_id": "B8-0016",
+      "name": "Japan Wellbeing Corp",
+      "aliases": [
+        "Japan Well-being",
+        "Japan Wellness",
+        "ツクイ (Tsukui)",
+        "そよ風 (Soyokaze)"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese integrated home/elderly-care provider combining Tsukui (day care, founded 1969) and Soyokaze (short stay); 1,100+ care locations.",
+      "sector_hint": "healthcare services - elderly / home care",
+      "business_model_hint": "B2C",
+      "asset_class": "buyout",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "majority",
+          "stake_pct": null,
+          "entry_year": 2021,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-042"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "exit-announced",
+      "status_source_id": "S-B8-042",
+      "status_as_of": "2026-11",
+      "confidence": "high",
+      "notes": "Advent International (F-ADVENT) signed a definitive agreement on 2026-06-25 to acquire JWB from MBK (Advent's first Japan investment); terms undisclosed, press ~JPY 200bn incl. debt (S-B8-042, S-B8-032). Closing was targeted for Q3 2026 per one report but completion was not confirmed in retrieved sources - kept as exit-announced. Once closed, the owner becomes F-ADVENT (central dedupe should check Advent's batch)."
+    },
+    {
+      "local_id": "B8-0017",
+      "name": "Leopalace21",
+      "aliases": [
+        "レオパレス21"
+      ],
+      "hq_country": "JP",
+      "operating_countries": [
+        "JP"
+      ],
+      "website": null,
+      "description": "Japanese apartment leasing and rental-management company.",
+      "sector_hint": "real estate services - rental apartment management",
+      "business_model_hint": "B2C",
+      "asset_class": "other",
+      "owners": [
+        {
+          "firm_id": "F-MBK",
+          "fund": null,
+          "stake_type": "consortium",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-044"
+        },
+        {
+          "firm_id": "X-HikariTsushin",
+          "fund": null,
+          "stake_type": "consortium",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-044"
+        },
+        {
+          "firm_id": "X-NECCapitalSolutions",
+          "fund": null,
+          "stake_type": "consortium",
+          "stake_pct": null,
+          "entry_year": 2026,
+          "entry_ev": null,
+          "entry_ev_currency": null,
+          "source_id": "S-B8-044"
+        }
+      ],
+      "revenue": {
+        "value": null,
+        "currency": null,
+        "unit": "m",
+        "fiscal_year": null,
+        "basis": null,
+        "source_id": null,
+        "confidence": null
+      },
+      "employees": {
+        "value": null,
+        "as_of": null,
+        "basis": null,
+        "source_id": null
+      },
+      "listed": {
+        "is_listed": false,
+        "ticker": null
+      },
+      "executives": [],
+      "ai_signals": [],
+      "cloud_signals": [],
+      "status": "unverified",
+      "status_source_id": "S-B8-043",
+      "status_as_of": "2026-11",
+      "confidence": "low",
+      "notes": "Reports conflict on MBK's role: a Yonhap relay (2026-09-15) says MBK joins a take-private SPC with Hikari Tsushin and NEC Capital Solutions (total up to JPY 267.6bn) (S-B8-044); Dealroom headlines a 'Hikari-MBK consortium' completing a ~USD 1.6bn take-private but its text attributes the tender to a Hikari Tsushin subsidiary (S-B8-043). MBK's stake and whether it is equity or financing are unknown. Operating company (leasing/management), but real-estate-adjacent - review against the inclusion rule."
+    }
+  ],
+  "exited": [
+    {
+      "name": "Homeplus",
+      "firm_id": "F-MBK",
+      "exit_year": 2026,
+      "exit_type": "write-off",
+      "source_id": "S-B8-007"
+    },
+    {
+      "name": "Siyanli (Shanghai Siyanli Industrial)",
+      "firm_id": "F-MBK",
+      "exit_year": 2025,
+      "exit_type": "trade-sale",
+      "source_id": "S-B8-046"
+    },
+    {
+      "name": "Daesung Industrial Gases (now DIG Airgas)",
+      "firm_id": "F-MBK",
+      "exit_year": 2020,
+      "exit_type": "secondary",
+      "source_id": "S-B8-048"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S-B8-001",
+      "url": "https://www.dealstreetasia.com/stories/mbk-partners-sixth-buyout-fund-464395",
+      "title": "MBK Partners closes sixth buyout fund at $5.5b: Report",
+      "publisher": "DealStreetAsia",
+      "date_published": "2025-11",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-002",
+      "url": "https://www.kedglobal.com/newsView/ked202411190008",
+      "title": "MBK Partners' 6th buyout fund raises $5 bn at 2nd close",
+      "publisher": "KED Global",
+      "date_published": "2024-11-19",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-003",
+      "url": "https://www.privateequityinternational.com/mbk-partners-raises-6-5bn/",
+      "title": "MBK Partners raises $6.5bn (Fund V)",
+      "publisher": "Private Equity International",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-004",
+      "url": "https://view.asiae.co.kr/en/article/2024030609544342023",
+      "title": "MBK Established in 2005 with 40 Trillion KRW in Assets Under Management in 2024",
+      "publisher": "Asia Economy (Asiae)",
+      "date_published": "2024-03-06",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-005",
+      "url": "https://en.wikipedia.org/wiki/MBK_Partners",
+      "title": "MBK Partners",
+      "publisher": "Wikipedia",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "other"
+    },
+    {
+      "source_id": "S-B8-006",
+      "url": "https://www.ddaily.co.kr/page/view/2026090218193196162",
+      "title": "홈플러스 회생계획안 법원 인가…점포 매각·M&A로 정상화 추진",
+      "publisher": "Digital Daily (ddaily)",
+      "date_published": "2026-09-02",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-007",
+      "url": "https://inews24.com/view/2012824",
+      "title": "MBK, 홈플러스 지분 전량 소각…대주주 지위 상실",
+      "publisher": "iNews24",
+      "date_published": "2026-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-008",
+      "url": "https://biz.sbs.co.kr/amp/article/20000338796",
+      "title": "MBK, 홈플러스 2.5조 규모 보통주 전량 무상소각",
+      "publisher": "SBS Biz",
+      "date_published": "2026-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-009",
+      "url": "https://amp.kedglobal.com/mergers_acquisitions/newsView/ked202505110002",
+      "title": "MBK's Lotte Card sale gains momentum amid Homeplus fallout",
+      "publisher": "KED Global",
+      "date_published": "2025-05",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-010",
+      "url": "https://www.ddaily.co.kr/page/view/2026080417285749214",
+      "title": "“롯데카드 제재·오스템 인력 재배치”…MBK 투자기업서 악재 잇따라",
+      "publisher": "Digital Daily (ddaily)",
+      "date_published": "2026-08-04",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-011",
+      "url": "https://www.businesswire.com/news/home/20241218827778/en/MBK-Partners-and-Young-Poong-Expand-Stake-in-Korea-Zinc-to-46.7-of-Voting-Shares",
+      "title": "MBK Partners and Young Poong Expand Stake in Korea Zinc to 46.7% of Voting Shares",
+      "publisher": "Business Wire (MBK Partners / Young Poong release)",
+      "date_published": "2024-12-18",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B8-012",
+      "url": "https://mbiz.heraldcorp.com/article/10912939",
+      "title": "Korea Zinc wins suits against MBK and Young Poong (Hanwha share sale; buyback suit)",
+      "publisher": "Herald Corp (Herald Business)",
+      "date_published": "2026-10",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-013",
+      "url": "https://dealsite.co.kr/articles/146225",
+      "title": "MBK / Korea Zinc investment via Buyout Fund VI (Korean)",
+      "publisher": "Dealsite",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-014",
+      "url": "https://mbiz.heraldcorp.com/article/10918982",
+      "title": "Management rights guarantee was conditional on successful IPO, MBK says (Golfzon County)",
+      "publisher": "Herald Corp (Herald Business)",
+      "date_published": "2026-10",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-015",
+      "url": "https://biz.heraldcorp.com/article/10917799",
+      "title": "MBK exercises drag-along right to sell 100% stake, exiting after 8 years (Golfzon County)",
+      "publisher": "Herald Corp (Herald Business)",
+      "date_published": "2026-10",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-016",
+      "url": "https://www.mt.co.kr/en/stock/2026/10/29/2026102910040826187",
+      "title": "Golfzon County sale: MBK and Golfzon Holdings stakes",
+      "publisher": "Money Today",
+      "date_published": "2026-10-29",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-017",
+      "url": "https://news.mtn.co.kr/news-detail/2026092311200838398",
+      "title": "네파, K2 품으로…MBK 빠지고 최대주주 교체",
+      "publisher": "MTN (Money Today Network)",
+      "date_published": "2026-09-23",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-018",
+      "url": "https://biz.sbs.co.kr/amp/article/20000336540",
+      "title": "K2코리아그룹, 아웃도어 '네파' 품는다…MBK는 손 뗀다",
+      "publisher": "SBS Biz",
+      "date_published": "2026-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-019",
+      "url": "https://koreatimes.co.kr/business/banking-finance/20240526/mbk-partners-acquires-majority-of-connectwave-shares-moves-closer-to-delisting",
+      "title": "MBK Partners acquires majority of ConnectWave shares, moves closer to delisting",
+      "publisher": "The Korea Times",
+      "date_published": "2024-05-26",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-020",
+      "url": "https://www.kedglobal.com/e-commerce/newsView/ked202404290018",
+      "title": "MBK tender offer for ConnectWave",
+      "publisher": "KED Global",
+      "date_published": "2024-04-29",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-021",
+      "url": "https://view.asiae.co.kr/en/article/2026090309051340391",
+      "title": "MBK Resumes M&A After Two Years with Acquisition of Skinidea and Life&bio",
+      "publisher": "Asia Economy (Asiae)",
+      "date_published": "2026-09-03",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-022",
+      "url": "https://dealsite.co.kr/articles/168364",
+      "title": "MBK, 2년 만에 출격…스킨이데아·라이프앤바이오 인수",
+      "publisher": "Dealsite",
+      "date_published": "2026-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-023",
+      "url": "https://biz.sbs.co.kr/amp/article/20000332627",
+      "title": "스킨이데아 경영진 유임키로…MBK, 'K-뷰티'보다 '웰니스'에 방점",
+      "publisher": "SBS Biz",
+      "date_published": "2026-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-024",
+      "url": "https://www.theguru.co.kr/mobile/article.html?no=106804",
+      "title": "일주일 새 4700억 투자…MBK, K뷰티 '엑시스와이' 품는다",
+      "publisher": "The Guru",
+      "date_published": "2026-09-08",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-025",
+      "url": "https://www.bastillepost.com/global/article/6136927-built-beyond-trends-global-k-beauty-brand-axis-y-enters-its-next-growth-chapter-with-mbk-partners-at-a-krw-430-billion-valuation",
+      "title": "Built Beyond Trends: Global K-Beauty Brand AXIS-Y Enters Its Next Growth Chapter with MBK Partners at a KRW 430 Billion Valuation",
+      "publisher": "Bastille Post (company release)",
+      "date_published": "2026-09",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B8-026",
+      "url": "https://ca.news.yahoo.com/blackstone-selling-japan-drugmaker-alinamin-010611016.html",
+      "title": "Blackstone selling Japan drugmaker Alinamin to MBK Partners",
+      "publisher": "Reuters (via Yahoo)",
+      "date_published": "2024-07-03",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-027",
+      "url": "https://www.koreatimes.co.kr/economy/20240703/mbk-partners-to-acquire-japanese-pharmaceutical-firm-from-blackstone",
+      "title": "MBK Partners to acquire Japanese pharmaceutical firm from Blackstone",
+      "publisher": "The Korea Times",
+      "date_published": "2024-07-03",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-028",
+      "url": "https://iconnect007.com/article/144046/mbk-partners-consortium-to-acquire-fict-limited/144043/pcb",
+      "title": "MBK Partners Consortium to Acquire FICT Limited",
+      "publisher": "I-Connect007",
+      "date_published": "2025-02",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-029",
+      "url": "https://cm.asiae.co.kr/en/article/2025020620074682095",
+      "title": "MBK Partners to acquire FICT (Korean-English)",
+      "publisher": "Asia Economy (Asiae)",
+      "date_published": "2025-02-06",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-030",
+      "url": "https://www.nihon-ma.co.jp/news/20231225_1-1114/",
+      "title": "ポラリス、HITOWAホールディングスをMBKパートナーズに譲渡",
+      "publisher": "日本M&Aセンター (M&A news)",
+      "date_published": "2023-12-25",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-031",
+      "url": "https://www.asiae.co.kr/en/article/2023122620032071192",
+      "title": "MBK Partners Acquires Japanese Healthcare Company for 820 Billion KRW",
+      "publisher": "Asia Economy (Asiae)",
+      "date_published": "2023-12-26",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-032",
+      "url": "https://en.fnnews.com/news/202609091610428562",
+      "title": "MBK to acquire Sharing Technology; Advent to acquire Japan Wellbeing from MBK (Nikkei relay)",
+      "publisher": "Financial News (fnnews)",
+      "date_published": "2026-09-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-033",
+      "url": "https://www.apollo.com/insights-news/pressreleases/2026/06/apollo-funds-complete-sale-of-altemira-leading-pan-asian-aluminum-packaging-company-3305740",
+      "title": "Apollo Funds Complete Sale of ALTEMIRA, Leading Pan-Asian Aluminum Packaging Company",
+      "publisher": "Apollo Global Management",
+      "date_published": "2026-06",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B8-034",
+      "url": "https://www.dealstreetasia.com/?p=484313",
+      "title": "Apollo funds sell Japan's Altemira to MBK Partners",
+      "publisher": "DealStreetAsia",
+      "date_published": "2026-06",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-035",
+      "url": "https://prtimes.jp/main/html/rd/p/000000005.000116210.html",
+      "title": "MBKパートナーズ、アルテミラ・ホールディングス株式取得に関するお知らせ",
+      "publisher": "PR TIMES (MBK Partners release)",
+      "date_published": "2026",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B8-036",
+      "url": "https://www.alcircle.com/news/mbk-completes-altemira-acquisition-after-clearing-japan-s-security-review-119794",
+      "title": "MBK completes Altemira acquisition after clearing Japan's security review",
+      "publisher": "AlCircle",
+      "date_published": "2026-06",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-037",
+      "url": "https://www.nihon-ma.co.jp/news/20261028_3989-34/",
+      "title": "MP-2606、シェアリングテクノロジーに対するTOB成立",
+      "publisher": "日本M&Aセンター (M&A news)",
+      "date_published": "2026-10-28",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-038",
+      "url": "https://alpha-maven.com/story/hedge-fund/mbk-partners-moved-to-take-japans-sharingtechnology-private",
+      "title": "MBK Partners Moved to Take Japan's Sharingtechnology Private",
+      "publisher": "AlphaMaven",
+      "date_published": "2026-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-039",
+      "url": "https://www.nihon-ma.co.jp/news/20260324_6197-40/",
+      "title": "ソラスト、MBKパートナーズと経営陣によるMBO(TOB)",
+      "publisher": "日本M&Aセンター (M&A news)",
+      "date_published": "2026-03-24",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-040",
+      "url": "https://www.nihon-ma.co.jp/news/20260512_1-3580/",
+      "title": "MP-2605、ソラストに対するTOB結果",
+      "publisher": "日本M&Aセンター (M&A news)",
+      "date_published": "2026-05-12",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-041",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100XU3J.pdf",
+      "title": "ソラスト 公開買付け関連書類 (EDINET)",
+      "publisher": "EDINET (Japan FSA)",
+      "date_published": "2026-03",
+      "date_accessed": "2026-11-28",
+      "type": "filing"
+    },
+    {
+      "source_id": "S-B8-042",
+      "url": "https://www.adventinternational.com/news/advent-announces-first-japan-investment-with-acquisition-of-japan-wellbeing-corp/",
+      "title": "Advent announces first Japan investment with acquisition of Japan Wellbeing Corp",
+      "publisher": "Advent International",
+      "date_published": "2026-06-25",
+      "date_accessed": "2026-11-28",
+      "type": "press-release"
+    },
+    {
+      "source_id": "S-B8-043",
+      "url": "https://dealroom.co/news/168539-hikari-mbk-consortium-completes-1-6b-take-private-of-japans-leopalace21/",
+      "title": "Hikari-MBK consortium completes $1.6b take-private of Japan's Leopalace21",
+      "publisher": "Dealroom news",
+      "date_published": "2026",
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B8-044",
+      "url": "https://stockhub.kr/en/news/news_5cde702064a4",
+      "title": "MBK joins Leopalace21 bid with Hikari Tsushin and NEC Capital Solutions (Yonhap relay)",
+      "publisher": "StockHub (Yonhap relay)",
+      "date_published": "2026-09-15",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-045",
+      "url": "https://english.adnkronos.com/?p=19585",
+      "title": "Asian Fund MBK Cancels Makino Milling Machine Bid",
+      "publisher": "Adnkronos / Jiji",
+      "date_published": "2026-04",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-046",
+      "url": "https://www.dealstreetasia.com/?p=460404",
+      "title": "HK-listed Beauty Farm to buy Siyanli from MBK Partners for $175m",
+      "publisher": "DealStreetAsia",
+      "date_published": "2025",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-047",
+      "url": "https://www.cbinsights.com/investor/mbk-partners",
+      "title": "MBK Partners investor profile",
+      "publisher": "CB Insights",
+      "date_published": null,
+      "date_accessed": "2026-11-28",
+      "type": "database"
+    },
+    {
+      "source_id": "S-B8-048",
+      "url": "https://cm.asiae.co.kr/en/article/2024080917251351333",
+      "title": "No. 2 Domestic Industrial Gas Company (DIG Airgas, ex-Daesung Industrial Gases)",
+      "publisher": "Asia Economy (Asiae)",
+      "date_published": "2024-08-09",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-049",
+      "url": "https://www.leadersmag.com/issues/2026.2_Apr/PDFs/LEADERS_Michael_Kim_MBK_Partners.pdf",
+      "title": "LEADERS interview: Michael Kim, MBK Partners",
+      "publisher": "LEADERS Magazine",
+      "date_published": "2026-04",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-050",
+      "url": "https://v.daum.net/v/20260710151009882",
+      "title": "'홈플러스 청산 위기' 김광일 MBK 부회장, 네파·고려아연 이사회 겸직 논란",
+      "publisher": "Daum News (syndicated)",
+      "date_published": "2026-07-10",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-051",
+      "url": "https://futurechosun.com/archives/153759",
+      "title": "법원, 홈플러스 회생절차 폐지…금감원은 MBK '직무정지' 중징계",
+      "publisher": "Future Chosun",
+      "date_published": "2026-07",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-052",
+      "url": "https://biz-journal.jp/company/post_396043.html",
+      "title": "「暮らしの110番」非公開化の理由 (Sharing Technology)",
+      "publisher": "Business Journal",
+      "date_published": "2026",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-053",
+      "url": "https://www.kedglobal.com/private-equity/newsView/ked202504030002",
+      "title": "MBK sees better exit landscape in 2025, bets on governance reform",
+      "publisher": "KED Global",
+      "date_published": "2025-04-03",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    },
+    {
+      "source_id": "S-B8-054",
+      "url": "https://www.koreatimes.co.kr/amp/business/companies/20260721/homeplus-rehabilitation-revived-after-court-reverses-termination",
+      "title": "Homeplus rehabilitation revived after court reverses termination",
+      "publisher": "The Korea Times",
+      "date_published": "2026-07-21",
+      "date_accessed": "2026-11-28",
+      "type": "news"
+    }
+  ],
+  "coverage": [
+    {
+      "firm_id": "F-MBK",
+      "portfolio_page_url": "https://www.mbkpartnerslp.com/portfolio",
+      "portfolio_page_fetched": false,
+      "japac_holdings_listed_by_firm": null,
+      "japac_holdings_captured": 17,
+      "revenue_found": 2,
+      "exec_found": 1,
+      "gaps": "Firm portfolio page not fetchable (DNS block). Holdings assembled from press only; list is NOT complete. Not covered: MBK's China/Taiwan holdings (none verified - only Siyanli exit), other Japan holdings from earlier funds (e.g. older Fund III/IV Japan assets) and any further Korean holdings; operating model; executives (only Solasto CEO); revenue for most companies (DART/EDINET not reachable); AI/cloud signals (only AXIS-Y). Several 2024-26 deals are 'unverified' because closing confirmation was not retrieved (Alinamin, FICT, Skinidea, Life&bio, AXIS-Y, ConnectWave). Homeplus moved to exited (equity cancelled Sep 2026)."
+    },
+    {
+      "firm_id": "F-HAHN",
+      "portfolio_page_url": null,
+      "portfolio_page_fetched": false,
+      "japac_holdings_listed_by_firm": null,
+      "japac_holdings_captured": 0,
+      "revenue_found": 0,
+      "exec_found": 0,
+      "gaps": "Entire firm not researched: WebFetch blocked and shared WebSearch budget (200/turn across all agents) exhausted before reaching it. Re-run required."
+    },
+    {
+      "firm_id": "F-IMM",
+      "portfolio_page_url": null,
+      "portfolio_page_fetched": false,
+      "japac_holdings_listed_by_firm": null,
+      "japac_holdings_captured": 0,
+      "revenue_found": 0,
+      "exec_found": 0,
+      "gaps": "Entire firm not researched: WebFetch blocked and shared WebSearch budget (200/turn across all agents) exhausted before reaching it. Re-run required."
+    },
+    {
+      "firm_id": "F-VIG",
+      "portfolio_page_url": null,
+      "portfolio_page_fetched": false,
+      "japac_holdings_listed_by_firm": null,
+      "japac_holdings_captured": 0,
+      "revenue_found": 0,
+      "exec_found": 0,
+      "gaps": "Entire firm not researched: WebFetch blocked and shared WebSearch budget (200/turn across all agents) exhausted before reaching it. Re-run required."
+    },
+    {
+      "firm_id": "F-STIC",
+      "portfolio_page_url": null,
+      "portfolio_page_fetched": false,
+      "japac_holdings_listed_by_firm": null,
+      "japac_holdings_captured": 0,
+      "revenue_found": 0,
+      "exec_found": 0,
+      "gaps": "Entire firm not researched: WebFetch blocked and shared WebSearch budget (200/turn across all agents) exhausted before reaching it. Re-run required."
+    }
+  ]
+}

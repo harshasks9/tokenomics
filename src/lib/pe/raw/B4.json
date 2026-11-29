@@ -1,0 +1,2407 @@
+{
+ "batch": "B4",
+ "generated": "2026-11-28",
+ "fetch_status": {
+  "webfetch_ok": false,
+  "notes": "WebFetch failed with DNS ENOTFOUND (host outside session network allowlist) for www.warburgpincus.com and www.pagasia.com; per tool guidance no further hosts were tried. Fallback = WebSearch result summaries (firm press releases, Business Standard, DealStreetAsia, AVCJ, law-firm deal notes, exchange filings). The SHARED WebSearch budget (200/turn across all agents) ran out after ~33 searches by this agent, all spent on Warburg Pincus. PAG, Affinity and Affirma were therefore NOT researched (skeleton firm records only). Source titles/dates come from search snippets; pages were not opened, so treat 'basis D' items as primary-source-indicated rather than read in full."
+ },
+ "firms": [
+  {
+   "firm_id": "F-WARBURG",
+   "name": "Warburg Pincus",
+   "aliases": [
+    "Warburg Pincus LLC"
+   ],
+   "hq_country": "US",
+   "firm_type": "global",
+   "japac_offices": [
+    "Hong Kong",
+    "Shanghai",
+    "Beijing",
+    "Singapore",
+    "Mumbai",
+    "Tokyo"
+   ],
+   "global_aum_usd_bn": {
+    "value": 85,
+    "as_of": null,
+    "source_id": "S-B4-076",
+    "basis": "D",
+    "confidence": "medium"
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": "USD",
+    "unit": "bn",
+    "definition": "Not disclosed. Firm states ~US$34bn cumulatively INVESTED in Asia across 270+ companies (invested capital, not AUM).",
+    "as_of": "2026-07",
+    "source_id": "S-B4-010",
+    "basis": "D",
+    "confidence": "medium"
+   },
+   "japac_funds": [
+    {
+     "fund_id": "WP-CSEA2",
+     "name": "Warburg Pincus China-Southeast Asia II",
+     "vintage": 2019,
+     "size": 4.25,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "growth",
+     "status": "unknown",
+     "source_id": "S-B4-003"
+    },
+    {
+     "fund_id": "WP-CHINA1",
+     "name": "Warburg Pincus China (fund I)",
+     "vintage": null,
+     "size": 2.0,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "growth",
+     "status": "unknown",
+     "source_id": "S-B4-005"
+    },
+    {
+     "fund_id": "WP-ARE1",
+     "name": "Warburg Pincus Asia Real Estate Fund (WPARE)",
+     "vintage": 2021,
+     "size": 2.8,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "other",
+     "status": "unknown",
+     "source_id": "S-B4-004"
+    }
+   ],
+   "asset_classes_japac": [
+    "buyout",
+    "growth",
+    "minority-listed",
+    "infra",
+    "real-estate"
+   ],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": null,
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": []
+   },
+   "key_people_japac": [
+    {
+     "name": "Vishal Mahadevia",
+     "title": "Head of Asia Private Equity (from late 2023)",
+     "source_id": "S-B4-006"
+    },
+    {
+     "name": "Takashi Murata",
+     "title": "Head of Japan (per press coverage of Tokyo Beta deal / Tokyo office)",
+     "source_id": "S-B4-007"
+    },
+    {
+     "name": "Himanshu Nema",
+     "title": "Managing Director (India healthcare deals, e.g. Integrace)",
+     "source_id": "S-B4-048"
+    },
+    {
+     "name": "Jeffrey Perlman",
+     "title": "CEO (global); publicly advocates continued China investing",
+     "source_id": "S-B4-023"
+    }
+   ],
+   "notes": "Asia PE runs alongside global flagship Warburg Pincus Global Growth (WPGG, ~US$14.8bn, closed 2018) - CSEA II was a companion fund investing alongside WPGG (S-B4-003). Firm funds page lists CSEA II at US$4.5bn vs US$4.25bn in the 2019 close release (S-B4-002). China fund I vintage not confirmed. WPARE is real estate (strategy 'other'). India is the firm's largest PE destination outside the US; 80+ Indian companies over 30 years (S-B4-001); reportedly ~US$10bn deployed in ~80 Indian investments (S-B4-069) and 'a couple of billion dollars each year' (Mint, S-B4-068). Vietnam: reportedly >US$2bn invested since 2013, third-largest Asian market after China and India (S-B4-019, S-B4-018). Tokyo office opened Nov 2025 (S-B4-007, S-B4-008); Singapore office 10 years old in 2026, Asia AGM held there in 2026 (S-B4-075). Office list beyond Tokyo/Singapore (HK, Shanghai, Beijing, Mumbai) taken from firm boilerplate surfaced in search snippets, not pinned to a fetched page. Global AUM '>US$85bn' is undated firm boilerplate (a Dec-2023 release cited >US$84bn). A large share of recent JAPAC deal flow is REAL ESTATE and was EXCLUDED per brief: Tokyo Beta share-house portfolio and Greater Tokyo logistics (WPARE, S-B4-009), Lendlease life-sciences JV (SG), Weave Living, Kio build-to-rent (AU, S-B4-071), MA Financial real-estate CREDIT venture (AU, S-B4-070), SK D&D senior housing and Yongin data-centre LAND (KR, S-B4-072, S-B4-073), BW Industrial (VN industrial parks with Becamex) and Grand Ho Tram Strip resort (VN, S-B4-074). China: CEO says leaning in (Bloomberg Sep-2026, S-B4-023) while PDG China data centres and Sunsea Parking are being marketed. Operating model not researched (budget exhausted)."
+  },
+  {
+   "firm_id": "F-PAG",
+   "name": "PAG",
+   "aliases": [
+    "PAG Private Equity",
+    "Pacific Alliance Group"
+   ],
+   "hq_country": null,
+   "firm_type": "pan-asian",
+   "japac_offices": [],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": "USD",
+    "unit": "bn",
+    "definition": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [],
+   "asset_classes_japac": [],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": null,
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": []
+   },
+   "key_people_japac": [],
+   "notes": "NOT RESEARCHED: the shared WebSearch budget (200 calls/turn across all agents) was exhausted before this firm was reached, and WebFetch is DNS-blocked. All fields left null rather than filled from memory; re-run this firm. Only verified item: Bloomberg (30-Sep-2026) reports PAG and Warburg Pincus 'leaning harder into China' amid cheaper financing (S-B4-023). Unverified context for the re-run: believed HQ Hong Kong, pan-Asian; scope = PAG Private Equity only (exclude PAG Real Assets property and PAG credit)."
+  },
+  {
+   "firm_id": "F-AFFINITY",
+   "name": "Affinity Equity Partners",
+   "aliases": [
+    "Affinity"
+   ],
+   "hq_country": null,
+   "firm_type": "pan-asian",
+   "japac_offices": [],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": "USD",
+    "unit": "bn",
+    "definition": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [],
+   "asset_classes_japac": [],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": null,
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": []
+   },
+   "key_people_japac": [],
+   "notes": "NOT RESEARCHED: the shared WebSearch budget (200 calls/turn across all agents) was exhausted before this firm was reached, and WebFetch is DNS-blocked. All fields left null rather than filled from memory; re-run this firm. Unverified context for the re-run: believed HQ Hong Kong, pan-Asian buyout firm with Korea and ANZ focus."
+  },
+  {
+   "firm_id": "F-AFFIRMA",
+   "name": "Affirma Capital",
+   "aliases": [
+    "Standard Chartered Private Equity (former)",
+    "SCPE"
+   ],
+   "hq_country": null,
+   "firm_type": "pan-asian",
+   "japac_offices": [],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": "USD",
+    "unit": "bn",
+    "definition": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [],
+   "asset_classes_japac": [],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": null,
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": []
+   },
+   "key_people_japac": [],
+   "notes": "NOT RESEARCHED: the shared WebSearch budget (200 calls/turn across all agents) was exhausted before this firm was reached, and WebFetch is DNS-blocked. All fields left null rather than filled from memory; re-run this firm. Unverified context for the re-run: spun out of Standard Chartered PE; believed HQ Singapore, emerging-markets focus incl. India, SEA, Korea, China."
+  }
+ ],
+ "portcos": [
+  {
+   "local_id": "B4-0001",
+   "name": "Truhome Finance",
+   "aliases": [
+    "Truhome Finance Ltd",
+    "Shriram Housing Finance (former name)"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Affordable housing finance company (HFC)",
+   "sector_hint": "financial services - affordable housing finance",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": 98.59,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-026"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Ravi Subramanian",
+     "title": "MD & CEO",
+     "source_id": "S-B4-029"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-028",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Formerly Shriram Housing Finance, acquired by Warburg (completed Dec 2024 per press). Stake ~98.59% after Rs 417 cr infusion Oct-2025 (S-B4-026); DRHP (Mar-2026) shows ~98.16% (S-B4-027). Filed for ~Rs 3,000 cr IPO incl. Rs 1,500 cr OFS by Warburg; SEBI approval reported Jun-2026 (S-B4-028) - listing not confirmed as of Nov-2026, so a partial sell-down is pending. Reported AUM Rs 21,124 cr at 31-Dec-2025 (S-B4-027) - AUM is a loan book, not revenue."
+  },
+  {
+   "local_id": "B4-0002",
+   "name": "Avanse Financial Services",
+   "aliases": [
+    "Avanse"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": "https://www.avanse.com",
+   "description": "Education-focused NBFC (study-abroad and domestic education loans, education institution loans)",
+   "sector_hint": "financial services - education finance NBFC",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": 58.38,
+     "entry_year": 2019,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-030"
+    },
+    {
+     "firm_id": "F-KEDAARA",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-031"
+    },
+    {
+     "firm_id": "X-AlphaInvestmentCo",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-031"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-031",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Warburg affiliate Olive Vine Investment held 58.38% at DRHP (2024, S-B4-030). IPO (DRHP Jun-2024) shelved; instead raised Rs 1,200 cr rights issue from existing shareholders Warburg Pincus, Kedaara Capital and Alpha Investment Company in Jan-2026 (S-B4-031)."
+  },
+  {
+   "local_id": "B4-0003",
+   "name": "Appasamy Associates",
+   "aliases": [],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Largest Indian brand of ophthalmic equipment and intraocular lenses (Chennai, founded 1978)",
+   "sector_hint": "healthcare - medical devices (ophthalmic)",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "unknown",
+     "stake_pct": 49,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-033"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Senthil Kumar",
+     "title": "CEO",
+     "source_id": "S-B4-034"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-033",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Investment announced 10-Apr-2024 (S-B4-032), described as Warburg's largest healthcare investment in India. Mergermarket/Debtwire reported a ~49% stake for ~US$270m and that Warburg seeks to raise it to a 'significant majority' (S-B4-033); some outlets describe it as majority - stake_type left 'unknown'. Financials not disclosed."
+  },
+  {
+   "local_id": "B4-0004",
+   "name": "Ebco",
+   "aliases": [
+    "Ebco Pvt Ltd"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Largest Indian player in furniture fittings and architectural hardware (Mumbai; 4,500+ products, 5,500+ retail touchpoints)",
+   "sector_hint": "industrial/consumer durables - furniture fittings & hardware",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-035"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-035",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Majority stake announced 16-Aug-2024; promoters retain significant minority (S-B4-035). Reported valuation INR 3,000-3,200 crore (S-B4-036) - valuation, not revenue. No 2025-26 status news found but no exit reported."
+  },
+  {
+   "local_id": "B4-0005",
+   "name": "Micro Life Sciences (Meril)",
+   "aliases": [
+    "Meril Life Sciences",
+    "Meril group"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Parent of Meril group - medical devices (cardiovascular, orthopaedics, diagnostics, etc.)",
+   "sector_hint": "healthcare - medical devices",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-037"
+    },
+    {
+     "firm_id": "X-ADIA",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": 3,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-038"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-038",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Warburg invested ~US$210m for a minority stake via affiliate South Elm Investments (Feb-2022, S-B4-037). Jul-2025: ADIA agreed to invest US$200m for ~3% at a reported EV of US$6.6bn; AZB note describes Meril as backed by ADIA and Warburg Pincus thereafter (S-B4-038). EV is not revenue."
+  },
+  {
+   "local_id": "B4-0006",
+   "name": "IDFC FIRST Bank",
+   "aliases": [
+    "IDFC First Bank Ltd"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Listed Indian private-sector universal bank",
+   "sector_hint": "financial services - banking",
+   "business_model_hint": "B2C",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": 9.48,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-041"
+    },
+    {
+     "firm_id": "X-ADIA",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-039"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "NSE: IDFCFIRSTB"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-040",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Warburg affiliate Currant Sea Investments BV subscribed Rs 4,876 cr of CCPS at Rs 60 (part of Rs 7,500 cr raise with ADIA unit, Apr-2025, S-B4-039); RBI cleared up to 9.99%, ~9.48% post conversion (S-B4-041); CCPS converted to equity 8-Oct-2025 (S-B4-040). Shareholders rejected Warburg board-nominee resolution (May-2025). NOTE: Warburg had previously fully EXITED an older IDFC First stake in Mar-2024 (S-B4-042) - this is a re-entry, not a continuing holding."
+  },
+  {
+   "local_id": "B4-0007",
+   "name": "Haier India",
+   "aliases": [
+    "Haier Appliances India"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Indian unit of Haier - home appliances and consumer electronics manufacturing and sales",
+   "sector_hint": "consumer durables - home appliances",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-043"
+    },
+    {
+     "firm_id": "X-BhartiEnterprises",
+     "fund": null,
+     "stake_type": "consortium",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-043"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-044",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Bharti Enterprises and Warburg Pincus jointly acquire 49% (announced 24-Dec-2025, S-B4-043); Haier parent retains 49%, 2% to ESOP; split between Bharti and Warburg reported as roughly even but not disclosed. DLA Piper (Apr-2026) states completion in March 2026 (S-B4-044) - single source. Reported valuation ~Rs 15,000 cr (S-B4-045) - valuation, not revenue. Haier India IPO plan reported within ~2 years."
+  },
+  {
+   "local_id": "B4-0008",
+   "name": "Fleur Hotels",
+   "aliases": [
+    "Fleur Hotels Pvt Ltd"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Hotel-owning subsidiary of listed Lemon Tree Hotels (owns and operates Lemon Tree group hotel assets)",
+   "sector_hint": "hospitality - hotel ownership/operations",
+   "business_model_hint": "B2C",
+   "asset_class": "other",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": 41.09,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-046"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-046",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Warburg affiliate Coastal Cedar Investment to acquire APG's 41.09% stake plus primary investment of up to Rs 960 cr in tranches as part of Lemon Tree's reorganisation (announced Jan-2026; S-B4-046, S-B4-047); CCI approval reported; appointed date 1-Apr-2026; Fleur to be listed separately within ~12-15 months. Named as a recent investment in the firm's Feb-2026 India release (S-B4-001). Completion not independently confirmed -> 'unverified'. Hotel company is an operating business, not a single property asset, so included."
+  },
+  {
+   "local_id": "B4-0009",
+   "name": "Integrace",
+   "aliases": [
+    "Integrace Pvt Ltd",
+    "Integrace Health"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Domestic branded formulations pharma company focused on orthopaedics/pain and women's health (20+ products)",
+   "sector_hint": "healthcare - pharmaceuticals (branded generics)",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-048"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Rehan Khan",
+     "title": "CEO (incoming at acquisition; ex-MD MSD and Abbott India)",
+     "source_id": "S-B4-048"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-050",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Acquired from True North and Temasek (both fully exit) for a reported ~Rs 1,200 cr (S-B4-049); announced 15-Jul-2026 (S-B4-048); Khaitan matter note dated 19-Aug-2026 (S-B4-050). Closing date not independently confirmed. Former True North portco - de-duplicate with True North batch."
+  },
+  {
+   "local_id": "B4-0010",
+   "name": "Pricol Autotech",
+   "aliases": [
+    "Pricol Autotech Ltd",
+    "Pricol electronics business (demerged)"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Automotive electronics business being demerged from listed Pricol Ltd",
+   "sector_hint": "industrial - automotive electronics",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "unknown",
+     "stake_pct": 38.51,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-051"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-051",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "ENTRY PENDING, not yet held: Pricol board approved (13-Nov-2026) sale of promoters' 38.51% to Warburg affiliate Topaz Terrace Investments for up to Rs 1,663.07 cr (consideration for the stake, not EV), conditional on demerger, listing, CCI approval and a mandatory open offer for up to 26% more (S-B4-051, S-B4-052). Keep as pipeline; flip to active on completion."
+  },
+  {
+   "local_id": "B4-0011",
+   "name": "IndiaFirst Life Insurance",
+   "aliases": [
+    "IndiaFirst Life"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Life insurer (bancassurance JV with Bank of Baroda and Union Bank of India)",
+   "sector_hint": "financial services - life insurance",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": 26,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-053"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "exit-announced",
+   "status_source_id": "S-B4-053",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "BNP Paribas Cardif agreed (Jul-2026) to buy ~26% from Warburg affiliate Carmel Point Investments India; post-deal Bank of Baroda ~65%, Cardif ~26%, Union Bank ~9% (S-B4-053). CCI approval reported Sep-2026 (S-B4-054); IRDAI approval/closing not confirmed as of Nov-2026."
+  },
+  {
+   "local_id": "B4-0012",
+   "name": "Imperial Auto Industries",
+   "aliases": [
+    "Imperial Auto",
+    "Imperial Group"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "India's largest manufacturer of fluid transmission products (hoses/tubes) for automotive and off-highway sectors (Faridabad, Haryana)",
+   "sector_hint": "industrial - auto components",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-055"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Tarun Lamba",
+     "title": "CEO and promoter (as of 2022)",
+     "source_id": "S-B4-056"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-055",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Majority acquired via Stone Plant Investments B.V. (announced 8-Mar-2022, S-B4-055); one summary cites ~70%; an undated report says Warburg later acquired 100% of Imperial Group (S-B4-057). Also gained indirect control of SJ Rubber Industries. No 2025-26 source found confirming current status -> 'unverified' (no exit reported either)."
+  },
+  {
+   "local_id": "B4-0013",
+   "name": "Vistaar Finance",
+   "aliases": [
+    "Vistaar Financial Services"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "NBFC lending to small businesses / MSMEs",
+   "sector_hint": "financial services - MSME lending NBFC",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": 90,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-059"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Avijit Saha",
+     "title": "CEO (appointed 2023)",
+     "source_id": "S-B4-058"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-058",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "~90% stake acquired May-2023 for a reported ~US$250m (S-B4-059, S-B4-058); CEO Avijit Saha co-invested. No 2025-26 source found in this pass -> 'unverified' (no exit reported)."
+  },
+  {
+   "local_id": "B4-0014",
+   "name": "Watertec India",
+   "aliases": [
+    "Watertec"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Bath fittings brand (Coimbatore)",
+   "sector_hint": "consumer durables - bath fittings",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": 66,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-060"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-060",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Majority (~66-67%) acquired Jun-2023 via affiliate Canyon Trail Investments; AVCJ cites ~US$200m valuation, other reports Rs 2,600-2,800 cr (S-B4-060, S-B4-061). No 2025-26 confirmation found -> 'unverified'."
+  },
+  {
+   "local_id": "B4-0015",
+   "name": "boAt (Imagine Marketing)",
+   "aliases": [
+    "Imagine Marketing Ltd",
+    "boAt Lifestyle"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Consumer electronics brand (audio, wearables)",
+   "sector_hint": "consumer - electronics D2C brand",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-062"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-062",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Inc42 2026 IPO tracker lists Warburg Pincus among investors; boAt filed DRHP (Rs 1,500 cr fresh issue), listing timing undecided (S-B4-062). Entry year and stake not confirmed in this pass."
+  },
+  {
+   "local_id": "B4-0016",
+   "name": "Topcast Aviation Supplies",
+   "aliases": [
+    "Topcast",
+    "Topcast Aviation Supplies Company Limited"
+   ],
+   "hq_country": "HK",
+   "operating_countries": [],
+   "website": null,
+   "description": "Asia Pacific's largest independent aircraft parts distributor and MRO service provider (civil aviation)",
+   "sector_hint": "industrial - aviation aftermarket / MRO",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-013"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-013",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Acquisition announced 25-Nov-2025 (S-B4-013). Deal terms not captured."
+  },
+  {
+   "local_id": "B4-0017",
+   "name": "Sunsea Parking",
+   "aliases": [],
+   "hq_country": "CN",
+   "operating_countries": [
+    "CN"
+   ],
+   "website": null,
+   "description": "Chinese smart car-parking operator (40+ cities)",
+   "sector_hint": "transport/infrastructure services - parking",
+   "business_model_hint": "B2B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2017,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-022"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-022",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Warburg led a CNY1.5bn deal in 2017; Warburg reportedly evaluating a sale (~US$300m) as of ~Oct-2026 - not announced (S-B4-022). Mainland China company."
+  },
+  {
+   "local_id": "B4-0018",
+   "name": "Princeton Digital Group",
+   "aliases": [
+    "PDG"
+   ],
+   "hq_country": "SG",
+   "operating_countries": [
+    "CN",
+    "KR"
+   ],
+   "website": null,
+   "description": "Data centre platform across Asia",
+   "sector_hint": "digital infrastructure - data centres",
+   "business_model_hint": "B2B",
+   "asset_class": "infra",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-020"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-021",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Described as Warburg-backed; entered Korea with first data centre (Nov-2025, S-B4-020); preparing sale of its China data-centre assets (up to ~US$1bn, May-2026, S-B4-021) - partial asset sale, platform still held. HQ (Singapore) and other operating markets not verified in this pass. Infra operating company."
+  },
+  {
+   "local_id": "B4-0019",
+   "name": "Acclime",
+   "aliases": [],
+   "hq_country": null,
+   "operating_countries": [],
+   "website": null,
+   "description": "Corporate and business services (company secretarial, accounting, payroll, compliance) platform across Asia Pacific",
+   "sector_hint": "business services - corporate services",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-016"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B4-014",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Warburg investment/acquisition announced Dec-2025 (Kirkland, S-B4-016); Linklaters (lenders' counsel) Jan-2026 'landmark investment' (S-B4-014); Barings financing for a reported ~US$1bn buyout (S-B4-015). HQ country not verified in this pass (null)."
+  },
+  {
+   "local_id": "B4-0020",
+   "name": "Xuyen A Hospital Group",
+   "aliases": [
+    "Xuyen A"
+   ],
+   "hq_country": "VN",
+   "operating_countries": [
+    "VN"
+   ],
+   "website": null,
+   "description": "Private tertiary general hospital group in Vietnam",
+   "sector_hint": "healthcare - hospitals",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-017"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-017",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Investment announced 15-Apr-2024 (S-B4-017); stake undisclosed. No later status source found -> 'unverified'."
+  },
+  {
+   "local_id": "B4-0021",
+   "name": "MoMo (M_Service)",
+   "aliases": [
+    "M_Service JSC",
+    "MoMo e-wallet"
+   ],
+   "hq_country": "VN",
+   "operating_countries": [
+    "VN"
+   ],
+   "website": null,
+   "description": "Vietnamese e-wallet / payments super-app",
+   "sector_hint": "fintech - payments",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-018"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-018",
+   "status_as_of": "2026-11",
+   "confidence": "low",
+   "notes": "Named as part of Warburg's Vietnam portfolio in a 2025 secondary article (S-B4-018) that also lists Vincom Retail (likely historical), so current status unconfirmed."
+  },
+  {
+   "local_id": "B4-0022",
+   "name": "Techcombank",
+   "aliases": [
+    "Vietnam Technological and Commercial Joint Stock Bank"
+   ],
+   "hq_country": "VN",
+   "operating_countries": [
+    "VN"
+   ],
+   "website": null,
+   "description": "Listed Vietnamese private commercial bank",
+   "sector_hint": "financial services - banking",
+   "business_model_hint": "B2C",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-018"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "HOSE: TCB"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-018",
+   "status_as_of": "2026-11",
+   "confidence": "low",
+   "notes": "Named in a 2025 secondary article's list of Warburg Vietnam portfolio (S-B4-018), which may be historical. Current holding NOT confirmed."
+  },
+  {
+   "local_id": "B4-0023",
+   "name": "J.S.B. Co., Ltd.",
+   "aliases": [
+    "JSB",
+    "UniLife (brand)"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Tokyo-listed student housing (student apartment) leasing and management operator",
+   "sector_hint": "real-estate services - student housing operator",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-024"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-024",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Warburg announced a ~JPY190bn (~US$1.2bn) tender offer to take J.S.B. private (12-Jun-2026), framed by Head of Asia PE as part of its Japan PE commitment (S-B4-024). Completion of tender/squeeze-out not confirmed in this pass -> 'unverified'. Operating company (included), unlike Warburg's Japan real-estate fund assets (excluded). Ticker not verified."
+  },
+  {
+   "local_id": "B4-0024",
+   "name": "CreditorWatch",
+   "aliases": [
+    "Commercial Credit Holdings Limited"
+   ],
+   "hq_country": "AU",
+   "operating_countries": [
+    "AU"
+   ],
+   "website": null,
+   "description": "Australian commercial credit reporting, data and risk analytics platform",
+   "sector_hint": "information services - commercial credit data",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-WARBURG",
+     "fund": null,
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B4-010"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B4-011",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Agreement to invest announced 9-Jul-2026 (S-B4-010); Corrs (Sep-2026) describes an agreement to ACQUIRE parent Commercial Credit Holdings via scheme of arrangement (S-B4-011). Scheme completion not confirmed -> 'unverified'; likely becomes majority on completion."
+  }
+ ],
+ "exited": [
+  {
+   "name": "Kalyan Jewellers",
+   "firm_id": "F-WARBURG",
+   "exit_year": 2024,
+   "exit_type": "secondary",
+   "source_id": "S-B4-063"
+  },
+  {
+   "name": "CarTrade Tech",
+   "firm_id": "F-WARBURG",
+   "exit_year": 2024,
+   "exit_type": "secondary",
+   "source_id": "S-B4-064"
+  },
+  {
+   "name": "Home First Finance",
+   "firm_id": "F-WARBURG",
+   "exit_year": 2025,
+   "exit_type": "secondary",
+   "source_id": "S-B4-065"
+  },
+  {
+   "name": "Ecom Express",
+   "firm_id": "F-WARBURG",
+   "exit_year": 2025,
+   "exit_type": "trade-sale",
+   "source_id": "S-B4-066"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "S-B4-001",
+   "url": "https://warburgpincus.com/2026/02/04/warburg-pincus-celebrates-its-30th-anniversary-in-india/",
+   "title": "Warburg Pincus Celebrates Its 30th Anniversary in India",
+   "publisher": "Warburg Pincus",
+   "date_published": "2026-02-04",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-002",
+   "url": "https://warburgpincus.com/firm/funds/",
+   "title": "Funds",
+   "publisher": "Warburg Pincus",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B4-003",
+   "url": "https://warburgpincus.com/2019/06/26/warburg-pincus-closes-4-25-billion-china-southeast-asia-ii-fund/",
+   "title": "Warburg Pincus Closes $4.25 Billion China-Southeast Asia II Fund",
+   "publisher": "Warburg Pincus",
+   "date_published": "2019-06-26",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-004",
+   "url": "https://warburgpincus.com/2021/12/22/warburg-pincus-closes-inaugural-asia-real-estate-fund-at-2-8-billion/",
+   "title": "Warburg Pincus Closes Inaugural Asia Real Estate Fund at $2.8 Billion",
+   "publisher": "Warburg Pincus",
+   "date_published": "2021-12-22",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-005",
+   "url": "https://globalprivatecapital.org/?p=6232",
+   "title": "Warburg Pincus Closes China Fund with US$2 Billion in Capital Commitments (Asia)",
+   "publisher": "Global Private Capital Association",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-006",
+   "url": "https://warburgpincus.com/2023/12/04/warburg-pincus-expands-footprint-in-asia-names-next-generation-of-leaders-for-the-region/",
+   "title": "Warburg Pincus Expands Footprint in Asia - Names Next Generation of Leaders for the Region",
+   "publisher": "Warburg Pincus",
+   "date_published": "2023-12-04",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-007",
+   "url": "https://www.mingtiandi.com/real-estate/people/warburg-pincus-opens-tokyo-office-with-japan-market-in-focus/",
+   "title": "Warburg Pincus opens Tokyo office with Japan market in focus",
+   "publisher": "Mingtiandi",
+   "date_published": "2025-11",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-008",
+   "url": "https://media.dealstreetasia.com/stories/warburg-pincus-opens-tokyo-office-as-japan-takes-centre-stage-in-asia-push-462311",
+   "title": "Warburg opens Tokyo office as Japan takes centre stage in Asia push",
+   "publisher": "DealStreetAsia",
+   "date_published": "2025-11",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-009",
+   "url": "https://warburgpincus.com/2025/04/01/warburg-pincus-acquires-tokyo-beta-one-of-japans-largest-rental-housing-portfolios-with-over-16000-rooms/",
+   "title": "Warburg Pincus Acquires Tokyo Beta, One of Japan's Largest Rental Housing Portfolios",
+   "publisher": "Warburg Pincus",
+   "date_published": "2025-04-01",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-010",
+   "url": "https://warburgpincus.com/2026/07/09/warburg-pincus-signs-agreement-to-invest-in-creditorwatch-australias-leading-commercial-credit-agency/",
+   "title": "Warburg Pincus Signs Agreement to Invest in CreditorWatch, Australia's Leading Commercial Credit Agency",
+   "publisher": "Warburg Pincus",
+   "date_published": "2026-07-09",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-011",
+   "url": "https://corrs.com.au/news/2026/09/corrs-advises-warburg-pincus-on-proposed-acquisition-of-creditorwatch",
+   "title": "Corrs advises Warburg Pincus on proposed acquisition of CreditorWatch",
+   "publisher": "Corrs Chambers Westgarth",
+   "date_published": "2026-09",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B4-013",
+   "url": "https://warburgpincus.com/2025/11/25/warburg-pincus-acquires-topcast-asia-pacifics-largest-independent-aircraft-parts-distributor-and-mro-service-provider-in-the-civil-aviation-industry/",
+   "title": "Warburg Pincus Acquires Topcast, Asia Pacific's Largest Independent Aircraft Parts Distributor and MRO Service Provider",
+   "publisher": "Warburg Pincus",
+   "date_published": "2025-11-25",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-014",
+   "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/january/linklaters-advises-on-warburg-pincus-landmark-investment-in-acclime",
+   "title": "Linklaters advises on Warburg Pincus landmark investment in Acclime",
+   "publisher": "Linklaters",
+   "date_published": "2026-01",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B4-015",
+   "url": "https://www.dealstreetasia.com/stories/barings-warburg-pincus-acclime-489310",
+   "title": "Barings backs financing for Warburg Pincus's acquisition of Acclime",
+   "publisher": "DealStreetAsia",
+   "date_published": "2026",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-016",
+   "url": "https://www.kirkland.com/news/press-release/2025/12/kirkland-advises-warburg-pincus-on-investment-in-acclime",
+   "title": "Kirkland advises Warburg Pincus on investment in Acclime",
+   "publisher": "Kirkland & Ellis",
+   "date_published": "2025-12",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B4-017",
+   "url": "https://warburgpincus.com/2024/04/15/warburg-pincus-invests-in-xuyen-a-a-leading-private-hospital-group-in-vietnam/",
+   "title": "Warburg Pincus Invests in Xuyen A, a Leading Private Hospital Group in Vietnam",
+   "publisher": "Warburg Pincus",
+   "date_published": "2024-04-15",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-018",
+   "url": "https://lotusventure.co/2025/09/warburg-pincus-in-vietnam-2025/",
+   "title": "Warburg Pincus Vietnam: Real Estate to Data Centres",
+   "publisher": "Lotus Venture",
+   "date_published": "2025-09",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B4-019",
+   "url": "https://theinvestor.vn/warburg-pincus-wants-to-support-vietnam-in-building-high-tech-data-center-d17122.html",
+   "title": "Warburg Pincus wants to support Vietnam in building high-tech data center",
+   "publisher": "The Investor (Vietnam)",
+   "date_published": "2025",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-020",
+   "url": "https://www.bloomberg.com/news/articles/2025-11-16/warburg-backed-princeton-enters-korea-with-first-data-center",
+   "title": "Warburg-Backed Princeton Enters Korea With First Data Center",
+   "publisher": "Bloomberg",
+   "date_published": "2025-11-16",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-021",
+   "url": "https://www.privateequitywire.co.uk/warburg-pincus-backed-pdg-to-launch-sale-process-of-chinese-data-centres/",
+   "title": "Warburg Pincus-backed PDG to launch sale process of Chinese data centres",
+   "publisher": "Private Equity Wire",
+   "date_published": "2026-05",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-022",
+   "url": "https://www.briefs.co/news/warburg-pincus-weighs-exit-from-china-s-sunsea-parking/",
+   "title": "Warburg Pincus Eyes Sale of Sunsea Parking",
+   "publisher": "Briefs.co (citing press reports)",
+   "date_published": "2026-10",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-023",
+   "url": "https://www.bloomberg.com/news/articles/2026-09-30/warburg-pag-lean-harder-into-china-amid-cheaper-financing",
+   "title": "Warburg, PAG Lean Harder Into China Amid Cheaper Financing",
+   "publisher": "Bloomberg",
+   "date_published": "2026-09-30",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-024",
+   "url": "https://www.dealstreetasia.com/stories/warburg-pincus-jsb-485375/",
+   "title": "Warburg looks to take Japan student housing operator JSB private",
+   "publisher": "DealStreetAsia",
+   "date_published": "2026-06",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-026",
+   "url": "https://www.entrepreneur.com/en-in/news-and-trends/warburg-pincus-raises-stake-in-truhome-finance-to-9859/498194",
+   "title": "Warburg Pincus raises stake in Truhome Finance to 98.59%",
+   "publisher": "Entrepreneur India",
+   "date_published": "2025-10",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-027",
+   "url": "https://www.businesstoday.in/markets/stocks/story/warburg-pincus-backed-truhome-finance-files-draft-papers-for-rs-3000-crore-issue-with-sebi-519786-2026-03-09",
+   "title": "Warburg Pincus-backed Truhome Finance files draft papers for Rs 3,000 crore issue with SEBI",
+   "publisher": "Business Today",
+   "date_published": "2026-03-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-028",
+   "url": "https://www.outlookbusiness.com/amp/story/corporate/sebi-gives-green-light-to-warburg-pincus-backed-truhome-finances-3000-cr-ipo",
+   "title": "Sebi gives green light to Warburg Pincus-backed Truhome Finance's Rs 3,000-cr IPO",
+   "publisher": "Outlook Business",
+   "date_published": "2026-06",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-029",
+   "url": "https://www.business-standard.com/finance/interviews/warburg-has-given-us-growth-capital-truhome-finance-ceo-ravi-subramanian-125011501064_1.html",
+   "title": "Warburg has given us growth capital: Truhome Finance CEO Ravi Subramanian",
+   "publisher": "Business Standard",
+   "date_published": "2025-01-15",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-030",
+   "url": "https://inc42.com/?p=464709",
+   "title": "Avanse Financial DRHP: Decoding Shareholding Pattern & Key People At The Helm",
+   "publisher": "Inc42",
+   "date_published": "2024-06",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-031",
+   "url": "https://www.business-standard.com/companies/news/avanse-financial-services-raises-1-200-crore-through-rights-issue-126010501175_1.html",
+   "title": "Avanse Financial Services raises Rs 1,200 crore through rights issue",
+   "publisher": "Business Standard",
+   "date_published": "2026-01-05",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-032",
+   "url": "https://warburgpincus.com/2024/04/10/warburg-pincus-invests-in-appasamy-associates-the-largest-indian-brand-for-ophthalmic-equipment-and-intraocular-lenses/",
+   "title": "Warburg Pincus invests in Appasamy Associates, the largest Indian brand for ophthalmic equipment and intraocular lenses",
+   "publisher": "Warburg Pincus",
+   "date_published": "2024-04-10",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-033",
+   "url": "https://ionanalytics.com/insights/mergermarket/warburg-pincus-looks-to-further-increase-stake-in-indias-appasamy-associates-funded-by-cash/",
+   "title": "Warburg Pincus looks to further increase stake in India's Appasamy Associates",
+   "publisher": "Mergermarket (ION Analytics)",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "database"
+  },
+  {
+   "source_id": "S-B4-034",
+   "url": "https://www.dtnext.in/news/business/warburg-pincus-invests-in-appasamy-associates-the-largest-indian-brand-for-ophthalmic-equipment-and-intraocular-lenses-778931",
+   "title": "Warburg Pincus invests in Appasamy Associates",
+   "publisher": "DT Next",
+   "date_published": "2024-04",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-035",
+   "url": "https://warburgpincus.com/2024/08/16/warburg-pincus-acquires-a-majority-stake-in-ebco-the-largest-indian-player-in-the-furniture-fittings-architectural-hardware-space/",
+   "title": "Warburg Pincus acquires a majority stake in Ebco",
+   "publisher": "Warburg Pincus",
+   "date_published": "2024-08-16",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-036",
+   "url": "https://news.ventureintelligence.com/private-equity/warburg-buys-majority-stake-in-furniture-fittings-maker-ebco-at-rs.3%2C200-cr-valuation",
+   "title": "Warburg buys majority stake in furniture fittings maker Ebco at Rs 3,200 cr valuation",
+   "publisher": "Venture Intelligence",
+   "date_published": "2024-08",
+   "date_accessed": "2026-11-28",
+   "type": "database"
+  },
+  {
+   "source_id": "S-B4-037",
+   "url": "https://www.avcj.com/avcj/news/3026275/warburg-pincus-commits-usd210m-to-india-medical-devices-business",
+   "title": "Warburg Pincus commits USD210m to India medical devices business",
+   "publisher": "AVCJ",
+   "date_published": "2022-02",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-038",
+   "url": "https://www.azbpartners.com/bank/micro-life-sciences-private-limited-and-its-existing-investor-warburg-pincus-on-the-proposed-fund-raise-of-us-200-million/",
+   "title": "Micro Life Sciences and its existing investor Warburg Pincus on the proposed fund raise of US$200 million",
+   "publisher": "AZB & Partners",
+   "date_published": "2025-07-22",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B4-039",
+   "url": "https://www.business-standard.com/amp/companies/news/warburg-pincus-aida-units-to-invest-rs-7-500-crore-in-idfc-first-bank-125041700455_1.html",
+   "title": "IDFC First Bank gets Rs 7,500 crore investment from Warburg Pincus, ADIA",
+   "publisher": "Business Standard",
+   "date_published": "2025-04-17",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-040",
+   "url": "https://www.business-standard.com/amp/markets/capital-market-news/idfc-first-bank-allots-81-26-cr-equity-shares-on-conversion-of-ccps-125100800506_1.html",
+   "title": "IDFC First Bank allots 81.26 cr equity shares on conversion of CCPS",
+   "publisher": "Business Standard",
+   "date_published": "2025-10-08",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-041",
+   "url": "https://www.outlookbusiness.com/corporate/rbi-allows-pe-major-warburg-pincus-to-buy-10-stake-in-idfc-first-bank",
+   "title": "RBI allows PE major Warburg Pincus to buy 10% stake in IDFC First Bank",
+   "publisher": "Outlook Business",
+   "date_published": "2025",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-042",
+   "url": "https://www.business-standard.com/companies/news/warburg-pincus-exits-idfc-first-bank-sells-entire-stake-for-rs-1-195-cr-124032800892_1.html",
+   "title": "Warburg Pincus exits IDFC First Bank, sells entire stake for Rs 1,195 cr",
+   "publisher": "Business Standard",
+   "date_published": "2024-03-28",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-043",
+   "url": "https://warburgpincus.com/2025/12/24/bharti-enterprises-and-warburg-pincus-announce-strategic-investment-in-haier-india/",
+   "title": "Bharti Enterprises and Warburg Pincus announce strategic investment in Haier India",
+   "publisher": "Warburg Pincus",
+   "date_published": "2025-12-24",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-044",
+   "url": "https://www.dlapiper.com/en/news/2026/04/dla-piper-advises-haier-smart-home",
+   "title": "DLA Piper advises Haier Smart Home",
+   "publisher": "DLA Piper",
+   "date_published": "2026-04",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B4-045",
+   "url": "https://www.business-standard.com/companies/news/bharti-enterprises-warburg-pincus-acquire-stake-haier-india-125122400592_1.html",
+   "title": "Bharti Enterprises, Warburg Pincus to acquire 49% stake in Haier India",
+   "publisher": "Business Standard",
+   "date_published": "2025-12-24",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-046",
+   "url": "https://www.hospitalitynet.org/news/4130385/lemon-tree-hotels-announces-strategic-reorganization-and-investment-from-warburg-pincus-in-fleur-hotels-to-unlock-long-term-shareholder-value",
+   "title": "Lemon Tree Hotels announces strategic reorganization and investment from Warburg Pincus in Fleur Hotels",
+   "publisher": "Hospitality Net (Lemon Tree Hotels release)",
+   "date_published": "2026-01",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-047",
+   "url": "https://www.azbpartners.com/bank/warburg-pincus-on-its-investment-in-fleur-hotels-a-subsidiary-of-listed-company-lemon-tree-hotels/",
+   "title": "Warburg Pincus on its investment in Fleur Hotels, a subsidiary of listed company Lemon Tree Hotels",
+   "publisher": "AZB & Partners",
+   "date_published": "2026-01-14",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B4-048",
+   "url": "https://warburgpincus.com/2026/07/15/warburg-pincus-acquires-integrace-an-orthopedics-and-gynecology-focused-pharmaceuticals-company/",
+   "title": "Warburg Pincus acquires Integrace, an orthopedics and gynecology focused pharmaceuticals company",
+   "publisher": "Warburg Pincus",
+   "date_published": "2026-07-15",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-049",
+   "url": "https://biospectrumindia.com/news/108/28128/warburg-pincus-buys-mumbai-based-pharma-firm-integrace-for-rs-1200-cr.html",
+   "title": "Warburg Pincus buys Mumbai-based pharma firm Integrace for Rs 1200 Cr",
+   "publisher": "BioSpectrum India",
+   "date_published": "2026-07",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-050",
+   "url": "https://khaitanco.com/firm-matter/warburg-pincuss-acquisition-of-integrace-from-true-north-and-temasek",
+   "title": "Warburg Pincus's acquisition of Integrace from True North and Temasek",
+   "publisher": "Khaitan & Co",
+   "date_published": "2026-08-19",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B4-051",
+   "url": "https://www.arthneeti.com/announcements/pricol-ltd-board-meeting-outcome-for-outcome-of-board-meeting-13-nov-2026",
+   "title": "Pricol Limited approves sale of 38.51% stake in Pricol Autotech to Warburg Pincus (board meeting outcome)",
+   "publisher": "Arthneeti (exchange filing summary)",
+   "date_published": "2026-11-13",
+   "date_accessed": "2026-11-28",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-B4-052",
+   "url": "https://www.dealstreetasia.com/?p=501116",
+   "title": "Warburg Pincus to acquire 38.51% stake in India's Pricol Autotech after demerger",
+   "publisher": "DealStreetAsia",
+   "date_published": "2026-11",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-053",
+   "url": "https://www.bnpparibascardif.com/en/bnp-paribas-cardif-to-acquire-26-stake-in-indiafirst-life-from-warburg-pincus/",
+   "title": "BNP Paribas Cardif to Acquire ~26% Stake in IndiaFirst Life from Warburg Pincus",
+   "publisher": "BNP Paribas Cardif",
+   "date_published": "2026-07",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-054",
+   "url": "https://www.insurancebusinessmag.com/asia/news/life-insurance/competition-watchdog-clears-french-insurers-stake-in-indiafirst-life-591806.aspx",
+   "title": "Competition watchdog clears French insurer's stake in IndiaFirst Life",
+   "publisher": "Insurance Business Asia",
+   "date_published": "2026-09-30",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-055",
+   "url": "https://warburgpincus.com/2022/03/08/warburg-pincus-to-invest-in-imperial-auto-indias-largest-manufacturer-of-fluid-transmission-products/",
+   "title": "Warburg Pincus to invest in Imperial Auto, India's largest manufacturer of fluid transmission products",
+   "publisher": "Warburg Pincus",
+   "date_published": "2022-03-08",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-056",
+   "url": "https://www.autocarpro.in/news-national/warburg-pincus-acquires-majority-stake-in-imperial-auto-81313",
+   "title": "Warburg Pincus acquires majority stake in Imperial Auto",
+   "publisher": "Autocar Professional",
+   "date_published": "2022-03",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-057",
+   "url": "https://www.mobilityoutlook.com/news/warburg-pincus-acquires-100-stake-in-imperial-group/",
+   "title": "Warburg Pincus acquires 100% stake in Imperial Group",
+   "publisher": "Mobility Outlook",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-058",
+   "url": "https://yourstory.com/2023/05/warburg-pincus-acquires-controlling-stake-vistaar-finance",
+   "title": "Warburg Pincus acquires controlling stake in Vistaar Finance, appoints Avijit Saha as CEO",
+   "publisher": "YourStory",
+   "date_published": "2023-05",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-059",
+   "url": "https://www.dealstreetasia.com/stories/warburg-pincus-vistaar-finance-345548",
+   "title": "PE firm Warburg Pincus acquires over 90% stake in India's Vistaar Finance",
+   "publisher": "DealStreetAsia",
+   "date_published": "2023-05",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-060",
+   "url": "https://www.avcj.com/avcj/news/3029510/warburg-pincus-buys-majority-stake-in-india-bath-fittings-brand",
+   "title": "Warburg Pincus buys majority stake in India bath fittings brand",
+   "publisher": "AVCJ",
+   "date_published": "2023-06",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-061",
+   "url": "https://www.privsource.com/acquisitions/deal/warburg-pincus-via-canyon-trail-acquires-majority-stake-in-watertec-india-B6SdkY",
+   "title": "Warburg Pincus (via Canyon Trail) Acquires Majority Stake in Watertec India",
+   "publisher": "PrivSource",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "database"
+  },
+  {
+   "source_id": "S-B4-062",
+   "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+   "title": "Indian Startup IPO Tracker 2026",
+   "publisher": "Inc42",
+   "date_published": "2026",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-063",
+   "url": "https://www.business-standard.com/companies/news/warburg-pincus-to-sell-entire-9-17-stake-in-kalyan-jewellers-india-124082201161_1.html",
+   "title": "Warburg Pincus to sell entire 9.17% stake in Kalyan Jewellers India",
+   "publisher": "Business Standard",
+   "date_published": "2024-08-22",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-064",
+   "url": "https://investing.com/news/stock-market-news/warburg-pincus-exits-indias-cartrade-tech-in-45-million-share-sale-3630356",
+   "title": "Warburg Pincus exits India's CarTrade Tech in $45 million share sale",
+   "publisher": "Investing.com (Reuters)",
+   "date_published": "2024-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-065",
+   "url": "https://www.business-standard.com/companies/news/warburg-pincus-exits-home-first-finance-block-deal-125081101688_1.html",
+   "title": "Warburg Pincus fully exits Home First Finance in Rs 1,307 cr block deal",
+   "publisher": "Business Standard",
+   "date_published": "2025-08-11",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-066",
+   "url": "https://nsearchives.nseindia.com/corporate/DELHIVERYLTD_23072025195118_Reg_30_Disclosure_Acquisition_Completion.pdf",
+   "title": "Delhivery Reg 30 disclosure: completion of acquisition of Ecom Express",
+   "publisher": "Delhivery Ltd / NSE",
+   "date_published": "2025-07-23",
+   "date_accessed": "2026-11-28",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-B4-068",
+   "url": "https://www.magzter.com/ja/stories/newspaper/Mint-Mumbai/INDIA-TOP-PE-DESTINATION-FOR-WARBURG-PINCUS-OUTSIDE-US",
+   "title": "India top PE destination for Warburg Pincus outside US",
+   "publisher": "Mint (via Magzter)",
+   "date_published": "2026-02",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-069",
+   "url": "https://www.whalesbook.com/news/English/bankingfinance/Warburg-Pincus-India-Journey-from-Pioneer-to-Market-Navigator/6983abefbf48f011a29a9a10",
+   "title": "Warburg Pincus: India Journey from Pioneer to Market Navigator",
+   "publisher": "Whalesbook",
+   "date_published": "2026-02",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-070",
+   "url": "https://warburgpincus.com/2024/10/17/warburg-pincus-backs-ma-financial-group-with-a490-million-commitment-to-the-real-estate-credit-venture-in-australia/",
+   "title": "Warburg Pincus backs MA Financial Group with A$490 million commitment to real estate credit venture in Australia",
+   "publisher": "Warburg Pincus",
+   "date_published": "2024-10-17",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-071",
+   "url": "https://warburgpincus.com/2026/08/12/warburg-pincus-and-kio-expand-partnership-to-accelerate-investment-in-australias-living-sector/",
+   "title": "Warburg Pincus and Kio Expand Partnership to Accelerate Investment in Australia's Living Sector",
+   "publisher": "Warburg Pincus",
+   "date_published": "2026-08-12",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-072",
+   "url": "https://warburgpincus.com/2025/03/09/warburg-pincus-sk-dd-and-dd-investment-establish-partnership-to-invest-in-senior-housing-in-south-korea/",
+   "title": "Warburg Pincus, SK D&D and D&D Investment establish partnership to invest in senior housing in South Korea",
+   "publisher": "Warburg Pincus",
+   "date_published": "2025-03-09",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-073",
+   "url": "https://warburgpincus.com/2025/09/25/warburg-pincus-partners-with-dc-connects-and-wide-creek-amc-to-acquire-land-to-develop-80mw-hyperscale-data-centre-in-south-korea/",
+   "title": "Warburg Pincus partners with DC Connects and Wide Creek AMC to acquire land to develop 80MW hyperscale data centre in South Korea",
+   "publisher": "Warburg Pincus",
+   "date_published": "2025-09-25",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B4-074",
+   "url": "https://www.theasset.com/article/54026/theasset.com",
+   "title": "Warburg Pincus doubles down on Vietnam tourism",
+   "publisher": "The Asset",
+   "date_published": "2025-05",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B4-075",
+   "url": "https://warburgpincus.com/linkedin-posts/we-recently-celebrated-10-years-of-warburg-pincus-in-singapore-a-milestone-that-coincides-with-the-firms-60th-anniversary-globally-and-more-than-three-decades-of-investing-in-asia/",
+   "title": "We recently celebrated 10 years of Warburg Pincus in Singapore",
+   "publisher": "Warburg Pincus (LinkedIn post mirror)",
+   "date_published": "2026",
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B4-076",
+   "url": "https://warburgpincus.com/",
+   "title": "Warburg Pincus firm website (boilerplate: >US$85bn AUM, >215 active portfolio companies)",
+   "publisher": "Warburg Pincus",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B4-077",
+   "url": "https://sustainability.warburgpincus.com/wp-content/uploads/2026/08/Warburg-Pincus-2026-Sustainability-Report.pdf",
+   "title": "Warburg Pincus 2026 Sustainability Report (not fetched)",
+   "publisher": "Warburg Pincus",
+   "date_published": "2026-08",
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B4-078",
+   "url": "https://www.avanse.com/about-avanse",
+   "title": "About Avanse",
+   "publisher": "Avanse Financial Services",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  }
+ ],
+ "coverage": [
+  {
+   "firm_id": "F-WARBURG",
+   "portfolio_page_url": "https://www.warburgpincus.com/investments/",
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 24,
+   "revenue_found": 0,
+   "exec_found": 5,
+   "gaps": "Portfolio page not fetched (WebFetch DNS-blocked for warburgpincus.com); research stopped when the shared WebSearch budget ran out. Firm-wide JAPAC count unknown (firm cites 270+ Asia companies cumulatively, 80+ in India). Captured mostly 2022-2026 deal announcements; older holdings NOT verified and therefore omitted: 2019 CSEA II list names (Amcare, ANE Logistics, Ant Group, China Kidswant, D&J China, ESR Group, Gojek/GoTo, Hygeia, Jinxin Fertility, Liepin, Mofang, NIO, Yuanfudao, ZTO Express) plus Converge ICT (PH), Fusion Finance (IN), Quikr (IN), Everise (HQ unverified), Weave Living/StorHub/ESR (real-estate-linked). Several holdings flagged 'unverified' only because no 2025-26 source was reached (Imperial Auto, Vistaar, Watertec, Xuyen A). Pending entries: Pricol Autotech, CreditorWatch, J.S.B., Fleur Hotels. No revenue, employees, AI/cloud signals or operating-model data collected. 2026 Sustainability Report PDF (S-B4-077) likely lists portfolio - fetch when network allows."
+  },
+  {
+   "firm_id": "F-PAG",
+   "portfolio_page_url": "https://www.pagasia.com/private-equity",
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 0,
+   "revenue_found": 0,
+   "exec_found": 0,
+   "gaps": "Not researched - WebSearch budget exhausted (shared limit) and WebFetch DNS-blocked. Zero holdings captured; do not interpret as 'no JAPAC portfolio'. Needs a full re-run."
+  },
+  {
+   "firm_id": "F-AFFINITY",
+   "portfolio_page_url": null,
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 0,
+   "revenue_found": 0,
+   "exec_found": 0,
+   "gaps": "Not researched - WebSearch budget exhausted (shared limit) and WebFetch DNS-blocked. Zero holdings captured; do not interpret as 'no JAPAC portfolio'. Needs a full re-run."
+  },
+  {
+   "firm_id": "F-AFFIRMA",
+   "portfolio_page_url": null,
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 0,
+   "revenue_found": 0,
+   "exec_found": 0,
+   "gaps": "Not researched - WebSearch budget exhausted (shared limit) and WebFetch DNS-blocked. Zero holdings captured; do not interpret as 'no JAPAC portfolio'. Needs a full re-run."
+  }
+ ]
+}

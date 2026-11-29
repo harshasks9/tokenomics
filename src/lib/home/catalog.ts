@@ -182,6 +182,12 @@ export const CATALOG: CatalogItem[] = [
   { id: "google-ai", name: "Google AI Intelligence Hub", short: "Google AI Hub", href: "/google-ai", icon: Network, section: "intelligence", audience: "account",
     gradient: "linear-gradient(135deg, #10141a 0%, #1f5fc4 55%, #1baf7a 100%)",
     blurb: "Everything Google is doing in AI — what changed, how it fits together, and why it matters", keywords: ["google", "gemini", "agent platform", "vertex", "tpu", "pricing", "models", "timeline", "competitive intelligence", "deepmind", "workspace", "time machine"] },
+  { id: "subsidy-math", name: "Subsidy Math", short: "Subsidy Math", href: "/subsidy-math", icon: Coins, section: "intelligence", audience: "account",
+    gradient: "linear-gradient(135deg, #0b5f6b 0%, #257de0 60%, #f47230 100%)",
+    blurb: "Is the hyperscaler AI subsidy model sustainable? Follow $100 through Bedrock, Azure and Vertex", keywords: ["subsidy", "incentive", "map", "credits", "aws", "bedrock", "anthropic", "claude", "azure", "openai", "economics", "channel fee", "s-1", "gtm", "japac"] },
+  { id: "pe", name: "JAPAC PE Intelligence", short: "PE Map", href: "/pe", icon: Network, section: "intelligence", audience: "public",
+    gradient: "linear-gradient(135deg, #1f2a44 0%, #3c5a99 55%, #0f9d8a 100%)",
+    blurb: "Who owns what across JAPAC private equity — firm × micro-vertical map, cited holdings and AI workload sizing", keywords: ["private equity", "pe", "portfolio", "kkr", "bain", "carlyle", "eqt", "mbk", "japan", "india", "australia", "korea", "micro-vertical", "buyout", "gtm", "japac"] },
 ];
 
 export const ARCHIVE_LINKS = [

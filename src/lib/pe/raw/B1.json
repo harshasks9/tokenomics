@@ -1,0 +1,1182 @@
+{
+ "batch": "B1",
+ "generated": "2026-11-28",
+ "fetch_status": {
+  "webfetch_ok": false,
+  "notes": "WebFetch failed with DNS ENOTFOUND for www.kkr.com and www.blackstone.com (hosts outside the session's allowed network); per tool guidance no further hosts were tried - both need allow-listing. Fallback: WebSearch result summaries/snippets (~27 queries) until the shared 200-call-per-turn WebSearch budget was exhausted. All facts come from search-result summaries of the cited URLs, not from reading the pages directly; Blackstone was not researched."
+ },
+ "firms": [
+  {
+   "firm_id": "F-KKR",
+   "name": "KKR",
+   "aliases": [
+    "Kohlberg Kravis Roberts",
+    "KKR & Co. Inc."
+   ],
+   "hq_country": "US",
+   "firm_type": "global",
+   "japac_offices": [
+    "Tokyo"
+   ],
+   "global_aum_usd_bn": {
+    "value": 804.39,
+    "as_of": "2026-09-30",
+    "source_id": "S-B1-002",
+    "basis": "R",
+    "confidence": "high"
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": "USD",
+    "unit": "bn",
+    "definition": "Asia Pacific / Japan AUM not verified from a citable source in this pass",
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [
+    {
+     "fund_id": "KKR-AF4",
+     "name": "KKR Asian Fund IV",
+     "vintage": null,
+     "size": 15.0,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "unknown",
+     "source_id": "S-B1-005"
+    },
+    {
+     "fund_id": "KKR-AF5",
+     "name": "KKR Asian Fund V SCSp",
+     "vintage": 2026,
+     "size": null,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "buyout",
+     "status": "fundraising",
+     "source_id": "S-B1-001"
+    },
+    {
+     "fund_id": "KKR-APII1",
+     "name": "KKR Asia Pacific Infrastructure Investors SCSp",
+     "vintage": 2021,
+     "size": 3.9,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "infra",
+     "status": "unknown",
+     "source_id": "S-B1-006"
+    },
+    {
+     "fund_id": "KKR-APII2",
+     "name": "KKR Asia Pacific Infrastructure Investors II",
+     "vintage": 2024,
+     "size": 6.4,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "infra",
+     "status": "investing",
+     "source_id": "S-B1-004"
+    }
+   ],
+   "asset_classes_japac": [
+    "buyout",
+    "infra",
+    "impact"
+   ],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": "Verified only: KKR rolls out its broad-based employee-ownership model at Japanese portfolio companies (Yayoi; Bushu Pharma, described by KKR as the first Japanese sponsor-backed company to offer ownership to all employees). Presence/size of a KKR Capstone or portfolio-ops team in JAPAC NOT verified in this pass.",
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": [
+     "S-B1-035",
+     "S-B1-037"
+    ]
+   },
+   "key_people_japac": [
+    {
+     "name": "Hiro Hirano",
+     "title": "Partner; Deputy Executive Chairman, KKR Asia Pacific; CEO, KKR Japan",
+     "source_id": "S-B1-039"
+    }
+   ],
+   "notes": "Global AUM $804.39bn at 30-Sep-2026 (Dow Jones report of KKR 3Q26 results; PE AUM $256bn globally; primary filing S-B1-003). Asian Fund IV: $15bn final close (vintage/close date not confirmed in this pass; Yayoi 2021-22 was made from it per S-B1-034). Asian Fund V: Form D (amended 2026-08-14) reports ~$5,212m sold to date; this is NOT a final close and no target size was verified. APII I closed at $3.9bn (2021); APII II closed at $6.4bn (Jan-2024) with >half committed across 10 investments at close. Out of scope but noted: KKR Asia Credit Opportunities Fund II $2.5bn final close Jan-2026 (S-B1-041); KKR Japan real estate incl. Sapporo Real Estate carve-out (Yebisu Garden Place) (S-B1-038) and KJR Management (real-estate asset manager) - excluded as real estate. Failed/abandoned Japan bid: Yomeishu Seizo (KKR priority negotiation rights expired 31-Dec-2025 after top shareholder refused to sell; a Murakami-linked vehicle completed a TOB in Apr-2026) (S-B1-028). Unverified leads (named in search synthesis, NOT confirmed from a citable source, so not recorded as holdings): DataX, Netstars, SmartHR (Japan growth), TowerNex (has a KKR portfolio-page node), Koki Holdings (status unknown). A claim that KKR manages >$20bn AUM in Japan surfaced but could not be tied to a citable source; japac_aum left null. JAPAC offices other than Tokyo not verified in this pass (search budget exhausted)."
+  },
+  {
+   "firm_id": "F-BX",
+   "name": "Blackstone",
+   "aliases": [
+    "Blackstone Inc.",
+    "The Blackstone Group"
+   ],
+   "hq_country": "US",
+   "firm_type": "global",
+   "japac_offices": [],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": "USD",
+    "unit": "bn",
+    "definition": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [],
+   "asset_classes_japac": [],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": null,
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": []
+   },
+   "key_people_japac": [],
+   "notes": "NOT RESEARCHED: blackstone.com was DNS-blocked for WebFetch (S-B1-042 not reachable) and the shared WebSearch budget (200 calls/turn across all agents) was exhausted before any Blackstone query could run. Per the no-memory rule, no Blackstone fund, holding, exit or person is recorded. Needs a full re-run: BCP Asia funds, India (e.g. listed and private holdings), Japan take-privates, Australia (incl. data-centre operator flagged infra), and exits."
+  }
+ ],
+ "portcos": [
+  {
+   "local_id": "B1-0001",
+   "name": "LOGISTEED",
+   "aliases": [
+    "Logisteed, Ltd.",
+    "formerly Hitachi Transport System"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Japanese third-party logistics / contract logistics provider (former Hitachi Transport System).",
+   "sector_hint": "transport & logistics - 3PL",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-022"
+    },
+    {
+     "firm_id": "X-JapanPost",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": 20.0,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-023"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B1-024",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "KKR-led M&A/restructuring took revenue toward ~JPY1tn per DealStreetAsia (undated, not an audited annual figure - revenue left null). KKR agreed (Oct-2025) to sell ~one-fifth to Japan Post for ~$944m; completion not separately verified. KKR hired Morgan Stanley for a potential Tokyo IPO (S-B1-025). Acquired Alps Logistics in 2024 (S-B1-026); agreed to acquire Neovia (Nov-2026, Kirkland press release) - treat both as subsidiaries, not separate portcos."
+  },
+  {
+   "local_id": "B1-0002",
+   "name": "FUJI SOFT",
+   "aliases": [
+    "FUJI SOFT INCORPORATED",
+    "Fujisoft"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.fsi.co.jp",
+   "description": "Japanese IT services / system integration and embedded-software company.",
+   "sector_hint": "technology - IT services / system integration",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-032"
+    }
+   ],
+   "revenue": {
+    "value": 317482,
+    "currency": "JPY",
+    "unit": "m",
+    "fiscal_year": "FY2024 (Dec-2024)",
+    "basis": "D",
+    "source_id": "S-B1-031",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Mitsuhiro Murooka",
+     "title": "President, Representative Director & CEO (as of 2026-04-01)",
+     "source_id": "S-B1-031"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B1-031",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "KKR won a contest vs Bain Capital; two-stage TOB completed Feb-2025 (~58%), then full buyout (S-B1-033). Delisted from TSE Prime 16-May-2025. No AI/cloud evidence captured in this pass."
+  },
+  {
+   "local_id": "B1-0003",
+   "name": "Topcon",
+   "aliases": [
+    "Topcon Corporation"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Japanese precision instruments maker (taken private via KKR-backed MBO).",
+   "sector_hint": "industrial - precision instruments",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": 80.32,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-027"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B1-027",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "Management buyout led by KKR: TOB via TK Co., Ltd. closed 10-Sep-2025 with ~80.32% acquired (former ticker TSE:7732); squeeze-out to 100% planned; delisting date and any co-investors not verified in this pass."
+  },
+  {
+   "local_id": "B1-0004",
+   "name": "Forum Engineering",
+   "aliases": [
+    "Forum Engineering Inc."
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Engineering staffing services in Japan - places electromechanical engineers with manufacturers.",
+   "sector_hint": "business services - engineering staffing",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": "KKR Global Impact strategy",
+     "stake_type": "majority",
+     "stake_pct": 55.89,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-029"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B1-029",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "TOB at JPY1,710 via KJ003 completed 23-Dec-2025 (55.89% fully diluted); La Terre Holdings (37.07%) to sell via company self-tender; squeeze-out planned (S-B1-030). KKR describes it as its Global Impact strategy's first Japan investment. Former ticker TSE:7088; delisting not verified."
+  },
+  {
+   "local_id": "B1-0005",
+   "name": "Yayoi",
+   "aliases": [
+    "Yayoi Co., Ltd."
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Largest accounting/financial software provider for SMEs and sole proprietors in Japan.",
+   "sector_hint": "technology - SME accounting / tax software (SaaS)",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": "KKR Asian Fund IV",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-034"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Kenitiro Muto",
+     "title": "President and CEO (spelling as rendered on KKR page snippet - verify, possibly 'Kenichiro')",
+     "source_id": "S-B1-035"
+    },
+    {
+     "name": "Takuya Hirano",
+     "title": "Chairman",
+     "source_id": "S-B1-035"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B1-035",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Acquired from ORIX, completed Feb-2022. KKR page on Yayoi's broad-based employee ownership programme indicates it is still held, but no 2026-dated confirmation found; executive page date unknown."
+  },
+  {
+   "local_id": "B1-0006",
+   "name": "PHC Holdings",
+   "aliases": [
+    "PHC Holdings Corporation"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": "https://www.phchd.com",
+   "description": "Japanese listed healthcare company (medical / life-science products).",
+   "sector_hint": "healthcare - medtech / life sciences",
+   "business_model_hint": "B2B",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": "KKR PHC Investment L.P.",
+     "stake_type": "minority",
+     "stake_pct": 37.94,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-021"
+    },
+    {
+     "firm_id": "X-Mitsui",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": 14.68,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-021"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "TSE:6523"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B1-021",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "KKR PHC Investment L.P. is the largest shareholder (47,994k shares, 37.94%) per PHC Integrated Report 2026; Mitsui & Co. 14.68%. Original KKR entry year not re-verified in this pass."
+  },
+  {
+   "local_id": "B1-0007",
+   "name": "Bushu Pharmaceuticals",
+   "aliases": [
+    "Bushu Pharma"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Pure-play pharmaceutical CDMO in Japan (oral solid dosage, injectables), founded 1998.",
+   "sector_hint": "healthcare - pharma CDMO",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": 100.0,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-036"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B1-037",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "KKR agreed Dec-2022 to buy all shares from BPEA EQT; joined KKR Feb-2023. Bloomberg had valued the deal at >JPY100bn (reported, not confirmed EV). KKR has since extended its employee-ownership programme to all Bushu employees."
+  },
+  {
+   "local_id": "B1-0008",
+   "name": "Taiyo Holdings",
+   "aliases": [
+    "Taiyo Holdings Co., Ltd."
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Japanese chemical maker of electronics/chip materials (e.g. solder-resist inks for printed circuit boards).",
+   "sector_hint": "industrial - specialty chemicals / electronic materials",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": "KKR Asia Pacific private equity strategy",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-009"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "TSE:4626"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B1-009",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "ACQUISITION PENDING, not yet confirmed as held: KKR (via KJ005) agreed 31-Mar-2026 to take Taiyo private at JPY4,750/share (~JPY528.6bn equity per S-B1-011); board supports; ~42.2% of shares committed (Oasis ~15.62% tenders; DIC and Kowa to sell via post-TOB consolidation/buyback). TOB to start after regulatory approvals - Jiji reported a planned early-October 2026 launch (S-B1-010). TSE placed it under supervision (S-B1-012). Completion as of 2026-11-28 NOT verified."
+  },
+  {
+   "local_id": "B1-0009",
+   "name": "Marelli",
+   "aliases": [
+    "Marelli Holdings"
+   ],
+   "hq_country": "JP",
+   "operating_countries": [
+    "JP"
+   ],
+   "website": null,
+   "description": "Global automotive components supplier headquartered in Japan.",
+   "sector_hint": "automotive - tier-1 components",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-017"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Laurent Favre",
+     "title": "CEO (leading company through Chapter 11 emergence)",
+     "source_id": "S-B1-019"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "exit-announced",
+   "status_source_id": "S-B1-017",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "Filed Chapter 11 (Delaware) 11-Jun-2025 (S-B1-018). Under the restructuring support agreement the DIP/principal lenders take ownership on emergence (no superior bid in 2025 overbid process), i.e. KKR's equity is expected to be wiped out - effectively a write-off exit. Lender group reportedly led by Strategic Value Partners and includes MBK Partners (F-MBK) and Fortress. Joint plan filed 3-Aug-2026; emergence not confirmed as of Nov-2026 (secondary source S-B1-020). Operating footprint is global (only JP recorded)."
+  },
+  {
+   "local_id": "B1-0010",
+   "name": "Medicover Hospitals India",
+   "aliases": [
+    "Sahrudaya Health Care Private Ltd. (seller)"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Multi-specialty hospital chain in India (Medicover's India hospitals business).",
+   "sector_hint": "healthcare - hospitals",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-KKR",
+     "fund": null,
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B1-040"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B1-040",
+   "status_as_of": "2026-11",
+   "confidence": "medium",
+   "notes": "S&P Global (30-Sep-2026) reports KKR's $1.39bn acquisition of Medicover Hospitals India from Sahrudaya Health Care Private Ltd. counted in 2026 APAC healthcare PE totals; stake size and completion not verified - confirm before treating as held."
+  }
+ ],
+ "exited": [
+  {
+   "name": "Seiyu",
+   "firm_id": "F-KKR",
+   "exit_year": 2025,
+   "exit_type": "trade-sale",
+   "source_id": "S-B1-014"
+  },
+  {
+   "name": "Kokusai Electric (formerly Hitachi Kokusai Electric)",
+   "firm_id": "F-KKR",
+   "exit_year": 2026,
+   "exit_type": "IPO",
+   "source_id": "S-B1-015"
+  },
+  {
+   "name": "Bushu Pharmaceuticals",
+   "firm_id": "F-EQT",
+   "exit_year": 2023,
+   "exit_type": "trade-sale",
+   "source_id": "S-B1-036"
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "S-B1-001",
+   "url": "https://formds.com/issuers/kkr-asian-fund-v-scsp",
+   "title": "KKR Asian Fund V SCSp - Form D filings (new 2026-06-11; amended 2026-08-14)",
+   "publisher": "FormDs.com (SEC Form D mirror)",
+   "date_published": "2026-08-14",
+   "date_accessed": "2026-11-28",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-B1-002",
+   "url": "https://www.morningstar.com/news/dow-jones/202611094850/kkr-3q-profit-rises-on-fee-related-earnings-growth",
+   "title": "KKR 3Q Profit Rises on Fee-Related Earnings Growth",
+   "publisher": "Dow Jones via Morningstar",
+   "date_published": "2026-11",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-003",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001404912/000140491226000034/kkr-20260930.htm",
+   "title": "KKR & Co. Inc. Form 10-Q for quarter ended 2026-09-30",
+   "publisher": "SEC EDGAR",
+   "date_published": "2026-11",
+   "date_accessed": "2026-11-28",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-B1-004",
+   "url": "https://www.businesswire.com/news/home/20240131782646/en",
+   "title": "KKR Closes US$6.4 Billion Asia Pacific Infrastructure Investors II Fund",
+   "publisher": "Business Wire (KKR press release)",
+   "date_published": "2024-01-31",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B1-005",
+   "url": "https://www.privateequitywire.co.uk/kkr-closes-usd15bn-asian-fund-iv/",
+   "title": "KKR closes USD15bn Asian Fund IV",
+   "publisher": "Private Equity Wire",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-006",
+   "url": "https://www.pv-magazine-australia.com/?p=11872",
+   "title": "KKR closes inaugural Asia Pacific Infrastructure Fund at US$3.9 billion cap",
+   "publisher": "pv magazine Australia",
+   "date_published": "2021",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-007",
+   "url": "https://www.kkr.com/invest/portfolio",
+   "title": "KKR Portfolio (current portfolio directory; as of 2026-08-24 per page disclaimer)",
+   "publisher": "KKR",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B1-008",
+   "url": "https://www.kkr.com/jp/ja/invest/portfolio",
+   "title": "KKR Japan portfolio page (Japanese)",
+   "publisher": "KKR",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B1-009",
+   "url": "https://www.businesswire.com/news/home/20260330364697/en/KKR-and-Taiyo-Holdings-Agree-to-Privatization-to-Accelerate-Long-Term-Growth",
+   "title": "KKR and Taiyo Holdings Agree to Privatization to Accelerate Long-Term Growth",
+   "publisher": "Business Wire (KKR press release)",
+   "date_published": "2026-03-31",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B1-010",
+   "url": "https://www.nippon.com/en/news/yjj2026040100427/",
+   "title": "KKR to Take Chip Materials Maker Taiyo Private",
+   "publisher": "Jiji Press via Nippon.com",
+   "date_published": "2026-04-01",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-011",
+   "url": "https://www.investing.com/news/company-news/kkr-to-acquire-taiyo-holdings-in-4750-per-share-tender-offer-93CH-4590954",
+   "title": "KKR to acquire Taiyo Holdings in 4,750 yen per share tender offer",
+   "publisher": "Investing.com",
+   "date_published": "2026-03-31",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-012",
+   "url": "https://www.jpx.co.jp/news/1023/20260401-12.html",
+   "title": "JPX notice: Taiyo Holdings designated Securities Under Supervision (Confirmation) on planned tender offer",
+   "publisher": "Japan Exchange Group",
+   "date_published": "2026-04-01",
+   "date_accessed": "2026-11-28",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-B1-013",
+   "url": "https://www.businesswire.com/news/home/20250304329234/en/KKR-to-Sell-Seiyu-to-Trial-Holdings",
+   "title": "KKR to Sell Seiyu to Trial Holdings",
+   "publisher": "Business Wire (KKR press release)",
+   "date_published": "2025-03-04",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B1-014",
+   "url": "https://www.tipranks.com/news/company-announcements/trial-holdings-completes-acquisition-of-seiyu-co-ltd",
+   "title": "Trial Holdings Completes Acquisition of Seiyu Co., Ltd.",
+   "publisher": "TipRanks (company announcement summary)",
+   "date_published": "2025-07",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-015",
+   "url": "https://www.bloomberg.com/news/articles/2026-05-19/kkr-to-sell-down-kokusai-electric-stake-after-ai-fueled-recovery",
+   "title": "KKR to Dump Kokusai Electric Stake as AI Spurs Share Rally",
+   "publisher": "Bloomberg",
+   "date_published": "2026-05-19",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-016",
+   "url": "https://law.asia/kkr-kokusai-electric-sale/",
+   "title": "Simpson Thacher steers USD945m Kokusai Electric stock sale",
+   "publisher": "Law.asia",
+   "date_published": "2026",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-017",
+   "url": "https://www.financierworldwide.com/fw-news/2025/6/12/pe-backed-marelli-files-for-chapter-11-bankruptcy-protection",
+   "title": "PE-backed Marelli files for Chapter 11 bankruptcy protection",
+   "publisher": "Financier Worldwide",
+   "date_published": "2025-06-12",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-018",
+   "url": "https://ng.investing.com/news/stock-market-news/japanese-auto-supplier-marelli-files-for-chapter-11-bankruptcy-93CH-1961865",
+   "title": "Japanese auto supplier Marelli files for Chapter 11 bankruptcy",
+   "publisher": "Investing.com",
+   "date_published": "2025-06-11",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-019",
+   "url": "https://www.just-auto.com/news/marelli-confirms-new-ceo-in-new-restructing-phase/",
+   "title": "Marelli confirms new CEO in new restructuring phase",
+   "publisher": "Just Auto",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-020",
+   "url": "https://elevenflo.com/blog/marelli-automotive-lighting-bankruptcy",
+   "title": "Marelli Chapter 11: Proposed Plan and October Deadlines",
+   "publisher": "Elevenflo (secondary blog)",
+   "date_published": "2026",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B1-021",
+   "url": "https://www.phchd.com/global/sustainability/integratedreport2026/appendix/corporate_overview",
+   "title": "PHC Holdings Integrated Report 2026 - Corporate Overview (major shareholders)",
+   "publisher": "PHC Holdings Corporation",
+   "date_published": "2026",
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B1-022",
+   "url": "https://media.dealstreetasia.com/stories/kkr-logisteed-ma-fueled-growth-427145",
+   "title": "Japanese shipper Logisteed aims to return to public markets after KKR-led growth",
+   "publisher": "DealStreetAsia",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-023",
+   "url": "https://www.mingtiandi.com/real-estate/logistics/kkr-selling-one-fifth-stake-in-logisteed-to-japan-post-for-944m/",
+   "title": "KKR selling one-fifth stake in Logisteed to Japan Post for $944m",
+   "publisher": "Mingtiandi",
+   "date_published": "2025-10",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-024",
+   "url": "https://www.kirkland.com/news/press-release/2026/11/kirkland-advises-logisteed-on-acquisition-of-neovia",
+   "title": "Kirkland advises Logisteed on acquisition of Neovia",
+   "publisher": "Kirkland & Ellis",
+   "date_published": "2026-11",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B1-025",
+   "url": "https://www.privateequitywire.co.uk/kkr-taps-morgan-stanley-for-potential-logisteed-ipo-in-tokyo/",
+   "title": "KKR taps Morgan Stanley for potential Logisteed IPO in Tokyo",
+   "publisher": "Private Equity Wire",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-026",
+   "url": "https://app.mergerlinks.com/transactions/2024-05-09-alps-logistics",
+   "title": "Alps Logistics transaction (acquirer Logisteed)",
+   "publisher": "MergerLinks",
+   "date_published": "2024-05-09",
+   "date_accessed": "2026-11-28",
+   "type": "database"
+  },
+  {
+   "source_id": "S-B1-027",
+   "url": "https://www.businesswire.com/news/home/20250910579672/en/KKR-Completes-Tender-Offer-for-Topcon/",
+   "title": "KKR Completes Tender Offer for Topcon",
+   "publisher": "Business Wire (KKR press release)",
+   "date_published": "2025-09-10",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B1-028",
+   "url": "https://www.thestar.com.my/business/business-news/2026/01/01/kkr-bid-to-take-yomeishu-private-is-derailed-by-top-shareholder",
+   "title": "KKR bid to take Yomeishu private is derailed by top shareholder",
+   "publisher": "The Star (Bloomberg)",
+   "date_published": "2026-01-01",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-029",
+   "url": "https://www.businesswire.com/news/home/20251223050843/en",
+   "title": "KKR Completes Tender Offer for Forum Engineering",
+   "publisher": "Business Wire (KKR press release)",
+   "date_published": "2025-12-23",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B1-030",
+   "url": "https://www.businesswire.com/news/home/20251109696853/en/KKR-to-Launch-Tender-Offer-for-Forum-Engineering/",
+   "title": "KKR to Launch Tender Offer for Forum Engineering",
+   "publisher": "Business Wire (KKR press release)",
+   "date_published": "2025-11-10",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B1-031",
+   "url": "https://www.fsi.co.jp/e/company/about.html",
+   "title": "FUJI SOFT - Company Overview / Officers",
+   "publisher": "FUJI SOFT INCORPORATED",
+   "date_published": "2026-04-01",
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B1-032",
+   "url": "https://www.nasdaq.com/press-release/kkr-completes-tender-offer-fuji-soft-2025-02-20",
+   "title": "KKR Completes Tender Offer for FUJI SOFT",
+   "publisher": "Nasdaq / Business Wire (KKR press release)",
+   "date_published": "2025-02-20",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B1-033",
+   "url": "https://pe-insights.com/?p=333173",
+   "title": "KKR takes it all: seals $4.1bn Fuji Soft takeover, ending battle with Bain",
+   "publisher": "PE Insights",
+   "date_published": "2025",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-034",
+   "url": "https://www.businesswire.com/news/home/20220228006240/en/KKR-Completes-Acquisition-of-Leading-Software-Provider-Yayoi",
+   "title": "KKR Completes Acquisition of Leading Software Provider Yayoi",
+   "publisher": "Business Wire (KKR press release)",
+   "date_published": "2022-02-28",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B1-035",
+   "url": "https://www.kkr.com/wealth/insights/japanese-software-provider-launches-broad-based-ownership-program",
+   "title": "Japanese software provider launches broad-based ownership program",
+   "publisher": "KKR",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B1-036",
+   "url": "https://dealstreetasia.com/stories/kkr-buys-japanese-drugmaker-bushu-pharmaceuticals-from-bpea-eqt-322493",
+   "title": "KKR buys Japanese drugmaker Bushu Pharmaceuticals from BPEA EQT",
+   "publisher": "DealStreetAsia",
+   "date_published": "2022-12",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-037",
+   "url": "https://kkr.com/insights/bushu-pharma-celebrates-milestone",
+   "title": "Bushu Pharma celebrates milestone",
+   "publisher": "KKR",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B1-038",
+   "url": "https://www.kkr.com/insights/asia-real-estate-structural-themes",
+   "title": "Asia Real Estate: Leaning Into Structural Themes in a Higher-Rate World",
+   "publisher": "KKR",
+   "date_published": "2026",
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B1-039",
+   "url": "https://kkr.com/about/our-people/hiro-hirano",
+   "title": "Hiro Hirano - Partner, Deputy Executive Chairman of KKR Asia Pacific, CEO of KKR Japan",
+   "publisher": "KKR",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B1-040",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/9/private-equity-investment-in-apac-health-care-facilities-exceeds-2025-total-106315419",
+   "title": "Private equity investment in APAC health care facilities exceeds 2025 total",
+   "publisher": "S&P Global Market Intelligence",
+   "date_published": "2026-09-30",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-041",
+   "url": "https://www.bloomberg.com/news/articles/2026-01-08/kkr-secures-2-5-billion-for-second-asia-private-credit-fund",
+   "title": "KKR Secures $2.5 Billion for Second Asia Private Credit Fund",
+   "publisher": "Bloomberg",
+   "date_published": "2026-01-08",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B1-042",
+   "url": "https://www.blackstone.com/our-businesses/private-equity/",
+   "title": "Blackstone Private Equity (business page)",
+   "publisher": "Blackstone",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  }
+ ],
+ "coverage": [
+  {
+   "firm_id": "F-KKR",
+   "portfolio_page_url": "https://www.kkr.com/invest/portfolio",
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 10,
+   "revenue_found": 1,
+   "exec_found": 3,
+   "gaps": "SEVERELY INCOMPLETE - Japan-heavy. kkr.com DNS-blocked; search budget exhausted after ~27 queries. Captured 10 records (7 verified active, 1 exit-announced Marelli, 2 unverified/pending: Taiyo, Medicover India). NOT covered at all: KKR Korea, Greater China, India (beyond Medicover; e.g. Reliance Jio/Retail stakes, infra platforms), Southeast Asia, Australia/NZ, and all APII infra operating companies; Japan growth/tech minority stakes (DataX, Netstars, SmartHR unverified). Revenue only for Fuji Soft; employees, websites, CIO/CTO names and all AI/cloud signals essentially missing. Taiyo TOB completion and Logisteed/Japan Post stake completion unverified. KKR JAPAC ops team (Capstone Asia) unverified."
+  },
+  {
+   "firm_id": "F-BX",
+   "portfolio_page_url": "https://www.blackstone.com/our-businesses/private-equity/",
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 0,
+   "revenue_found": 0,
+   "exec_found": 0,
+   "gaps": "NOTHING CAPTURED: blackstone.com DNS-blocked and no WebSearch budget left before Blackstone research began. Entire firm (funds, India/Japan/Australia holdings, data-centre infra operators, exits, people, ops model) needs a re-run."
+  }
+ ]
+}

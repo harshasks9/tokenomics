@@ -1,0 +1,2198 @@
+{
+ "batch": "B9",
+ "generated": "2026-11-28",
+ "fetch_status": {
+  "webfetch_ok": false,
+  "notes": "WebFetch failed with DNS ENOTFOUND for www.chryscapital.com and www.chryscap.com (outside the session's allowed network domains); stopped trying other hosts per tool guidance. Fell back to WebSearch result summaries (about 37 queries, all on ChrysCapital) until the shared per-turn WebSearch budget (200 calls across all agents) ran out. Kedaara, True North, Multiples and Everstone could not be researched, and no facts were entered for them from memory. Every ChrysCapital fact comes from search-result summaries of the cited URLs, not full page reads. Spot-check high-value items."
+ },
+ "firms": [
+  {
+   "firm_id": "F-CHRYS",
+   "name": "ChrysCapital",
+   "aliases": [
+    "ChrysCapital Partners",
+    "ChrysCapital Management Co",
+    "ChrysCap"
+   ],
+   "hq_country": "IN",
+   "firm_type": "country-specialist",
+   "japac_offices": [],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "definition": "No disclosed AUM found. Firm states cumulative capital raised ~US$8.5bn across ten PE funds, a continuation vehicle and a public markets fund (S-B9-001) - this is NOT AUM. Databases cite AUM of $5bn (Caplight) inconsistently.",
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [
+    {
+     "fund_id": "CHRYS-X",
+     "name": "ChrysCapital Fund X",
+     "vintage": 2025,
+     "size": 2.2,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "growth",
+     "status": "investing",
+     "source_id": "S-B9-001"
+    },
+    {
+     "fund_id": "CHRYS-IX",
+     "name": "ChrysCapital Fund IX",
+     "vintage": 2022,
+     "size": 1.35,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "growth",
+     "status": "unknown",
+     "source_id": "S-B9-001"
+    },
+    {
+     "fund_id": "CHRYS-CV2024",
+     "name": "ChrysCapital continuation fund (NSE stake)",
+     "vintage": 2024,
+     "size": 0.7,
+     "currency": "USD",
+     "unit": "bn",
+     "strategy": "other",
+     "status": "harvesting",
+     "source_id": "S-B9-034"
+    }
+   ],
+   "asset_classes_japac": [
+    "growth",
+    "buyout",
+    "minority-listed"
+   ],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": true,
+    "description": "Uses sector operating partners; e.g. ex-LTI CEO Sanjay Jalona appointed operating partner for business-services investments (S-B9-053); AVCJ reported a US-based operating partner hire (S-B9-054, name not captured). No disclosed digital/AI value-creation programme or group-purchasing scheme found.",
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [
+     {
+      "name": "Sanjay Jalona",
+      "title": "Operating Partner (business services)",
+      "source_id": "S-B9-053"
+     }
+    ],
+    "source_ids": [
+     "S-B9-053",
+     "S-B9-054"
+    ]
+   },
+   "key_people_japac": [
+    {
+     "name": "Kunal Shroff",
+     "title": "Managing Partner",
+     "source_id": "S-B9-056"
+    },
+    {
+     "name": "Sanjay Kukreja",
+     "title": "Managing Partner (promoted)",
+     "source_id": "S-B9-055"
+    },
+    {
+     "name": "Sanjiv Kaul",
+     "title": "Senior Partner",
+     "source_id": "S-B9-055"
+    },
+    {
+     "name": "Ashley Menezes",
+     "title": "Senior Partner",
+     "source_id": "S-B9-055"
+    },
+    {
+     "name": "Gaurav Ahuja",
+     "title": "Senior Partner",
+     "source_id": "S-B9-055"
+    },
+    {
+     "name": "Kshitij Sheth",
+     "title": "Managing Director",
+     "source_id": "S-B9-060"
+    }
+   ],
+   "notes": "India-only PE firm. Fund X final close $2.2bn (Nov 2025), ~60% larger than Fund IX ($1.35bn, 2022); >30 new global LPs plus first Indian institutions/family offices; typical cheque $75-200m; sectors enterprise tech, financial services, healthcare, consumer (S-B9-001/002). Sep 2026: expects 20-25% of Fund X in pharma/healthcare and more selective control deals (S-B9-057) - Novartis India, Theobroma, Xoriant, Credila (co-control with EQT) show a shift towards control. In talks (Aug 2026) with Temasek over a ~INR 1,000-1,200 cr investment in Blue Tokai Coffee - not recorded as a holding because no completed deal was confirmed (S-B9-058). PitchBook also lists 2026 entries for SBI Funds Management (invest 2026-07-09, exit 2026-07-21) that could not be interpreted (S-B9-014). Offices not captured (firm site blocked). Affiliate holding vehicles seen: Sepia Investments, Beige Ltd, Bisque Ltd, Two Infinity Partners."
+  },
+  {
+   "firm_id": "F-KEDAARA",
+   "name": "Kedaara Capital",
+   "aliases": [],
+   "hq_country": null,
+   "firm_type": "country-specialist",
+   "japac_offices": [],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "definition": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [],
+   "asset_classes_japac": [],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": null,
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": []
+   },
+   "key_people_japac": [],
+   "notes": "NOT RESEARCHED: WebFetch DNS-blocked and the shared WebSearch budget was exhausted before this firm was reached. No facts recorded to avoid relying on memory. Needs a full re-run."
+  },
+  {
+   "firm_id": "F-TRUENORTH",
+   "name": "True North",
+   "aliases": [
+    "True North Managers LLP"
+   ],
+   "hq_country": null,
+   "firm_type": "country-specialist",
+   "japac_offices": [],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "definition": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [],
+   "asset_classes_japac": [],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": null,
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": []
+   },
+   "key_people_japac": [],
+   "notes": "NOT RESEARCHED beyond one incidental finding: co-investor with ChrysCapital in Quest Global (2021, <10% stake; status unverified, see B9-portco Quest Global). WebFetch DNS-blocked and WebSearch budget exhausted. Needs a full re-run."
+  },
+  {
+   "firm_id": "F-MULTIPLES",
+   "name": "Multiples Alternate Asset Management",
+   "aliases": [
+    "Multiples PE",
+    "Multiples"
+   ],
+   "hq_country": null,
+   "firm_type": "country-specialist",
+   "japac_offices": [],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "definition": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [],
+   "asset_classes_japac": [],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": null,
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": []
+   },
+   "key_people_japac": [],
+   "notes": "NOT RESEARCHED: WebFetch DNS-blocked and the shared WebSearch budget was exhausted before this firm was reached. Needs a full re-run."
+  },
+  {
+   "firm_id": "F-EVERSTONE",
+   "name": "Everstone Capital",
+   "aliases": [
+    "Everstone Group"
+   ],
+   "hq_country": null,
+   "firm_type": "pan-asian",
+   "japac_offices": [],
+   "global_aum_usd_bn": {
+    "value": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_aum": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "definition": null,
+    "as_of": null,
+    "source_id": null,
+    "basis": null,
+    "confidence": null
+   },
+   "japac_funds": [],
+   "asset_classes_japac": [],
+   "japac_investment_headcount": {
+    "value": null,
+    "as_of": null,
+    "source_id": null
+   },
+   "operating_model": {
+    "has_japac_ops_team": null,
+    "description": null,
+    "digital_ai_programs": [],
+    "group_purchasing": null,
+    "named_operating_partners": [],
+    "source_ids": []
+   },
+   "key_people_japac": [],
+   "notes": "NOT RESEARCHED: WebFetch DNS-blocked and the shared WebSearch budget was exhausted before this firm was reached. When re-run, separate the PE buyout arm from the group's other platforms (logistics real estate, climate/impact, venture), since only operating companies count. firm_type 'pan-asian' reflects the India+SEA remit given in the task, not a verified source."
+  }
+ ],
+ "portcos": [
+  {
+   "local_id": "B9-0001",
+   "name": "Novartis India Ltd",
+   "aliases": [
+    "Novartis India"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": "https://www.novartis.com/in-en",
+   "description": "Listed Indian pharmaceutical company (former Indian arm of Novartis AG), now controlled by a ChrysCapital-led consortium.",
+   "sector_hint": "healthcare - pharmaceuticals",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": "ChrysCapital Fund X (consortium incl. WaveRise Investments, Two Infinity Partners)",
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-003"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "BSE:500672"
+   },
+   "executives": [
+    {
+     "name": "Dr Vikas Gupta",
+     "title": "MD & CEO",
+     "source_id": "S-B9-003"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-003",
+   "status_as_of": "2026-11",
+   "confidence": "high",
+   "notes": "SPA signed 2026-02-19: ChrysCapital-led consortium buys Novartis AG's entire 70.68% for ~INR 1,446 cr (INR 860.64/share) plus mandatory open offer for up to 26% (S-B9-004). Completion reported 2026-07-29/30 with board reconstitution (S-B9-003). Per disclosures summarised by Simply Wall St, post-deal holdings would be WaveRise Investments 72.78%, ChrysCapital Fund X 17.33%, Two Infinity Partners 6.57% (S-B9-005) - WaveRise appears to be the consortium acquisition vehicle; its exact affiliation not confirmed. Open-offer acceptance level not found. Company must drop Novartis naming within 120 days of completion (S-B9-004), so expect a rename. Described as ChrysCapital's first majority-controlled pharma investment in India. Revenue not retrieved (search budget exhausted)."
+  },
+  {
+   "local_id": "B9-0002",
+   "name": "Linux Laboratories Pvt Ltd",
+   "aliases": [
+    "Linux Labs"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Chennai-based domestic branded-formulations pharma company (brain-care/neuro focus).",
+   "sector_hint": "healthcare - pharmaceuticals (domestic formulations)",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-006"
+    },
+    {
+     "firm_id": "X-TataCapitalHealthcare",
+     "fund": "Tata Capital Healthcare Fund III",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-007"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "S Ananda Kumar",
+     "title": "Co-founder & Executive Director",
+     "source_id": "S-B9-006"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-007",
+   "status_as_of": "2026-09",
+   "confidence": "high",
+   "notes": "$70m equity round (Sep 2026) from ChrysCapital and Tata Capital Healthcare Fund III, combining primary and secondary; Tata Capital Healthcare Fund II fully exited. ChrysCapital took a 'significant minority' (pre-close ET report: 20-25%). CEO not identified in sources."
+  },
+  {
+   "local_id": "B9-0003",
+   "name": "Nash Industries (I) Pvt Ltd",
+   "aliases": [
+    "Nash Industries"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Bengaluru-based electronics/precision design and manufacturing (EMS) company serving automotive, banking hardware, power protection, data centre, defence and aerospace customers.",
+   "sector_hint": "industrial - electronics manufacturing services / precision manufacturing",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": "ChrysCapital Fund X (with affiliates Two Infinity Partners, Blue Wave Investments)",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-008"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Sanjay Wadhwa",
+     "title": "Chairman",
+     "source_id": "S-B9-010"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-008",
+   "status_as_of": "2026-02",
+   "confidence": "medium",
+   "notes": "CCI approved ChrysCapital's stake acquisition Jan 2026 (S-B9-008); Avendus describes it as a 'significant minority' stake (S-B9-009). Mint-sourced reports: ~30% stake at ~INR 6,000 cr valuation (S-B9-010; unconfirmed). Single-source FY25 revenue of INR 1,500-1,600 cr with ~60% exports (S-B9-010) not recorded as a value because it is a range from one source."
+  },
+  {
+   "local_id": "B9-0004",
+   "name": "ILJIN Electronics (India) Pvt Ltd",
+   "aliases": [
+    "ILJIN Electronics India"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Electronics manufacturing services subsidiary of listed Amber Enterprises (PCBAs/electronics for consumer durables and other sectors).",
+   "sector_hint": "industrial - electronics manufacturing services",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": "ChrysCapital Fund X (with Two Infinity Partners, Raptor Investments per Business Standard)",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-011"
+    },
+    {
+     "firm_id": "X-InCredPE",
+     "fund": "InCred Growth Partners Fund I",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-011"
+    }
+   ],
+   "revenue": {
+    "value": 2194,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2025",
+    "basis": "R",
+    "source_id": "S-B9-013",
+    "confidence": "medium"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-011",
+   "status_as_of": "2025-09",
+   "confidence": "medium",
+   "notes": "First external institutional round (~INR 1,200 cr, announced Sep 2025): ChrysCapital-led INR 1,100 cr + InCred PE INR 100 cr via equity and CCPS (S-B9-011/013). Business Standard names Raptor Investments Ltd, Two Infinity Partners and ChrysCapital Fund X as funding the INR 1,100 cr (S-B9-012). Parent Amber Enterprises remains majority owner. FY25 operating EBITDA INR 151 cr (S-B9-013)."
+  },
+  {
+   "local_id": "B9-0005",
+   "name": "RABWIN Industries",
+   "aliases": [],
+   "hq_country": null,
+   "operating_countries": [],
+   "website": null,
+   "description": "Industrial supplies/parts company listed by PitchBook as ChrysCapital's investment dated 2026-08-03.",
+   "sector_hint": "industrial - supplies and parts",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "unknown",
+     "stake_pct": null,
+     "entry_year": 2026,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-014"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B9-014",
+   "status_as_of": "2026-08",
+   "confidence": "low",
+   "notes": "Only evidence is a PitchBook investor-profile line (deal dated 2026-08-03, Industrial Supplies and Parts). No press release, stake, terms or HQ confirmed; hq_country left null (ChrysCapital is India-only, so India HQ is likely but not verified). Verify before use."
+  },
+  {
+   "local_id": "B9-0006",
+   "name": "New Delhi Centre for Sight",
+   "aliases": [
+    "Centre for Sight",
+    "CFS"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Ophthalmology/eye-care hospital chain headquartered in New Delhi.",
+   "sector_hint": "healthcare - eye-care hospitals",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-015"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-015",
+   "status_as_of": "2024-05",
+   "confidence": "medium",
+   "notes": "May 2024: ChrysCapital to invest up to $100m (~INR 830 cr) via primary + secondary, buying Mahindra Holdings' entire stake; described as a significant minority (S-B9-015/016). PitchBook shows a further 'Centre For Sight' entry dated 2026-07-28 (S-B9-014) that could not be interpreted. No 2025-26 exit found."
+  },
+  {
+   "local_id": "B9-0007",
+   "name": "Corona Remedies Ltd",
+   "aliases": [
+    "Corona Remedies"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Ahmedabad-based branded pharmaceutical formulations company, listed on NSE/BSE since Dec 2025.",
+   "sector_hint": "healthcare - pharmaceuticals",
+   "business_model_hint": "B2B",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": "Sepia Investments Ltd (ChrysCapital affiliate)",
+     "stake_type": "minority",
+     "stake_pct": 8.62,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-018"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-018",
+   "status_as_of": "2026-09",
+   "confidence": "medium",
+   "notes": "ChrysCapital invested ~$90m in Mar 2021. Since Dec 2025 listing, Sepia has sold down: 19.76% -> 12.69% (Jun 2026 block deal ~INR 777 cr bought by HDFC MF, ADIA, Aberdeen; S-B9-017), then 12.68% -> 8.62% on 2026-09-10 (SAST disclosure; S-B9-018). Still held at 8.62% as of Sep 2026; further sell-downs likely. Ticker not confirmed from sources."
+  },
+  {
+   "local_id": "B9-0008",
+   "name": "Theobroma Foods Pvt Ltd",
+   "aliases": [
+    "Theobroma"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Mumbai-based bakery and patisserie cafe chain.",
+   "sector_hint": "consumer - food service / bakery chain",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": 90,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-019"
+    }
+   ],
+   "revenue": {
+    "value": 574.5,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2025",
+    "basis": "R",
+    "source_id": "S-B9-021",
+    "confidence": "low"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Rishi Gour",
+     "title": "CEO",
+     "source_id": "S-B9-019"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-020",
+   "status_as_of": "2025-07",
+   "confidence": "medium",
+   "notes": "July 2025 agreement: ChrysCapital to acquire ~90% for ~INR 2,410 cr from promoters and ICICI Venture (which held ~42% and was to exit fully); founders keep ~10% (S-B9-019). One report says 85%. DealStreetAsia calls it ChrysCapital's first consumer-sector buyout (S-B9-020). Deal completion not independently confirmed in sources found. FY25 revenue INR 574.5 cr is single-source (S-B9-021); pre-deal projections were INR 525-550 cr."
+  },
+  {
+   "local_id": "B9-0009",
+   "name": "Credila Financial Services Ltd",
+   "aliases": [
+    "HDFC Credila",
+    "Credila"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Education-loan focused NBFC (formerly HDFC Credila).",
+   "sector_hint": "financial services - education loans NBFC",
+   "business_model_hint": "B2C",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-EQT",
+     "fund": "BPEA Private Equity Fund VIII (via Kopvoorn BV)",
+     "stake_type": "majority",
+     "stake_pct": 72.01,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-023"
+    },
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": 18.0,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-023"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-024",
+   "status_as_of": "2026-07",
+   "confidence": "medium",
+   "notes": "BPEA EQT-led consortium with ChrysCapital acquired ~90% from HDFC (pre-money INR 10,350 cr + INR 2,000 cr primary); completed March 2024 (S-B9-022/023). Stakes as of 2024-03-31: EQT 72.01%, ChrysCapital 18%, HDFC Bank 9.99%; later EQT+ChrysCapital diluted to a combined 81.42% with Shinhan Bank taking ~11% (June 2025 report, S-B9-023). INR 5,000 cr IPO (INR 3,000 cr fresh + INR 2,000 cr OFS by Kopvoorn and HDFC Bank) approved by SEBI May 2025; no listing found as of Jul 2026 (S-B9-024). Same company may appear in the EQT batch - dedupe on name."
+  },
+  {
+   "local_id": "B9-0010",
+   "name": "Xoriant Corporation",
+   "aliases": [
+    "Xoriant"
+   ],
+   "hq_country": "US",
+   "operating_countries": [
+    "US",
+    "IN"
+   ],
+   "website": "https://www.xoriant.com",
+   "description": "Software product engineering and IT services firm, US-headquartered (California) with primarily India-based delivery.",
+   "sector_hint": "technology - software engineering / IT services",
+   "business_model_hint": "B2B",
+   "asset_class": "buyout",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "majority",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-026"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 5000,
+    "as_of": "2023-01",
+    "basis": "D",
+    "source_id": "S-B9-025"
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [
+    {
+     "name": "Girish Gaitonde",
+     "title": "CEO (founder)",
+     "source_id": "S-B9-026"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Service lines include Digital Product Engineering, Cloud Infrastructure & Operations, Security and Data Engineering/Management & Analytics (company description at acquisition).",
+     "source_id": "S-B9-025"
+    },
+    {
+     "text": "Feb 2024: acquired Bengaluru-based MapleLabs, a cloud management solutions company.",
+     "source_id": "S-B9-027"
+    }
+   ],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-027",
+   "status_as_of": "2024-02",
+   "confidence": "medium",
+   "notes": "ChrysCapital acquired Xoriant in Jan 2023 (AVCJ: ~$350m; others say undisclosed) (S-B9-025/026). Included under JAPAC rule because held via an India fund and India-centred delivery. Xoriant is itself an IT/cloud services provider (potential partner as well as customer). Employee figure is '5,000+ employees and associates'. No exit found."
+  },
+  {
+   "local_id": "B9-0011",
+   "name": "Awfis Space Solutions Ltd",
+   "aliases": [
+    "Awfis"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Listed flexible workspace / co-working operator in India.",
+   "sector_hint": "real-estate services - flexible workspace operator",
+   "business_model_hint": "B2B",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": "Bisque Ltd (ChrysCapital unit)",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-037"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B9-038",
+   "status_as_of": "2025",
+   "confidence": "low",
+   "notes": "ChrysCapital holds via Bisque Ltd, which held 23.47% before a ~12.2% block sale with Peak XV and Link Investment Trust (dated Dec 2024 or Jul 2025 depending on source) (S-B9-038); Venture Intelligence reports Peak XV and ChrysCapital (Bisque) selling Awfis shares worth INR 606 cr (S-B9-037). Current Bisque holding not confirmed from an exchange shareholding pattern - check NSE/BSE."
+  },
+  {
+   "local_id": "B9-0012",
+   "name": "Hero FinCorp Ltd",
+   "aliases": [
+    "Hero FinCorp"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Unlisted Indian NBFC (retail and MSME lending) of the Hero group.",
+   "sector_hint": "financial services - NBFC",
+   "business_model_hint": "B2C",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2016,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-047"
+    },
+    {
+     "firm_id": "X-Apollo",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-048"
+    },
+    {
+     "firm_id": "X-ApisPartners",
+     "fund": "Apis Growth II (Hibiscus)",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-048"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-048",
+   "status_as_of": "2026-07",
+   "confidence": "medium",
+   "notes": "ChrysCapital led a ~$149m round in 2016 contributing ~INR 5.7bn (S-B9-047). IPO (~INR 3,408-3,668 cr incl. OFS) still pending as of Jul 2026; named OFS sellers (AHVF II, Apis Growth II, Link Investment Trust, Otter Ltd) did not include ChrysCapital, which remains listed among PE shareholders (S-B9-048, S-B9-062). Stake % not found."
+  },
+  {
+   "local_id": "B9-0013",
+   "name": "National Stock Exchange of India Ltd",
+   "aliases": [
+    "NSE"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "India's largest stock exchange operator (market infrastructure institution).",
+   "sector_hint": "financial services - exchange / market infrastructure",
+   "business_model_hint": "platform",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": "ChrysCapital continuation fund (2024; anchored by HarbourVest, LGT, Pantheon)",
+     "stake_type": "minority",
+     "stake_pct": 4.0,
+     "entry_year": 2016,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-034"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-035",
+   "status_as_of": "2026-09",
+   "confidence": "medium",
+   "notes": "ChrysCapital first invested 2016 (~5%); in Apr 2024 moved its ~4% stake from Fund VI into a $700m continuation fund (S-B9-034). NSE IPO (Sept 2026) was a pure OFS of ~5.1-5.5% of equity; ChrysCapital reportedly cut its holding by ~7% (i.e. sold a small fraction, retaining most) (S-B9-035). CB Insights logs an 'IPO exit' dated 2026-09-24 (S-B9-036) - treated as partial. stake_pct 4.0 is the 2024 figure. Ticker not confirmed."
+  },
+  {
+   "local_id": "B9-0014",
+   "name": "Krishna Institute of Medical Sciences Ltd",
+   "aliases": [
+    "KIMS",
+    "KIMS Hospitals"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Listed multi-specialty hospital chain headquartered in Hyderabad.",
+   "sector_hint": "healthcare - hospitals",
+   "business_model_hint": "B2C",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": 1.96,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-041"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": "KIMS"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-042",
+   "status_as_of": "2026-08",
+   "confidence": "medium",
+   "notes": "ChrysCapital bought 1.96% for INR 193.11 cr (Sep 2022) when General Atlantic sold part of its holding (S-B9-041). Press in Aug 2026 still describes KIMS as 'ChrysCapital-backed' (S-B9-042). Current % (after Jun 2026 INR 1,500 cr QIP) not confirmed - check latest shareholding pattern. Possibly held via ChrysCapital's public-markets fund (not confirmed)."
+  },
+  {
+   "local_id": "B9-0015",
+   "name": "Varthana Finance Pvt Ltd",
+   "aliases": [
+    "Varthana"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "NBFC providing loans to affordable private schools and other educational institutions.",
+   "sector_hint": "financial services - education NBFC",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": null,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-032"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "exit-announced",
+   "status_source_id": "S-B9-032",
+   "status_as_of": "2026-07",
+   "confidence": "medium",
+   "notes": "2026-07-15: TVS Holdings' Home Credit India signed to acquire 100% of Varthana for INR 967 cr cash, subject to RBI approval (S-B9-032); Trilegal advised the institutional investors on their proposed full exit (S-B9-033). ChrysCapital named as an investor, but not explicitly as a seller in the snippets reviewed. CB Insights logs the sale (S-B9-036). Completion not confirmed."
+  },
+  {
+   "local_id": "B9-0016",
+   "name": "La Renon Healthcare Pvt Ltd",
+   "aliases": [
+    "La Renon"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Ahmedabad-based branded generic pharmaceutical formulations company.",
+   "sector_hint": "healthcare - pharmaceuticals",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2024,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-039"
+    },
+    {
+     "firm_id": "F-CREADOR",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": 7,
+     "entry_year": 2025,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-040"
+    }
+   ],
+   "revenue": {
+    "value": 1685,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2025",
+    "basis": "R",
+    "source_id": "S-B9-040",
+    "confidence": "medium"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "active",
+   "status_source_id": "S-B9-040",
+   "status_as_of": "2025-12",
+   "confidence": "medium",
+   "notes": "Apr 2024: ChrysCapital invested ~$70m (~INR 550-600 cr, secondary) for a minority stake valuing the company at ~$800m (S-B9-039, S-B9-060). Sep-Dec 2025: White Oak, Siguler Guff, Creador and Avendus took minority stakes; Creador ~7% (S-B9-040). Promoters keep ~66%. FY25 EBITDA ~INR 356 cr per Creador statement. Other reports give FY25 revenue ~INR 1,640-1,700 cr."
+  },
+  {
+   "local_id": "B9-0017",
+   "name": "Quest Global Services Pte Ltd",
+   "aliases": [
+    "QuEST Global",
+    "Quest Global"
+   ],
+   "hq_country": "SG",
+   "operating_countries": [
+    "SG",
+    "IN"
+   ],
+   "website": null,
+   "description": "Engineering services / product engineering outsourcing company headquartered in Singapore with large India operations.",
+   "sector_hint": "technology - engineering R&D services",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-043"
+    },
+    {
+     "firm_id": "F-TRUENORTH",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-043"
+    },
+    {
+     "firm_id": "F-CARLYLE",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-045"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B9-045",
+   "status_as_of": "2023-08",
+   "confidence": "low",
+   "notes": "Aug 2021: ChrysCapital and True North (with managers and others) invested $150m for a <10% stake at ~$1.8bn valuation (S-B9-043/044). Aug 2023: Carlyle took a minority stake while Bain Capital and Advent exited (S-B9-045). No later confirmation that ChrysCapital/True North still hold; an undated report of Apax buying up to 40% was found but not confirmed. Verify current cap table."
+  },
+  {
+   "local_id": "B9-0018",
+   "name": "Busybees Logistics Solutions Pvt Ltd",
+   "aliases": [
+    "XpressBees"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "E-commerce logistics and express delivery company.",
+   "sector_hint": "logistics - e-commerce express delivery",
+   "business_model_hint": "B2B",
+   "asset_class": "growth",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-046"
+    },
+    {
+     "firm_id": "F-BX",
+     "fund": "Blackstone Growth",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-046"
+    },
+    {
+     "firm_id": "F-TPG",
+     "fund": "TPG Growth",
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2022,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-046"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": false,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B9-046",
+   "status_as_of": "2022-02",
+   "confidence": "low",
+   "notes": "Feb 2022 $300m round at ~$1.2bn valuation led by Blackstone Growth, TPG Growth and ChrysCapital (S-B9-046). No 2025-26 evidence found on whether ChrysCapital still holds; search budget exhausted before checking."
+  },
+  {
+   "local_id": "B9-0019",
+   "name": "Lenskart Solutions Ltd",
+   "aliases": [
+    "Lenskart"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Omnichannel eyewear brand and retailer, listed Nov 2025.",
+   "sector_hint": "consumer - eyewear retail",
+   "business_model_hint": "B2C",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2023,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-049"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B9-050",
+   "status_as_of": "2026",
+   "confidence": "low",
+   "notes": "ChrysCapital invested ~$100m in Jun 2023 (primary + secondary) (S-B9-049). Post-lock-in (2026) block sellers named in press were SoftBank, Temasek/MacRitchie, Tencent, Alpha Wave etc.; ChrysCapital not named (S-B9-050). Its current holding was not confirmed from an exchange shareholding pattern."
+  },
+  {
+   "local_id": "B9-0020",
+   "name": "Brainbees Solutions Ltd",
+   "aliases": [
+    "FirstCry"
+   ],
+   "hq_country": "IN",
+   "operating_countries": [
+    "IN"
+   ],
+   "website": null,
+   "description": "Listed omnichannel retailer of mother, baby and kids products (FirstCry).",
+   "sector_hint": "consumer - omnichannel retail (baby & kids)",
+   "business_model_hint": "B2C",
+   "asset_class": "minority-listed",
+   "owners": [
+    {
+     "firm_id": "F-CHRYS",
+     "fund": null,
+     "stake_type": "minority",
+     "stake_pct": null,
+     "entry_year": 2021,
+     "entry_ev": null,
+     "entry_ev_currency": null,
+     "source_id": "S-B9-051"
+    }
+   ],
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": "m",
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "listed": {
+    "is_listed": true,
+    "ticker": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "status": "unverified",
+   "status_source_id": "S-B9-052",
+   "status_as_of": "2026-09",
+   "confidence": "low",
+   "notes": "ChrysCapital invested alongside TPG and Premji Invest (~$300-315m round, ~2021) (S-B9-051). TPG fully exited in Sep 2026 (S-B9-052). ChrysCapital's current stake not found; may have sold in the Aug 2024 IPO or since. Verify against NSE shareholding pattern."
+  }
+ ],
+ "exited": [
+  {
+   "name": "GeBBS Healthcare Solutions",
+   "firm_id": "F-CHRYS",
+   "exit_year": 2024,
+   "exit_type": "secondary",
+   "source_id": "S-B9-028",
+   "notes": "Sold controlling interest to EQT (BPEA Private Equity Fund VIII), announced 2024-09-09; reported value >$850m. Closing not separately confirmed."
+  },
+  {
+   "name": "Mankind Pharma",
+   "firm_id": "F-CHRYS",
+   "exit_year": 2024,
+   "exit_type": "secondary",
+   "source_id": "S-B9-029",
+   "notes": "Post-IPO sell-down by ChrysCapital affiliate Beige Ltd: 7.46% -> 2.99% in Dec 2023 (S-B9-059), remaining ~2.9% sold via block deals Mar 2024."
+  },
+  {
+   "name": "Eris Lifesciences",
+   "firm_id": "F-CHRYS",
+   "exit_year": 2024,
+   "exit_type": "secondary",
+   "source_id": "S-B9-030",
+   "notes": "Sold entire 7.27% for INR 1,187 cr via open market (Aug 2024)."
+  },
+  {
+   "name": "Infogain",
+   "firm_id": "F-CHRYS",
+   "exit_year": 2021,
+   "exit_type": "unknown",
+   "source_id": "S-B9-031",
+   "notes": "AVCJ 2021 mid-cap exit of the year; controlling stake bought 2015 for $63m. Buyer not confirmed in sources reviewed."
+  }
+ ],
+ "sources": [
+  {
+   "source_id": "S-B9-001",
+   "url": "https://inc42.com/buzz/chryscapital-closes-fund-x-at-2-2-bn-fundraise",
+   "title": "ChrysCapital Closes Fund X At $2.2 Bn",
+   "publisher": "Inc42",
+   "date_published": "2025-11-05",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-002",
+   "url": "https://www.business-standard.com/companies/news/chryscapital-raises-record-2-2-bn-fund-125110401013_1.html",
+   "title": "Private equity firm ChrysCapital closes record $2.2 billion fundraise",
+   "publisher": "Business Standard",
+   "date_published": "2025-11-04",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-003",
+   "url": "https://india.entrepreneur.com/business-news/chryscapital-completes-acquisition-of-novartis-india-appoints-vikas-gupta-as-md-ceo",
+   "title": "ChrysCapital Completes Acquisition of Novartis India, Appoints Vikas Gupta as MD & CEO",
+   "publisher": "Entrepreneur India",
+   "date_published": "2026-07-30",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-004",
+   "url": "https://www.businesstoday.in/markets/stocks/story/novartis-india-promoter-to-sell-entire-7068-stake-triggering-open-offer-at-rs-86064-apiece-517168-2026-02-20",
+   "title": "Novartis India promoter to sell entire 70.68% stake, triggering open offer at Rs 860.64 apiece",
+   "publisher": "Business Today",
+   "date_published": "2026-02-20",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-005",
+   "url": "https://simplywall.st/stock/bse/500672",
+   "title": "Novartis India (BSE:500672) company page - board change / post-deal holdings",
+   "publisher": "Simply Wall St",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "database"
+  },
+  {
+   "source_id": "S-B9-006",
+   "url": "https://yourstory.com/2026/09/linux-laboratories-70-million-chryscapital-tata-capital-healthcare-fund",
+   "title": "Linux Laboratories raises $70M from ChrysCapital and Tata Capital Healthcare Fund",
+   "publisher": "YourStory",
+   "date_published": "2026-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-007",
+   "url": "https://www.dealstreetasia.com/stories/linux-chryscap-tata-capital-496698",
+   "title": "India: Linux Laboratories raises $70m from ChrysCap, Tata Capital Healthcare Fund III",
+   "publisher": "DealStreetAsia",
+   "date_published": "2026-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-008",
+   "url": "https://yourstory.com/2026/01/chryscapital-ccis-nod-acquire-stake-nash-industries",
+   "title": "ChrysCapital gets CCI's nod to acquire stake in Nash Industries",
+   "publisher": "YourStory",
+   "date_published": "2026-01",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-009",
+   "url": "https://www.avendus.com/transactions/investment-banking/industrials/private-equity/avendus-capital-advises-nash-industries-on-a-significant-minority-stake-sale-to-chryscapital",
+   "title": "Avendus Capital advises Nash Industries on a significant minority stake sale to ChrysCapital",
+   "publisher": "Avendus Capital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B9-010",
+   "url": "https://ipocentral.in/chryscapital-buys-minority-in-nash-industries/",
+   "title": "ChrysCapital Picks Minority Stake In EMS Player Nash Industries",
+   "publisher": "IPO Central",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-011",
+   "url": "https://yourstory.com/2025/09/iljin-electronics-secures-rs-1-200-cr-from-chryscapital-incred-chips",
+   "title": "Semiconductor co ILJIN Electronics secures Rs 1,200 Cr for expansion and acquisitions",
+   "publisher": "YourStory",
+   "date_published": "2025-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-012",
+   "url": "https://www.business-standard.com/markets/news/amber-enterprises-raises-1200-crore-iljin-electronics-125090700515_1.html",
+   "title": "Amber to raise Rs 1,200 crore for ILJIN Electronics from PE investors",
+   "publisher": "Business Standard",
+   "date_published": "2025-09-07",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-013",
+   "url": "https://india.entrepreneur.com/news-and-trends/iljin-electronics-india-secures-inr-1200-cr-funding-from/496821",
+   "title": "ILJIN Electronics India Secures INR 1,200 Cr Funding from ChrysCapital and InCred PE",
+   "publisher": "Entrepreneur India",
+   "date_published": "2025-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-014",
+   "url": "https://pitchbook.com/profiles/investor/11150-38",
+   "title": "ChrysCapital investor profile",
+   "publisher": "PitchBook",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "database"
+  },
+  {
+   "source_id": "S-B9-015",
+   "url": "https://yourstory.com/2024/05/chryscapital-acquires-mahindra-groups-stake-in-centre-for-sight-100-million",
+   "title": "ChrysCapital acquires Mahindra Group's stake in eyecare chain Centre for Sight, to invest up to $100 M",
+   "publisher": "YourStory",
+   "date_published": "2024-05",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-016",
+   "url": "https://business-standard.com/amp/companies/news/pe-firm-chryscapital-to-invest-up-to-rs-830-crore-in-centre-for-sight-124051401193_1.html",
+   "title": "PE firm ChrysCapital to invest up to Rs 830 crore in Centre for Sight",
+   "publisher": "Business Standard",
+   "date_published": "2024-05-14",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-017",
+   "url": "https://news.ventureintelligence.com/private-equity/chryscapital-divests-stake-in-corona-remedies-for-rs.777-cr",
+   "title": "ChrysCapital divests stake in Corona Remedies for Rs 777 cr",
+   "publisher": "Venture Intelligence",
+   "date_published": "2026",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-018",
+   "url": "https://scanx.trade/stock-market-news/companies/sepia-sage-anchor-sell-2-63m-corona-remedies-shares/51357277",
+   "title": "Sepia, Sage, Anchor sell 2.63m Corona Remedies shares under SAST",
+   "publisher": "ScanX",
+   "date_published": "2026-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-019",
+   "url": "https://india.entrepreneur.com/news-and-trends/chryscapital-to-acquire-90-stake-in-theobroma-for-inr/494624",
+   "title": "ChrysCapital to Acquire 90% Stake in Theobroma for INR 2,410 Cr",
+   "publisher": "Entrepreneur India",
+   "date_published": "2025-07-15",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-020",
+   "url": "https://media.dealstreetasia.com/stories/chryscapital-theobroma-452588",
+   "title": "Indian PE firm ChrysCapital marks first consumer sector buyout with Theobroma",
+   "publisher": "DealStreetAsia",
+   "date_published": "2025-07",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-021",
+   "url": "https://www.indianstartuptimes.com/?p=28339",
+   "title": "Theobroma FY25 financials",
+   "publisher": "Indian Startup Times",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-022",
+   "url": "https://www.jsalaw.com/deals-matter/bpea-eqt-led-consortium-acquires-hdfc-credila/",
+   "title": "BPEA EQT-led consortium acquires HDFC Credila",
+   "publisher": "JSA Law",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B9-023",
+   "url": "https://www.business-standard.com/markets/ipo/credila-fin-services-files-updated-draft-for-ipo-to-raise-rs-5-000-cr-125062700359_1.html",
+   "title": "Credila Fin Services files updated draft for IPO; to raise Rs 5,000 cr",
+   "publisher": "Business Standard",
+   "date_published": "2025-06-27",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-024",
+   "url": "https://www.chittorgarh.com/ipo/credila-financial-services-ipo/2263/",
+   "title": "Credila Financial Services IPO details",
+   "publisher": "Chittorgarh",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "database"
+  },
+  {
+   "source_id": "S-B9-025",
+   "url": "https://www.xoriant.com/news/xoriant-is-now-part-of-chryscapital-investment-to-accelerate-the-next-phase-of-growth",
+   "title": "Xoriant is now part of ChrysCapital; investment to accelerate the next phase of growth",
+   "publisher": "Xoriant",
+   "date_published": "2023-01",
+   "date_accessed": "2026-11-28",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-B9-026",
+   "url": "https://www.avcj.com/avcj/news/3028444/chryscapital-acquires-us-india-it-player-xoriant",
+   "title": "ChrysCapital acquires US-India IT player Xoriant",
+   "publisher": "AVCJ",
+   "date_published": "2023-01",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-027",
+   "url": "https://yourstory.com/2024/02/chryscapital-xoriant-acquires-maplelabs-cloud-management-solutions",
+   "title": "ChrysCapital-backed Xoriant acquires Bengaluru-based MapleLabs",
+   "publisher": "YourStory",
+   "date_published": "2024-02",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-028",
+   "url": "https://eqtgroup.com/news/2024/eqt-to-acquire-gebbs-healthcare-solutions-a-leading-healthcare-technology-solutions-provider/",
+   "title": "EQT to acquire GeBBS Healthcare Solutions, a leading healthcare technology solutions provider",
+   "publisher": "EQT",
+   "date_published": "2024-09-09",
+   "date_accessed": "2026-11-28",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-B9-029",
+   "url": "https://www.business-standard.com/amp/markets/news/mankind-pharma-slips-4-on-beige-s-likely-3-stake-sale-via-block-deal-124032600278_1.html",
+   "title": "Mankind Pharma slips 4% on Beige's likely 3% stake sale via block deal",
+   "publisher": "Business Standard",
+   "date_published": "2024-03-26",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-030",
+   "url": "https://www.business-standard.com/amp/markets/news/chryscapital-exits-eris-lifesciences-sells-7-27-stake-for-rs-1-187-cr-124082201276_1.html",
+   "title": "ChrysCapital exits Eris Lifesciences; sells 7.27% stake for Rs 1,187 cr",
+   "publisher": "Business Standard",
+   "date_published": "2024-08-22",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-031",
+   "url": "https://www.avcj.com/avcj/analysis/3026192/avcj-awards-2021-exit-of-the-year-mid-cap-infogain",
+   "title": "AVCJ Awards 2021: Exit of the Year - Mid Cap: Infogain",
+   "publisher": "AVCJ",
+   "date_published": "2021",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-032",
+   "url": "https://india.entrepreneur.com/business-news/home-credit-india-to-enter-education-finance-with-varthana-buyout",
+   "title": "Home Credit India to enter education finance with Varthana buyout",
+   "publisher": "Entrepreneur India",
+   "date_published": "2026-07",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-033",
+   "url": "https://trilegal.com/news-insights/trilegal-advised-varthana-finances-institutional-investors-on-their-proposed-exit-as-a-part-of-home-credit-india-finances-proposed-inr-967-crore-acquisition-of-varthana-finance/",
+   "title": "Trilegal advised Varthana Finance's institutional investors on their proposed exit (Home Credit India INR 967 crore acquisition)",
+   "publisher": "Trilegal",
+   "date_published": "2026-07",
+   "date_accessed": "2026-11-28",
+   "type": "other"
+  },
+  {
+   "source_id": "S-B9-034",
+   "url": "https://www.business-standard.com/amp/markets/news/chryscapital-raises-700-mn-to-maintain-stake-in-national-stock-exchange-124043000951_1.html",
+   "title": "ChrysCapital raises $700 mn to maintain stake in National Stock Exchange",
+   "publisher": "Business Standard",
+   "date_published": "2024-04-30",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-035",
+   "url": "https://www.angelone.in/news/market-updates/shareholders-retain-most-holdings-in-nse-ipo-offer-only-5-11-of-total-equity-in-ofs",
+   "title": "Shareholders retain most holdings in NSE IPO; offer only 5.11% of total equity in OFS",
+   "publisher": "Angel One",
+   "date_published": "2026-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-036",
+   "url": "https://www.cbinsights.com/investor/chryscapital",
+   "title": "ChrysCapital investor profile",
+   "publisher": "CB Insights",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "database"
+  },
+  {
+   "source_id": "S-B9-037",
+   "url": "https://news.ventureintelligence.com/private-equity/peak-xv,-chryscapital-sell-awfis-shares-worth-rs.606-cr",
+   "title": "Peak XV, ChrysCapital sell Awfis shares worth Rs 606 cr",
+   "publisher": "Venture Intelligence",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-038",
+   "url": "https://www.outlookbusiness.com/corporate/peak-xv-link-investment-to-divest-122-stake-in-awfis-space-solutions",
+   "title": "Peak XV, Link Investment to divest 12.2% stake in Awfis Space Solutions",
+   "publisher": "Outlook Business",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-039",
+   "url": "https://yourstory.com/2024/04/pe-firm-chryscapital-acquires-minority-stake-ahmedabad-pharma-company-la-renon",
+   "title": "ChrysCapital acquires minority stake in La Renon for $70M",
+   "publisher": "YourStory",
+   "date_published": "2024-04",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-040",
+   "url": "https://www.thestar.com.my/business/business-news/2025/12/08/creador-acquires-7-stake-in-indias-la-renon-healthcare",
+   "title": "Creador acquires 7% stake in India's La Renon Healthcare",
+   "publisher": "The Star",
+   "date_published": "2025-12-08",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-041",
+   "url": "https://news.ventureintelligence.com/private-equity/general-atlantic-sells-kims-hospital-shares-worth-rs.204-cr%2C-registers-3.23x-return--chryscapital-pi",
+   "title": "General Atlantic sells KIMS hospital shares worth Rs 204 cr; ChrysCapital picks up stake",
+   "publisher": "Venture Intelligence",
+   "date_published": "2022-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-042",
+   "url": "https://www.indianpharmapost.com/hospitals/kims-hospitals-denies-report-of-talks-to-acquire-stake-in-renova-hospitals-for-52-million-21582",
+   "title": "KIMS Hospitals denies report of talks to acquire stake in Renova Hospitals for $52 million",
+   "publisher": "Indian Pharma Post",
+   "date_published": "2026-08",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-043",
+   "url": "https://www.business-standard.com/article/companies/chryscapital-true-north-managers-and-others-invest-150-mn-in-quest-global-121082300386_1.html",
+   "title": "ChrysCapital, True North, managers and others invest $150 mn in Quest Global",
+   "publisher": "Business Standard",
+   "date_published": "2021-08-23",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-044",
+   "url": "https://www.avcj.com/avcj/news/3024824/chryscapital-true-north-join-usd150m-quest-global-deal",
+   "title": "ChrysCapital, True North join USD150m Quest Global deal",
+   "publisher": "AVCJ",
+   "date_published": "2021-08",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-045",
+   "url": "https://media.dealstreetasia.com/stories/carlyle-acquires-quest-global-356892",
+   "title": "Carlyle buys stake in Singapore's Quest Global; Bain Capital and Advent to exit",
+   "publisher": "DealStreetAsia",
+   "date_published": "2023-08",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-046",
+   "url": "https://www.business-standard.com/article/companies/xpressbees-raises-300-mn-in-unicorn-round-some-major-investors-exit-122020900523_1.html",
+   "title": "XpressBees raises $300 mn in unicorn round; some major investors exit",
+   "publisher": "Business Standard",
+   "date_published": "2022-02-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-047",
+   "url": "https://www.avcj.com/avcj/news/3001903/chryscapital-leads-usd149m-round-for-indias-hero-fincorp",
+   "title": "ChrysCapital leads USD149m round for India's Hero FinCorp",
+   "publisher": "AVCJ",
+   "date_published": "2016",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-048",
+   "url": "https://www.outlookbusiness.com/markets/hero-fincorp-garners-260-crore-from-investors-in-pre-ipo-round",
+   "title": "Hero FinCorp garners Rs 260 crore from investors in pre-IPO round",
+   "publisher": "Outlook Business",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-049",
+   "url": "https://techcrunch.com/2023/06/14/chryscapital-invests-100-million-in-lenskart",
+   "title": "ChrysCapital invests $100 million in Lenskart",
+   "publisher": "TechCrunch",
+   "date_published": "2023-06-14",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-050",
+   "url": "https://inc42.com/buzz/after-lock-in-expiry-investors-sell-lenskart-shares-worth-at-least-%E2%82%B93861-cr/",
+   "title": "After lock-in expiry, investors sell Lenskart shares worth at least Rs 3,861 cr",
+   "publisher": "Inc42",
+   "date_published": "2026",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-051",
+   "url": "https://dealstreetasia.com/stories/firstcry-tpg-chryscapital-premji-234386",
+   "title": "FirstCry: TPG, ChrysCapital, Premji Invest investment",
+   "publisher": "DealStreetAsia",
+   "date_published": "2021",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-052",
+   "url": "https://startuptalky.com/news/tpg-sells-firstcry-stake/",
+   "title": "TPG sells FirstCry stake worth INR 202 crore in bulk deal",
+   "publisher": "StartupTalky",
+   "date_published": "2026-09",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-053",
+   "url": "https://www.peoplematters.in/amp/news/appointments/chryscapital-ropes-in-ex-lt-infotech-ceo-sanjay-jalona-as-operating-partner-34683",
+   "title": "ChrysCapital ropes in ex-L&T Infotech CEO Sanjay Jalona as operating partner",
+   "publisher": "People Matters",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-054",
+   "url": "https://www.avcj.com/avcj/news/3027428/indias-chryscapital-adds-us-based-operating-partner",
+   "title": "India's ChrysCapital adds US-based operating partner",
+   "publisher": "AVCJ",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-055",
+   "url": "https://www.dealstreetasia.com/?p=477202",
+   "title": "People Digest: ChrysCapital elevates partners; ValueQuest names PE head",
+   "publisher": "DealStreetAsia",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-056",
+   "url": "https://chryscapital.com/people/",
+   "title": "ChrysCapital - People",
+   "publisher": "ChrysCapital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B9-057",
+   "url": "https://www.businesstoday.in/industry/pharma/story/heres-why-chryscapital-expects-20-25-of-the-latest-2-2-billion-fund-to-go-to-pharma-healthcare-557090-2026-09-22",
+   "title": "Here's why ChrysCapital expects 20-25% of the latest $2.2 billion fund to go to pharma, healthcare",
+   "publisher": "Business Today",
+   "date_published": "2026-09-22",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-058",
+   "url": "https://www.kotakneo.com/news/stocks/temasek-chryscapital-blue-tokai-coffee-stake/",
+   "title": "Temasek, ChrysCapital in talks to invest Rs 1,200 crore in Blue Tokai's largest funding round",
+   "publisher": "Kotak Neo",
+   "date_published": "2026-08",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-059",
+   "url": "https://medicaldialogues.in/news/industry/pharma/chryscapital-capital-group-sell-76-percent-stake-in-mankind-pharma-for-rs-5589-crore-121534",
+   "title": "ChrysCapital, Capital Group sell 7.6 percent stake in Mankind Pharma for Rs 5589 crore",
+   "publisher": "Medical Dialogues",
+   "date_published": "2023-12",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-060",
+   "url": "https://medicaldialogues.in/news/industry/pharma/chryscap-acquires-small-stake-in-generics-company-la-renon-for-rs-600-crore-127315",
+   "title": "ChrysCap acquires small stake in generics company La Renon for Rs 600 crore",
+   "publisher": "Medical Dialogues",
+   "date_published": "2024-04",
+   "date_accessed": "2026-11-28",
+   "type": "news"
+  },
+  {
+   "source_id": "S-B9-061",
+   "url": "https://chryscapital.com/portfolio/",
+   "title": "ChrysCapital - Portfolio (not fetched: DNS blocked in session)",
+   "publisher": "ChrysCapital",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "firm-site"
+  },
+  {
+   "source_id": "S-B9-062",
+   "url": "https://www.business-standard.com/markets/ipo/hero-fincorp-ltd-ipo-23016",
+   "title": "Hero FinCorp Ltd IPO page",
+   "publisher": "Business Standard",
+   "date_published": null,
+   "date_accessed": "2026-11-28",
+   "type": "database"
+  }
+ ],
+ "coverage": [
+  {
+   "firm_id": "F-CHRYS",
+   "portfolio_page_url": "https://chryscapital.com/portfolio/",
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 20,
+   "revenue_found": 3,
+   "exec_found": 5,
+   "gaps": "Firm portfolio page not fetched (DNS-blocked), so the list is built from press and databases and may be missing older Fund VII-IX holdings (Tracxn counts 78 portfolio companies incl. realised). Revenue missing for Novartis India, Corona Remedies, Credila, Xoriant, KIMS, NSE, Hero FinCorp, Awfis (all disclose publicly, but not retrieved). CIO/CTO names not searched. Current stakes in listed holdings (Awfis, Lenskart, FirstCry, KIMS, NSE) not checked against BSE/NSE shareholding patterns. Six holdings are 'unverified' (RABWIN, Awfis, Quest Global, XpressBees, Lenskart, FirstCry). Offices/AUM/headcount not captured. Exits before 2021 and any 2022-23 exits not searched."
+  },
+  {
+   "firm_id": "F-KEDAARA",
+   "portfolio_page_url": null,
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 0,
+   "revenue_found": 0,
+   "exec_found": 0,
+   "gaps": "Entire firm not researched (WebFetch blocked; WebSearch budget exhausted). Re-run needed."
+  },
+  {
+   "firm_id": "F-TRUENORTH",
+   "portfolio_page_url": null,
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 1,
+   "revenue_found": 0,
+   "exec_found": 0,
+   "gaps": "Not researched apart from the incidental Quest Global co-investment (unverified). Re-run needed."
+  },
+  {
+   "firm_id": "F-MULTIPLES",
+   "portfolio_page_url": null,
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 0,
+   "revenue_found": 0,
+   "exec_found": 0,
+   "gaps": "Entire firm not researched (WebFetch blocked; WebSearch budget exhausted). Re-run needed."
+  },
+  {
+   "firm_id": "F-EVERSTONE",
+   "portfolio_page_url": null,
+   "portfolio_page_fetched": false,
+   "japac_holdings_listed_by_firm": null,
+   "japac_holdings_captured": 0,
+   "revenue_found": 0,
+   "exec_found": 0,
+   "gaps": "Entire firm not researched (WebFetch blocked; WebSearch budget exhausted). Re-run needed; separate the buyout arm from other platforms."
+  }
+ ]
+}
