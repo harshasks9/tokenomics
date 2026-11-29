@@ -2,341 +2,390 @@
 
 ## The answer in one page
 
-- **The market is concentrated and readable.** 40 sponsors hold **993 active JAPAC portfolio companies**. Sponsors control 516 of them and hold significant minority stakes in another 391. Japan (251), India (195), Korea (126) and Australia/New Zealand (141) account for most of them.
-- **Two kinds of leverage exist, and they rarely coincide.** Global platforms (Bain Capital, EQT/BPEA, Blackstone, Carlyle, TPG) bring breadth and existing value-creation teams. Mid-market specialists (Navis, NSSK, BGH, Unison, Adamantem) carry the highest *operating influence* per company, but over small, regional portfolios. India's leading sponsors are mostly minority investors and can recommend, not mandate.
-- **The repeatable plays sit where many sponsors own near-identical businesses:**
-  - IT services and system integrators;
-  - healthcare revenue-cycle and CX outsourcing;
-  - hospital chains;
-  - elderly and home care;
-  - QSR franchises;
-  - India and Southeast Asia retail lenders;
-  - specialty retail and e-commerce.
+- **What the dataset covers.** 40 sponsors have **988 recorded JAPAC-linked holdings**:
+  - **872 confirmed active**;
+  - 98 not yet re-confirmed;
+  - 18 with a sale announced.
 
-  Several of these micro-verticals have 10–18 sponsors each. That is the matrix's main finding: one build can be distributed through many owners.
-- **The money is modest per company and real in aggregate.** Modelled annual AI spend at maturity (all vendors, base case) is:
-  - **$458m** across the 287 companies that publish enough scale data to size;
-  - **$1.0bn** once similar unsized peers are included (range $272m–$2.4bn);
-  - linked to roughly **$2.4bn a year of EBITDA improvement**.
+  The analysis counts only **771 confirmed-active, non-passive JAPAC businesses**: 450 controlled by a sponsor and 321 significant-minority positions. Japan (192), India (148), Australia/New Zealand (131) and Korea (103) dominate.
+- **Breadth and influence rarely coincide.**
+  - **Global platforms** (EQT/BPEA, Bain Capital, Blackstone, Warburg Pincus, TPG) bring breadth, operating teams and existing AI alliances.
+  - **Hands-on specialists** (Navis, NSSK, Unison, BGH, Pacific Equity Partners) show the most *publicly documented* operating influence, but over small, regional portfolios.
+  - **India's leading sponsors** are mostly minority investors: they can recommend, not mandate.
+- **The repeatable plays sit where many sponsors own near-identical businesses.** These include IT services and system integrators, e-commerce and specialty retail, hospital chains, elderly care, QSR franchises and India's retail lenders. 10 micro-verticals have 10–13 sponsors each, which is the matrix's main finding.
+- **The money is modest per company and material in aggregate.** Modelled annual AI spend at maturity, across all vendors, in the base case:
+  - **$309m** for the 250 counted companies sized on their own scale data (range $84m–$745m);
+  - **$409m** once conservative peer estimates are added for similar unsized companies (range $111m–$990m; 24% of the base is estimated).
 
-  It is a services-and-agents opportunity, not a seat opportunity: seats are about 18% of the sized total.
-- **The sponsor-level race has started.** In 2026 at least four of these firms struck firm-wide AI alliances:
-  - EQT with Google Cloud;
-  - CVC with Google, AWS, Anthropic and OpenAI;
-  - Blackstone through the Anthropic-backed services venture Ode;
-  - Advent as a founding partner of the OpenAI Deployment Company.
+  The base-case EBITDA effect is $677m (sized) to $865m (incl. estimates) a year. This is an agents-and-services opportunity: seats are about 21% of the sized total.
+- **The sponsor-level AI race is already on.** In 2026 at least seven of these firms made portfolio-level AI commitments:
+  - **EQT** partnered with Google Cloud for its 300+ portfolio companies (May 2026).
+  - **The OpenAI Deployment Company** (May 2026): TPG as lead, Bain Capital and Advent as co-lead founding partners, and Warburg Pincus as a founding partner.
+  - **Blackstone** is reported as an investor in Ode, the Anthropic-led implementation venture.
+  - **CVC** says it works with Google, AWS, Anthropic and OpenAI.
 
-  A sponsor-led motion is therefore competitive, not greenfield.
-- **Recommended focus.** Ten firms and ten micro-vertical clusters (Q7) together reach **490 controlled or significant-minority companies** (about $751m/yr of modelled AI spend). The 107 companies at their intersection are the first-wave pipeline.
+  Any vendor's sponsor-led motion is therefore competitive, not greenfield.
+- **Focus.** The ten firms and ten micro-vertical clusters in Q7 together reach **414 counted companies** (about $325m/yr). The 94 companies at their intersection are the first-wave pipeline.
 
-> **Read this as a cited floor, not a census.** As of 2026-11-28, the dataset holds 993 companies, 482 separately recorded exits and 2,408 sources.
+> **Read this as a cited floor, not a census.**
 >
-> - It covers the 40 most active JAPAC sponsors' **publicly verifiable** holdings, not the full 100–150-firm universe the brief envisaged.
-> - KKR's coverage is materially incomplete (see *Limits*).
-> - Revenue is public for only 169 companies and headcount for 255; everything else is estimated and tagged.
+> - **Coverage.** The dataset covers the 40 most active JAPAC sponsors' *publicly verifiable* holdings, as of 2026-11-28, with 2,408 sources. It is not the 100–150-firm universe the brief envisaged.
+> - **Excluded from every total:**
+>   - unverified holdings;
+>   - sale-announced holdings;
+>   - 86 passive listed stakes;
+>   - 34 holdings with no JAPAC operations on record.
+> - **KKR is materially under-captured** (see *Limits*).
+> - **Scale data:** revenue is public for 166 companies and headcount for 255.
 
 ## 1. Who controls the largest addressable pool of PE-backed businesses?
 
-Ranked by the modelled AI opportunity in their holdings (control and significant-minority stakes only; passive listed stakes excluded):
+Ranked by the modelled AI need of their confirmed holdings. This is the *exposure* to whole companies: a co-owned company counts in full for each sponsor.
 
-| Firm | Active JAPAC holdings | Control | Employees (disclosed) | AI base/yr (incl. est.) | Influence | JAPAC AUM (USD, where disclosed) |
+| Firm | Holdings captured (all statuses) | Confirmed active, non-passive | Of which controlled | Employees (disclosed) | AI exposure, base/yr (whole companies, incl. est.) | Demonstrated influence |
 |---|---:|---:|---:|---:|---:|---:|
-| EQT (incl. BPEA EQT) | 63 | 30 | 156,315 | $136m | 54 | n/d |
-| Bain Capital | 62 | 38 | 151,724 | $125m | 58 | n/d |
-| Everstone | 18 | 6 | 43,900 | $61m | 44 | $3.5bn |
-| Blackstone | 27 | 20 | 74,106 | $46m | 58 | n/d |
-| KKR | 10 | 8 | 138,925 | $44m | 36 | n/d |
-| ChrysCapital | 32 | 2 | 42,700 | $41m | 39 | n/d |
-| TPG | 45 | 10 | 43,781 | $37m | 45 | $35.0bn |
-| CVC Capital Partners | 30 | 8 | 77,519 | $37m | 45 | $13.2bn |
-| PAG | 28 | 17 | 9,700 | $35m | 55 | $21.0bn |
-| Affinity Equity Partners | 18 | 10 | 2,000 | $32m | 63 | n/d |
-| Carlyle | 41 | 23 | 18,054 | $32m | 55 | n/d |
-| Kedaara Capital | 22 | 2 | 10,500 | $31m | 58 | $6.0bn |
-| Unison Capital | 26 | 21 | 7,586 | $30m | 80 | n/d |
-| Japan Industrial Partners | 11 | 6 | 116,146 | $29m | 28 | n/d |
-| Pacific Equity Partners | 20 | 15 | 41,210 | $26m | 67 | $13.3bn |
+| EQT (incl. BPEA EQT) | 63 | 50 | 27 | 141,455 | $47m | 75 |
+| Bain Capital | 62 | 52 | 33 | 135,891 | $36m | 70 |
+| KKR | 10 | 7 | 6 | 96,364 | $31m | 36 |
+| Blackstone | 27 | 21 | 17 | 74,106 | $26m | 79 |
+| Japan Industrial Partners | 11 | 5 | 3 | 111,597 | $26m | 27 |
+| JIC Capital | 4 | 3 | 0 | 90,275 | $23m | 19 |
+| Pacific Equity Partners | 20 | 19 | 15 | 41,073 | $23m | 68 |
+| Hillhouse | 18 | 10 | 7 | 3,500 | $16m | 73 |
+| CVC Capital Partners | 30 | 25 | 6 | 46,519 | $14m | 63 |
+| TPG | 45 | 30 | 9 | 20,209 | $13m | 58 |
+| Quadrant PE | 36 | 36 | 28 | 23,280 | $11m | 41 |
+| Allegro Funds | 10 | 10 | 9 | 17,650 | $11m | 71 |
+| Warburg Pincus | 48 | 40 | 16 | 16,784 | $11m | 80 |
+| MBK Partners | 37 | 28 | 19 | 23,305 | $10m | 57 |
+| Integral | 27 | 18 | 7 | 33,336 | $10m | 66 |
 
 **What the evidence supports:**
 
-- **EQT (including BPEA EQT) and Bain Capital** control the largest *addressable* pools in this data: 63 and 62 active JAPAC holdings, 30 and 38 control positions, and the two largest modelled AI pools ($136m and $125m a year).
-- **The second tier** is Blackstone, TPG, Carlyle, MBK Partners and Warburg Pincus.
-- **India specialists** ChrysCapital and Everstone rank high on AI value because they own large IT-services and BPO businesses, but they hold few control positions.
-- **Regional AUM is disclosed by fewer than half the firms, so it ranks poorly as a proxy.** Among those that disclose a comparable figure:
-  - TPG (about $35.0bn across Asia, including real estate);
-  - MBK ($33.0bn);
-  - PAG ($21.0bn in PE);
-  - Hahn & Co ($14.6bn);
-  - CVC Asia ($13.2bn).
+- **The largest addressable pools in this data** belong to EQT (including BPEA EQT) and Bain Capital: 50 and 52 confirmed active holdings, 27 and 33 of them controlled, and the two largest modelled AI pools ($47m and $36m a year).
+- **The ranking changes with the measure:**
+  - By confirmed active holdings: Bain Capital (52), EQT (incl. BPEA EQT) (50), Warburg Pincus (40), Quadrant PE (36), Navis Capital (31), TPG (30), Creador (28), MBK Partners (28).
+  - By control positions, the best proxy for the ability to sponsor change: Bain Capital (33), Quadrant PE (28), EQT (incl. BPEA EQT) (27), Navis Capital (27), Advantage Partners (24), J-STAR (24), Unison Capital (21), NSSK (20).
+- **Concentrated bets rank high on single giants.** Japan Industrial Partners (Toshiba) and JIC Capital (Astemo) rank high on AI exposure because each owns one or two very large companies.
+- **KKR ranks third on exposure from only 7 confirmed holdings.** Its JAPAC book is materially larger than captured here, so treat its position as a floor and verify first.
 
-  The global megafunds publish fund sizes, not Asia AUM, and global AUM is not a proxy for regional influence.
+**Regional AUM is disclosed by fewer than half the firms, and the definitions differ.** Global megafunds publish fund sizes, not Asia AUM, and global AUM is never a proxy for regional influence:
+
+| Firm | JAPAC AUM (USD) | Definition, as disclosed | As of |
+|---|---:|---|---|
+| Blackstone | $50.0bn *(not ranked: not an AUM figure)* | India investments across ALL strategies incl. real estate (Jon Gray, Oct-2026, as reported) - an exposure figure, not AUM; no Asia/JAPAC AUM disclosed | 2026-10 |
+| TPG | $35.0bn | 'over $35 billion' total Asia AUM incl. Asia PE, Asia real estate, secondaries (NewQuest) and Asia investments of global growth/impact funds | 2024-05 |
+| MBK Partners | $33.0bn | Firm-wide AUM; MBK invests exclusively in North Asia (Korea, Japan, China), so firm AUM = JAPAC AUM | 2026-11 |
+| PAG | $21.0bn | PAG Private Equity strategy AUM (PAG Asia Capital + PAG Growth Capital); the whole firm is Asia-Pacific-focused. Excludes Real Assets (USD14bn) and Cr… | 2026-06-30 |
+| Hahn & Co | $14.6bn | Firm figure labelled 'under_management' in the firm's own track-record data feed (Korea-only investor, so = JAPAC). Not displayed on the page; KED (vi… | 2026-11 |
+| Pacific Equity Partners | $13.3bn | Total firm AUM across Private Equity, Secure Assets, PEP Credit and PEP Gateway (all ANZ-focused except PEP Gateway, which co-invests in global PE); n… | 2026-11 |
+| CVC Capital Partners | $13.2bn | AUM of CVC's Asia private equity strategy (as shown on CVC Asia strategy page); cumulative funds committed to Asia strategy shown as EUR 19bn | 2026-09-30 |
+| IMM Private Equity | $7.0bn | IMM Private Equity AUM (Korea-focused; excludes sister IMM Credit & Solutions USD 2.6bn; IMM Holdings total USD 9.6bn) | 2026-11 |
+| Kedaara Capital | $6.0bn | 'Currently manages over $6 billion' (Tynor press release boilerplate, Aug-2026); About page says ~USD 5.6bn managed/advised. All India-focused, so glo… | 2026-08 |
+| STIC Investments | $5.7bn *(not ranked: not an AUM figure)* | Total commitments of PEFs managed by STIC Investments as of 2025-12-31 (excludes STIC Ventures KRW 0.77tn and STIC Alternative trusts KRW 1.94tn; grou… | 2025-12 |
+| BGH Capital | $5.0bn | Funds under management (firm total; ANZ-only mandate) | 2026-11 |
+| VIG Partners | $4.1bn | Firm AUM ~KRW 5.5tn (incl. VIG Alternative Credit); Korea-only investor | 2026-11 |
+| Everstone | $3.5bn | Everstone Capital (PE arm) 'Singapore-headquartered investment firm with $3.5 billion in assets under management' (S-B17-176); About page: 'Over US$3.… | 2025-11 |
+| Allegro Funds | $3.3bn | AUM in ANZ investments per homepage; Allegro defines AUM as enterprise value of portfolio and direct-mandate companies plus uncalled committed capital… | 2026-11 |
+| Creador | $3.0bn *(not ranked: not an AUM figure)* | cumulative capital raised across 6 funds (all South & Southeast Asia) - NOT AUM | 2025-11 |
+| Integral | $2.9bn | Group AUM (PE + real estate + GlobalTech growth; larger of commitments or FV per fund), all Japan-focused (4,579億円) | 2026-09-30 |
+| Adamantem Capital | $1.3bn | Assets under management '$2B+' (firm total; ANZ-only mandate) | 2026-11 |
+| Potentia Capital | $0.7bn | Total AUM 'in excess of AUD 1 billion' at Fund II close (Mar 2023); no later figure found | 2023-03 |
 
 ## 2. Which micro-verticals have the greatest concentration of PE ownership?
 
-Ranked by the number of distinct sponsors (companies counted once; co-owned companies count for each sponsor in the matrix):
+Ranked by distinct sponsors, counting confirmed-active, non-passive holdings only:
 
-| Micro-vertical | Companies | Sponsors | Countries | Most active sponsors |
+| Micro-vertical | Confirmed companies | Sponsors | Countries | Most active sponsors |
 |---|---:|---:|---:|---|
-| Multi-specialty & specialty hospital chains | 28 | 16 | 10 | TPG (5), Navis Capital (4), CVC Capital Partners (3), EQT (incl. BPEA EQT) (2) |
-| QSR & restaurant franchise operators | 22 | 15 | 9 | Advantage Partners (3), Carlyle (3), Unison Capital (2), PAG (2) |
-| Offshore IT, digital & engineering R&D services | 27 | 14 | 6 | EQT (incl. BPEA EQT) (4), TPG (3), Carlyle (3), True North (3) |
-| E-commerce platforms & online marketplaces | 22 | 14 | 6 | Unison Capital (3), Warburg Pincus (3), Advantage Partners (2), Northstar Group (2) |
-| Omnichannel specialty retail & D2C brands | 18 | 14 | 8 | ChrysCapital (3), CVC Capital Partners (2), Bain Capital (2), Warburg Pincus (2) |
-| Apparel, footwear & fashion brands | 18 | 13 | 7 | Quadrant PE (3), Integral (2), Advent International (2), Bain Capital (2) |
-| Beauty, skincare & personal-care brands | 15 | 13 | 5 | MBK Partners (2), IMM Private Equity (2), CVC Capital Partners (1), Advantage Partners (1) |
-| Packaged, frozen & specialty foods | 18 | 12 | 9 | Quadrant PE (3), Advent International (3), Unison Capital (2), Affinity Equity Partners (2) |
-| Elderly-care, nursing-home & home-visit nursing operators | 14 | 12 | 5 | NSSK (3), TPG (2), MBK Partners (2), EQT (incl. BPEA EQT) (1) |
-| MSME & diversified retail NBFCs | 13 | 12 | 3 | TPG (2), Bain Capital (2), Multiples (2), Kedaara Capital (2) |
-| Specialty chemicals & industrial gases | 14 | 11 | 5 | CVC Capital Partners (2), Advantage Partners (2), Bain Capital (2), Carlyle (2) |
-| Integrated protein & fresh-produce producers | 13 | 11 | 8 | Navis Capital (3), STIC Investments (2), J-STAR (1), Advantage Partners (1) |
-| Surgical, ophthalmic, cardiovascular & blood-purification devices | 12 | 11 | 6 | Warburg Pincus (2), EQT (incl. BPEA EQT) (1), TPG (1), Polaris Capital (1) |
-| Café, bakery & dessert chains | 12 | 11 | 8 | Unison Capital (2), Navis Capital (2), Polaris Capital (1), BGH Capital (1) |
-| Precision components, machining & electronic parts | 17 | 10 | 7 | Advantage Partners (4), J-STAR (2), Integral (2), Bain Capital (2) |
+| Multi-specialty & specialty hospital chains | 22 | 13 | 10 | Navis Capital (4), TPG (3), CVC Capital Partners (3), EQT (incl. BPEA EQT) (2) |
+| Offshore IT, digital & engineering R&D services | 20 | 13 | 5 | EQT (incl. BPEA EQT) (4), TPG (3), Bain Capital (2), Blackstone (2) |
+| E-commerce platforms & online marketplaces | 16 | 12 | 6 | Unison Capital (3), Warburg Pincus (2), MBK Partners (2), Integral (1) |
+| QSR & restaurant franchise operators | 14 | 12 | 6 | Unison Capital (2), Navis Capital (2), CVC Capital Partners (1), J-STAR (1) |
+| Omnichannel specialty retail & D2C brands | 13 | 11 | 6 | Bain Capital (2), Warburg Pincus (2), TPG (1), CVC Capital Partners (1) |
+| Beauty, skincare & personal-care brands | 12 | 11 | 4 | IMM Private Equity (2), CVC Capital Partners (1), Advantage Partners (1), Unison Capital (1) |
+| Elderly-care, nursing-home & home-visit nursing operators | 12 | 10 | 5 | NSSK (3), TPG (2), EQT (incl. BPEA EQT) (1), Unison Capital (1) |
+| Specialty chemicals & industrial gases | 12 | 10 | 4 | Advantage Partners (2), Bain Capital (2), Carlyle (2), CVC Capital Partners (1) |
+| Café, bakery & dessert chains | 11 | 10 | 7 | Unison Capital (2), Navis Capital (2), Polaris Capital (1), BGH Capital (1) |
+| Surgical, ophthalmic, cardiovascular & blood-purification devices | 11 | 10 | 5 | Warburg Pincus (2), TPG (1), Polaris Capital (1), Integral (1) |
+| Packaged, frozen & specialty foods | 16 | 9 | 9 | Quadrant PE (3), Advent International (3), Unison Capital (2), Affinity Equity Partners (2) |
+| Apparel, footwear & fashion brands | 14 | 9 | 6 | Quadrant PE (3), Integral (2), Advent International (2), Bain Capital (2) |
+| Productivity, CRM, communications & design software | 10 | 9 | 3 | Potentia Capital (2), ChrysCapital (2), Advantage Partners (1), Polaris Capital (1) |
+| Affordable housing finance companies | 9 | 9 | 1 | Multiples (2), EQT (incl. BPEA EQT) (1), TPG (1), CVC Capital Partners (1) |
+| Education technology & learning-resource suppliers | 9 | 9 | 5 | EQT (incl. BPEA EQT) (1), TPG (1), NSSK (1), Pacific Equity Partners (1) |
 
-Hospital chains (28 companies, 16 sponsors, 10 countries), e-commerce platforms, QSR franchises and offshore IT services are the densest. Concentration is also national:
+Hospital chains (22 companies, 13 sponsors, 10 countries), offshore IT/ER&D services, e-commerce platforms and QSR franchises are the densest. Concentration is also national:
 
-- **Japan:** precision components, system integrators, QSR franchises, construction services, staffing and elderly care.
-- **India:** hospital chains, housing and MSME lending, offshore IT/ER&D services, pharma CDMOs and branded generics.
-- **Korea:** e-commerce, beauty brands, waste services, aesthetic devices and semiconductor materials.
-- **Australia/New Zealand:** elderly care, childcare and disability services, packaged food, ed-tech and CROs.
+- **Japan:** system integrators, construction services, staffing, elderly care, specialty chemicals, precision components and QSR.
+- **India:** offshore IT/ER&D services, affordable housing finance, hospital chains, MSME lending, branded generics and pharma CDMOs.
+- **Korea:** waste services, e-commerce, beauty brands and aesthetic devices.
+- **Australia/New Zealand:** childcare and disability services, packaged food, elderly care and ed-tech.
 - **Southeast Asia:** hospital chains above all, then packaged food, protein and QSR.
 
 ## 3. Where are PE firms making similar bets?
 
-Firms building multiple platforms in the same micro-vertical (three or more current holdings):
+Firms holding three or more confirmed stakes in the same micro-vertical:
 
-- **ChrysCapital** — 5 companies in *branded-generic & domestic formulations pharma*
-- **Creador** — 5 companies in *discount & variety-store chains*
-- **J-STAR** — 5 companies in *commercial & industrial waste services*
-- **TPG** — 5 companies in *multi-specialty & specialty hospital chains*
-- **Advantage Partners** — 4 companies in *precision components, machining & electronic parts*
-- **EQT (incl. BPEA EQT)** — 4 companies in *offshore it, digital & engineering r&d services*
-- **Navis Capital** — 4 companies in *multi-specialty & specialty hospital chains*
-- **Advantage Partners** — 3 companies in *qsr & restaurant franchise operators*
-- **Advantage Partners** — 3 companies in *biodiesel & renewable fuels*
-- **Advent International** — 3 companies in *packaged, frozen & specialty foods*
-- **Affirma Capital** — 3 companies in *commercial & industrial waste services*
-- **Bain Capital** — 3 companies in *sales bpo, digital-marketing & content-production services*
-- **Bain Capital** — 3 companies in *innovative biopharma & clinical-stage drug developers*
-- **Bain Capital** — 3 companies in *japanese system integrators & saas implementation partners*
-- **Blackstone** — 3 companies in *clinical research organisations & site management (cro/smo)*
-- **CVC Capital Partners** — 3 companies in *multi-specialty & specialty hospital chains*
+- **J-STAR**: 5 confirmed holdings in *Commercial & industrial waste services* (5 controlled)
+- **ChrysCapital**: 4 confirmed holdings in *Branded-generic & domestic formulations pharma* (0 controlled)
+- **Creador**: 4 confirmed holdings in *Discount & variety-store chains* (0 controlled)
+- **EQT (incl. BPEA EQT)**: 4 confirmed holdings in *Offshore IT, digital & engineering R&D services* (3 controlled)
+- **Navis Capital**: 4 confirmed holdings in *Multi-specialty & specialty hospital chains* (4 controlled)
+- **Advantage Partners**: 3 confirmed holdings in *Precision components, machining & electronic parts* (3 controlled)
+- **Advent International**: 3 confirmed holdings in *Packaged, frozen & specialty foods* (1 controlled)
+- **Affirma Capital**: 3 confirmed holdings in *Commercial & industrial waste services* (3 controlled)
+- **Bain Capital**: 3 confirmed holdings in *Sales BPO, digital-marketing & content-production services* (3 controlled)
+- **Bain Capital**: 3 confirmed holdings in *Innovative biopharma & clinical-stage drug developers* (2 controlled)
+- **Bain Capital**: 3 confirmed holdings in *Japanese system integrators & SaaS implementation partners* (1 controlled)
+- **Blackstone**: 3 confirmed holdings in *Clinical research organisations & site management (CRO/SMO)* (3 controlled)
+- **CVC Capital Partners**: 3 confirmed holdings in *Multi-specialty & specialty hospital chains* (0 controlled)
+- **Creador**: 3 confirmed holdings in *Vehicle & used-car finance lenders* (0 controlled)
+- **EQT (incl. BPEA EQT)**: 3 confirmed holdings in *Healthcare revenue-cycle management & payer/provider BPO* (2 controlled)
+- **EQT (incl. BPEA EQT)**: 3 confirmed holdings in *English-language training centre chains* (0 controlled)
 
-Three cross-firm theses stand out:
+These read three ways:
 
-1. **India financial inclusion.** MSME, vehicle, affordable-housing, education and micro-lenders together draw a dozen sponsors, almost all as minority investors.
-2. **Healthcare delivery roll-ups.** These span hospitals, elderly care, pharmacies, dental and allied health in every market: TPG, Navis and CVC each own several hospital platforms, and NSSK, MBK and Pacific Equity Partners own elderly-care operators.
-3. **The engineering and IT services build-out in India.** EQT, TPG, Carlyle, True North, Blackstone, ChrysCapital and Kedaara all own offshore IT or engineering-services businesses.
+- **Genuine controlled platforms.** J-STAR has five waste businesses and Navis four hospital chains. EQT, Advantage and Blackstone have similar clusters in offshore IT services, precision components and CROs.
+- **Minority clusters.** ChrysCapital in branded generics and CVC in hospitals hold stakes rather than control.
+- **One brand counted per country.** Creador's four variety-store holdings are regional units of Mr. DIY.
 
-**Japan's own pattern is succession and carve-out buyouts.** Japanese mid-market specialists repeatedly buy precision-manufacturing, building-products and consumer businesses.
+Across firms, the shared theses are:
+
+- **India financial inclusion.** Housing, MSME, vehicle, education, micro- and digital lenders attract a dozen sponsors, **mostly as minority investors**.
+- **Healthcare-delivery roll-ups.** Hospitals, elderly care, pharmacies, dental and allied health appear in every market.
+- **India's engineering and IT services build-out.**
+
+**Japan's own pattern is succession and carve-out buyouts** of precision-manufacturing, building-products and consumer businesses.
 
 ## 4. Which micro-verticals have the highest potential for repeatable AI deployments?
 
-The composite ranks size, EBITDA impact, repeatability (companies, sponsors, countries, process similarity), feasibility and speed:
+The composite ranks size, EBITDA impact, repeatability (companies, sponsors, countries, process similarity), feasibility and speed to value. "Of which estimated" is the share of the AI figure that comes from peer estimates rather than the companies' own scale data.
 
-| # | Micro-vertical | Cos / sponsors | AI base/yr (incl. est.) | EBITDA base/yr | Repeatability | Feasibility | Lead workloads |
+| # | Micro-vertical | Cos / sponsors | AI base/yr (incl. est.) | Of which estimated | Repeatability | Feasibility | Lead workloads |
 |---:|---|---:|---:|---:|---:|---:|---|
-| 1 | Offshore IT, digital & engineering R&D services | 27 / 14 | $67m | $196m | 93 | 75 | Software development & SDLC, Knowledge-worker productivity |
-| 2 | E-commerce platforms & online marketplaces | 22 / 14 | $6.8m | $16m | 93 | 88 | Software development & SDLC, Knowledge-worker productivity |
-| 3 | Regional system integrators, cloud partners & managed IT services | 7 / 8 | $16m | $35m | 77 | 75 | Software development & SDLC, Knowledge-worker productivity |
-| 4 | Omnichannel specialty retail & D2C brands | 18 / 14 | $6.0m | $15m | 93 | 75 | Customer service & contact centres, Sales & marketing |
-| 5 | Sales BPO, digital-marketing & content-production services | 8 / 6 | $75m | $165m | 72 | 62 | Knowledge-worker productivity, Customer service & contact centres |
-| 6 | Contract logistics & 3PL | 11 / 8 | $17m | $43m | 86 | 62 | Document-intensive workflows, Customer service & contact centres |
-| 7 | QSR & restaurant franchise operators | 22 / 15 | $12m | $27m | 99 | 50 | Customer service & contact centres, Industry-specific agentic workflows |
-| 8 | Japanese system integrators & SaaS implementation partners | 9 / 6 | $21m | $68m | 67 | 62 | Software development & SDLC, Knowledge-worker productivity |
-| 9 | CX, collections & knowledge-process outsourcing | 8 / 7 | $171m | $387m | 76 | 50 | Customer service & contact centres, Voice AI |
-| 10 | Productivity, CRM, communications & design software | 13 / 10 | $2.6m | $8.1m | 87 | 100 | Software development & SDLC, Sales & marketing |
-| 11 | Automotive components | 13 / 8 | $33m | $77m | 82 | 38 | Industry-specific agentic workflows, Software development & SDLC |
-| 12 | MSME & diversified retail NBFCs | 13 / 12 | $31m | $31m | 84 | 25 | Knowledge-worker productivity, Software development & SDLC |
-| 13 | Accounting, tax & HR SaaS for SMEs and mid-market | 8 / 7 | $5.2m | $16m | 77 | 62 | Software development & SDLC, Sales & marketing |
-| 14 | Multi-specialty & specialty hospital chains | 28 / 16 | $47m | $119m | 95 | 12 | Document-intensive workflows, Industry-specific agentic workflows |
-| 15 | Elderly-care, nursing-home & home-visit nursing operators | 14 / 12 | $45m | $113m | 94 | 12 | Document-intensive workflows, Industry-specific agentic workflows |
-| 16 | Healthcare revenue-cycle management & payer/provider BPO | 7 / 5 | $85m | $179m | 67 | 38 | Customer service & contact centres, Voice AI |
-| 17 | Property development, leasing & management | 9 / 8 | $7.2m | $17m | 78 | 38 | Customer service & contact centres, Document-intensive workflows |
-| 18 | Home appliances & appliance rental | 7 / 7 | $17m | $42m | 70 | 62 | Industry-specific agentic workflows, Supply chain & operations |
-| 19 | Apparel, footwear & fashion brands | 18 / 13 | $3.3m | $6.5m | 92 | 62 | Software development & SDLC, Customer service & contact centres |
-| 20 | Surgical, ophthalmic, cardiovascular & blood-purification devices | 12 / 11 | $7.0m | $14m | 83 | 25 | Knowledge-worker productivity, Document-intensive workflows |
+| 1 | Offshore IT, digital & engineering R&D services | 20 / 13 | $37m | 38% | 93 | 75 | Software development & SDLC, Knowledge-worker productivity |
+| 2 | E-commerce platforms & online marketplaces | 16 / 12 | $5.5m | 53% | 93 | 88 | Software development & SDLC, Knowledge-worker productivity |
+| 3 | Omnichannel specialty retail & D2C brands | 13 / 11 | $5.1m | 38% | 92 | 75 | Customer service & contact centres, Sales & marketing |
+| 4 | Productivity, CRM, communications & design software | 10 / 9 | $2.7m | 67% | 85 | 100 | Software development & SDLC, Sales & marketing |
+| 5 | Contract logistics & 3PL | 10 / 7 | $15m | 8% | 87 | 62 | Document-intensive workflows, Customer service & contact centres |
+| 6 | Japanese system integrators & SaaS implementation partners | 8 / 5 | $21m | 5% | 70 | 62 | Software development & SDLC, Knowledge-worker productivity |
+| 7 | QSR & restaurant franchise operators | 14 / 12 | $4.8m | 33% | 98 | 50 | Customer service & contact centres, Industry-specific agentic workflows |
+| 8 | Accounting, tax & HR SaaS for SMEs and mid-market | 7 / 7 | $3.3m | 28% | 79 | 62 | Software development & SDLC, Sales & marketing |
+| 9 | CX, collections & knowledge-process outsourcing | 6 / 5 | $13m | 0% | 73 | 50 | Customer service & contact centres, Knowledge-worker productivity |
+| 10 | Elderly-care, nursing-home & home-visit nursing operators | 12 / 10 | $26m | 21% | 95 | 12 | Document-intensive workflows, Industry-specific agentic workflows |
+| 11 | Multi-specialty & specialty hospital chains | 22 / 13 | $21m | 87% | 95 | 12 | Document-intensive workflows, Industry-specific agentic workflows |
+| 12 | Community pharmacy chains & roll-ups | 8 / 6 | $13m | 40% | 88 | 25 | Document-intensive workflows, Industry-specific agentic workflows |
+| 13 | MSME & diversified retail NBFCs | 7 / 8 | $11m | 30% | 77 | 25 | Knowledge-worker productivity, Software development & SDLC |
+| 14 | Healthcare revenue-cycle management & payer/provider BPO | 6 / 4 | $16m | 0% | 70 | 38 | Knowledge-worker productivity, Customer service & contact centres |
+| 15 | Digital consumer-lending & BNPL platforms | 7 / 5 | $3.7m | 88% | 78 | 62 | Knowledge-worker productivity, Software development & SDLC |
+| 16 | Automotive components | 6 / 5 | $21m | 0% | 70 | 38 | Industry-specific agentic workflows, Software development & SDLC |
+| 17 | Business-information, media & listings platforms | 6 / 6 | $1.9m | 0% | 73 | 75 | Software development & SDLC, Sales & marketing |
+| 18 | Home appliances & appliance rental | 5 / 5 | $14m | 0% | 66 | 62 | Industry-specific agentic workflows, Supply chain & operations |
+| 19 | Staffing & workforce-outsourcing platforms | 5 / 5 | $13m | 0% | 68 | 38 | Knowledge-worker productivity, Document-intensive workflows |
+| 20 | Affordable housing finance companies | 9 / 9 | $5.3m | 61% | 81 | 25 | Knowledge-worker productivity, Software development & SDLC |
 
-**Large versus repeatable markets.** The two are not the same:
+**Large and repeatable are different things:**
 
-- **Healthcare RCM and CX/KPO outsourcing** are *large*: a handful of very big employers, each worth millions a year in agentic process automation and voice. They are best approached company by company.
-- **QSR franchises, apparel, beauty and specialty retail** are *repeatable*: many owners and near-identical processes, but small per company. They only pay if one packaged solution is sold many times at low cost to serve.
-- **Hospital chains and elderly care** are *both*, but regulated. They have the most sponsors and a clear documentation and scheduling play, and their time to production is longer.
-- **IT services and system integrators** are the exception on every axis. They are large, repeatable, digitally mature and quick to adopt, and they are also a channel: they resell AI services to their own clients.
+- **Large but few:** Japanese system integrators, automotive components, CX/KPO and healthcare-RCM outsourcing, home appliances and staffing. A handful of big employers are each worth a meaningful sum, so approach them company by company.
+- **Repeatable but small:** QSR, e-commerce, specialty retail, beauty and cafés. Many sponsors own near-identical businesses, but each spends little. These pay only as one packaged solution sold many times at a low cost to serve.
+- **Both, but regulated:** elderly care and hospital chains. They have many sponsors and a clear documentation and scheduling play, but feasibility is low and time to production long. The hospital figure is also mostly estimated.
+- **IT services and SIers** rank first because they are large, repeatable, digitally mature and fast. They are also a channel: they resell AI services to their own clients.
 
 ## 5. Which PE relationships provide the greatest distribution leverage?
 
-Distribution leverage is breadth multiplied by demonstrated influence over technology decisions. No firm in this data can *mandate* adoption, and the evidence supports three tiers:
+Leverage is breadth multiplied by *demonstrated* influence over technology decisions. The influence score (0–100) is an index of **public evidence**: control share of confirmed holdings, documented operating teams, AI programmes, group purchasing and scale. It cannot see capabilities a firm does not publish, and no firm in this data can mandate adoption.
 
-**1. Platform programmes (breadth, existing teams).** These firms can sponsor a portfolio-wide AI programme that companies opt into:
+**Platform programmes: breadth, existing teams, existing alliances.** Their companies would opt into a portfolio programme:
 
-- **Bain Capital:** Portfolio Group, four named Japan operating partners.
-- **EQT:** in-house digital and AI teams, plus a May-2026 Google Cloud partnership covering its portfolio.
-- **Carlyle:** Global Portfolio Solutions, with a Japan head since 2024.
-- **Blackstone:** global portfolio operations and data science, plus the Ode venture.
-- **TPG:** an Asia operations group.
-- **Warburg Pincus:** a value-creation team with a Mumbai digital-strategy lead and group purchasing.
+- **EQT:** in-house digital and AI teams; the Google Cloud partnership.
+- **Bain Capital:** Portfolio Group with four named Japan operating partners; co-lead founder of the OpenAI Deployment Company.
+- **Blackstone:** portfolio operations and data science; reported Ode investor.
+- **Warburg Pincus:** a value-creation team with a Mumbai digital-strategy lead and group purchasing; OpenAI Deployment Company founding partner.
+- **TPG:** an Asia operations group; OpenAI Deployment Company lead.
+- **CVC:** a group technology team; works with several AI vendors.
 
-**2. Hands-on specialists (depth, small portfolios).** These firms embed operators in each company; a deployment proven in one company travels to the next quickly:
+**Hands-on specialists: depth across small portfolios.** They embed operators in each company, so a deployment proven in one company travels quickly to the next:
 
-- **Integral:** DX office running generative-AI rollouts.
-- **NSSK:** Value-Up Program covering AI usage.
-- **Unison:** CHCP healthcare operating platform.
-- **Navis:** technology portfolio-operations director.
+- **Navis:** a technology portfolio-operations director.
+- **NSSK:** a Value-Up Program that covers AI usage.
+- **Unison:** the CHCP healthcare operating platform.
 - **BGH:** AI value-creation roles in its Operations Group.
-- **Pacific Equity Partners:** firm-level AI working group and group procurement.
-- **Adamantem.**
+- **Pacific Equity Partners:** a firm-level AI working group and group procurement.
+- **Integral:** a DX office running generative-AI rollouts.
+- **Adamantem:** a portfolio AI governance framework and a Portfolio Operations team.
 
-**3. Minority-heavy investors (access, not control).** ChrysCapital (2 control positions of 32), Multiples, Kedaara, True North, STIC and Creador open doors and can convene CEOs, but each company decides for itself. Approach their companies one by one.
-
-The influence scores (0–100) on the Firms tab make this explicit, scoring absence of public evidence as zero.
+**Minority-heavy investors: access, not control.** ChrysCapital, Multiples, Kedaara, True North, STIC and Creador open doors and can convene CEOs, but each company decides for itself. Approach them company by company.
 
 ## 6. Where can AI deliver measurable EBITDA expansion within a typical holding period?
 
-These are base-case figures for the companies sized from their own data, by workload:
+Base-case figures for counted companies sized on their own scale data (51 of them via revenue-derived headcount, E):
 
 | Workload | Process cost in scope | AI spend (base) | EBITDA effect (base) | Time to production |
 |---|---:|---:|---:|---|
-| Software development & SDLC | $5.2bn | $71m | $270m | 1-3 months |
-| Document-intensive workflows | $3.3bn | $62m | $221m | 3-6 months |
-| Customer service & contact centres | $3.9bn | $80m | $186m | 3-6 months |
-| Industry-specific agentic workflows | $5.2bn | $63m | $94m | 6-12+ months |
-| Knowledge-worker productivity | $28bn | $61m | $87m | 1-3 months |
-| Voice AI | $2.0bn | $40m | $70m | 4-9 months |
-| Supply chain & operations | $4.1bn | $28m | $56m | 6-12 months |
-| Finance & accounting | $1.5bn | $17m | $53m | 3-6 months |
-| Sales & marketing | $2.9bn | $29m | $49m | 2-4 months |
-| Procurement | $807m | $8.7m | $28m | 4-8 months |
+| Document-intensive workflows | $2.3bn | $43m | $155m | 3-6 months |
+| Software development & SDLC | $3.2bn | $57m | $154m | 1-3 months |
+| Customer service & contact centres | $1.7bn | $34m | $80m | 3-6 months |
+| Industry-specific agentic workflows | $3.9bn | $47m | $71m | 6-12+ months |
+| Supply chain & operations | $3.4bn | $23m | $46m | 6-12 months |
+| Knowledge-worker productivity | $18bn | $48m | $46m | 1-3 months |
+| Finance & accounting | $1.1bn | $12m | $39m | 3-6 months |
+| Sales & marketing | $2.2bn | $23m | $38m | 2-4 months |
+| Voice AI | $745m | $15m | $27m | 4-9 months |
+| Procurement | $631m | $6.8m | $22m | 4-8 months |
 
-Within a four-to-six-year hold, the **fast, measurable** gains come from:
+**Fast and measurable within a four-to-six-year hold:**
 
-- **SDLC** in IT-services and software companies, with 1–3 months to production and the largest EBITDA effect;
-- **document-intensive workflows**: claims, loan files, care records and regulatory dossiers;
-- **customer service and voice** in BPO, lending, retail and QSR.
+- **Document-intensive workflows:** claims, loan files, care records and regulatory dossiers.
+- **SDLC:** 1–3 months to production.
+- **Customer service and voice** in lending, retail, QSR and outsourcing.
 
-**Supply-chain and industry-specific agentic workflows** carry large process costs but take 6–12+ months and deep integration. They belong in the second year of a value-creation plan.
+**Caveat on SDLC gains.** In IT-services firms that bill time-and-materials, part of any productivity gain passes to clients. The SDLC EBITDA figure assumes 50% realisation and is an upper case for them.
 
-**Knowledge-worker seats** touch the largest cost pool, but they convert to EBITDA only weakly, because time saved is rarely taken out as cost. They are a door-opener, not the business case.
+**Later, deeper work.** Supply-chain and industry-specific agentic workflows carry large process costs but need 6–12+ months and deep integration, so they belong in the second year of a value-creation plan.
+
+**Seats open doors but convert to EBITDA weakly.** Knowledge-worker seats touch the largest cost pool, but time saved is rarely taken out as cost.
 
 ## 7. If we could engage only 10 PE firms and build for only 10 micro-verticals
 
-**Ten firms:** Bain Capital, EQT (BPEA), Blackstone, Carlyle, TPG, MBK Partners, Warburg Pincus, Pacific Equity Partners, Integral, Navis.
+**Ten firms (the dashboard's engage ranking, unchanged):** EQT (incl. BPEA EQT), Bain Capital, Blackstone, Warburg Pincus, TPG, CVC Capital Partners, Hillhouse, MBK Partners, Pacific Equity Partners, Navis Capital. Where their confirmed holdings sit:
 
-Together they combine the largest controlled books, the strongest operating teams and coverage of every major market:
+| Firm | Confirmed active holdings | Of which controlled | Where they are |
+|---|---:|---:|---|
+| EQT (incl. BPEA EQT) | 50 | 27 | Southeast Asia 10, Australia/NZ 9, India 8 |
+| Bain Capital | 52 | 33 | Japan 33, India 6, Greater China 6 |
+| Blackstone | 21 | 17 | India 12, Japan 5, Australia/NZ 2 |
+| Warburg Pincus | 40 | 16 | India 16, Greater China 13, Southeast Asia 8 |
+| TPG | 30 | 9 | India 12, Australia/NZ 7, Southeast Asia 5 |
+| CVC Capital Partners | 25 | 6 | Southeast Asia 9, Japan 5, India 3 |
+| Hillhouse | 10 | 7 | Australia/NZ 3, Greater China 3, Southeast Asia 2 |
+| MBK Partners | 28 | 19 | Korea 12, Japan 10, Greater China 6 |
+| Pacific Equity Partners | 19 | 15 | Australia/NZ 19 |
+| Navis Capital | 31 | 27 | Southeast Asia 19, Other 6, Australia/NZ 4 |
 
-| Market | Firms |
-|---|---|
-| Japan | Bain, Carlyle, Integral, MBK |
-| Korea | MBK |
-| India | Blackstone, EQT, TPG, Warburg |
-| Australia/NZ | Pacific Equity Partners |
-| Southeast Asia | Navis |
+The next five are Unison Capital, Quadrant PE, Integral, Carlyle, KKR. Two caveats:
 
-This list departs from the dashboard's algorithmic "engage" ranking in one deliberate way. That ranking also places ChrysCapital and Kedaara in its top ten, but each holds control of only two of its companies. They are better approached company by company. MBK (Korea and Japan), Pacific Equity Partners (Australia) and Integral (a Japanese DX office already running generative-AI rollouts) take their places, adding control-heavy books in markets the global platforms cover thinly.
+- **KKR** would likely enter the ten on a complete holdings list.
+- **Carlyle's** Japan book is under-verified: most of its records could not be re-confirmed because its site blocks automated access.
 
-The next five are Unison (Japan healthcare platform), CVC (multi-vendor AI programme), BGH, Advent and Kedaara. **KKR almost certainly belongs in the first ten** on scale, but its holdings could not be verified here, so it is a "verify first" priority rather than a ranked one.
+**Ten micro-vertical clusters.** This is a judgement grouping of the model's top-ranked micro-verticals into buildable solutions; model ranks are in brackets:
 
-**Ten micro-vertical clusters:**
+1. **IT services, SIers & MSPs**: Offshore IT, digital & engineering R&D services (#1); Japanese system integrators & SaaS implementation partners (#6); Regional system integrators, cloud partners & managed IT services (#22).
+2. **E-commerce, specialty retail & D2C**: E-commerce platforms & online marketplaces (#2); Omnichannel specialty retail & D2C brands (#3).
+3. **SME back-office & productivity software**: Accounting, tax & HR SaaS for SMEs and mid-market (#8); Productivity, CRM, communications & design software (#4).
+4. **Contract logistics & express**: Contract logistics & 3PL (#5); E-commerce express delivery (#26).
+5. **QSR & café franchises**: QSR & restaurant franchise operators (#7); Café, bakery & dessert chains (#29).
+6. **CX/KPO, healthcare RCM & corporate-services outsourcing**: CX, collections & knowledge-process outsourcing (#9); Healthcare revenue-cycle management & payer/provider BPO (#14); Corporate secretarial, accounting & payroll outsourcing (#21).
+7. **Elderly care & pharmacies**: Elderly-care, nursing-home & home-visit nursing operators (#10); Community pharmacy chains & roll-ups (#12).
+8. **Hospital chains**: Multi-specialty & specialty hospital chains (#11).
+9. **Retail, MSME, housing, vehicle & digital lenders**: MSME & diversified retail NBFCs (#13); Affordable housing finance companies (#20); Vehicle & used-car finance lenders (#50); Digital consumer-lending & BNPL platforms (#15).
+10. **Automotive components**: Automotive components (#16).
 
-1. IT services, system integrators and MSPs (SDLC, and resale);
-2. healthcare RCM and CX/KPO outsourcing (agentic processing, voice);
-3. hospital chains (clinical documentation, RCM, patient access);
-4. elderly and home care (care records, scheduling);
-5. QSR franchises (voice ordering, labour scheduling);
-6. retail, MSME, vehicle and housing lenders (loan-document AI, collections voice);
-7. specialty retail, D2C and e-commerce (service agents, catalogue, content);
-8. SME back-office and productivity software (embedded AI, SDLC);
-9. precision and automotive components (drawing-to-quote, quality documents, tacit-knowledge capture);
-10. staffing platforms (matching, scheduling, invoicing).
+Left out of the model's top 25: Business-information, media & listings platforms (#17, 6 companies, 4 countries); Home appliances & appliance rental (#18, 5 companies, 3 countries); Staffing & workforce-outsourcing platforms (#19, 5 companies, 1 country); Packaged, frozen & specialty foods (#23, 16 companies, 9 countries); Clinical research organisations & site management (CRO/SMO) (#24, 8 companies, 4 countries); Private K-12, distance-learning high schools & cram schools (#25, 6 companies, 5 countries). Each is excluded for a stated reason: business information and appliances are heterogeneous, staffing is Japan-only, packaged food spans unrelated products and plants, CROs are few and highly regulated, and K-12 is fragmented by curriculum. In each case one build would not serve many sponsors. Vehicle finance (ranked lower on its own) sits inside the lender cluster because its loan-document and collections workflows are the same.
 
-Each is chosen because a single build serves several sponsors' companies with the same process.
+Confirmed holdings of the ten firms in the ten clusters (a dot means none):
 
-Companies held by the ten firms in the ten clusters (a dot means none):
-
-| Firm | IT services, SIers & MSPs | Healthcare RCM & CX/KPO outsourcing | Hospital chains | Elderly & home care | QSR & restaurant franchises | Retail, MSME, vehicle & housing lenders | Specialty retail, D2C & e-commerce | SME back-office & productivity software | Precision & automotive components | Staffing platforms | Total |
+| Firm | IT services, SIers & MSPs | E-commerce, specialty retail & D2C | SME back-office & productivity software | Contract logistics & express | QSR & café franchises | CX/KPO, healthcare RCM & corporate-services outsourcing | Elderly care & pharmacies | Hospital chains | Retail, MSME, housing, vehicle & digital lenders | Automotive components | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bain Capital | 5 | 1 | 2 | 1 | · | 2 | 3 | 2 | 4 | 1 | 21 |
-| EQT (incl. BPEA EQT) | 5 | 5 | 2 | 1 | · | 2 | 1 | 3 | · | · | 19 |
-| Blackstone | 2 | 1 | 1 | · | · | 2 | · | · | 2 | 1 | 9 |
-| Carlyle | 3 | 1 | · | · | 3 | 1 | · | 1 | 3 | 1 | 13 |
-| TPG | 3 | · | 5 | 2 | · | 3 | 1 | · | · | · | 14 |
-| MBK Partners | 1 | · | · | 2 | 1 | · | 3 | · | · | · | 7 |
-| Warburg Pincus | · | · | 2 | · | · | 2 | 5 | 1 | 3 | · | 13 |
-| Pacific Equity Partners | · | · | 1 | 1 | · | · | · | · | · | · | 2 |
-| Integral | 1 | · | · | · | · | · | 2 | · | 2 | · | 5 |
-| Navis Capital | · | · | 4 | 1 | 2 | · | 1 | 1 | · | · | 9 |
-| *All 40 firms* | 43 | 15 | 28 | 14 | 22 | 29 | 40 | 21 | 30 | 6 | |
+| EQT (incl. BPEA EQT) | 5 | · | 2 | · | · | 6 | 1 | 2 | 1 | · | 17 |
+| Bain Capital | 5 | 3 | 2 | 2 | 1 | 1 | 1 | 2 | 1 | 2 | 20 |
+| Blackstone | 2 | · | · | 1 | · | 1 | · | 1 | 1 | · | 6 |
+| Warburg Pincus | · | 4 | 1 | · | · | 1 | · | 2 | 4 | 1 | 13 |
+| TPG | 3 | 1 | · | 1 | · | · | 2 | 3 | 3 | · | 13 |
+| CVC Capital Partners | · | 1 | · | · | 1 | · | 2 | 3 | 1 | · | 8 |
+| Hillhouse | · | · | · | · | · | 1 | · | · | · | · | 1 |
+| MBK Partners | 1 | 3 | · | · | 2 | · | 1 | · | · | · | 7 |
+| Pacific Equity Partners | · | · | · | 1 | · | · | 1 | 1 | · | · | 3 |
+| Navis Capital | · | 1 | · | 1 | 4 | · | 1 | 4 | · | · | 11 |
+| *All 40 firms (companies counted once)* | 35 | 29 | 17 | 13 | 25 | 16 | 20 | 22 | 27 | 6 | 210 |
 
-The ten clusters alone hold **227 companies owned by 40 of the 40 sponsors**. That is the micro-vertical axis of distribution, independent of which firms are engaged.
+The ten clusters hold **210 counted companies owned by 38 of the 40 sponsors**. That is the micro-vertical axis of distribution, independent of which firms are engaged.
 
 ## 8. What is the defensible annual AI revenue opportunity?
 
-All figures are annual AI spend at maturity, across all vendors, for **this dataset's companies only**:
+All figures are annual AI spend at maturity, across all vendors, for **counted companies in this dataset only**:
 
 | View | Base | Range | What it rests on |
 |---|---:|---:|---|
-| Bottom-up, sized companies | $458m | $124m–$1.1bn | 287 companies with public revenue or headcount; driver model |
-| Including peer estimates for unsized companies | $1.0bn | $272m–$2.4bn | Adds 578 companies at the median of sized peers (E) |
-| Control positions only | $529m | — | Where a sponsor can most credibly sponsor adoption |
-| Ten firms ∪ ten clusters | $751m | — | 490 companies reachable through either axis |
-| Ten firms ∩ ten clusters | $291m | — | 107 first-wave companies |
+| Bottom-up, sized companies | $309m | $84m–$745m | 250 counted companies with public revenue or headcount; driver model |
+| Including peer estimates | $409m | $111m–$990m | Adds 205 unsized companies at the 40th percentile of at least five sized peers in their micro-vertical (E); 24% of the base |
+| Control positions only | $223m | — | Where a sponsor can most credibly sponsor adoption |
+| Ten firms ∪ ten clusters | $325m | — | 414 companies reachable through either axis |
+| Ten firms ∩ ten clusters | $118m | — | 94 first-wave companies |
 
-**The defensible statement:** the companies these 40 sponsors visibly own would spend roughly **$458m–$1.0bn a year** on AI at maturity, in the base case. A single provider should plan on winning a share of that, not all of it. The figure is not extrapolated to undisclosed holdings, smaller sponsors or KKR's unverified book, all of which would raise it.
+**The defensible statement:** the confirmed holdings of these 40 sponsors would spend roughly **$309m a year** on AI at maturity in the base case, measured bottom-up. That rises to about **$409m** with conservative estimates for comparable unsized companies.
 
-The associated EBITDA effect (base $2.4bn, range $681m–$5.3bn) is what makes the case to a sponsor. AI spend at roughly 15% of the labour value it addresses pays back several times inside a hold.
+Two kinds of uncertainty sit around those figures, and they are reported separately:
+
+- **The model's own range:** $111m–$990m.
+- **Coverage:** 316 counted companies could not be sized or estimated at all. Unverified and sale-announced holdings, KKR's uncaptured book and the sponsors outside the 40 are also excluded.
+
+All of these push the true figure up, not down. A single provider should plan to win a share of it, not all of it.
+
+The associated EBITDA effect (base $677m sized; $865m incl. estimates; range $256m–$1.9bn) is what makes the case to a sponsor. AI spend at roughly 12–18% of the labour value it addresses pays back several times inside a hold.
 
 ## 9. The 90-day and 12-month plan
 
-**First 90 days: prove the two axes.**
+**First 90 days: prove both axes.**
 
-1. **Sponsor axis.** Open portfolio-programme conversations with three platform firms that already run value-creation teams: Bain Capital, Carlyle and Warburg Pincus. Also open with one hands-on specialist per market (Integral, Pacific Equity Partners, Navis).
-   - **The offer:** a portfolio AI diagnostic plus pre-negotiated commercial terms that companies opt into.
-   - **Not offered:** a mandate.
-2. **Micro-vertical axis.** Pick two clusters with many sponsors and short time to production:
-   - **IT services and SIers:** an SDLC agent rollout, plus a resale or partner path.
-   - **Healthcare RCM and CX outsourcing:** document and voice agents.
+1. **Sponsor axis.**
+   - Open portfolio-programme conversations with two or three platform firms. Assume each already has an AI alliance; for EQT, Bain, TPG, Warburg and Blackstone that is a matter of record. So the offer must win on outcomes, cost and local delivery, not exclusivity.
+   - Pair them with one hands-on specialist per market: Navis (Southeast Asia), Pacific Equity Partners (Australia/NZ) and MBK (Korea/Japan).
+   - **The offer:** a portfolio AI diagnostic plus pre-negotiated terms that companies opt into. Not a mandate.
+2. **Micro-vertical axis.** Pick the two clusters that rank highest and move fastest:
+   - **IT services and SIers:** SDLC agents, plus a resale or partner path.
+   - **E-commerce, specialty retail and D2C:** service agents, catalogue and content.
 
-   Build one reference solution each, inside one lighthouse company.
-3. **Lighthouses.** Start with 3–5 control-owned companies in those clusters (candidates below), each with a named executive sponsor and a 60-day production target.
-4. **Measurement.** Agree a baseline (cost per claim, per ticket or per story point) before go-live. Sponsors buy EBITDA, not usage.
+   Build one reference solution each, inside a lighthouse company.
+3. **Lighthouses.** Start with 3–5 control-owned companies from the candidates below. Each gets a named executive sponsor and a 60-day production target.
+4. **Measurement.** Agree a baseline before go-live: cost per ticket, per order or per story point. Sponsors buy EBITDA, not usage.
 
 **Months 4–12: replicate and package.**
 
 - Extend the two reference solutions to 10–20 companies across at least five sponsors.
-- Add three clusters: hospital chains, elderly care and lenders. These need data-residency and regulatory work per country, so start the compliance design in the first quarter.
-- Convert the platform-firm programmes into framework agreements: portfolio-wide pricing, a shared enablement team and quarterly CEO forums.
-- Publish case studies sponsor-to-sponsor. PE operating partners are a small, connected community, and evidence travels faster than marketing.
-- Re-run this dataset each quarter. Holdings change: 100 records are still "unverified", and exits are frequent.
+- Add elderly care, hospital chains and the lenders. These are regulated, so start the data-residency and compliance design in the first quarter.
+- Approach the large single companies (CX/KPO and RCM outsourcers, Japanese SIers, automotive suppliers) one by one.
+- Convert the platform-firm programmes into framework agreements: portfolio pricing, a shared enablement team and quarterly CEO forums.
+- Publish case studies sponsor-to-sponsor. PE operating partners are a small, connected community.
+- Re-run this dataset quarterly: 98 records await re-confirmation, and holdings change.
 
-**Lighthouse candidates** (control-owned, in repeatable micro-verticals; the full list of 20 is on the Priorities tab):
+**Lighthouse candidates** in the two first-wave clusters. All are control-owned and confirmed active. "Public AI/cloud evidence" means a recorded signal that actually mentions AI, automation or cloud:
 
-| Company | HQ | Controlling sponsor | Micro-vertical | Why |
-|---|---|---|---|---|
-| Retail Zoo | AU | Adamantem Capital | QSR & restaurant franchise operators | 22 PE-backed peers in qsr & restaurant franchise operators across 15 sponsor(s) and 9 countries; lead workload: customer service & contact centres; public AI/cloud activity on record. |
-| Navitas | AU | BGH Capital | Private tertiary & vocational education | 5 PE-backed peers in private tertiary & vocational education across 6 sponsor(s) and 3 countries; lead workload: industry-specific agentic workflows; public AI/cloud activity on record. |
-| Symbos | AU | Allegro Funds | CX, collections & knowledge-process outsourcing | 8 PE-backed peers in cx, collections & knowledge-process outsourcing across 7 sponsor(s) and 7 countries; lead workload: customer service & contact centres; public AI/cloud activity on record. |
-| HITOWA Holdings | JP | MBK Partners | Elderly-care, nursing-home & home-visit nursing operators | 14 PE-backed peers in elderly-care, nursing-home & home-visit nursing operators across 12 sponsor(s) and 5 countries; lead workload: document-intensive workflows; public AI/cloud activity on record. |
-| FMH Group | AU | Pacific Equity Partners | Contract logistics & 3PL | 11 PE-backed peers in contract logistics & 3pl across 8 sponsor(s) and 6 countries; lead workload: document-intensive workflows; public AI/cloud activity on record. |
-| CMIC Holdings | JP | Blackstone | Clinical research organisations & site management (CRO/SMO) | 9 PE-backed peers in clinical research organisations & site management (cro/smo) across 6 sponsor(s) and 5 countries; lead workload: document-intensive workflows; public AI/cloud activity on record. |
-| Xoriant Corporation | US | ChrysCapital | Offshore IT, digital & engineering R&D services | 27 PE-backed peers in offshore it, digital & engineering r&d services across 14 sponsor(s) and 6 countries; lead workload: software development & sdlc; public AI/cloud activity on record. |
-| Altimetrik | US | TPG | Offshore IT, digital & engineering R&D services | 27 PE-backed peers in offshore it, digital & engineering r&d services across 14 sponsor(s) and 6 countries; lead workload: software development & sdlc; public AI/cloud activity on record. |
-| Sogo Medical Group | JP | CVC Capital Partners | Community pharmacy chains & roll-ups | 8 PE-backed peers in community pharmacy chains & roll-ups across 6 sponsor(s) and 5 countries; lead workload: document-intensive workflows; public AI/cloud activity on record. |
-| TechnoPro Holdings | JP | Blackstone | Staffing & workforce-outsourcing platforms | 6 PE-backed peers in staffing & workforce-outsourcing platforms across 6 sponsor(s) and 1 country; lead workload: knowledge-worker productivity; public AI/cloud activity on record. |
-| GeBBS Healthcare Solutions | US | EQT (incl. BPEA EQT) | Healthcare revenue-cycle management & payer/provider BPO | 7 PE-backed peers in healthcare revenue-cycle management & payer/provider bpo across 5 sponsor(s) and 3 countries; lead workload: customer service & contact centres; public AI/cloud activity on record. |
-| Fusion5 | NZ | BGH Capital | Regional system integrators, cloud partners & managed IT services | 7 PE-backed peers in regional system integrators, cloud partners & managed it services across 8 sponsor(s) and 4 countries; lead workload: software development & sdlc; public AI/cloud activity on record. |
+| Company | HQ | Controlling sponsor | Micro-vertical | AI base/yr | Public AI/cloud evidence |
+|---|---|---|---|---:|---|
+| Indium Software | IN | EQT (incl. BPEA EQT) | Offshore IT, digital & engineering R&D services | $0.9m | yes |
+| Altimetrik | US | TPG | Offshore IT, digital & engineering R&D services | $1.8m | yes |
+| R Systems International | IN | Blackstone | Offshore IT, digital & engineering R&D services | ~$1.4m (E) | yes |
+| Fusion5 | NZ | BGH Capital | Regional system integrators, cloud partners & managed IT services | ~$0.9m (E) | yes |
+| Nexon Asia Pacific | AU | Adamantem Capital | Regional system integrators, cloud partners & managed IT services | ~$0.9m (E) | yes |
+| MAMEZO Co., Ltd. | JP | EQT (incl. BPEA EQT) | Japanese system integrators & SaaS implementation partners | $0.6m | yes |
+| Baudroie | JP | Bain Capital | Japanese system integrators & SaaS implementation partners | $0.8m | yes |
+| Connect Wave | KR | MBK Partners | E-commerce platforms & online marketplaces | $0.4m | yes |
+| Kurumeshi Inc. | JP | Unison Capital | E-commerce platforms & online marketplaces | $0.1m | yes |
+| FUJI SOFT | JP | KKR | Japanese system integrators & SaaS implementation partners | $13m | yes |
 
 ## Limits and what would change these conclusions
 
-- **Coverage.**
-  - Forty firms, not 100–150.
-  - **KKR's JAPAC book is materially under-captured.** Its site could not be read in this environment, and a second attempt was blocked.
-  - Blackstone, Carlyle and Affinity were rebuilt partly from press, because their sites block automated access.
-  - Firms that publish complete lists (Advantage, J-STAR, Polaris, Quadrant, Allegro, Adamantem, CVC, Navis, Creador, Kedaara, MBK, Hahn) are therefore over-represented relative to their size.
-- **Financials.** Private-company revenue and headcount are often unpublished, which is why most companies carry peer-median estimates.
-- **Judgements.** Taxonomy assignments for thin descriptions, the workload profiles, the score weights and the influence rubric are all judgements, tagged A or E. The Excel workbook exposes every one.
-- **What would change the ranking:**
-  - verified KKR holdings;
-  - disclosed headcount for the large Japanese carve-outs;
-  - evidence of portfolio-wide technology mandates at any firm.
+**Coverage:**
 
-  The last would move that firm up sharply.
+- Forty firms, not 100–150.
+- **KKR's JAPAC book is materially under-captured.** Its site could not be read in this environment, and a second attempt was blocked.
+- **Blackstone, Carlyle and Affinity** were rebuilt partly from press, because their sites block automated access.
+- **Over-represented firms.** Firms that publish complete portfolio lists are over-represented relative to their size: Advantage, J-STAR, Polaris, Quadrant, Allegro, Adamantem, CVC, Navis, Creador, Kedaara, MBK and Hahn.
+
+**Financials.** Private-company revenue and headcount are often unpublished, and EBITDA almost never is. Labour is priced at the delivery country's wage: offshore BPO and IT staff at Indian or Philippine wages.
+
+**Judgements** (A or E, all exposed in the Excel workbook):
+
+- taxonomy calls for thin descriptions;
+- workload profiles;
+- score weights;
+- the influence rubric;
+- the "significant minority" rule. 284 counted holdings are significant only because they are unlisted minority stakes with an undisclosed size, which normally carry board rights.
+
+**Sources.** Some are news-aggregator redirect links or Wikipedia. They are marked as such and should be replaced with publisher or primary URLs over time.
+
+**What would change the ranking:**
+
+- verified KKR and Carlyle holdings;
+- disclosed headcount for large Japanese carve-outs;
+- any evidence of portfolio-wide technology mandates, which would move that firm up sharply.

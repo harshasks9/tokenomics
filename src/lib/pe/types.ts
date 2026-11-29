@@ -13,6 +13,9 @@ export interface Fact<T = number> { v: T | null; basis?: Basis | null; conf?: Co
 export interface Fund { id: string; name: string; vintage: number | null; size: number | null; ccy: string | null; unit: string | null; sizeUsdBn: number | null; strategy: string | null; status: string | null; src: string | null }
 
 export interface FirmStats {
+  /** All recorded holdings, any status. */
+  nCaptured: number; nUnverified: number; nExitAnnounced: number; nPassive: number;
+  /** Counted holdings: confirmed active, non-passive, JAPAC business. */
   nActive: number; nExited: number; nControl: number; nMinority: number; nUnknownStake: number;
   countries: Record<string, number>; l1: Record<string, number>;
   revenueGross: number; revenueAttr: number; revenueCovered: number;
@@ -53,6 +56,9 @@ export interface PortCo {
   status: string; statusSrc: string | null; conf: Conf; notes: string;
   ai: { seat: Scen; api: Scen; total: Scen; ebitda: Scen; lines: WorkloadLine[]; sized: boolean; imputed: { total: Scen; ebitda: Scen; basis: string; peers: number } | null };
   lev: "control" | "significant" | "passive";
+  /** Confirmed active, non-passive, JAPAC business: the only holdings that enter totals, scores and priorities. */
+  counted: boolean; japac: boolean; wageCountry?: string;
+  flags?: { revenueDropped?: string; noEstimate?: string };
   score: number; rank: number | null; srcs: string[];
 }
 
@@ -61,9 +67,9 @@ export interface Exit { name: string; firm: string; year: number | null; type: s
 export interface MicroVertical {
   id: string; l1: string; l2: string; l3: string; name: string; def: string; profile: string;
   attrs: { similarity: number; regulatory: number; maturity: number; growth: string | null };
-  stats: { n: number; nFirms: number; nCountries: number; revenue: number; employees: number; hhi: number | null; laborIntensity: number | null; countries: Record<string, number>; firms: Record<string, number>; consolidation: number };
+  stats: { n: number; nRecorded: number; nFirms: number; nCountries: number; revenue: number; employees: number; hhi: number | null; laborIntensity: number | null; countries: Record<string, number>; firms: Record<string, number>; consolidation: number };
   ai: { total: Scen; ebitda: Scen; seat: Scen; api: Scen; top: string[] };
-  aiAdj: { total: Scen; ebitda: Scen; imputed: number };
+  aiAdj: { total: Scen; ebitda: Scen; imputed: number; imputedShare: number };
   play: string;
   scores: { tam: number; ebitda: number; repeat: number; feas: number; speed: number; composite: number };
   rank: number;
@@ -76,12 +82,13 @@ export interface Source { url: string; title: string; pub: string | null; date: 
 export interface PeData {
   meta: {
     asOf: string; generated: string; firms: number; portcos: number; exited: number; sources: number; mvs: number;
-    sized: number; sizedCounted: number; leverage: Record<string, number>; withRevenue: number; withEmployees: number; fx: { ccy: string; perUsd: number; date: string; src: string }[];
-    totals: { revenue: number; employees: number; ai: Scen; ebitda: Scen; aiAdj: Scen; ebitdaAdj: Scen; imputed: number; aiSeat: Scen; aiApi: Scen };
+    sized: number; sizedCounted: number; leverage: Record<string, number>; withRevenue: number; withEmployees: number;
+    status: Record<string, number>; counted: number; countedLeverage: Record<string, number>; nonJapac: number; unsizedCounted: number; fromRevenueHeadcount: number; fx: { ccy: string; perUsd: number; date: string; src: string }[];
+    totals: { revenue: number; employees: number; ai: Scen; ebitda: Scen; aiAdj: Scen; ebitdaAdj: Scen; imputed: number; imputedShare: number; aiSeat: Scen; aiApi: Scen };
   };
   firms: Firm[]; portcos: PortCo[]; exited: Exit[]; mvs: MicroVertical[]; workloads: Workload[];
   sources: Record<string, Source>;
   priorities: { firms: string[]; mvs: string[]; portcos: string[]; lighthouses: { pc: string; why: string }[] };
-  coverage: { byFirm: { firm: string; listed: number | null; captured: number; revenue: number; execs: number; page: string | null; gaps: string }[]; byCountry: { country: string; n: number; withRevenue: number; withEmployees: number; firms: number }[] };
+  coverage: { byFirm: { firm: string; listed: number | null; captured: number; active: number; revenue: number; execs: number; page: string | null; gaps: string }[]; byCountry: { country: string; n: number; withRevenue: number; withEmployees: number; firms: number }[] };
   countryNames: Record<string, string>;
 }

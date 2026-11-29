@@ -2,237 +2,249 @@
 
 ## The answer in one page
 
-- **The market is concentrated and readable.** {{firms}} sponsors hold **{{portcos}} active JAPAC portfolio companies**. Sponsors control {{control}} of them and hold significant minority stakes in another {{significant}}. Japan ({{n_jp}}), India ({{n_in}}), Korea ({{n_kr}}) and Australia/New Zealand ({{n_au}}) account for most of them.
-- **Two kinds of leverage exist, and they rarely coincide.** Global platforms (Bain Capital, EQT/BPEA, Blackstone, Carlyle, TPG) bring breadth and existing value-creation teams. Mid-market specialists (Navis, NSSK, BGH, Unison, Adamantem) carry the highest *operating influence* per company, but over small, regional portfolios. India's leading sponsors are mostly minority investors and can recommend, not mandate.
-- **The repeatable plays sit where many sponsors own near-identical businesses:**
-  - IT services and system integrators;
-  - healthcare revenue-cycle and CX outsourcing;
-  - hospital chains;
-  - elderly and home care;
-  - QSR franchises;
-  - India and Southeast Asia retail lenders;
-  - specialty retail and e-commerce.
+- **What the dataset covers.** {{firms}} sponsors have **{{recorded}} recorded JAPAC-linked holdings**:
+  - **{{active}} confirmed active**;
+  - {{unverified}} not yet re-confirmed;
+  - {{exit_ann}} with a sale announced.
 
-  Several of these micro-verticals have 10–18 sponsors each. That is the matrix's main finding: one build can be distributed through many owners.
-- **The money is modest per company and real in aggregate.** Modelled annual AI spend at maturity (all vendors, base case) is:
-  - **{{ai_sized_base}}** across the {{counted}} companies that publish enough scale data to size;
-  - **{{ai_adj_base}}** once similar unsized peers are included (range {{ai_adj_low}}–{{ai_adj_high}});
-  - linked to roughly **{{eb_adj_base}} a year of EBITDA improvement**.
+  The analysis counts only **{{counted}} confirmed-active, non-passive JAPAC businesses**: {{c_control}} controlled by a sponsor and {{c_sig}} significant-minority positions. Japan ({{n_jp}}), India ({{n_in}}), Australia/New Zealand ({{n_au}}) and Korea ({{n_kr}}) dominate.
+- **Breadth and influence rarely coincide.**
+  - **Global platforms** (EQT/BPEA, Bain Capital, Blackstone, Warburg Pincus, TPG) bring breadth, operating teams and existing AI alliances.
+  - **Hands-on specialists** (Navis, NSSK, Unison, BGH, Pacific Equity Partners) show the most *publicly documented* operating influence, but over small, regional portfolios.
+  - **India's leading sponsors** are mostly minority investors: they can recommend, not mandate.
+- **The repeatable plays sit where many sponsors own near-identical businesses.** These include IT services and system integrators, e-commerce and specialty retail, hospital chains, elderly care, QSR franchises and India's retail lenders. {{mv_10plus}} micro-verticals have 10–{{mv_max_sponsors}} sponsors each, which is the matrix's main finding.
+- **The money is modest per company and material in aggregate.** Modelled annual AI spend at maturity, across all vendors, in the base case:
+  - **{{ai_sized_base}}** for the {{sized}} counted companies sized on their own scale data (range {{ai_sized_low}}–{{ai_sized_high}});
+  - **{{ai_adj_base}}** once conservative peer estimates are added for similar unsized companies (range {{ai_adj_low}}–{{ai_adj_high}}; {{imp_share}} of the base is estimated).
 
-  It is a services-and-agents opportunity, not a seat opportunity: seats are about {{seat_share}} of the sized total.
-- **The sponsor-level race has started.** In 2026 at least four of these firms struck firm-wide AI alliances:
-  - EQT with Google Cloud;
-  - CVC with Google, AWS, Anthropic and OpenAI;
-  - Blackstone through the Anthropic-backed services venture Ode;
-  - Advent as a founding partner of the OpenAI Deployment Company.
+  The base-case EBITDA effect is {{eb_sized_base}} (sized) to {{eb_adj_base}} (incl. estimates) a year. This is an agents-and-services opportunity: seats are about {{seat_share}} of the sized total.
+- **The sponsor-level AI race is already on.** In 2026 at least seven of these firms made portfolio-level AI commitments:
+  - **EQT** partnered with Google Cloud for its 300+ portfolio companies (May 2026).
+  - **The OpenAI Deployment Company** (May 2026): TPG as lead, Bain Capital and Advent as co-lead founding partners, and Warburg Pincus as a founding partner.
+  - **Blackstone** is reported as an investor in Ode, the Anthropic-led implementation venture.
+  - **CVC** says it works with Google, AWS, Anthropic and OpenAI.
 
-  A sponsor-led motion is therefore competitive, not greenfield.
-- **Recommended focus.** Ten firms and ten micro-vertical clusters (Q7) together reach **{{ten_union_n}} controlled or significant-minority companies** (about {{ten_union_ai}}/yr of modelled AI spend). The {{ten_inter_n}} companies at their intersection are the first-wave pipeline.
+  Any vendor's sponsor-led motion is therefore competitive, not greenfield.
+- **Focus.** The ten firms and ten micro-vertical clusters in Q7 together reach **{{ten_union_n}} counted companies** (about {{ten_union_ai}}/yr). The {{ten_inter_n}} companies at their intersection are the first-wave pipeline.
 
-> **Read this as a cited floor, not a census.** As of {{asof}}, the dataset holds {{portcos}} companies, {{exits}} separately recorded exits and {{sources}} sources.
+> **Read this as a cited floor, not a census.**
 >
-> - It covers the 40 most active JAPAC sponsors' **publicly verifiable** holdings, not the full 100–150-firm universe the brief envisaged.
-> - KKR's coverage is materially incomplete (see *Limits*).
-> - Revenue is public for only {{with_rev}} companies and headcount for {{with_emp}}; everything else is estimated and tagged.
+> - **Coverage.** The dataset covers the 40 most active JAPAC sponsors' *publicly verifiable* holdings, as of {{asof}}, with {{sources}} sources. It is not the 100–150-firm universe the brief envisaged.
+> - **Excluded from every total:**
+>   - unverified holdings;
+>   - sale-announced holdings;
+>   - {{passive}} passive listed stakes;
+>   - {{nonjapac}} holdings with no JAPAC operations on record.
+> - **KKR is materially under-captured** (see *Limits*).
+> - **Scale data:** revenue is public for {{with_rev}} companies and headcount for {{with_emp}}.
 
 ## 1. Who controls the largest addressable pool of PE-backed businesses?
 
-Ranked by the modelled AI opportunity in their holdings (control and significant-minority stakes only; passive listed stakes excluded):
+Ranked by the modelled AI need of their confirmed holdings. This is the *exposure* to whole companies: a co-owned company counts in full for each sponsor.
 
 {{firm_table}}
 
 **What the evidence supports:**
 
-- **EQT (including BPEA EQT) and Bain Capital** control the largest *addressable* pools in this data: {{eqt_n}} and {{bain_n}} active JAPAC holdings, {{eqt_ctrl}} and {{bain_ctrl}} control positions, and the two largest modelled AI pools ({{eqt_ai}} and {{bain_ai}} a year).
-- **The second tier** is Blackstone, TPG, Carlyle, MBK Partners and Warburg Pincus.
-- **India specialists** ChrysCapital and Everstone rank high on AI value because they own large IT-services and BPO businesses, but they hold few control positions.
-- **Regional AUM is disclosed by fewer than half the firms, so it ranks poorly as a proxy.** Among those that disclose a comparable figure:
-  - TPG (about {{tpg_aum}} across Asia, including real estate);
-  - MBK ({{mbk_aum}});
-  - PAG ({{pag_aum}} in PE);
-  - Hahn & Co ({{hahn_aum}});
-  - CVC Asia ({{cvc_aum}}).
+- **The largest addressable pools in this data** belong to EQT (including BPEA EQT) and Bain Capital: {{eqt_n}} and {{bain_n}} confirmed active holdings, {{eqt_ctrl}} and {{bain_ctrl}} of them controlled, and the two largest modelled AI pools ({{eqt_ai}} and {{bain_ai}} a year).
+- **The ranking changes with the measure:**
+  - By confirmed active holdings: {{tier_active}}.
+  - By control positions, the best proxy for the ability to sponsor change: {{tier_control}}.
+- **Concentrated bets rank high on single giants.** Japan Industrial Partners (Toshiba) and JIC Capital (Astemo) rank high on AI exposure because each owns one or two very large companies.
+- **KKR ranks third on exposure from only {{kkr_n}} confirmed holdings.** Its JAPAC book is materially larger than captured here, so treat its position as a floor and verify first.
 
-  The global megafunds publish fund sizes, not Asia AUM, and global AUM is not a proxy for regional influence.
+**Regional AUM is disclosed by fewer than half the firms, and the definitions differ.** Global megafunds publish fund sizes, not Asia AUM, and global AUM is never a proxy for regional influence:
+
+{{aum_table}}
 
 ## 2. Which micro-verticals have the greatest concentration of PE ownership?
 
-Ranked by the number of distinct sponsors (companies counted once; co-owned companies count for each sponsor in the matrix):
+Ranked by distinct sponsors, counting confirmed-active, non-passive holdings only:
 
 {{conc_table}}
 
-Hospital chains ({{mv_hosp_n}} companies, {{mv_hosp_f}} sponsors, {{mv_hosp_c}} countries), e-commerce platforms, QSR franchises and offshore IT services are the densest. Concentration is also national:
+Hospital chains ({{mv_hosp_n}} companies, {{mv_hosp_f}} sponsors, {{mv_hosp_c}} countries), offshore IT/ER&D services, e-commerce platforms and QSR franchises are the densest. Concentration is also national:
 
-- **Japan:** precision components, system integrators, QSR franchises, construction services, staffing and elderly care.
-- **India:** hospital chains, housing and MSME lending, offshore IT/ER&D services, pharma CDMOs and branded generics.
-- **Korea:** e-commerce, beauty brands, waste services, aesthetic devices and semiconductor materials.
-- **Australia/New Zealand:** elderly care, childcare and disability services, packaged food, ed-tech and CROs.
+- **Japan:** system integrators, construction services, staffing, elderly care, specialty chemicals, precision components and QSR.
+- **India:** offshore IT/ER&D services, affordable housing finance, hospital chains, MSME lending, branded generics and pharma CDMOs.
+- **Korea:** waste services, e-commerce, beauty brands and aesthetic devices.
+- **Australia/New Zealand:** childcare and disability services, packaged food, elderly care and ed-tech.
 - **Southeast Asia:** hospital chains above all, then packaged food, protein and QSR.
 
 ## 3. Where are PE firms making similar bets?
 
-Firms building multiple platforms in the same micro-vertical (three or more current holdings):
+Firms holding three or more confirmed stakes in the same micro-vertical:
 
 {{platforms}}
 
-Three cross-firm theses stand out:
+These read three ways:
 
-1. **India financial inclusion.** MSME, vehicle, affordable-housing, education and micro-lenders together draw a dozen sponsors, almost all as minority investors.
-2. **Healthcare delivery roll-ups.** These span hospitals, elderly care, pharmacies, dental and allied health in every market: TPG, Navis and CVC each own several hospital platforms, and NSSK, MBK and Pacific Equity Partners own elderly-care operators.
-3. **The engineering and IT services build-out in India.** EQT, TPG, Carlyle, True North, Blackstone, ChrysCapital and Kedaara all own offshore IT or engineering-services businesses.
+- **Genuine controlled platforms.** J-STAR has five waste businesses and Navis four hospital chains. EQT, Advantage and Blackstone have similar clusters in offshore IT services, precision components and CROs.
+- **Minority clusters.** ChrysCapital in branded generics and CVC in hospitals hold stakes rather than control.
+- **One brand counted per country.** Creador's four variety-store holdings are regional units of Mr. DIY.
 
-**Japan's own pattern is succession and carve-out buyouts.** Japanese mid-market specialists repeatedly buy precision-manufacturing, building-products and consumer businesses.
+Across firms, the shared theses are:
+
+- **India financial inclusion.** Housing, MSME, vehicle, education, micro- and digital lenders attract a dozen sponsors, **mostly as minority investors**.
+- **Healthcare-delivery roll-ups.** Hospitals, elderly care, pharmacies, dental and allied health appear in every market.
+- **India's engineering and IT services build-out.**
+
+**Japan's own pattern is succession and carve-out buyouts** of precision-manufacturing, building-products and consumer businesses.
 
 ## 4. Which micro-verticals have the highest potential for repeatable AI deployments?
 
-The composite ranks size, EBITDA impact, repeatability (companies, sponsors, countries, process similarity), feasibility and speed:
+The composite ranks size, EBITDA impact, repeatability (companies, sponsors, countries, process similarity), feasibility and speed to value. "Of which estimated" is the share of the AI figure that comes from peer estimates rather than the companies' own scale data.
 
 {{ai_table}}
 
-**Large versus repeatable markets.** The two are not the same:
+**Large and repeatable are different things:**
 
-- **Healthcare RCM and CX/KPO outsourcing** are *large*: a handful of very big employers, each worth millions a year in agentic process automation and voice. They are best approached company by company.
-- **QSR franchises, apparel, beauty and specialty retail** are *repeatable*: many owners and near-identical processes, but small per company. They only pay if one packaged solution is sold many times at low cost to serve.
-- **Hospital chains and elderly care** are *both*, but regulated. They have the most sponsors and a clear documentation and scheduling play, and their time to production is longer.
-- **IT services and system integrators** are the exception on every axis. They are large, repeatable, digitally mature and quick to adopt, and they are also a channel: they resell AI services to their own clients.
+- **Large but few:** Japanese system integrators, automotive components, CX/KPO and healthcare-RCM outsourcing, home appliances and staffing. A handful of big employers are each worth a meaningful sum, so approach them company by company.
+- **Repeatable but small:** QSR, e-commerce, specialty retail, beauty and cafés. Many sponsors own near-identical businesses, but each spends little. These pay only as one packaged solution sold many times at a low cost to serve.
+- **Both, but regulated:** elderly care and hospital chains. They have many sponsors and a clear documentation and scheduling play, but feasibility is low and time to production long. The hospital figure is also mostly estimated.
+- **IT services and SIers** rank first because they are large, repeatable, digitally mature and fast. They are also a channel: they resell AI services to their own clients.
 
 ## 5. Which PE relationships provide the greatest distribution leverage?
 
-Distribution leverage is breadth multiplied by demonstrated influence over technology decisions. No firm in this data can *mandate* adoption, and the evidence supports three tiers:
+Leverage is breadth multiplied by *demonstrated* influence over technology decisions. The influence score (0–100) is an index of **public evidence**: control share of confirmed holdings, documented operating teams, AI programmes, group purchasing and scale. It cannot see capabilities a firm does not publish, and no firm in this data can mandate adoption.
 
-**1. Platform programmes (breadth, existing teams).** These firms can sponsor a portfolio-wide AI programme that companies opt into:
+**Platform programmes: breadth, existing teams, existing alliances.** Their companies would opt into a portfolio programme:
 
-- **Bain Capital:** Portfolio Group, four named Japan operating partners.
-- **EQT:** in-house digital and AI teams, plus a May-2026 Google Cloud partnership covering its portfolio.
-- **Carlyle:** Global Portfolio Solutions, with a Japan head since 2024.
-- **Blackstone:** global portfolio operations and data science, plus the Ode venture.
-- **TPG:** an Asia operations group.
-- **Warburg Pincus:** a value-creation team with a Mumbai digital-strategy lead and group purchasing.
+- **EQT:** in-house digital and AI teams; the Google Cloud partnership.
+- **Bain Capital:** Portfolio Group with four named Japan operating partners; co-lead founder of the OpenAI Deployment Company.
+- **Blackstone:** portfolio operations and data science; reported Ode investor.
+- **Warburg Pincus:** a value-creation team with a Mumbai digital-strategy lead and group purchasing; OpenAI Deployment Company founding partner.
+- **TPG:** an Asia operations group; OpenAI Deployment Company lead.
+- **CVC:** a group technology team; works with several AI vendors.
 
-**2. Hands-on specialists (depth, small portfolios).** These firms embed operators in each company; a deployment proven in one company travels to the next quickly:
+**Hands-on specialists: depth across small portfolios.** They embed operators in each company, so a deployment proven in one company travels quickly to the next:
 
-- **Integral:** DX office running generative-AI rollouts.
-- **NSSK:** Value-Up Program covering AI usage.
-- **Unison:** CHCP healthcare operating platform.
-- **Navis:** technology portfolio-operations director.
+- **Navis:** a technology portfolio-operations director.
+- **NSSK:** a Value-Up Program that covers AI usage.
+- **Unison:** the CHCP healthcare operating platform.
 - **BGH:** AI value-creation roles in its Operations Group.
-- **Pacific Equity Partners:** firm-level AI working group and group procurement.
-- **Adamantem.**
+- **Pacific Equity Partners:** a firm-level AI working group and group procurement.
+- **Integral:** a DX office running generative-AI rollouts.
+- **Adamantem:** a portfolio AI governance framework and a Portfolio Operations team.
 
-**3. Minority-heavy investors (access, not control).** ChrysCapital ({{chrys_ctrl}} control positions of {{chrys_n}}), Multiples, Kedaara, True North, STIC and Creador open doors and can convene CEOs, but each company decides for itself. Approach their companies one by one.
-
-The influence scores (0–100) on the Firms tab make this explicit, scoring absence of public evidence as zero.
+**Minority-heavy investors: access, not control.** ChrysCapital, Multiples, Kedaara, True North, STIC and Creador open doors and can convene CEOs, but each company decides for itself. Approach them company by company.
 
 ## 6. Where can AI deliver measurable EBITDA expansion within a typical holding period?
 
-These are base-case figures for the companies sized from their own data, by workload:
+Base-case figures for counted companies sized on their own scale data ({{from_rev_hc}} of them via revenue-derived headcount, E):
 
 {{workload_table}}
 
-Within a four-to-six-year hold, the **fast, measurable** gains come from:
+**Fast and measurable within a four-to-six-year hold:**
 
-- **SDLC** in IT-services and software companies, with 1–3 months to production and the largest EBITDA effect;
-- **document-intensive workflows**: claims, loan files, care records and regulatory dossiers;
-- **customer service and voice** in BPO, lending, retail and QSR.
+- **Document-intensive workflows:** claims, loan files, care records and regulatory dossiers.
+- **SDLC:** 1–3 months to production.
+- **Customer service and voice** in lending, retail, QSR and outsourcing.
 
-**Supply-chain and industry-specific agentic workflows** carry large process costs but take 6–12+ months and deep integration. They belong in the second year of a value-creation plan.
+**Caveat on SDLC gains.** In IT-services firms that bill time-and-materials, part of any productivity gain passes to clients. The SDLC EBITDA figure assumes 50% realisation and is an upper case for them.
 
-**Knowledge-worker seats** touch the largest cost pool, but they convert to EBITDA only weakly, because time saved is rarely taken out as cost. They are a door-opener, not the business case.
+**Later, deeper work.** Supply-chain and industry-specific agentic workflows carry large process costs but need 6–12+ months and deep integration, so they belong in the second year of a value-creation plan.
+
+**Seats open doors but convert to EBITDA weakly.** Knowledge-worker seats touch the largest cost pool, but time saved is rarely taken out as cost.
 
 ## 7. If we could engage only 10 PE firms and build for only 10 micro-verticals
 
-**Ten firms:** Bain Capital, EQT (BPEA), Blackstone, Carlyle, TPG, MBK Partners, Warburg Pincus, Pacific Equity Partners, Integral, Navis.
+**Ten firms (the dashboard's engage ranking, unchanged):** {{ten_firms}}. Where their confirmed holdings sit:
 
-Together they combine the largest controlled books, the strongest operating teams and coverage of every major market:
+{{ten_coverage}}
 
-| Market | Firms |
-|---|---|
-| Japan | Bain, Carlyle, Integral, MBK |
-| Korea | MBK |
-| India | Blackstone, EQT, TPG, Warburg |
-| Australia/NZ | Pacific Equity Partners |
-| Southeast Asia | Navis |
+The next five are {{next_five}}. Two caveats:
 
-This list departs from the dashboard's algorithmic "engage" ranking in one deliberate way. That ranking also places ChrysCapital and Kedaara in its top ten, but each holds control of only two of its companies. They are better approached company by company. MBK (Korea and Japan), Pacific Equity Partners (Australia) and Integral (a Japanese DX office already running generative-AI rollouts) take their places, adding control-heavy books in markets the global platforms cover thinly.
+- **KKR** would likely enter the ten on a complete holdings list.
+- **Carlyle's** Japan book is under-verified: most of its records could not be re-confirmed because its site blocks automated access.
 
-The next five are Unison (Japan healthcare platform), CVC (multi-vendor AI programme), BGH, Advent and Kedaara. **KKR almost certainly belongs in the first ten** on scale, but its holdings could not be verified here, so it is a "verify first" priority rather than a ranked one.
+**Ten micro-vertical clusters.** This is a judgement grouping of the model's top-ranked micro-verticals into buildable solutions; model ranks are in brackets:
 
-**Ten micro-vertical clusters:**
+{{cluster_list}}
 
-1. IT services, system integrators and MSPs (SDLC, and resale);
-2. healthcare RCM and CX/KPO outsourcing (agentic processing, voice);
-3. hospital chains (clinical documentation, RCM, patient access);
-4. elderly and home care (care records, scheduling);
-5. QSR franchises (voice ordering, labour scheduling);
-6. retail, MSME, vehicle and housing lenders (loan-document AI, collections voice);
-7. specialty retail, D2C and e-commerce (service agents, catalogue, content);
-8. SME back-office and productivity software (embedded AI, SDLC);
-9. precision and automotive components (drawing-to-quote, quality documents, tacit-knowledge capture);
-10. staffing platforms (matching, scheduling, invoicing).
+Left out of the model's top 25: {{cluster_skipped}}. Each is excluded for a stated reason: business information and appliances are heterogeneous, staffing is Japan-only, packaged food spans unrelated products and plants, CROs are few and highly regulated, and K-12 is fragmented by curriculum. In each case one build would not serve many sponsors. Vehicle finance (ranked lower on its own) sits inside the lender cluster because its loan-document and collections workflows are the same.
 
-Each is chosen because a single build serves several sponsors' companies with the same process.
-
-Companies held by the ten firms in the ten clusters (a dot means none):
+Confirmed holdings of the ten firms in the ten clusters (a dot means none):
 
 {{ten_matrix}}
 
-The ten clusters alone hold **{{ten_mv_n}} companies owned by {{ten_mv_sponsors}} of the 40 sponsors**. That is the micro-vertical axis of distribution, independent of which firms are engaged.
+The ten clusters hold **{{ten_mv_n}} counted companies owned by {{ten_mv_sponsors}} of the 40 sponsors**. That is the micro-vertical axis of distribution, independent of which firms are engaged.
 
 ## 8. What is the defensible annual AI revenue opportunity?
 
-All figures are annual AI spend at maturity, across all vendors, for **this dataset's companies only**:
+All figures are annual AI spend at maturity, across all vendors, for **counted companies in this dataset only**:
 
 | View | Base | Range | What it rests on |
 |---|---:|---:|---|
-| Bottom-up, sized companies | {{ai_sized_base}} | {{ai_sized_low}}–{{ai_sized_high}} | {{counted}} companies with public revenue or headcount; driver model |
-| Including peer estimates for unsized companies | {{ai_adj_base}} | {{ai_adj_low}}–{{ai_adj_high}} | Adds {{imputed}} companies at the median of sized peers (E) |
+| Bottom-up, sized companies | {{ai_sized_base}} | {{ai_sized_low}}–{{ai_sized_high}} | {{sized}} counted companies with public revenue or headcount; driver model |
+| Including peer estimates | {{ai_adj_base}} | {{ai_adj_low}}–{{ai_adj_high}} | Adds {{imputed}} unsized companies at the 40th percentile of at least five sized peers in their micro-vertical (E); {{imp_share}} of the base |
 | Control positions only | {{ai_control}} | — | Where a sponsor can most credibly sponsor adoption |
 | Ten firms ∪ ten clusters | {{ten_union_ai}} | — | {{ten_union_n}} companies reachable through either axis |
 | Ten firms ∩ ten clusters | {{ten_inter_ai}} | — | {{ten_inter_n}} first-wave companies |
 
-**The defensible statement:** the companies these 40 sponsors visibly own would spend roughly **{{ai_sized_base}}–{{ai_adj_base}} a year** on AI at maturity, in the base case. A single provider should plan on winning a share of that, not all of it. The figure is not extrapolated to undisclosed holdings, smaller sponsors or KKR's unverified book, all of which would raise it.
+**The defensible statement:** the confirmed holdings of these 40 sponsors would spend roughly **{{ai_sized_base}} a year** on AI at maturity in the base case, measured bottom-up. That rises to about **{{ai_adj_base}}** with conservative estimates for comparable unsized companies.
 
-The associated EBITDA effect (base {{eb_adj_base}}, range {{eb_adj_low}}–{{eb_adj_high}}) is what makes the case to a sponsor. AI spend at roughly 15% of the labour value it addresses pays back several times inside a hold.
+Two kinds of uncertainty sit around those figures, and they are reported separately:
+
+- **The model's own range:** {{ai_adj_low}}–{{ai_adj_high}}.
+- **Coverage:** {{unsized}} counted companies could not be sized or estimated at all. Unverified and sale-announced holdings, KKR's uncaptured book and the sponsors outside the 40 are also excluded.
+
+All of these push the true figure up, not down. A single provider should plan to win a share of it, not all of it.
+
+The associated EBITDA effect (base {{eb_sized_base}} sized; {{eb_adj_base}} incl. estimates; range {{eb_adj_low}}–{{eb_adj_high}}) is what makes the case to a sponsor. AI spend at roughly 12–18% of the labour value it addresses pays back several times inside a hold.
 
 ## 9. The 90-day and 12-month plan
 
-**First 90 days: prove the two axes.**
+**First 90 days: prove both axes.**
 
-1. **Sponsor axis.** Open portfolio-programme conversations with three platform firms that already run value-creation teams: Bain Capital, Carlyle and Warburg Pincus. Also open with one hands-on specialist per market (Integral, Pacific Equity Partners, Navis).
-   - **The offer:** a portfolio AI diagnostic plus pre-negotiated commercial terms that companies opt into.
-   - **Not offered:** a mandate.
-2. **Micro-vertical axis.** Pick two clusters with many sponsors and short time to production:
-   - **IT services and SIers:** an SDLC agent rollout, plus a resale or partner path.
-   - **Healthcare RCM and CX outsourcing:** document and voice agents.
+1. **Sponsor axis.**
+   - Open portfolio-programme conversations with two or three platform firms. Assume each already has an AI alliance; for EQT, Bain, TPG, Warburg and Blackstone that is a matter of record. So the offer must win on outcomes, cost and local delivery, not exclusivity.
+   - Pair them with one hands-on specialist per market: Navis (Southeast Asia), Pacific Equity Partners (Australia/NZ) and MBK (Korea/Japan).
+   - **The offer:** a portfolio AI diagnostic plus pre-negotiated terms that companies opt into. Not a mandate.
+2. **Micro-vertical axis.** Pick the two clusters that rank highest and move fastest:
+   - **IT services and SIers:** SDLC agents, plus a resale or partner path.
+   - **E-commerce, specialty retail and D2C:** service agents, catalogue and content.
 
-   Build one reference solution each, inside one lighthouse company.
-3. **Lighthouses.** Start with 3–5 control-owned companies in those clusters (candidates below), each with a named executive sponsor and a 60-day production target.
-4. **Measurement.** Agree a baseline (cost per claim, per ticket or per story point) before go-live. Sponsors buy EBITDA, not usage.
+   Build one reference solution each, inside a lighthouse company.
+3. **Lighthouses.** Start with 3–5 control-owned companies from the candidates below. Each gets a named executive sponsor and a 60-day production target.
+4. **Measurement.** Agree a baseline before go-live: cost per ticket, per order or per story point. Sponsors buy EBITDA, not usage.
 
 **Months 4–12: replicate and package.**
 
 - Extend the two reference solutions to 10–20 companies across at least five sponsors.
-- Add three clusters: hospital chains, elderly care and lenders. These need data-residency and regulatory work per country, so start the compliance design in the first quarter.
-- Convert the platform-firm programmes into framework agreements: portfolio-wide pricing, a shared enablement team and quarterly CEO forums.
-- Publish case studies sponsor-to-sponsor. PE operating partners are a small, connected community, and evidence travels faster than marketing.
-- Re-run this dataset each quarter. Holdings change: {{unverified}} records are still "unverified", and exits are frequent.
+- Add elderly care, hospital chains and the lenders. These are regulated, so start the data-residency and compliance design in the first quarter.
+- Approach the large single companies (CX/KPO and RCM outsourcers, Japanese SIers, automotive suppliers) one by one.
+- Convert the platform-firm programmes into framework agreements: portfolio pricing, a shared enablement team and quarterly CEO forums.
+- Publish case studies sponsor-to-sponsor. PE operating partners are a small, connected community.
+- Re-run this dataset quarterly: {{unverified}} records await re-confirmation, and holdings change.
 
-**Lighthouse candidates** (control-owned, in repeatable micro-verticals; the full list of 20 is on the Priorities tab):
+**Lighthouse candidates** in the two first-wave clusters. All are control-owned and confirmed active. "Public AI/cloud evidence" means a recorded signal that actually mentions AI, automation or cloud:
 
 {{lighthouse_table}}
 
 ## Limits and what would change these conclusions
 
-- **Coverage.**
-  - Forty firms, not 100–150.
-  - **KKR's JAPAC book is materially under-captured.** Its site could not be read in this environment, and a second attempt was blocked.
-  - Blackstone, Carlyle and Affinity were rebuilt partly from press, because their sites block automated access.
-  - Firms that publish complete lists (Advantage, J-STAR, Polaris, Quadrant, Allegro, Adamantem, CVC, Navis, Creador, Kedaara, MBK, Hahn) are therefore over-represented relative to their size.
-- **Financials.** Private-company revenue and headcount are often unpublished, which is why most companies carry peer-median estimates.
-- **Judgements.** Taxonomy assignments for thin descriptions, the workload profiles, the score weights and the influence rubric are all judgements, tagged A or E. The Excel workbook exposes every one.
-- **What would change the ranking:**
-  - verified KKR holdings;
-  - disclosed headcount for the large Japanese carve-outs;
-  - evidence of portfolio-wide technology mandates at any firm.
+**Coverage:**
 
-  The last would move that firm up sharply.
+- Forty firms, not 100–150.
+- **KKR's JAPAC book is materially under-captured.** Its site could not be read in this environment, and a second attempt was blocked.
+- **Blackstone, Carlyle and Affinity** were rebuilt partly from press, because their sites block automated access.
+- **Over-represented firms.** Firms that publish complete portfolio lists are over-represented relative to their size: Advantage, J-STAR, Polaris, Quadrant, Allegro, Adamantem, CVC, Navis, Creador, Kedaara, MBK and Hahn.
+
+**Financials.** Private-company revenue and headcount are often unpublished, and EBITDA almost never is. Labour is priced at the delivery country's wage: offshore BPO and IT staff at Indian or Philippine wages.
+
+**Judgements** (A or E, all exposed in the Excel workbook):
+
+- taxonomy calls for thin descriptions;
+- workload profiles;
+- score weights;
+- the influence rubric;
+- the "significant minority" rule. {{sig_assumed}} counted holdings are significant only because they are unlisted minority stakes with an undisclosed size, which normally carry board rights.
+
+**Sources.** Some are news-aggregator redirect links or Wikipedia. They are marked as such and should be replaced with publisher or primary URLs over time.
+
+**What would change the ranking:**
+
+- verified KKR and Carlyle holdings;
+- disclosed headcount for large Japanese carve-outs;
+- any evidence of portfolio-wide technology mandates, which would move that firm up sharply.

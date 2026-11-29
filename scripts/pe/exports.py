@@ -23,7 +23,7 @@ def tables(data, sources, asm):
     T["A-pe-firm-master"] = [
         ["firm_id", "name", "aliases", "firm_type", "hq_country", "japac_offices", "global_aum_usd_bn", "global_aum_as_of", "global_aum_basis", "global_aum_source",
          "japac_aum", "japac_aum_ccy", "japac_aum_definition", "japac_aum_source", "japac_funds", "dry_powder_est_usd_bn", "asset_classes_japac",
-         "active_japac_holdings", "control_holdings", "minority_holdings", "stake_undisclosed", "exits_recorded", "countries", "top_micro_verticals",
+         "holdings_captured_all_statuses", "counted_holdings", "unverified", "exit_announced", "passive", "control_holdings", "minority_holdings", "stake_undisclosed", "exits_recorded", "countries", "top_micro_verticals",
          "holdings_revenue_gross_usd_m", "holdings_revenue_ownership_adj_usd_m", "holdings_with_revenue", "holdings_employees", "recent_entries_2023plus",
          "ops_team_japac", "ops_description", "digital_ai_programs", "group_purchasing", "operating_partners", "japac_leaders",
          "influence_score", "influence_components", "ai_low_usd_m", "ai_base_usd_m", "ai_high_usd_m", "ai_seat_base_usd_m", "ai_api_base_usd_m", "ebitda_base_usd_m", "ai_base_incl_peer_estimates_usd_m", "ebitda_base_incl_peer_estimates_usd_m",
@@ -34,7 +34,7 @@ def tables(data, sources, asm):
             f["id"], f["name"], "; ".join(f["aliases"]), f["type"], f["hq"], "; ".join(f["offices"]), f["globalAum"]["v"], f["globalAum"]["asOf"], f["globalAum"]["basis"], url(f["globalAum"]["src"]),
             f["japacAum"]["v"], f["japacAum"].get("ccy"), f["japacAum"].get("definition"), url(f["japacAum"]["src"]),
             "; ".join(f"{fu['name']} ({fu['vintage'] or 'n/d'}, {fu['ccy'] or ''} {fu['size'] if fu['size'] is not None else 'n/d'}{fu['unit'] or ''})" for fu in f["funds"]),
-            f["dryPowder"]["v"], "; ".join(f["assetClasses"]), s["nActive"], s["nControl"], s["nMinority"], s["nUnknownStake"], s["nExited"],
+            f["dryPowder"]["v"], "; ".join(f["assetClasses"]), s["nCaptured"], s["nActive"], s["nUnverified"], s["nExitAnnounced"], s["nPassive"], s["nControl"], s["nMinority"], s["nUnknownStake"], s["nExited"],
             "; ".join(f"{k}:{v}" for k, v in sorted(s["countries"].items(), key=lambda x: -x[1])), "; ".join(mvs[x["mv"]]["name"] + f" ({x['n']})" for x in s["topMvs"][:5] if x["mv"] in mvs),
             _r(s["revenueGross"], 1), _r(s["revenueAttr"], 1), s["revenueCovered"], s["employeesGross"], s["recentEntries"],
             f["ops"]["team"], f["ops"]["desc"], "; ".join(f["ops"]["programs"]), f["ops"]["gpo"], "; ".join(f["ops"]["partners"]), "; ".join(f"{p['name']} ({p['title']})" for p in f["people"]),
@@ -45,7 +45,7 @@ def tables(data, sources, asm):
 
     T["B-portfolio-company-master"] = [
         ["portco_id", "name", "aliases", "hq_country", "operating_countries", "website", "description", "industry_l1", "vertical_l2", "subvertical_l3", "micro_vertical_l4", "micro_vertical_id",
-         "secondary_micro_verticals", "business_model_l5", "classification_rationale", "asset_class", "sponsors", "sponsor_leverage", "status", "listed", "ticker",
+         "secondary_micro_verticals", "business_model_l5", "classification_rationale", "asset_class", "sponsors", "sponsor_leverage", "counted_in_totals", "labour_priced_at", "status", "listed", "ticker",
          "revenue_usd_m", "revenue_original", "revenue_ccy", "revenue_unit", "revenue_fy", "revenue_basis", "revenue_confidence", "revenue_source",
          "employees", "employees_basis", "employees_as_of", "employees_source", "executives", "ai_signals", "cloud_signals",
          "ai_seat_low", "ai_seat_base", "ai_seat_high", "ai_api_low", "ai_api_base", "ai_api_high", "ai_total_low", "ai_total_base", "ai_total_high", "ebitda_low", "ebitda_base", "ebitda_high", "sponsor_leverage_counted", "ai_peer_estimate_base", "peer_estimate_basis",
@@ -55,7 +55,7 @@ def tables(data, sources, asm):
         a = p["ai"]
         T["B-portfolio-company-master"].append([
             p["id"], p["name"], "; ".join(p["aliases"]), p["hq"], "; ".join(p["countries"]), p["web"], p["desc"], m.get("l1"), m.get("l2"), m.get("l3"), m.get("name"), p["mv"],
-            "; ".join(mvs[x]["name"] for x in p["mv2"] if x in mvs), p["bm"], p["why"], p["asset"], "; ".join(f"{fname(o['firm'])} ({o['stake']})" for o in p["owners"]), p["lev"], p["status"], p["listed"], p["ticker"],
+            "; ".join(mvs[x]["name"] for x in p["mv2"] if x in mvs), p["bm"], p["why"], p["asset"], "; ".join(f"{fname(o['firm'])} ({o['stake']})" for o in p["owners"]), p["lev"], p["counted"], p.get("wageCountry"), p["status"], p["listed"], p["ticker"],
             _r(p["rev"]["usd"], 1), p["rev"]["orig"], p["rev"]["ccy"], p["rev"]["unit"], p["rev"]["fy"], p["rev"]["basis"], p["rev"]["conf"], url(p["rev"]["src"]),
             p["emp"]["v"], "E" if p["emp"].get("estimated") else p["emp"]["basis"], p["emp"].get("asOf"), url(p["emp"].get("src")),
             "; ".join(f"{e['name']} ({e['title']})" for e in p["execs"]), " | ".join(s["text"] for s in p["aiSignals"]), " | ".join(f"{c['provider']}: {c['text']}" for c in p["cloud"]),
@@ -69,13 +69,13 @@ def tables(data, sources, asm):
             n += 1
             T["C-ownership-relationships"].append([f"E-{n:05d}", o["firm"], fname(o["firm"]), o["firm"] in firms, o["fund"], p["id"], p["name"], o["stake"], o["pct"], o["year"], o["ev"], o["evCcy"], url(o["src"])])
 
-    T["D-micro-vertical-master"] = [["mv_id", "industry_l1", "vertical_l2", "subvertical_l3", "micro_vertical_l4", "definition", "workload_profile", "companies", "sponsors", "countries",
+    T["D-micro-vertical-master"] = [["mv_id", "industry_l1", "vertical_l2", "subvertical_l3", "micro_vertical_l4", "definition", "workload_profile", "companies_counted", "companies_recorded", "sponsors", "countries",
                                       "revenue_usd_m", "employees", "hhi", "employees_per_usd_m_revenue", "consolidation_signals", "process_similarity_1_5", "regulatory_complexity_1_5", "digital_maturity_1_5",
                                       "ai_low_usd_m", "ai_base_usd_m", "ai_high_usd_m", "ai_seat_base_usd_m", "ai_api_base_usd_m", "ebitda_base_usd_m", "ai_base_incl_peer_estimates_usd_m", "ebitda_base_incl_peer_estimates_usd_m", "companies_on_peer_estimates", "lead_workloads", "repeatable_play"]]
     wl = {w["id"]: w["name"] for w in data["workloads"]}
     for m in data["mvs"]:
         s = m["stats"]
-        T["D-micro-vertical-master"].append([m["id"], m["l1"], m["l2"], m["l3"], m["name"], m["def"], m["profile"], s["n"], s["nFirms"], s["nCountries"], s["revenue"], s["employees"], s["hhi"], s["laborIntensity"], s["consolidation"],
+        T["D-micro-vertical-master"].append([m["id"], m["l1"], m["l2"], m["l3"], m["name"], m["def"], m["profile"], s["n"], s["nRecorded"], s["nFirms"], s["nCountries"], s["revenue"], s["employees"], s["hhi"], s["laborIntensity"], s["consolidation"],
                                               m["attrs"]["similarity"], m["attrs"]["regulatory"], m["attrs"]["maturity"], _r(m["ai"]["total"][0]), _r(m["ai"]["total"][1]), _r(m["ai"]["total"][2]),
                                               _r(m["ai"]["seat"][1]), _r(m["ai"]["api"][1]), _r(m["ai"]["ebitda"][1]), _r(m["aiAdj"]["total"][1]), _r(m["aiAdj"]["ebitda"][1]), m["aiAdj"]["imputed"], "; ".join(wl.get(w, w) for w in m["ai"]["top"]), m["play"]])
 

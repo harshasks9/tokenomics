@@ -18,7 +18,7 @@ export function Overview({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
     <div className="pe-grid" style={{ gap: 16 }}>
       <div className="pe-grid c4">
         <Stat label="PE firms researched" value={m.firms} sub="top-40 by JAPAC presence; see Method for selection" />
-        <Stat label="Active JAPAC portfolio companies" value={fmtInt(tot.n)} sub={`${fmtInt(m.portcos)} in dataset · ${fmtInt(m.exited)} exits kept separately`} />
+        <Stat label="Counted JAPAC portfolio companies" value={fmtInt(tot.n)} sub={`confirmed active, non-passive · ${fmtInt(m.portcos)} recorded (${m.status.unverified ?? 0} unverified, ${m.status["exit-announced"] ?? 0} sale announced) · ${fmtInt(m.exited)} exits kept separately`} />
         <Stat label="Revenue of holdings (where disclosed)" value={fmtUsdM(tot.revenue, 0)} sub={`${tot.withRev} of ${tot.n} companies have a revenue figure`} />
         <Stat label="Modelled AI spend at maturity" value={fmtUsdM(tot.ai, 0)} sub={<>base case per year <Tag b="A" /> · {fmtUsdM(m.totals.ai[1], 0)} from {m.sizedCounted} companies sized on their own data, the rest peer-median estimates <Tag b="E" /> · range {fmtRange(m.totals.aiAdj)}</>} />
       </div>
@@ -31,14 +31,15 @@ export function Overview({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
         </div>
       </div>
       <div className="pe-grid c2">
-        <div className="pe-card"><h3>Largest JAPAC portfolios (companies captured)</h3>
+        <div className="pe-card"><h3>Largest JAPAC portfolios (counted holdings)</h3>
           <Bars rows={[...d.firms].sort((a, b) => b.stats.nActive - a.stats.nActive).slice(0, 15).map((f) => ({ key: f.id, label: f.name, value: f.stats.nActive, onClick: () => ctx.push({ kind: "firm", id: f.id }) }))} fmt={(v) => String(v)} />
+          <p className="pe-small pe-muted" style={{ marginTop: 6 }}>Counted holdings: confirmed active, non-passive, JAPAC.</p>
         </div>
         <div className="pe-card"><h3>Micro-verticals with the most sponsors</h3>
           <Bars rows={[...d.mvs].sort((a, b) => b.stats.nFirms - a.stats.nFirms || b.stats.n - a.stats.n).slice(0, 15).map((mv) => ({ key: mv.id, label: `${mv.name} (${mv.stats.n} cos)`, value: mv.stats.nFirms, onClick: () => ctx.push({ kind: "mv", id: mv.id }) }))} fmt={(v) => `${v} firms`} />
         </div>
       </div>
-      <p className="pe-note">Read this as a <b>cited sample, not a census</b>: it covers the active JAPAC holdings that 40 firms disclose publicly, with financials where companies or credible press report them. Ownership percentages, private-company financials and fund-level exposure are the largest gaps (see the Coverage tab).</p>
+      <p className="pe-note">Read this as a <b>cited sample, not a census</b>: it covers the JAPAC holdings that 40 firms disclose publicly, with financials where companies or credible press report them. Totals use counted holdings only (confirmed active, non-passive, JAPAC); switch <i>Scope</i> to see every recorded holding. Ownership percentages, private-company financials and fund-level exposure are the largest gaps (see the Coverage tab).</p>
     </div>
   );
 }
@@ -56,8 +57,8 @@ export function FirmsView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
   };
   const firms = [...d.firms].sort((a, b) => key[sort](b) - key[sort](a));
   const exportCsv = () => downloadText("pe-firms.csv", toCsv([
-    ["firm_id", "name", "type", "hq", "japac_offices", "global_aum_usd_bn", "japac_aum", "japac_aum_ccy", "japac_aum_usd_bn", "japac_aum_definition", "dry_powder_est_usd_bn", "active_japac_holdings", "control", "minority", "exits_recorded", "holdings_revenue_gross_usd_m", "holdings_revenue_ownership_adj_usd_m", "employees_gross", "ai_base_usd_m", "influence_score", "rank_regional_aum", "rank_count", "rank_revenue", "rank_employees", "rank_influence", "rank_engage"],
-    ...firms.map((f) => [f.id, f.name, f.type, f.hq, f.offices.join("; "), f.globalAum.v, f.japacAum.v, f.japacAum.ccy ?? null, f.japacAumUsdBn, f.japacAum.definition ?? null, f.dryPowder.v, f.stats.nActive, f.stats.nControl, f.stats.nMinority, f.stats.nExited, Math.round(f.stats.revenueGross), Math.round(f.stats.revenueAttr), f.stats.employeesGross, Math.round(f.stats.ai[1] * 10) / 10, f.influence.score, f.ranks.aum, f.ranks.count, f.ranks.revenue, f.ranks.employees, f.ranks.influence, f.ranks.engage]),
+    ["firm_id", "name", "type", "hq", "japac_offices", "global_aum_usd_bn", "japac_aum", "japac_aum_ccy", "japac_aum_usd_bn", "japac_aum_definition", "dry_powder_est_usd_bn", "holdings_captured_all_statuses", "counted_holdings", "control", "minority", "exits_recorded", "holdings_revenue_gross_usd_m", "holdings_revenue_ownership_adj_usd_m", "employees_gross", "ai_base_usd_m", "influence_score", "rank_regional_aum", "rank_count", "rank_revenue", "rank_employees", "rank_influence", "rank_engage"],
+    ...firms.map((f) => [f.id, f.name, f.type, f.hq, f.offices.join("; "), f.globalAum.v, f.japacAum.v, f.japacAum.ccy ?? null, f.japacAumUsdBn, f.japacAum.definition ?? null, f.dryPowder.v, f.stats.nCaptured, f.stats.nActive, f.stats.nControl, f.stats.nMinority, f.stats.nExited, Math.round(f.stats.revenueGross), Math.round(f.stats.revenueAttr), f.stats.employeesGross, Math.round(f.stats.ai[1] * 10) / 10, f.influence.score, f.ranks.aum, f.ranks.count, f.ranks.revenue, f.ranks.employees, f.ranks.influence, f.ranks.engage]),
   ]));
   const cols: { id: FirmSort; label: string }[] = [
     { id: "engage", label: "Engage rank" }, { id: "aum", label: "Regional AUM rank" }, { id: "count", label: "Holdings rank" }, { id: "revenue", label: "Revenue rank" }, { id: "employees", label: "Employees rank" }, { id: "influence", label: "Influence rank" }, { id: "ai", label: "AI base" },
@@ -65,14 +66,14 @@ export function FirmsView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
   return (
     <div className="pe-card">
       <div style={{ display: "flex", justifyContent: "space-between", gap: 10, flexWrap: "wrap", marginBottom: 8 }}>
-        <p className="pe-small pe-muted" style={{ maxWidth: 820 }}>Five independent rankings, as the brief asks: regional AUM (JAPAC-specific disclosures only; firms without one are unranked), active holdings captured, holdings revenue, holdings employees, and operating influence. &ldquo;Engage rank&rdquo; is the composite used for prioritisation. Counts in brackets reflect the current filters.</p>
+        <p className="pe-small pe-muted" style={{ maxWidth: 820 }}>Five independent rankings, as the brief asks: regional AUM (JAPAC-specific disclosures only; firms without one are unranked), counted holdings (confirmed active, non-passive), holdings revenue, holdings employees, and demonstrated influence — an index of <i>public</i> evidence, so firms that publish little are under-scored. AI is whole-company exposure: a co-owned company counts in full for each sponsor. &ldquo;Engage rank&rdquo; is the composite used for prioritisation. Counts in brackets reflect the current filters.</p>
         <button type="button" className="pe-btn" onClick={exportCsv}>Download firms (CSV)</button>
       </div>
       <div className="pe-table-wrap tall">
         <table>
           <thead><tr>
             <th>Firm</th><th>Type</th>
-            <th className="num">JAPAC AUM (USD)</th><th className="num">Holdings</th><th className="num">Revenue</th><th className="num">Employees</th><th className="num">Influence</th><th className="num">AI base/yr</th>
+            <th className="num">JAPAC AUM (USD)</th><th className="num">Captured</th><th className="num">Counted</th><th className="num">Control</th><th className="num">Revenue</th><th className="num">Employees</th><th className="num">Influence (public evidence)</th><th className="num">AI exposure/yr</th>
             {cols.map((c) => <th key={c.id} className="num"><button type="button" className="pe-link" style={{ fontWeight: sort === c.id ? 800 : 600 }} onClick={() => setSort(c.id)}>{c.label}{sort === c.id ? " ▾" : ""}</button></th>)}
           </tr></thead>
           <tbody>{firms.map((f) => {
@@ -82,7 +83,9 @@ export function FirmsView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
                 <td><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "firm", id: f.id })}><b>{f.name}</b></button></td>
                 <td className="pe-small">{f.type}</td>
                 <td className="num" title={f.japacAum.v != null ? `${f.japacAum.ccy ?? "USD"} ${f.japacAum.v}bn${f.japacAum.definition ? ` — ${f.japacAum.definition}` : ""}` : "No JAPAC-specific AUM disclosed"}>{f.japacAumUsdBn != null ? `$${f.japacAumUsdBn}bn` : "n/d"}</td>
+                <td className="num" title={`${f.stats.nUnverified} unverified · ${f.stats.nExitAnnounced} sale announced · ${f.stats.nPassive} passive`}>{f.stats.nCaptured}</td>
                 <td className="num">{f.stats.nActive}{fc && fc.n !== f.stats.nActive ? ` (${fc.n})` : ""}</td>
+                <td className="num">{f.stats.nControl}</td>
                 <td className="num">{fmtUsdM(f.stats.revenueGross, 0)}</td>
                 <td className="num">{fmtK(f.stats.employeesGross)}</td>
                 <td className="num">{f.influence.score}</td>
@@ -122,7 +125,7 @@ export function CompaniesView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
               <td className="pe-small"><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "mv", id: p.mv })}>{ctx.mvById.get(p.mv)?.name ?? p.mv}</button></td>
               <td className="num">{fmtUsdM(p.rev.usd)} {p.rev.basis ? <Tag b={p.rev.basis} /> : null}</td>
               <td className="num">{p.emp.v != null ? fmtK(p.emp.v) : "—"} {p.emp.estimated ? <Tag b="E" /> : null}</td>
-              <td className="num">{p.ai.sized ? fmtUsdM(p.ai.total[1]) : p.ai.imputed ? <span title="Peer-median estimate — company scale not disclosed">~{fmtUsdM(p.ai.imputed.total[1])} <Tag b="E" /></span> : "n/s"}{p.lev === "passive" ? <span className="pe-chip" title="Passive minority — excluded from totals">passive</span> : null}</td>
+              <td className="num">{p.ai.sized ? fmtUsdM(p.ai.total[1]) : p.ai.imputed ? <span title="Peer-median estimate — company scale not disclosed">~{fmtUsdM(p.ai.imputed.total[1])} <Tag b="E" /></span> : "n/s"}{!p.counted ? <span className="pe-chip" title="Not counted in totals: unverified, sale announced, passive minority or no JAPAC operations">not counted</span> : null}</td>
             </tr>
           ))}</tbody>
         </table>
@@ -223,7 +226,7 @@ export function AiView({ ctx }: { ctx: Ctx }) {
             <tr key={m.id}>
               <td className="num">{m.rank}</td>
               <td><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "mv", id: m.id })}>{m.name}</button></td>
-              <td className="num">{m.stats.n} / {m.stats.nFirms}</td><td className="num">{fmtUsdM(m.aiAdj.total[1])}</td><td className="num">{fmtUsdM(m.aiAdj.ebitda[1])}</td>
+              <td className="num">{m.stats.n} / {m.stats.nFirms}</td><td className="num" title={`${Math.round(m.aiAdj.imputedShare * 100)}% from peer estimates`}>{fmtUsdM(m.aiAdj.total[1])}</td><td className="num">{fmtUsdM(m.aiAdj.ebitda[1])}</td>
               <td className="num">{m.scores.tam}</td><td className="num">{m.scores.ebitda}</td><td className="num">{m.scores.repeat}</td><td className="num">{m.scores.feas}</td><td className="num">{m.scores.speed}</td><td className="num"><b>{m.scores.composite}</b></td>
               <td className="pe-small">{m.ai.top.slice(0, 2).map((w) => wl.get(w)?.name ?? w).join(", ")}</td>
             </tr>

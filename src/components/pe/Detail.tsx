@@ -78,11 +78,11 @@ export function FirmDetail({ ctx, id, fund }: { ctx: Ctx; id: string; fund?: str
         <dt>JAPAC AUM</dt><dd>{f.japacAum.v != null ? `${f.japacAum.ccy ?? "USD"} ${f.japacAum.v}bn` : "Not disclosed"} {f.japacAum.definition ? <span className="pe-muted pe-small">({f.japacAum.definition})</span> : null} <Tag b={f.japacAum.basis} /> <SrcLink d={d} id={f.japacAum.src} /></dd>
         <dt>Dry powder (est.)</dt><dd>{f.dryPowder.v != null ? `~$${f.dryPowder.v}bn` : "—"} <Tag b={f.dryPowder.basis} /> <span className="pe-muted pe-small">{f.dryPowder.note}</span></dd>
         <dt>Asset classes</dt><dd>{f.assetClasses.map((a) => <span className="pe-chip" key={a}>{a}</span>)}</dd>
-        <dt>Active JAPAC holdings</dt><dd>{s.nActive} captured · {s.nControl} control · {s.nMinority} minority · {s.nUnknownStake} stake n/d · {s.nExited} exits recorded</dd>
+        <dt>JAPAC holdings</dt><dd>{s.nCaptured} captured · <b>{s.nActive} counted</b> (confirmed active, non-passive) · {s.nControl} control · {s.nMinority} minority · {s.nUnknownStake} stake n/d · {s.nUnverified} unverified · {s.nExitAnnounced} sale announced · {s.nPassive} passive · {s.nExited} exits recorded</dd>
         <dt>Holdings revenue</dt><dd>{fmtUsdM(s.revenueGross)} gross ({s.revenueCovered} of {s.nActive} with revenue) · {fmtUsdM(s.revenueAttr)} ownership-adjusted <Tag b="E" title="Disclosed stake, else control = 100% / consortium = equal split; minority stakes without a disclosed % excluded" /></dd>
         <dt>Employees</dt><dd>{fmtInt(s.employeesGross)} ({s.employeesCovered} companies reporting)</dd>
-        <dt>AI opportunity</dt><dd>{fmtUsdM(s.aiAdj[1])}/yr base incl. peer estimates · range {fmtRange(s.aiAdj)} <Tag b="A" /> · sized on own data {fmtUsdM(s.ai[1])} (seat {fmtUsdM(s.aiSeat[1])} / API & agents {fmtUsdM(s.aiApi[1])})</dd>
-        <dt>Operating influence</dt><dd><b>{f.influence.score}</b>/100 — {f.influence.note}</dd>
+        <dt>AI exposure</dt><dd>{fmtUsdM(s.aiAdj[1])}/yr base incl. peer estimates (whole companies; co-owned companies count in full for each sponsor) · range {fmtRange(s.aiAdj)} <Tag b="A" /> · sized on own data {fmtUsdM(s.ai[1])} (seat {fmtUsdM(s.aiSeat[1])} / API & agents {fmtUsdM(s.aiApi[1])})</dd>
+        <dt>Demonstrated influence</dt><dd><b>{f.influence.score}</b>/100 — {f.influence.note}</dd>
         <dt>Typical hold</dt><dd>{s.medianHold != null ? `${s.medianHold.toFixed(1)} yrs (median of recorded exits)` : "—"}</dd>
       </dl>
 
@@ -153,6 +153,7 @@ export function PcDetail({ ctx, id }: { ctx: Ctx; id: string }) {
         <dt>Revenue</dt><dd>{p.rev.orig != null ? `${p.rev.ccy} ${fmtInt(p.rev.orig)}${p.rev.unit ? ` ${p.rev.unit}` : ""}` : "Not disclosed"}{p.rev.fy ? ` (${p.rev.fy})` : ""}{p.rev.usd != null ? ` ≈ ${fmtUsdM(p.rev.usd)}` : ""} <Tag b={p.rev.basis} /> {p.rev.conf ? <span className="pe-chip">{p.rev.conf}</span> : null} <SrcLink d={d} id={p.rev.src} /></dd>
         <dt>Employees</dt><dd>{p.emp.v != null ? fmtInt(p.emp.v) : "Not disclosed"} {p.emp.estimated ? <Tag b="E" title="Estimated from revenue ÷ revenue-per-employee benchmark — used for sizing only" /> : <Tag b={p.emp.basis} />} {p.emp.asOf ? <span className="pe-small pe-muted">{p.emp.asOf}</span> : null} <SrcLink d={d} id={p.emp.src} /></dd>
         <dt>Listed</dt><dd>{p.listed ? `Yes${p.ticker ? ` — ${p.ticker}` : ""}` : "No"}</dd>
+        <dt>Counted in totals</dt><dd>{p.counted ? "Yes" : `No — ${[p.status !== "active" ? `status ${p.status}` : "", p.lev === "passive" ? "passive minority" : "", !p.japac ? "no JAPAC operations on record" : ""].filter(Boolean).join("; ")}`}{p.wageCountry ? <span className="pe-small pe-muted"> · labour priced at {d.countryNames[p.wageCountry] ?? p.wageCountry} wages</span> : null}</dd>
         <dt>Sponsor leverage</dt><dd>{p.lev === "control" ? "Control" : p.lev === "significant" ? "Significant minority" : "Passive minority — listed and sized for reference, excluded from all totals and rankings"} <Tag b="E" title="Derived from stake type and disclosed percentage — see Method" /></dd>
         <dt>Asset class</dt><dd>{p.asset}</dd>
         <dt>Data confidence</dt><dd>{p.conf}</dd>
@@ -217,7 +218,7 @@ export function MvDetail({ ctx, id }: { ctx: Ctx; id: string }) {
       <h2>{mv.name}</h2>
       <p>{mv.def}</p>
       <dl className="pe-kv">
-        <dt>Companies</dt><dd>{s.n} primary · {s.nFirms} distinct sponsors · {s.nCountries} countries</dd>
+        <dt>Companies</dt><dd>{s.n} counted ({s.nRecorded} recorded) · {s.nFirms} distinct sponsors · {s.nCountries} countries</dd>
         <dt>Revenue / employees</dt><dd>{fmtUsdM(s.revenue)} · {fmtInt(s.employees)} (disclosed/reported only)</dd>
         <dt>Fragmentation (HHI)</dt><dd>{s.hhi != null ? s.hhi.toFixed(2) : "—"} <span className="pe-muted pe-small">revenue concentration among PE-backed companies here; 1 = one company</span></dd>
         <dt>Labour intensity</dt><dd>{s.laborIntensity != null ? `${s.laborIntensity.toFixed(1)} employees per $1m revenue` : "—"}</dd>

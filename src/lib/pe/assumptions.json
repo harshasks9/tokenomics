@@ -274,8 +274,8 @@
       "name": "BPO & contact centres",
       "kw": 0.95,
       "W1": 0.02,
-      "W3": 0.45,
-      "W4": 0.25,
+      "W3": 0.4,
+      "W4": 0.22,
       "W5": 0.12,
       "W6": 0.03,
       "W7": 0.03,
@@ -595,7 +595,7 @@
       "regulatory": 3
     }
   },
-  "profile_note": "Function shares are fractions of total headcount working mainly in each workload's function (W2 'kw' = office/knowledge workers who would hold an assistant seat). rpe_dev / rpe_em = revenue per employee in USD thousands for developed / emerging markets, used ONLY to estimate headcount for sizing when a company discloses revenue but not employees (such companies are flagged E).",
+  "profile_note": "Function shares are fractions of total headcount working mainly in each workload's function (W2 'kw' = office/knowledge workers who would hold an assistant seat). rpe_dev / rpe_em = revenue per employee in USD thousands for developed / emerging markets, used ONLY to estimate headcount for sizing when a company discloses revenue but not employees (such companies are flagged E). Function shares (excluding the W2 seat overlay) sum to at most 1.0 of headcount.",
   "scores": {
     "weights": {
       "tam": 0.25,
@@ -634,5 +634,6 @@
   "emerging_rpe_note": "Revenue-per-employee benchmark used only to estimate headcount: emerging-market values for South/Southeast Asia; mainland China uses the developed-market value (its listed companies' revenue per employee is far closer to Japan/Korea than to India).",
   "leverage": {
     "note": "Sponsor leverage over a company's technology decisions. control = majority or co-control (or a disclosed stake >= 50%); significant = consortium, unlisted minority, or a disclosed stake >= 10%; passive = listed minority with a stake < 10% or undisclosed. Passive holdings are listed and sized for reference but excluded from every total, score and priority."
-  }
+  },
+  "wage_basis_note": "Labour is priced at the delivery-country wage: HQ for domestic businesses; the lowest-wage JAPAC operating country (else India) for offshore BPO and IT-services firms; never a Japan fallback for non-Japanese companies."
 }

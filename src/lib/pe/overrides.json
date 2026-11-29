@@ -3,24 +3,40 @@
   "merge": {
     "Busybees Logistics Solutions": "XpressBees",
     "Lumina CloudInfra": "AirTrunk",
-    "George Clinical": "Emerald Clinical Trials"
+    "George Clinical": "Emerald Clinical Trials",
+    "Quest Global": "Quest Global Services",
+    "SMARTSCORE": "Smart Score"
   },
   "merge_reasons": {
     "Busybees Logistics Solutions": "Busybees Logistics Solutions is the legal entity behind XpressBees (B12 research note).",
     "Lumina CloudInfra": "Lumina CloudInfra was combined into AirTrunk; it is not an exit (B12 research note).",
-    "George Clinical": "George Clinical was renamed Emerald Clinical Trials (B15 research note)."
+    "George Clinical": "George Clinical was renamed Emerald Clinical Trials (B15 research note).",
+    "Quest Global": "Same company (quest-global.com) recorded twice across batches (independent review M4).",
+    "SMARTSCORE": "Same Korean golf-IT company recorded twice (independent review M4)."
   },
   "drop": [
-    "Crown Resorts"
+    "Crown Resorts",
+    "INFINIUM HOLDINGS, INC.",
+    "Twelve™",
+    "eNRG Tampere Holding Oy"
   ],
   "drop_reasons": {
-    "Crown Resorts": "Held by Blackstone real-estate funds; real-estate fund holdings are out of scope."
+    "Crown Resorts": "Held by Blackstone real-estate funds; real-estate fund holdings are out of scope.",
+    "Twelve™": "Venture-type climate-tech minority stake held outside JAPAC; VC holdings are out of scope.",
+    "INFINIUM HOLDINGS, INC.": "Venture-type climate-tech minority stake held outside JAPAC; VC holdings are out of scope.",
+    "eNRG Tampere Holding Oy": "Venture-type climate-tech minority stake held outside JAPAC; VC holdings are out of scope."
   },
   "status": {},
   "firms": {
     "F-BX": {
       "japac_aum_rankable": false,
-      "japac_aum_rank_note": "Figure is India exposure across all strategies incl. real estate, not AUM."
+      "japac_aum_rank_note": "Figure is India exposure across all strategies incl. real estate, not AUM.",
+      "operating_model_add": {
+        "has_operating_team_any_region": true,
+        "source_ids": [
+          "S-B12-080"
+        ]
+      }
     },
     "F-CREADOR": {
       "japac_aum_rankable": false,
@@ -29,6 +45,126 @@
     "F-STIC": {
       "japac_aum_rankable": false,
       "japac_aum_rank_note": "Figure is total fund commitments, not AUM."
+    },
+    "F-TPG": {
+      "operating_model_add": {
+        "digital_ai_programs": [
+          "Lead founding partner of the OpenAI Deployment Company (OpenAI release, May 2026): TPG lead; Advent and Bain Capital co-lead founding partners; Warburg Pincus a founding partner — global, not APAC-specific"
+        ],
+        "source_ids": [
+          "S-B12-028"
+        ]
+      }
+    },
+    "F-BAIN": {
+      "operating_model_add": {
+        "digital_ai_programs": [
+          "Co-lead founding partner of the OpenAI Deployment Company (OpenAI release, May 2026): TPG lead; Advent and Bain Capital co-lead founding partners; Warburg Pincus a founding partner — global, not APAC-specific"
+        ],
+        "source_ids": [
+          "S-B12-028"
+        ]
+      }
+    },
+    "F-WARBURG": {
+      "operating_model_add": {
+        "digital_ai_programs": [
+          "Founding partner of the OpenAI Deployment Company (OpenAI release, May 2026): TPG lead; Advent and Bain Capital co-lead founding partners; Warburg Pincus a founding partner — global, not APAC-specific"
+        ],
+        "source_ids": [
+          "S-B12-028"
+        ]
+      }
+    },
+    "F-EQT": {
+      "operating_model_add": {
+        "has_operating_team_any_region": true,
+        "source_ids": [
+          "S-B3-015"
+        ]
+      }
+    },
+    "F-CVC": {
+      "operating_model_add": {
+        "has_operating_team_any_region": true,
+        "source_ids": [
+          "S-B3-196",
+          "S-B3-195"
+        ],
+        "rewrite_programs": [
+          [
+            "Technology partnerships with Google, AWS, Anthropic, OpenAI",
+            "Says it works with technology companies such as Google, AWS, Anthropic and OpenAI to give portfolio companies access to tools (CVC insight, Oct 2026) — not an announced alliance"
+          ]
+        ]
+      }
     }
+  },
+  "owner_patch": {
+    "Quest Global Services": {
+      "F-CHRYS": {
+        "stake": "minority",
+        "note": "ChrysCapital and True North together held under 10% after 2021 (AVCJ, Business Standard)"
+      },
+      "F-TRUENORTH": {
+        "stake": "minority"
+      },
+      "F-CARLYLE": {
+        "stake": "minority",
+        "note": "Carlyle significant minority investor (2023)"
+      }
+    },
+    "Smart Score": {
+      "F-VIG": {
+        "stake": "minority",
+        "pct": 22,
+        "note": "VIG is the largest shareholder at ~22% (Asia Economy, 2026)"
+      },
+      "F-AFFIRMA": {
+        "stake": "minority",
+        "note": "Affirma holds ~KRW 110bn of convertible bonds (Asia Economy, 2026)"
+      }
+    },
+    "Straive": {
+      "F-EQT": {
+        "stake": "majority",
+        "note": "BPEA EQT acquired control of SPi Global (Straive) in 2021"
+      }
+    },
+    "Ginko International": {
+      "F-EQT": {
+        "stake": "majority",
+        "note": "Taken private by BPEA VII in 2022"
+      }
+    },
+    "Systran": {
+      "F-STIC": {
+        "stake": "majority",
+        "note": "STIC's own investments page lists Systran under Buyout"
+      }
+    },
+    "Omega Healthcare Management Services": {
+      "F-EVERSTONE": {
+        "stake": "minority",
+        "note": "Everstone retained a stake after OTPP's Jan-2025 investment; co-control not evidenced"
+      }
+    }
+  },
+  "owners_drop": {
+    "Japan Wellbeing Corp": [
+      "F-ADVENT"
+    ]
+  },
+  "owners_drop_reasons": {
+    "Japan Wellbeing Corp": "Advent's agreement to buy from MBK (Jun 2026) targeted a Q3-2026 close; completion not found, so MBK remains the owner (exit-announced)."
+  },
+  "revenue_drop": {
+    "Tessolve": "Recorded revenue equals the reported investment amount ($150m); not a revenue figure.",
+    "Smart Score": "Recorded revenue is a forecast ('expected to generate'), not reported revenue."
+  },
+  "no_estimate": {
+    "Geo-young": "Pharma distributor: revenue is pass-through, so revenue-per-employee benchmarks overstate headcount.",
+    "Megazone Cloud": "Cloud reseller: revenue is largely pass-through cloud consumption.",
+    "Reliance Retail Ventures": "Passive stake; retail revenue-per-employee benchmark not meaningful at this scale."
   }
 }

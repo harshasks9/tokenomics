@@ -38,6 +38,7 @@ PUB = os.path.join(ROOT, "public", "pe")
 AS_OF = "2026-11-28"
 
 COUNTRY = {
+    "MV": "Maldives",
     "JP": "Japan", "KR": "South Korea", "CN": "China (mainland)", "HK": "Hong Kong", "TW": "Taiwan", "MO": "Macau",
     "IN": "India", "LK": "Sri Lanka", "BD": "Bangladesh", "PK": "Pakistan", "NP": "Nepal",
     "SG": "Singapore", "ID": "Indonesia", "MY": "Malaysia", "TH": "Thailand", "PH": "Philippines", "VN": "Vietnam",
@@ -280,6 +281,13 @@ def consolidate():
     status_over = {norm_key(k): v for k, v in (overrides.get("status") or {}).items()}
     drop = {norm_key(k) for k in overrides.get("drop") or []}
 
+    def okeys(d):
+        return {norm_key(k): v for k, v in (d or {}).items()}
+    owner_patch = okeys(overrides.get("owner_patch"))
+    owners_drop = okeys(overrides.get("owners_drop"))
+    revenue_drop = okeys(overrides.get("revenue_drop"))
+    no_estimate = okeys(overrides.get("no_estimate"))
+
     portcos = []
     for members in groups.values():
         members.sort(key=lambda p: (-CONF_RANK.get(p.get("confidence")), p["_batch"]))
@@ -302,6 +310,17 @@ def consolidate():
                         "ev": o.get("entry_ev"), "evCcy": o.get("entry_ev_currency"), "src": sid(o.get("source_id"))}
                 if cur is None or sum(v is not None for v in cand.values()) > sum(v is not None for v in cur.values()):
                     owners[fid] = cand
+        all_keys = {key} | {norm_key(a) for a in aliases} | {manual.get(norm_key(m["name"]), norm_key(m["name"])) for m in members}
+        for k in all_keys & set(owner_patch):
+            for fid, patch in owner_patch[k].items():
+                if fid in owners:
+                    owners[fid].update({kk: vv for kk, vv in patch.items() if kk in ("stake", "pct")})
+                    if patch.get("note"):
+                        owners[fid]["note"] = patch["note"]
+        for k in all_keys & set(owners_drop):
+            for fid in owners_drop[k]:
+                if owners.pop(fid, None):
+                    warnings.append(f"owner {fid} removed from {head['name']} by override")
         # a sponsor whose exit is recorded for this company is not a current owner (unless partial)
         for fid in list(owners):
             if (key, fid) in exit_pairs and not any(e.get("exit_type") == "partial" and norm_key(e.get("name", "")) == key and e.get("firm_id") == fid for e in exits):
@@ -317,6 +336,11 @@ def consolidate():
         for m in members:
             rev = best_fact(rev, m.get("revenue"))
             emp = best_fact(emp, m.get("employees"))
+        flags = {}
+        for k in all_keys & set(revenue_drop):
+            rev, flags["revenueDropped"] = None, revenue_drop[k]
+        for k in all_keys & set(no_estimate):
+            flags["noEstimate"] = no_estimate[k]
         execs, seen = [], set()
         for m in members:
             for e in m.get("executives") or []:
@@ -355,7 +379,7 @@ def consolidate():
             "status": status, "statusSrc": sid(head.get("status_source_id")),
             "conf": head.get("confidence") or "low",
             "notes": " ".join(n for n in dict.fromkeys(m.get("notes") or "" for m in members) if n),
-            "srcs": sorted(srcs), "batches": sorted({m["_batch"] for m in members}),
+            "srcs": sorted(srcs), "batches": sorted({m["_batch"] for m in members}), "flags": flags,
         })
 
     # ---- enrichment (E*.json): revenue / employees / executives / signals for existing companies
@@ -372,7 +396,7 @@ def consolidate():
                 warnings.append(f"enrichment {eid}: no company for key {k!r}")
                 continue
             rv = rec.get("revenue") or {}
-            if rv.get("value") is not None:
+            if rv.get("value") is not None and not pc["flags"].get("revenueDropped"):
                 rv = {**rv, "source_id": sid(rv.get("source_id"))}
                 if rv["source_id"]:
                     pc["rev_raw"] = best_fact(pc["rev_raw"], rv)
@@ -425,7 +449,19 @@ def consolidate():
         f["key_people_japac"] = [{**p, "source_id": sid(p.get("source_id"))} for p in f.get("key_people_japac") or []]
     for fid, extra in (overrides.get("firms") or {}).items():
         if fid in firms:
-            firms[fid].update(extra)
+            add = extra.get("operating_model_add") or {}
+            firms[fid].update({k: v for k, v in extra.items() if k != "operating_model_add"})
+            om = firms[fid].setdefault("operating_model", {}) or {}
+            for old_prefix, new_text in add.get("rewrite_programs") or []:
+                om["digital_ai_programs"] = [new_text if as_text(x).startswith(old_prefix) else x for x in om.get("digital_ai_programs") or []]
+            for k, v in add.items():
+                if k == "rewrite_programs":
+                    continue
+                if isinstance(v, list):
+                    om[k] = list(dict.fromkeys((om.get(k) or []) + [x for x in (sid(i) if k == "source_ids" else i for i in v) if x]))
+                else:
+                    om[k] = v
+            firms[fid]["operating_model"] = om
     return firms, portcos, ex_out, sources, coverage, fetch_notes
 
 
@@ -450,13 +486,33 @@ def wage_table(ref, fx, asm):
     return out
 
 
-def size_company(p, prof, asm, wages):
+DELIVERY_PROFILES = {"P-BPO", "P-ITS"}
+DOMESTIC_DELIVERY = {"JP", "KR", "AU", "NZ", "TW", "CN"}
+
+
+def wage_country(p, prof_id, wages):
+    """Country whose wage prices the workforce (A). Offshore-delivery businesses (BPO, IT services) are priced at their
+    lowest-wage JAPAC operating country, else India; everyone else at HQ, else the cheapest JAPAC operating country.
+    Never falls back to Japan for a non-Japanese company; returns None when nothing applies (company left unsized)."""
+    ops = [c for c in p["countries"] if c in wages and c in JAPAC]
+    if prof_id in DELIVERY_PROFILES and not (p["hq"] in DOMESTIC_DELIVERY and p["hq"] in wages):
+        return min(ops, key=lambda c: wages[c]) if ops else "IN"
+    if p["hq"] in wages:
+        return p["hq"]
+    return min(ops, key=lambda c: wages[c]) if ops else None
+
+
+def size_company(p, prof, asm, wages, prof_id="P-PRO"):
     """Driver-based AI sizing for one company -> seat, api, total, ebitda (USD m, low/base/high) and per-workload lines."""
     emp = p["emp"]["v"]
     if not emp:
         return None
-    em = p["hq"] in set(asm["emerging_markets"])
-    loaded = wages.get(p["hq"], wages.get("JP"))
+    wc = wage_country(p, prof_id, wages)
+    if not wc:
+        return None
+    p["wageCountry"] = wc
+    em = wc in set(asm["emerging_markets"])
+    loaded = wages[wc]
     adopt = asm["adoption_at_maturity"]["value"]
     seat_f = asm["emerging_seat_price_factor"]["value"] if em else 1.0
     seat, api, eb = [0.0] * 3, [0.0] * 3, [0.0] * 3
@@ -539,32 +595,39 @@ def main():
         except (TypeError, ValueError):
             ev = None
         p["emp"] = {"v": ev, "basis": e.get("basis"), "src": e.get("source_id") if e.get("source_id") in sources else None, "asOf": e.get("as_of"), "estimated": False}
-        if ev is None and usd:
+        if ev is None and usd and not p["flags"].get("noEstimate"):
             rpe = prof["rpe_em"] if p["hq"] in set(asm.get("emerging_rpe_markets", asm["emerging_markets"])) else prof["rpe_dev"]
             p["emp"] = {"v": round(usd * 1000 / rpe), "basis": "E", "src": None, "asOf": None, "estimated": True, "note": f"revenue ÷ {rpe}k USD per employee ({prof['name']})"}
-        sized = size_company(p, prof, asm, wages)
+        sized = size_company(p, prof, asm, wages, mvs[mv].get("profile", "P-PRO"))
         p["ai"] = sized or {"seat": [0, 0, 0], "api": [0, 0, 0], "total": [0, 0, 0], "ebitda": [0, 0, 0], "lines": [], "sized": False}
         p["lev"] = leverage(p, set(firms_raw))
+        p["japac"] = p["hq"] in JAPAC or any(c in JAPAC for c in p["countries"])
+        p["counted"] = p["lev"] != "passive" and p["status"] == "active" and p["japac"]
 
     pc_by_id = {p["id"]: p for p in pcs}
     universe = set(firms_raw)
 
-    # ---- coverage adjustment (E): an unsized, non-passive company is assigned the median AI figures of sized
-    # non-passive peers in its micro-vertical (>= 3 peers), else its L2 vertical (>= 4), else its workload profile (>= 5).
+    # ---- coverage adjustment (E): an unsized counted company is assigned the 40th-percentile AI figures of sized counted
+    # peers in its micro-vertical (>= 5 peers), else of peers in the same vertical AND workload profile (>= 8). No wider fallback.
     def med(vals):
-        return statistics.median(vals) if vals else 0.0
-    sized_np = [p for p in pcs if p["ai"]["sized"] and p["lev"] != "passive"]
+        if not vals:
+            return 0.0
+        v = sorted(vals)
+        i = 0.4 * (len(v) - 1)
+        lo = int(i)
+        return v[lo] + (v[min(lo + 1, len(v) - 1)] - v[lo]) * (i - lo)
+    sized_np = [p for p in pcs if p["ai"]["sized"] and p["counted"]]
     pools = {}
     for p in sized_np:
         m = mvs[p["mv"]]
-        for key in (("mv", p["mv"]), ("l2", m["l1"] + "|" + m["l2"]), ("prof", m.get("profile", "P-PRO"))):
+        for key in (("mv", p["mv"]), ("l2", m["l1"] + "|" + m["l2"] + "|" + m.get("profile", "P-PRO"))):
             pools.setdefault(key, []).append(p)
     for p in pcs:
         p["ai"]["imputed"] = None
-        if p["ai"]["sized"] or p["lev"] == "passive" or p["mv"] == "MV-000":
+        if p["ai"]["sized"] or not p["counted"] or p["mv"] == "MV-000":
             continue
         m = mvs[p["mv"]]
-        for key, need in ((("mv", p["mv"]), 3), (("l2", m["l1"] + "|" + m["l2"]), 4), (("prof", m.get("profile", "P-PRO")), 5)):
+        for key, need in ((("mv", p["mv"]), 5), (("l2", m["l1"] + "|" + m["l2"] + "|" + m.get("profile", "P-PRO")), 8)):
             peers = pools.get(key, [])
             if len(peers) >= need:
                 p["ai"]["imputed"] = {
@@ -577,9 +640,8 @@ def main():
     # ---- micro-vertical stats
     mv_list = []
     for mid, m in mvs.items():
-        members = [p for p in pcs if p["mv"] == mid]
-        if not members and mid != "MV-000":
-            pass
+        recorded = [p for p in pcs if p["mv"] == mid]
+        members = [p for p in recorded if p["counted"]]
         revs = [p["rev"]["usd"] for p in members if p["rev"]["usd"]]
         emps = [p["emp"]["v"] for p in members if p["emp"]["v"] and not p["emp"]["estimated"]]
         tot_rev = sum(revs)
@@ -591,19 +653,18 @@ def main():
         agg = lambda k, s: sum(A(p, k, s) for p in members)  # noqa: E731
         wl_tot = Counter()
         for p in members:
-            if p["lev"] == "passive":
-                continue
             for ln in p["ai"]["lines"]:
                 wl_tot[ln["w"]] += ln["ai"][1]
         mv_list.append({
             "id": mid, "l1": m["l1"], "l2": m["l2"], "l3": m["l3"], "name": m["name"], "def": m.get("def", ""), "profile": m.get("profile", "P-PRO"),
             "attrs": {"similarity": m.get("similarity", 3), "regulatory": m.get("regulatory", profiles.get(m.get("profile", "P-PRO"), {}).get("regulatory", 3)),
                       "maturity": m.get("maturity", profiles.get(m.get("profile", "P-PRO"), {}).get("maturity", 2)), "growth": m.get("growth")},
-            "stats": {"n": len(members), "nFirms": len(firms_c), "nCountries": len(ctry), "revenue": round(tot_rev, 1), "employees": int(sum(emps)), "hhi": hhi,
+            "stats": {"n": len(members), "nRecorded": len(recorded), "nFirms": len(firms_c), "nCountries": len(ctry), "revenue": round(tot_rev, 1), "employees": int(sum(emps)), "hhi": hhi,
                       "laborIntensity": round(li, 2) if li else None, "countries": dict(ctry), "firms": dict(firms_c),
                       "consolidation": sum(1 for p in members if re.search(r"add-on|bolt-on|roll-up|platform|buy-and-build|consolidat", (p["notes"] + p["desc"]).lower()))},
             "aiAdj": {"total": [round(sum(AA(p, "total", s) for p in members), 3) for s in range(3)], "ebitda": [round(sum(AA(p, "ebitda", s) for p in members), 3) for s in range(3)],
-                      "imputed": sum(1 for p in members if not p["ai"]["sized"] and p["ai"].get("imputed"))},
+                      "imputed": sum(1 for p in members if not p["ai"]["sized"] and p["ai"].get("imputed")),
+                      "imputedShare": round(sum(AA(p, "total", 1) for p in members if not p["ai"]["sized"]) / max(sum(AA(p, "total", 1) for p in members), 1e-9), 3)},
             "ai": {"total": [round(agg("total", s), 3) for s in range(3)], "ebitda": [round(agg("ebitda", s), 3) for s in range(3)],
                    "seat": [round(agg("seat", s), 3) for s in range(3)], "api": [round(agg("api", s), 3) for s in range(3)],
                    "top": [w for w, _ in wl_tot.most_common(3)]},
@@ -622,7 +683,7 @@ def main():
     def months(m):
         lines = Counter()
         for p in pcs:
-            if p["mv"] == m["id"] and p["lev"] != "passive":
+            if p["mv"] == m["id"] and p["counted"]:
                 for ln in p["ai"]["lines"]:
                     lines[ln["w"]] += ln["ai"][1]
         tot = sum(lines.values())
@@ -648,8 +709,9 @@ def main():
     firms_out = []
     fund_usd = lambda fu: to_usd_m(fu.get("size"), fu.get("currency"), fu.get("unit") or "bn", fx)  # noqa: E731
     for fid, f in firms_raw.items():
-        held = [p for p in pcs if any(o["firm"] == fid for o in p["owners"])]
-        own = {p["id"]: next(o for o in p["owners"] if o["firm"] == fid) for p in held}
+        captured = [p for p in pcs if any(o["firm"] == fid for o in p["owners"])]
+        held = [p for p in captured if p["counted"]]
+        own = {p["id"]: next(o for o in p["owners"] if o["firm"] == fid) for p in captured}
         n_ctrl = sum(1 for p in held if own[p["id"]]["stake"] in ("majority", "co-control"))
         n_min = sum(1 for p in held if own[p["id"]]["stake"] == "minority")
         n_unk = len(held) - n_ctrl - n_min
@@ -687,9 +749,10 @@ def main():
         om = f.get("operating_model") or {}
         programs = [as_text(x) for x in om.get("digital_ai_programs") or [] if as_text(x)]
         ops_team = om.get("has_japac_ops_team")
+        ops_any = bool(ops_team or om.get("has_operating_team_any_region"))
         infl_parts = {
             "control share": round(30 * (n_ctrl / len(held)) if held else 0, 1),
-            "JAPAC operating team": 20 if ops_team else 0,
+            "operating / value-creation team": 20 if ops_any else 0,
             "digital / AI programme": 20 if len(programs) >= 2 else 12 if len(programs) == 1 else 0,
             "group purchasing": 10 if om.get("group_purchasing") else 0,
             "portfolio scale": round(min(20, 20 * math.log1p(len(held)) / math.log1p(60)), 1),
@@ -701,10 +764,12 @@ def main():
             "globalAum": fact(f.get("global_aum_usd_bn")), "japacAum": {**fact(f.get("japac_aum")), "definition": (f.get("japac_aum") or {}).get("definition"), "ccy": (f.get("japac_aum") or {}).get("currency")},
             "funds": funds, "dryPowder": {"v": round(dp, 1) if dp_any else None, "basis": "E" if dp_any else None, "note": "JAPAC funds of vintage 2022+ × assumed undeployed share by age (85% yr0 → 10% yr4)" if dp_any else "no recent JAPAC fund size disclosed"},
             "assetClasses": f.get("asset_classes_japac") or [],
-            "ops": {"team": ops_team, "desc": om.get("description"), "programs": programs, "gpo": om.get("group_purchasing"), "partners": [as_text(x) for x in om.get("named_operating_partners") or [] if as_text(x)], "srcs": om.get("source_ids") or []},
+            "ops": {"team": ops_any, "desc": om.get("description"), "programs": programs, "gpo": om.get("group_purchasing"), "partners": [as_text(x) for x in om.get("named_operating_partners") or [] if as_text(x)], "srcs": om.get("source_ids") or []},
             "people": [{"name": x.get("name"), "title": x.get("title") or "", "src": x.get("source_id")} for x in f.get("key_people_japac") or [] if x.get("name")],
             "influence": {"score": round(sum(infl_parts.values())), "parts": infl_parts, "note": influence_note(infl_parts, n_ctrl, len(held))},
             "stats": {
+                "nCaptured": len(captured), "nUnverified": sum(1 for p in captured if p["status"] == "unverified"),
+                "nExitAnnounced": sum(1 for p in captured if p["status"] == "exit-announced"), "nPassive": sum(1 for p in captured if p["lev"] == "passive"),
                 "nActive": len(held), "nExited": sum(1 for e in exits if e["firm"] == fid), "nControl": n_ctrl, "nMinority": n_min, "nUnknownStake": n_unk,
                 "countries": dict(Counter(p["hq"] for p in held)), "l1": dict(Counter(mv_by[p["mv"]]["l1"] for p in held)),
                 "revenueGross": round(sum(p["rev"]["usd"] or 0 for p in held), 1), "revenueAttr": round(attr, 1), "revenueCovered": sum(1 for p in held if p["rev"]["usd"]),
@@ -726,12 +791,12 @@ def main():
     for p in pcs:
         sponsor = max((infl.get(o["firm"], 0) for o in p["owners"]), default=0)
         ctrl = {"control": 100, "significant": 50}.get(p["lev"], 0) / 100
-        ev = 100 if (p["aiSignals"] or p["cloud"]) else 0
+        ev = 100 if has_ai_evidence(p) else 0
         conf = {"high": 100, "medium": 60, "low": 20}.get(p["conf"], 20)
         act = (1.0 if p["status"] == "active" else 0.6 if p["status"] == "unverified" else 0.3) * (0.4 if p["lev"] == "passive" else 1.0)
         s = 0.35 * f_ai(AA(p, "total", 1)) * (1.0 if p["ai"]["sized"] else 0.8) + 0.2 * sponsor + 0.2 * mv_by[p["mv"]]["scores"]["repeat"] + 0.1 * ev + 0.1 * 100 * ctrl + 0.05 * conf
         p["score"] = round(s * act)
-    ranked = sorted([p for p in pcs if (p["ai"]["sized"] or p["ai"].get("imputed")) and p["lev"] != "passive"], key=lambda p: -p["score"])
+    ranked = sorted([p for p in pcs if (p["ai"]["sized"] or p["ai"].get("imputed")) and p["counted"]], key=lambda p: -p["score"])
     for i, p in enumerate(ranked):
         p["rank"] = i + 1
     for p in pcs:
@@ -744,17 +809,17 @@ def main():
         out = {fid: i + 1 for i, (_, fid) in enumerate(ok)}
         return out
     r_aum = rank_by(lambda f: f["_aum_usd"], firms_out)
-    r_cnt = rank_by(lambda f: f["stats"]["nActive"], firms_out)
+    r_cnt = rank_by(lambda f: f["stats"]["nActive"], firms_out)  # confirmed active, non-passive, JAPAC
     r_rev = rank_by(lambda f: f["stats"]["revenueAttr"] or f["stats"]["revenueGross"], firms_out)
     r_emp = rank_by(lambda f: f["stats"]["employeesGross"], firms_out)
     r_inf = rank_by(lambda f: f["influence"]["score"], firms_out)
     top_mvs = {m["id"] for m in order[:25]}
     f_fai = pctile([f["stats"]["aiAdj"][1] for f in firms_out])
-    f_ftop = pctile([sum(1 for p in pcs if p["mv"] in top_mvs and any(o["firm"] == f["id"] for o in p["owners"])) for f in firms_out])
+    f_ftop = pctile([sum(1 for p in pcs if p["counted"] and p["mv"] in top_mvs and any(o["firm"] == f["id"] for o in p["owners"])) for f in firms_out])
     f_rec = pctile([f["stats"]["recentEntries"] for f in firms_out])
     eng = {}
     for f in firms_out:
-        ntop = sum(1 for p in pcs if p["mv"] in top_mvs and any(o["firm"] == f["id"] for o in p["owners"]))
+        ntop = sum(1 for p in pcs if p["counted"] and p["mv"] in top_mvs and any(o["firm"] == f["id"] for o in p["owners"]))
         eng[f["id"]] = 0.4 * f_fai(f["stats"]["aiAdj"][1]) + 0.3 * f["influence"]["score"] + 0.2 * f_ftop(ntop) + 0.1 * f_rec(f["stats"]["recentEntries"])
     r_eng = {fid: i + 1 for i, fid in enumerate(sorted(eng, key=lambda k: -eng[k]))}
     for f in firms_out:
@@ -785,16 +850,17 @@ def main():
         fname = next((f["name"] for f in firms_out if f["id"] == ctrl_owner["firm"]), ctrl_owner["firm"])
         wl = {w["id"]: w["name"] for w in asm["workloads"]}
         lead = wl.get(m["ai"]["top"][0], "") if m["ai"]["top"] else ""
-        why = f"{fname} has control; {m['stats']['n']} PE-backed peers in {m['name'].lower()} across {m['stats']['nFirms']} sponsor(s) and {m['stats']['nCountries']} countr{'y' if m['stats']['nCountries'] == 1 else 'ies'}; lead workload: {lead.lower()}"
-        if p["aiSignals"] or p["cloud"]:
-            why += "; public AI/cloud activity on record"
+        peers = m["stats"]["n"] - 1
+        why = f"{fname} has control; {peers} other confirmed PE-backed compan{'y' if peers == 1 else 'ies'} in this micro-vertical across {m['stats']['nFirms']} sponsor(s) and {m['stats']['nCountries']} countr{'y' if m['stats']['nCountries'] == 1 else 'ies'}; lead workload: {lead}"
+        if has_ai_evidence(p):
+            why += "; public AI/cloud evidence on record"
         light.append({"pc": p["id"], "why": why + "."})
 
     # ---- coverage
     cov_firm = []
     for f in firms_out:
         c = coverage.get(f["id"], {})
-        cov_firm.append({"firm": f["id"], "listed": c.get("japac_holdings_listed_by_firm"), "captured": f["stats"]["nActive"], "revenue": f["stats"]["revenueCovered"],
+        cov_firm.append({"firm": f["id"], "listed": c.get("japac_holdings_listed_by_firm"), "captured": f["stats"]["nCaptured"], "active": f["stats"]["nActive"], "revenue": f["stats"]["revenueCovered"],
                          "execs": sum(1 for p in pcs if p["execs"] and any(o["firm"] == f["id"] for o in p["owners"])), "page": c.get("portfolio_page_url"), "gaps": c.get("gaps") or ""})
     cov_firm.sort(key=lambda c: -c["captured"])
     cov_c = []
@@ -811,12 +877,17 @@ def main():
     data = {
         "meta": {
             "asOf": AS_OF, "generated": date.today().isoformat(), "firms": len(firms_out), "portcos": len(pcs), "exited": len(exits), "sources": len(sources), "mvs": sum(1 for m in mv_list if m["stats"]["n"] > 0 and m["id"] != "MV-000"),
-            "sized": sum(1 for p in pcs if p["ai"]["sized"]), "leverage": dict(Counter(p["lev"] for p in pcs)), "sizedCounted": sum(1 for p in pcs if p["ai"]["sized"] and p["lev"] != "passive"), "withRevenue": sum(1 for p in pcs if p["rev"]["usd"]), "withEmployees": sum(1 for p in pcs if p["emp"]["v"] and not p["emp"]["estimated"]),
+            "sized": sum(1 for p in pcs if p["ai"]["sized"]), "leverage": dict(Counter(p["lev"] for p in pcs)), "sizedCounted": sum(1 for p in pcs if p["ai"]["sized"] and p["counted"]),
+            "status": dict(Counter(p["status"] for p in pcs)), "counted": sum(1 for p in pcs if p["counted"]),
+            "countedLeverage": dict(Counter(p["lev"] for p in pcs if p["counted"])), "nonJapac": sum(1 for p in pcs if not p["japac"]),
+            "unsizedCounted": sum(1 for p in pcs if p["counted"] and not p["ai"]["sized"] and not p["ai"].get("imputed")),
+            "fromRevenueHeadcount": sum(1 for p in pcs if p["counted"] and p["ai"]["sized"] and p["emp"].get("estimated")), "withRevenue": sum(1 for p in pcs if p["rev"]["usd"]), "withEmployees": sum(1 for p in pcs if p["emp"]["v"] and not p["emp"]["estimated"]),
             "fx": fx_rows,
             "totals": {"revenue": round(sum(p["rev"]["usd"] or 0 for p in pcs), 1), "employees": int(sum(p["emp"]["v"] or 0 for p in pcs if not p["emp"]["estimated"])),
                        "ai": [round(sum(A(p, "total", s) for p in pcs), 2) for s in range(3)], "ebitda": [round(sum(A(p, "ebitda", s) for p in pcs), 2) for s in range(3)],
                        "aiAdj": [round(sum(AA(p, "total", s) for p in pcs), 2) for s in range(3)], "ebitdaAdj": [round(sum(AA(p, "ebitda", s) for p in pcs), 2) for s in range(3)],
-                       "imputed": sum(1 for p in pcs if not p["ai"]["sized"] and p["ai"].get("imputed")),
+                       "imputed": sum(1 for p in pcs if p["counted"] and not p["ai"]["sized"] and p["ai"].get("imputed")),
+                       "imputedShare": round(sum(AA(p, "total", 1) for p in pcs if not p["ai"]["sized"]) / max(sum(AA(p, "total", 1) for p in pcs), 1e-9), 3),
                        "aiSeat": [round(sum(A(p, "seat", s) for p in pcs), 2) for s in range(3)], "aiApi": [round(sum(A(p, "api", s) for p in pcs), 2) for s in range(3)]},
         },
         "firms": sorted(firms_out, key=lambda f: f["ranks"]["engage"]), "portcos": pcs_out, "exited": exits, "mvs": sorted(mv_list, key=lambda m: m["rank"]), "workloads": wl_out,
@@ -840,9 +911,18 @@ def main():
     print(f"AI total low/base/high USD m: {data['meta']['totals']['ai']}  · warnings {len(set(warnings))} · merges {len(merges)}")
 
 
+AI_WORDS = __import__("re").compile(r"\b(ai|a\.i\.|artificial intelligence|machine learning|ml|generative|gen ?ai|llm|chatbot|copilot|gpt|computer vision|deep learning|data science|predictive|cloud|aws|azure|google cloud|gcp|alibaba cloud|oracle cloud|saas platform|automation|rpa)\b", __import__("re").I)
+
+
+def has_ai_evidence(p):
+    """True only when a recorded signal actually mentions AI, data science, automation or cloud (not generic 'technology')."""
+    return bool(p["cloud"]) or any(AI_WORDS.search(s.get("text") or "") for s in p["aiSignals"])
+
+
 def AA(p, k, s):
-    """Coverage-adjusted figure: sized value, else the imputed peer median (E); passive holdings count zero."""
-    if p.get("lev") == "passive":
+    """Coverage-adjusted figure: sized value, else the imputed peer estimate (E). Only counted holdings
+    (confirmed active, non-passive, JAPAC business) enter aggregates."""
+    if not p.get("counted"):
         return 0.0
     if p["ai"]["sized"]:
         return p["ai"][k][s]
@@ -851,8 +931,8 @@ def AA(p, k, s):
 
 
 def A(p, k, s):
-    """A company's AI figure as it enters aggregates: passive minority holdings count zero."""
-    return 0.0 if p.get("lev") == "passive" else p["ai"][k][s]
+    """A company's sized AI figure as it enters aggregates: only counted holdings."""
+    return p["ai"][k][s] if p.get("counted") else 0.0
 
 
 def leverage(p, universe):
@@ -899,13 +979,13 @@ def japac_aum_usd(x, fx):
 def influence_note(parts, n_ctrl, n):
     bits = []
     if n:
-        bits.append(f"{n_ctrl} of {n} captured holdings are control positions")
-    bits.append("JAPAC operating team on record" if parts["JAPAC operating team"] else "no JAPAC operating team found in public sources")
+        bits.append(f"{n_ctrl} of {n} confirmed active, non-passive holdings are control positions")
+    bits.append("operating / value-creation team on record" if parts["operating / value-creation team"] else "no operating team found in public sources")
     if parts["digital / AI programme"]:
         bits.append("digital/AI value-creation programme on record")
     if parts["group purchasing"]:
         bits.append("group purchasing on record")
-    return "; ".join(bits) + ". Absence of evidence is scored as zero, not as absence."
+    return "; ".join(bits) + ". This measures demonstrated, publicly documented influence: absence of public evidence scores zero."
 
 
 if __name__ == "__main__":

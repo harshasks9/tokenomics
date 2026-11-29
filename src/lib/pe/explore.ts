@@ -30,8 +30,10 @@ export const pct = (v: number, d = 0) => `${(v * 100).toFixed(d)}%`;
 
 export interface Filters {
   q: string; country: string; firm: string; l1: string; mv: string; own: string; rev: string; emp: string; year: string; status: string; lev: string;
+  /** "" = counted holdings only (default); "all" = every recorded holding. */
+  scope: string;
 }
-export const EMPTY_FILTERS: Filters = { q: "", country: "", firm: "", l1: "", mv: "", own: "", rev: "", emp: "", year: "", status: "", lev: "" };
+export const EMPTY_FILTERS: Filters = { q: "", country: "", firm: "", l1: "", mv: "", own: "", rev: "", emp: "", year: "", status: "", lev: "", scope: "" };
 
 export const REV_BUCKETS: { id: string; label: string; test: (v: number | null) => boolean }[] = [
   { id: "lt50", label: "< $50m", test: (v) => v != null && v < 50 },
@@ -76,6 +78,7 @@ export const entryYear = (p: PortCo, firm?: string) => {
 export function applyFilters(d: PeData, f: Filters, mvById: Map<string, MicroVertical>): PortCo[] {
   const q = f.q.trim().toLowerCase();
   return d.portcos.filter((p) => {
+    if (f.scope !== "all" && !p.counted) return false;
     if (f.country && p.hq !== f.country) return false;
     if (f.firm && !p.owners.some((o) => o.firm === f.firm)) return false;
     if (f.mv && p.mv !== f.mv && !p.mv2.includes(f.mv)) return false;
@@ -101,7 +104,7 @@ export function applyFilters(d: PeData, f: Filters, mvById: Map<string, MicroVer
 /* ---------- aggregation ---------- */
 
 /** Base-case AI figure used in aggregates: sized from the company's own scale, else the peer-median estimate (E). */
-export const aiBase = (p: PortCo) => (p.ai.sized ? p.ai.total[1] : p.ai.imputed?.total[1] ?? 0);
+export const aiBase = (p: PortCo) => (!p.counted ? 0 : p.ai.sized ? p.ai.total[1] : p.ai.imputed?.total[1] ?? 0);
 
 export interface Agg { n: number; revenue: number; employees: number; ai: number; ebitda: number; withRev: number; ids: string[] }
 export const emptyAgg = (): Agg => ({ n: 0, revenue: 0, employees: 0, ai: 0, ebitda: 0, withRev: 0, ids: [] });
@@ -110,7 +113,7 @@ export function addTo(a: Agg, p: PortCo) {
   a.ids.push(p.id);
   if (p.rev.usd != null) { a.revenue += p.rev.usd; a.withRev += 1; }
   if (p.emp.v != null && !p.emp.estimated) a.employees += p.emp.v;
-  if (p.lev !== "passive") {
+  if (p.counted) {
     a.ai += aiBase(p);
     a.ebitda += p.ai.sized ? p.ai.ebitda[1] : p.ai.imputed?.ebitda[1] ?? 0;
   }
@@ -194,7 +197,7 @@ export function downloadText(filename: string, text: string, type = "text/csv;ch
 export function portcoCsvRows(d: PeData, list: PortCo[], mvById: Map<string, MicroVertical>) {
   const firmName = new Map(d.firms.map((f) => [f.id, f.name]));
   const head = ["portco_id", "name", "hq_country", "operating_countries", "description", "industry_l1", "vertical_l2", "subvertical_l3", "micro_vertical_l4", "business_model_l5", "classification_rationale",
-    "sponsors", "funds", "stake_types", "stake_pct", "entry_years", "sponsor_leverage", "status", "listed", "ticker",
+    "sponsors", "funds", "stake_types", "stake_pct", "entry_years", "sponsor_leverage", "counted", "status", "listed", "ticker",
     "revenue_usd_m", "revenue_original", "revenue_ccy", "revenue_unit", "revenue_fy", "revenue_basis", "revenue_conf", "employees", "employees_basis",
     "ai_total_low_usd_m", "ai_total_base_usd_m", "ai_total_high_usd_m", "ai_seat_base_usd_m", "ai_api_base_usd_m", "ebitda_base_usd_m", "ai_peer_estimate_base_usd_m", "priority_rank", "confidence", "website", "source_urls"];
   const rows: (string | number | null)[][] = [head];
@@ -202,7 +205,7 @@ export function portcoCsvRows(d: PeData, list: PortCo[], mvById: Map<string, Mic
     const mv = mvById.get(p.mv);
     rows.push([p.id, p.name, p.hq, p.countries.join("; "), p.desc, mv?.l1 ?? "", mv?.l2 ?? "", mv?.l3 ?? "", mv?.name ?? "", p.bm, p.why,
       p.owners.map((o) => firmName.get(o.firm) ?? o.firm).join("; "), p.owners.map((o) => o.fund ?? "").join("; "), p.owners.map((o) => o.stake).join("; "),
-      p.owners.map((o) => (o.pct == null ? "" : o.pct)).join("; "), p.owners.map((o) => o.year ?? "").join("; "), p.lev, p.status, p.listed ? "yes" : "no", p.ticker,
+      p.owners.map((o) => (o.pct == null ? "" : o.pct)).join("; "), p.owners.map((o) => o.year ?? "").join("; "), p.lev, p.counted ? "yes" : "no", p.status, p.listed ? "yes" : "no", p.ticker,
       p.rev.usd == null ? null : Math.round(p.rev.usd * 10) / 10, p.rev.orig, p.rev.ccy, p.rev.unit, p.rev.fy, p.rev.basis ?? null, p.rev.conf ?? null,
       p.emp.v, p.emp.estimated ? "E" : (p.emp.basis ?? null),
       r1(p.ai.total[0]), r1(p.ai.total[1]), r1(p.ai.total[2]), r1(p.ai.seat[1]), r1(p.ai.api[1]), r1(p.ai.ebitda[1]), p.ai.imputed ? r1(p.ai.imputed.total[1]) : null, p.rank, p.conf, p.web,

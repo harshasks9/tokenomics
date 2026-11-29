@@ -85,6 +85,7 @@ export default function PeApp({ dataUrl }: { dataUrl: string }) {
 
       {!["ai", "priorities", "coverage"].includes(tab) && (
         <div className="pe-filters" aria-label="Filters">
+          <label>Scope<select value={f.scope} onChange={set("scope")}><option value="">Counted holdings (default)</option><option value="all">All recorded holdings</option></select></label>
           <label>Search<input type="search" value={f.q} onChange={set("q")} placeholder="Company, fund, sector…" /></label>
           <label>HQ country<select value={f.country} onChange={set("country")}><option value="">All</option>{countries.map((c) => <option key={c} value={c}>{d.countryNames[c] ?? c}</option>)}</select></label>
           <label>PE firm<select value={f.firm} onChange={set("firm")}><option value="">All</option>{[...d.firms].sort((a, b) => a.name.localeCompare(b.name)).map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}</select></label>
@@ -97,7 +98,7 @@ export default function PeApp({ dataUrl }: { dataUrl: string }) {
           <label>Sponsor leverage<select value={f.lev} onChange={set("lev")}><option value="">All</option><option value="control">Control</option><option value="significant">Significant minority</option><option value="passive">Passive minority (not counted)</option></select></label>
           <label>Status<select value={f.status} onChange={set("status")}><option value="">All</option><option value="active">Active</option><option value="exit-announced">Exit announced</option><option value="unverified">Unverified</option></select></label>
           {active && <button type="button" className="pe-btn" onClick={() => setF(EMPTY_FILTERS)}>Clear filters</button>}
-          <span className="pe-small pe-muted" style={{ alignSelf: "center" }}>{list.length} of {d.portcos.length} companies</span>
+          <span className="pe-small pe-muted" style={{ alignSelf: "center" }}>{list.length} of {f.scope === "all" ? d.portcos.length : d.meta.counted} {f.scope === "all" ? "recorded" : "counted"} companies</span>
         </div>
       )}
 

@@ -54,15 +54,36 @@ describe("PE dataset integrity", () => {
   });
 
   it("headline totals are the sum over unique companies", () => {
-    const sum = d.portcos.reduce((a, p) => a + (p.lev === "passive" ? 0 : p.ai.total[1]), 0);
+    const sum = d.portcos.reduce((a, p) => a + (p.counted ? p.ai.total[1] : 0), 0);
     expect(Math.abs(sum - d.meta.totals.ai[1])).toBeLessThan(0.05);
     expect(d.meta.portcos).toBe(d.portcos.length);
   });
 
-  it("keeps passive minority stakes out of priority lists", () => {
+  it("ranks and prioritises counted holdings only", () => {
     const byId = new Map(d.portcos.map((p) => [p.id, p]));
-    for (const id of d.priorities.portcos) expect(byId.get(id)?.lev).not.toBe("passive");
-    for (const l of d.priorities.lighthouses) expect(byId.get(l.pc)?.lev).toBe("control");
+    for (const id of d.priorities.portcos) expect(byId.get(id)?.counted, id).toBe(true);
+    for (const l of d.priorities.lighthouses) {
+      expect(byId.get(l.pc)?.lev).toBe("control");
+      expect(byId.get(l.pc)?.status).toBe("active");
+    }
+  });
+
+  it("counts only confirmed-active, non-passive JAPAC businesses", () => {
+    for (const p of d.portcos) expect(p.counted).toBe(p.status === "active" && p.lev !== "passive" && p.japac);
+    expect(d.meta.counted).toBe(d.portcos.filter((p) => p.counted).length);
+    for (const m of d.mvs) expect(m.stats.n).toBe(d.portcos.filter((p) => p.counted && p.mv === m.id).length);
+  });
+
+  it("never prices a non-Japanese company at the Japanese wage", () => {
+    for (const p of d.portcos) if (p.ai.sized && p.hq !== "JP" && !p.countries.includes("JP")) expect(p.wageCountry, p.name).not.toBe("JP");
+  });
+
+  it("has no two companies sharing a website domain unless they are known platform units", () => {
+    const dom = (u: string | null) => (u ? u.replace(/^https?:\/\/(www\.)?/, "").split("/")[0].toLowerCase() : null);
+    const seen = new Map<string, string[]>();
+    for (const p of d.portcos) { const k = dom(p.web); if (k) seen.set(k, [...(seen.get(k) ?? []), p.name]); }
+    const dups = [...seen.entries()].filter(([k, v]) => v.length > 1 && !["chcp.jp"].includes(k));
+    expect(dups, JSON.stringify(dups)).toEqual([]);
   });
 
   it("priority lists reference real entities and respect their sizes", () => {
@@ -79,8 +100,9 @@ describe("PE dataset integrity", () => {
 
 describe("explorer helpers", () => {
   const mvById = new Map(d.mvs.map((m) => [m.id, m]));
-  it("no filters returns everything", () => {
-    expect(applyFilters(d, EMPTY_FILTERS, mvById).length).toBe(d.portcos.length);
+  it("default scope returns counted holdings; scope=all returns everything", () => {
+    expect(applyFilters(d, EMPTY_FILTERS, mvById).length).toBe(d.meta.counted);
+    expect(applyFilters(d, { ...EMPTY_FILTERS, scope: "all" }, mvById).length).toBe(d.portcos.length);
   });
   it("firm filter returns only that firm's holdings", () => {
     const f = d.firms[0].id;

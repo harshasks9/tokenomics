@@ -2,6 +2,7 @@
 """
 Render public/pe/executive-briefing.md from scripts/pe/briefing.template.md and public/pe/data/pe.json.
 Every number in the briefing is a {{token}} computed here from the dataset, so it can be traced and re-rendered.
+Aggregates use "counted" holdings only: confirmed active, non-passive, JAPAC businesses.
 """
 import json, os, re
 from collections import Counter
@@ -13,6 +14,7 @@ M = {m["id"]: m for m in d["mvs"]}
 P = d["portcos"]
 W = {w["id"]: w["name"] for w in d["workloads"]}
 meta, tot = d["meta"], d["meta"]["totals"]
+C = [p for p in P if p.get("counted")]
 
 
 def usd(v, digits=0):
@@ -24,87 +26,130 @@ def usd(v, digits=0):
 
 
 def base(p):
-    if p["lev"] == "passive":
+    if not p.get("counted"):
         return 0.0
     if p["ai"]["sized"]:
         return p["ai"]["total"][1]
     return (p["ai"].get("imputed") or {"total": [0, 0, 0]})["total"][1]
 
 
-def mv(code):
-    return M[f"MV-{code}"]
+def owns(p, fid):
+    return any(o["firm"] == fid for o in p["owners"])
 
 
-def firm_mv(fid, code):
-    return sum(1 for p in P if p["mv"] == f"MV-{code}" and any(o["firm"] == fid for o in p["owners"]))
-
-
-lev = Counter(p["lev"] for p in P)
+st = meta["status"]
 V = {
-    "asof": meta["asOf"], "firms": meta["firms"], "portcos": f"{meta['portcos']:,}", "exits": meta["exited"], "sources": f"{meta['sources']:,}", "mvs": meta["mvs"],
-    "control": lev["control"], "significant": lev["significant"], "passive": lev["passive"],
-    "sized": meta["sized"], "counted": meta["sizedCounted"], "imputed": tot["imputed"],
+    "asof": meta["asOf"], "firms": meta["firms"], "recorded": f"{meta['portcos']:,}", "exits": meta["exited"], "sources": f"{meta['sources']:,}", "mvs": meta["mvs"],
+    "active": st.get("active", 0), "unverified": st.get("unverified", 0), "exit_ann": st.get("exit-announced", 0),
+    "counted": meta["counted"], "c_control": meta["countedLeverage"].get("control", 0), "c_sig": meta["countedLeverage"].get("significant", 0),
+    "passive": meta["leverage"].get("passive", 0), "nonjapac": meta["nonJapac"],
+    "sized": meta["sizedCounted"], "from_rev_hc": meta["fromRevenueHeadcount"], "imputed": tot["imputed"], "unsized": meta["unsizedCounted"],
+    "imp_share": f"{100 * tot['imputedShare']:.0f}%",
     "with_rev": meta["withRevenue"], "with_emp": meta["withEmployees"],
     "ai_sized_low": usd(tot["ai"][0]), "ai_sized_base": usd(tot["ai"][1]), "ai_sized_high": usd(tot["ai"][2]),
     "ai_adj_low": usd(tot["aiAdj"][0]), "ai_adj_base": usd(tot["aiAdj"][1]), "ai_adj_high": usd(tot["aiAdj"][2]),
-    "eb_adj_base": usd(tot["ebitdaAdj"][1]), "eb_adj_low": usd(tot["ebitdaAdj"][0]), "eb_adj_high": usd(tot["ebitdaAdj"][2]),
-    "seat_base": usd(tot["aiSeat"][1]), "api_base": usd(tot["aiApi"][1]),
+    "eb_sized_base": usd(tot["ebitda"][1]), "eb_adj_base": usd(tot["ebitdaAdj"][1]), "eb_adj_low": usd(tot["ebitdaAdj"][0]), "eb_adj_high": usd(tot["ebitdaAdj"][2]),
     "seat_share": f"{100 * tot['aiSeat'][1] / max(tot['ai'][1], 1e-9):.0f}%",
-    "ai_control": usd(sum(base(p) for p in P if p["lev"] == "control")),
-    "n_jp": sum(1 for p in P if p["hq"] == "JP"), "n_in": sum(1 for p in P if p["hq"] == "IN"), "n_kr": sum(1 for p in P if p["hq"] == "KR"),
-    "n_au": sum(1 for p in P if p["hq"] in ("AU", "NZ")), "n_cn": sum(1 for p in P if p["hq"] in ("CN", "HK", "TW")), "n_sea": sum(1 for p in P if p["hq"] in ("SG", "ID", "MY", "TH", "VN", "PH", "KH")),
-    "unverified": sum(1 for p in P if p["status"] == "unverified"),
+    "ai_control": usd(sum(base(p) for p in C if p["lev"] == "control")),
+    "n_jp": sum(1 for p in C if p["hq"] == "JP"), "n_in": sum(1 for p in C if p["hq"] == "IN"), "n_kr": sum(1 for p in C if p["hq"] == "KR"),
+    "n_au": sum(1 for p in C if p["hq"] in ("AU", "NZ")),
+    "sig_assumed": sum(1 for p in C if p["lev"] == "significant" and not p["listed"] and all((o.get("pct") is None) for o in p["owners"] if o["firm"] in F)),
 }
+live = [m for m in d["mvs"] if m["id"] != "MV-000" and m["stats"]["n"] > 0]
+big = [m for m in live if m["stats"]["nFirms"] >= 10]
+V["mv_10plus"] = len(big)
+V["mv_max_sponsors"] = max((m["stats"]["nFirms"] for m in live), default=0)
 for fid, f in F.items():
     k = fid[2:].lower()
     s = f["stats"]
-    V[f"{k}_n"] = s["nActive"]
-    V[f"{k}_ctrl"] = s["nControl"]
-    V[f"{k}_ai"] = usd(s["aiAdj"][1])
-    V[f"{k}_infl"] = f["influence"]["score"]
-    V[f"{k}_aum"] = f"${f['japacAumUsdBn']}bn" if f.get("japacAumUsdBn") else "n/d"
-for code in [m["id"][3:] for m in d["mvs"] if m["id"] != "MV-000"]:
-    m = mv(code)
-    V[f"mv_{code}_n"] = m["stats"]["n"]
-    V[f"mv_{code}_f"] = m["stats"]["nFirms"]
-    V[f"mv_{code}_c"] = m["stats"]["nCountries"]
-    V[f"mv_{code}_ai"] = usd(m["aiAdj"]["total"][1])
-    V[f"mv_{code}_eb"] = usd(m["aiAdj"]["ebitda"][1])
+    V.update({f"{k}_n": s["nActive"], f"{k}_cap": s["nCaptured"], f"{k}_ctrl": s["nControl"], f"{k}_ai": usd(s["aiAdj"][1]), f"{k}_infl": f["influence"]["score"]})
+for m in live:
+    code = m["id"][3:]
+    V.update({f"mv_{code}_n": m["stats"]["n"], f"mv_{code}_f": m["stats"]["nFirms"], f"mv_{code}_c": m["stats"]["nCountries"], f"mv_{code}_ai": usd(m["aiAdj"]["total"][1]), f"mv_{code}_rank": m["rank"]})
 
-# 10 x 10 (judgement-selected; see template) -------------------------------------------------
-TEN_F = ["F-BAIN", "F-EQT", "F-BX", "F-CARLYLE", "F-TPG", "F-MBK", "F-WARBURG", "F-PEP", "F-INTEGRAL", "F-NAVIS"]
-TEN_M = [("offs", "si", "msp"), ("rcm", "bpo"), ("hosp",), ("eldc",), ("qsr",), ("msme", "vehfin", "hfc"), ("spret", "ecom"), ("bosaas", "prodsw"), ("prec", "auto"), ("staff",)]
-TEN_LABEL = ["IT services, SIers & MSPs", "Healthcare RCM & CX/KPO outsourcing", "Hospital chains", "Elderly & home care", "QSR & restaurant franchises",
-             "Retail, MSME, vehicle & housing lenders", "Specialty retail, D2C & e-commerce", "SME back-office & productivity software", "Precision & automotive components", "Staffing platforms"]
-codes_live = {m["id"][3:] for m in d["mvs"]}
-TEN_M = [tuple(c for c in grp if c in codes_live) for grp in TEN_M]
-cell = lambda fid, grp: sum(1 for p in P if p["mv"][3:] in grp and any(o["firm"] == fid for o in p["owners"]))  # noqa: E731
-rows = ["| Firm | " + " | ".join(TEN_LABEL) + " | Total |", "|---|" + "---:|" * (len(TEN_LABEL) + 1)]
+# ---- firm tiers by confirmed active holdings
+by_active = sorted(d["firms"], key=lambda f: (-f["stats"]["nActive"], f["name"]))
+V["tier_active"] = ", ".join(f"{f['name']} ({f['stats']['nActive']})" for f in by_active[:8])
+by_ctrl = sorted(d["firms"], key=lambda f: (-f["stats"]["nControl"], f["name"]))
+V["tier_control"] = ", ".join(f"{f['name']} ({f['stats']['nControl']})" for f in by_ctrl[:8])
+
+# ---- ten firms = the computed engage ranking
+TEN_F = d["priorities"]["firms"][:10]
+NEXT5 = d["priorities"]["firms"][10:15]
+V["ten_firms"] = ", ".join(F[i]["name"] for i in TEN_F)
+V["next_five"] = ", ".join(F[i]["name"] for i in NEXT5)
+mk = {"JP": "Japan", "KR": "Korea", "IN": "India", "AU": "Australia/NZ", "NZ": "Australia/NZ", "SG": "Southeast Asia", "ID": "Southeast Asia", "MY": "Southeast Asia",
+      "TH": "Southeast Asia", "VN": "Southeast Asia", "PH": "Southeast Asia", "CN": "Greater China", "HK": "Greater China", "TW": "Greater China"}
+cov_rows = ["| Firm | Confirmed active holdings | Of which controlled | Where they are |", "|---|---:|---:|---|"]
 for fid in TEN_F:
-    cs = [cell(fid, g) for g in TEN_M]
+    f = F[fid]
+    mk_c = Counter(mk.get(p["hq"], "Other") for p in C if owns(p, fid))
+    cov_rows.append(f"| {f['name']} | {f['stats']['nActive']} | {f['stats']['nControl']} | " + ", ".join(f"{k} {v}" for k, v in mk_c.most_common(3)) + " |")
+V["ten_coverage"] = "\n".join(cov_rows)
+
+# ---- ten clusters (judgement grouping of the model's top-ranked micro-verticals)
+CLUSTERS = [
+    ("IT services, SIers & MSPs", ("offs", "si", "msp")),
+    ("E-commerce, specialty retail & D2C", ("ecom", "spret")),
+    ("SME back-office & productivity software", ("bosaas", "prodsw")),
+    ("Contract logistics & express", ("3pl", "xpress")),
+    ("QSR & café franchises", ("qsr", "cafe")),
+    ("CX/KPO, healthcare RCM & corporate-services outsourcing", ("bpo", "rcm", "corp")),
+    ("Elderly care & pharmacies", ("eldc", "phar")),
+    ("Hospital chains", ("hosp",)),
+    ("Retail, MSME, housing, vehicle & digital lenders", ("msme", "hfc", "vehfin", "dlend")),
+    ("Automotive components", ("auto",)),
+]
+codes_live = {m["id"][3:] for m in live}
+CLUSTERS = [(lbl, tuple(c for c in grp if c in codes_live)) for lbl, grp in CLUSTERS]
+rank_of = {m["id"][3:]: m["rank"] for m in live}
+V["cluster_list"] = "\n".join(
+    f"{i + 1}. **{lbl}**: {'; '.join(M['MV-' + c]['name'] + f' (#{rank_of[c]})' for c in grp)}."
+    for i, (lbl, grp) in enumerate(CLUSTERS))
+in_clusters = {c for _, g in CLUSTERS for c in g}
+skipped = [m for m in live[:25] if m["id"][3:] not in in_clusters]
+V["cluster_skipped"] = "; ".join(f"{m['name']} (#{m['rank']}, {m['stats']['n']} companies, {m['stats']['nCountries']} countr{'y' if m['stats']['nCountries'] == 1 else 'ies'})" for m in skipped) or "none"
+cell = lambda fid, grp: sum(1 for p in C if p["mv"][3:] in grp and owns(p, fid))  # noqa: E731
+rows = ["| Firm | " + " | ".join(lbl for lbl, _ in CLUSTERS) + " | Total |", "|---|" + "---:|" * (len(CLUSTERS) + 1)]
+for fid in TEN_F:
+    cs = [cell(fid, g) for _, g in CLUSTERS]
     rows.append(f"| {F[fid]['name']} | " + " | ".join(str(c) if c else "·" for c in cs) + f" | {sum(cs)} |")
-colt = [sum(1 for p in P if p["mv"][3:] in g) for g in TEN_M]
-rows.append("| *All 40 firms* | " + " | ".join(str(c) for c in colt) + " | |")
+colt = [sum(1 for p in C if p["mv"][3:] in g) for _, g in CLUSTERS]
+rows.append("| *All 40 firms (companies counted once)* | " + " | ".join(str(c) for c in colt) + f" | {sum(colt)} |")
 V["ten_matrix"] = "\n".join(rows)
-inter = [p for p in P if p["lev"] != "passive" and any(p["mv"][3:] in g for g in TEN_M) and any(o["firm"] in TEN_F for o in p["owners"])]
-union = [p for p in P if p["lev"] != "passive" and (any(p["mv"][3:] in g for g in TEN_M) or any(o["firm"] in TEN_F for o in p["owners"]))]
-inmv = [p for p in P if p["lev"] != "passive" and any(p["mv"][3:] in g for g in TEN_M)]
+inmv = [p for p in C if any(p["mv"][3:] in g for _, g in CLUSTERS)]
+inter = [p for p in inmv if any(owns(p, f) for f in TEN_F)]
+union = [p for p in C if p in inmv or any(owns(p, f) for f in TEN_F)]
 V.update({"ten_inter_n": len(inter), "ten_inter_ai": usd(sum(base(p) for p in inter)), "ten_union_n": len(union), "ten_union_ai": usd(sum(base(p) for p in union)),
           "ten_mv_n": len(inmv), "ten_mv_ai": usd(sum(base(p) for p in inmv)),
           "ten_mv_sponsors": len({o["firm"] for p in inmv for o in p["owners"] if o["firm"] in F})})
 
-# tables ------------------------------------------------------------------------------------
+
+# ---- tables
 def firm_table():
-    rows = ["| Firm | Active JAPAC holdings | Control | Employees (disclosed) | AI base/yr (incl. est.) | Influence | JAPAC AUM (USD, where disclosed) |", "|---|---:|---:|---:|---:|---:|---:|"]
+    rows = ["| Firm | Holdings captured (all statuses) | Confirmed active, non-passive | Of which controlled | Employees (disclosed) | AI exposure, base/yr (whole companies, incl. est.) | Demonstrated influence |",
+            "|---|---:|---:|---:|---:|---:|---:|"]
     for f in sorted(d["firms"], key=lambda f: -f["stats"]["aiAdj"][1])[:15]:
         s = f["stats"]
-        rows.append(f"| {f['name']} | {s['nActive']} | {s['nControl']} | {s['employeesGross']:,} | {usd(s['aiAdj'][1])} | {f['influence']['score']} | {('$' + str(f['japacAumUsdBn']) + 'bn') if f.get('japacAumUsdBn') and f['ranks']['aum'] else 'n/d'} |")
+        emp = sum((p["emp"]["v"] or 0) for p in C if owns(p, f["id"]) and not p["emp"].get("estimated"))
+        rows.append(f"| {f['name']} | {s['nCaptured']} | {s['nActive']} | {s['nControl']} | {int(emp):,} | {usd(s['aiAdj'][1])} | {f['influence']['score']} |")
+    return "\n".join(rows)
+
+
+def aum_table():
+    rows = ["| Firm | JAPAC AUM (USD) | Definition, as disclosed | As of |", "|---|---:|---|---|"]
+    fs = sorted([f for f in d["firms"] if f.get("japacAumUsdBn")], key=lambda f: -(f["japacAumUsdBn"] or 0))
+    for f in fs:
+        note = (f["japacAum"].get("definition") or "").replace("|", "/")
+        note = note[:150] + ("…" if len(note) > 150 else "")
+        flag = " *(not ranked: not an AUM figure)*" if f.get("aumRankNote") else ""
+        rows.append(f"| {f['name']} | ${f['japacAumUsdBn']}bn{flag} | {note} | {f['japacAum'].get('asOf') or '—'} |")
     return "\n".join(rows)
 
 
 def conc_table():
-    rows = ["| Micro-vertical | Companies | Sponsors | Countries | Most active sponsors |", "|---|---:|---:|---:|---|"]
-    for m in sorted([m for m in d["mvs"] if m["id"] != "MV-000"], key=lambda m: (-m["stats"]["nFirms"], -m["stats"]["n"]))[:15]:
+    rows = ["| Micro-vertical | Confirmed companies | Sponsors | Countries | Most active sponsors |", "|---|---:|---:|---:|---|"]
+    for m in sorted(live, key=lambda m: (-m["stats"]["nFirms"], -m["stats"]["n"]))[:15]:
         top = sorted(m["stats"]["firms"].items(), key=lambda x: -x[1])[:4]
         rows.append(f"| {m['name']} | {m['stats']['n']} | {m['stats']['nFirms']} | {m['stats']['nCountries']} | " + ", ".join(f"{F[k]['name']} ({v})" for k, v in top if k in F) + " |")
     return "\n".join(rows)
@@ -113,27 +158,26 @@ def conc_table():
 def platform_list():
     out = []
     for f in d["firms"]:
-        c = Counter(p["mv"] for p in P if any(o["firm"] == f["id"] for o in p["owners"]))
+        c = Counter(p["mv"] for p in C if owns(p, f["id"]))
         for mid, n in c.items():
             if n >= 3 and mid != "MV-000":
-                out.append((n, f["name"], M[mid]["name"]))
-    out.sort(key=lambda x: (-x[0], x[1]))
-    return "\n".join(f"- **{name}** — {n} companies in *{mvn.lower()}*" for n, name, mvn in out[:16])
+                ctrl = sum(1 for p in C if p["mv"] == mid and any(o["firm"] == f["id"] and o["stake"] in ("majority", "co-control") for o in p["owners"]))
+                out.append((n, ctrl, f["name"], M[mid]["name"]))
+    out.sort(key=lambda x: (-x[0], x[2]))
+    return "\n".join(f"- **{name}**: {n} confirmed holdings in *{mvn}* ({ctrl} controlled)" for n, ctrl, name, mvn in out[:16])
 
 
 def ai_table():
-    rows = ["| # | Micro-vertical | Cos / sponsors | AI base/yr (incl. est.) | EBITDA base/yr | Repeatability | Feasibility | Lead workloads |", "|---:|---|---:|---:|---:|---:|---:|---|"]
-    for m in d["mvs"][:20]:
-        if m["id"] == "MV-000":
-            continue
-        rows.append(f"| {m['rank']} | {m['name']} | {m['stats']['n']} / {m['stats']['nFirms']} | {usd(m['aiAdj']['total'][1])} | {usd(m['aiAdj']['ebitda'][1])} | {m['scores']['repeat']} | {m['scores']['feas']} | {', '.join(W[w] for w in m['ai']['top'][:2])} |")
+    rows = ["| # | Micro-vertical | Cos / sponsors | AI base/yr (incl. est.) | Of which estimated | Repeatability | Feasibility | Lead workloads |", "|---:|---|---:|---:|---:|---:|---:|---|"]
+    for m in live[:20]:
+        rows.append(f"| {m['rank']} | {m['name']} | {m['stats']['n']} / {m['stats']['nFirms']} | {usd(m['aiAdj']['total'][1])} | {100 * m['aiAdj']['imputedShare']:.0f}% | {m['scores']['repeat']} | {m['scores']['feas']} | {', '.join(W[w] for w in m['ai']['top'][:2])} |")
     return "\n".join(rows)
 
 
 def workload_table():
     agg = {}
-    for p in P:
-        if p["lev"] == "passive" or not p["ai"]["sized"]:
+    for p in C:
+        if not p["ai"]["sized"]:
             continue
         for ln in p["ai"]["lines"]:
             a = agg.setdefault(ln["w"], [0.0, 0.0, 0.0])
@@ -145,17 +189,31 @@ def workload_table():
     return "\n".join(rows)
 
 
+FIRST_WAVE = ("offs", "si", "msp", "ecom", "spret")
+
+
 def lighthouse_table():
-    rows = ["| Company | HQ | Controlling sponsor | Micro-vertical | Why |", "|---|---|---|---|---|"]
-    for l in d["priorities"]["lighthouses"][:12]:
-        p = next(x for x in P if x["id"] == l["pc"])
-        ctrl = next((F[o["firm"]]["name"] for o in p["owners"] if o["firm"] in F and o["stake"] in ("majority", "co-control")), "—")
-        why = l["why"].split(";", 1)[1].strip() if ";" in l["why"] else l["why"]
-        rows.append(f"| {p['name']} | {p['hq']} | {ctrl} | {M[p['mv']]['name']} | {why} |")
+    cand = [p for p in C if p["mv"][3:] in FIRST_WAVE and p["status"] == "active" and p["rank"]
+            and any(o["firm"] in F and o["stake"] in ("majority", "co-control") for o in p["owners"])]
+    cand.sort(key=lambda p: p["rank"])
+    rows = ["| Company | HQ | Controlling sponsor | Micro-vertical | AI base/yr | Public AI/cloud evidence |", "|---|---|---|---|---:|---|"]
+    seen = Counter()
+    for p in cand:
+        mvid = p["mv"]
+        if seen[mvid] >= 3:
+            continue
+        seen[mvid] += 1
+        ctrl = next(F[o["firm"]]["name"] for o in p["owners"] if o["firm"] in F and o["stake"] in ("majority", "co-control"))
+        ev = "yes" if (p["cloud"] or any(re.search(r"\b(ai|artificial intelligence|machine learning|generative|llm|cloud|automation|data science)\b", s["text"], re.I) for s in p["aiSignals"])) else "—"
+        aiv = usd(p["ai"]["total"][1]) if p["ai"]["sized"] else f"~{usd(base(p))} (E)"
+        rows.append(f"| {p['name']} | {p['hq']} | {ctrl} | {M[mvid]['name']} | {aiv} | {ev} |")
+        if len(rows) >= 12:
+            break
     return "\n".join(rows)
 
 
-V.update({"firm_table": firm_table(), "conc_table": conc_table(), "platforms": platform_list(), "ai_table": ai_table(), "workload_table": workload_table(), "lighthouse_table": lighthouse_table()})
+V.update({"firm_table": firm_table(), "aum_table": aum_table(), "conc_table": conc_table(), "platforms": platform_list(), "ai_table": ai_table(),
+          "workload_table": workload_table(), "lighthouse_table": lighthouse_table()})
 
 tpl = open(os.path.join(ROOT, "scripts", "pe", "briefing.template.md"), encoding="utf-8").read()
 missing = set()

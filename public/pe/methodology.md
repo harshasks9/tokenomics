@@ -33,6 +33,14 @@ A company is included when **all** of these hold:
 - **exit-announced:** a sale has been signed but has not yet closed.
 - **unverified:** a deal was signed or reported, but no closing or recent confirmation was found. These records stay visible and filterable rather than being silently counted.
 
+**What is counted.** Every total, score, matrix cell and priority list uses **counted holdings** only. A counted holding is:
+
+- confirmed **active**;
+- not a **passive** minority stake (see *Sponsor leverage*);
+- a **JAPAC business**: headquartered in JAPAC or with JAPAC operations on record.
+
+Unverified and sale-announced holdings, passive stakes, and businesses held through an Asia fund with no JAPAC operations stay in the dataset. They are flagged but not counted. The dashboard's *Status* and *Sponsor leverage* filters show them.
+
 **Exclusions.** Exited investments are kept in a **separate dataset** and never counted as active. Also excluded:
 
 - real-estate property
@@ -60,7 +68,12 @@ Confidence (high / medium / low) is attached to each company record and each fin
 - **Medium:** a credible secondary source, or a figure more than two years old.
 - **Low:** a single weak source.
 
-**A limitation in this edition.** The research agents could not open web pages directly from this environment; firm websites failed DNS resolution, even after the network policy was widened. Facts were therefore taken from **search-engine extracts of the cited pages**, not full page reads. Treat "D" as "a primary source says this" rather than "read in full", and spot-check material figures before external use.
+**Provenance.** Most records were built by fetching the cited pages directly: firm portfolio pages and their data feeds, press releases, company profile pages, exchange filings (TDnet/EDINET, DART, BSE/NSE pages) and PDFs.
+
+- **First-pass search extracts.** Some first-pass records (the thinnest firms before their re-runs, and the 10 KKR holdings) rest on search-engine extracts of the cited pages rather than full reads. Each batch's method is logged in `src/lib/pe/build/audit.json`.
+- **Weaker sources.** Some sources are news-aggregator redirect links (Google News) or Wikipedia. These are weaker; replace them with publisher or primary URLs before relying on a single record.
+- **Blocked sites.** Sites that block automated access (Blackstone, Carlyle, Affinity, KKR) were not circumvented.
+- **Spot-checks.** An independent review fetched 20 sampled records and confirmed ownership for 18. It found no currency or unit errors among the 30 largest revenues.
 
 ## Entity resolution and double counting
 
@@ -89,8 +102,8 @@ Every company carries a **sponsor-leverage tier**, taken as the strongest positi
 | Tier | Rule (E) |
 |---|---|
 | **Control** | A majority or co-control position, or a disclosed stake of 50% or more. |
-| **Significant minority** | A consortium seat, a minority stake in an unlisted company (these normally carry board rights), or a disclosed stake of 10% or more. |
-| **Passive minority** | A stake in a listed company below 10%, or listed with the stake undisclosed. Examples: small stakes in Jio Platforms, Reliance Retail Ventures, Gree. |
+| **Significant minority** | A consortium seat, a disclosed stake of 10% or more, or a minority stake of **undisclosed** size in an unlisted company. The last case is an assumption (A) that such stakes normally carry board rights; most significant-minority records rest on it. |
+| **Passive minority** | Any disclosed stake below 10% (listed or unlisted), or a listed stake of undisclosed size. Examples: small stakes in Jio Platforms, Reliance Retail Ventures, Gree. |
 
 Passive holdings stay in the dataset, and their AI need is sized for reference. They are **excluded from every total, score and priority list**: a 1–15% shareholder in a listed conglomerate cannot steer its technology choices, and counting those companies would let a handful of giants swamp the analysis.
 
@@ -99,21 +112,21 @@ Passive holdings stay in the dataset, and their AI need is sized for reference. 
 As the brief requires, these are ranked **independently**:
 
 1. **Regional AUM.** JAPAC-specific disclosures only. Firms that do not disclose one are left unranked; global AUM is never used as a proxy.
-2. **Active JAPAC holdings captured.**
+2. **Counted holdings** (confirmed active, non-passive, JAPAC). Holdings captured in all statuses are shown alongside.
 3. **Holdings revenue,** ownership-adjusted where possible.
 4. **Holdings employees,** disclosed or reported only.
-5. **Operating influence,** 0–100, built from:
-   - share of holdings that are control positions (30);
-   - a JAPAC operating / value-creation team on record (20);
+5. **Demonstrated (public) influence,** 0–100, built from:
+   - share of counted holdings that are control positions (30);
+   - an operating / value-creation team on record, in any region (20);
    - digital or AI value-creation programmes on record (up to 20);
    - group purchasing on record (10);
    - portfolio scale (up to 20, log-scaled).
 
-   **Absence of public evidence scores zero.** A firm may have capabilities it does not publicise. The score measures *demonstrated* ability to move technology decisions across a portfolio, and it **does not assume any firm can mandate adoption**.
+   **This is an index of public evidence.** Absence of public evidence scores zero, so a firm that does not publicise a capability is under-scored. Portfolio scale also depends on how completely its holdings were captured. Read it as *demonstrated* ability to move technology decisions across a portfolio. It **does not assume any firm can mandate adoption**.
 
 The **engage rank** used for prioritisation blends four inputs:
 
-- 40% the AI opportunity in the firm's holdings
+- 40% the AI opportunity in the firm's counted holdings (whole-company exposure, incl. peer estimates)
 - 30% influence
 - 20% holdings in the top-25 micro-verticals
 - 10% recent investment momentum (entries since 2023)
@@ -172,7 +185,7 @@ Seat-based workloads (knowledge-worker assistants, developer tools) are sized fr
 |---|---|
 | Employees | Company disclosure or press (D/R). When only revenue is known, revenue ÷ a revenue-per-employee benchmark for the workload profile (E, flagged). Companies with neither are counted but **not sized**. |
 | People per function | Workload profile × employees (A). The profiles are listed in the *assumptions* sheet. |
-| Loaded cost | Country average wage (cited, in the *assumptions* sheet) × 1.25 on-cost × a function premium (A). |
+| Loaded cost | Wage of the **delivery country** (cited, in the *assumptions* sheet) × 1.25 on-cost × a function premium (A). The delivery country is the headquarters for domestic businesses. Offshore BPO and IT-services firms use their lowest-wage JAPAC operating country, or India if none is recorded. A non-Japanese company is never priced at the Japanese wage. Companies with no applicable wage are left unsized. Seat-price discounts follow the same country. |
 | Share of tasks AI can take | By workload, low/base/high (A). Deliberately conservative relative to published productivity studies. |
 | Adoption at maturity | 25% / 45% / 65% of the eligible process by about year 3 of a 4–6-year hold (A). |
 | Consumption ratio | 12–18% of the labour value addressed (A). This is anchored on published per-resolution AI-agent prices (about $1–2) against a loaded human cost of $3–15 per contact across JAPAC. |
@@ -180,13 +193,19 @@ Seat-based workloads (knowledge-worker assistants, developer tools) are sized fr
 
 Low and high scenarios move the task share and adoption together, so the range brackets genuine uncertainty rather than a single point. Implementation complexity, data requirements, regulatory constraints and time to production are recorded per workload. The *workload-sizing* sheet shows, for every company, the people in scope, today's process cost, and the AI spend and EBITDA effect for each workload.
 
-**Coverage adjustment (E).** Many private companies publish neither revenue nor headcount, so they cannot be sized from their own data. Left at zero, they would push data-poor micro-verticals down every ranking, whatever their real size. Each such company (control or significant-minority sponsor only) therefore carries the **median** AI figures of sized peers. The peer group is chosen in this order:
+**Coverage adjustment (E).** Many private companies publish neither revenue nor headcount, so they cannot be sized from their own data. Left at zero, they would push data-poor micro-verticals down every ranking, whatever their real size.
 
-1. its micro-vertical, if it has at least 3 sized peers;
-2. otherwise its vertical, if it has at least 4;
-3. otherwise its workload profile, if it has at least 5.
+Each such counted company therefore carries the **40th percentile** of the AI figures of sized peers. The peer group is:
 
-The dashboard shows both figures: *sized* (bottom-up, the company's own scale) and *incl. peer estimates*. Rankings use the latter. Medians, not means, keep a few large companies from setting the level for everyone.
+1. its micro-vertical, if it has at least 5 sized peers;
+2. otherwise companies in the same vertical *and* workload profile, if there are at least 8.
+
+Otherwise the company stays unsized.
+
+- **Why the 40th percentile.** Companies that publish their scale tend to be the larger ones, so a median of disclosers is biased upward. The 40th percentile offsets that.
+- **No wider fallback.** There is deliberately no profile-wide fallback, which would price, for example, advertising agencies as contact centres.
+
+The dashboard shows both figures: *sized* (bottom-up, from the company's own scale) and *incl. peer estimates*, with each micro-vertical's estimated share. Rankings use the latter.
 
 **How to read the totals.** The AI figures are an **annual run-rate at maturity across all vendors**, covering only the companies in this dataset. They are not a single vendor's revenue, not a year-one number, and not extrapolated to companies we did not find.
 
@@ -207,11 +226,11 @@ Each score is a percentile within the taxonomy.
 - 35% AI opportunity percentile
 - 20% sponsor influence
 - 20% micro-vertical repeatability
-- 10% public AI or cloud evidence
-- 10% a controlling sponsor in the universe
+- 10% public AI or cloud evidence: a recorded signal that actually mentions AI, automation, data science or a cloud provider. Generic "technology" language does not count.
+- 10% sponsor leverage (control 100%, significant minority 50%)
 - 5% data confidence
 
-Unverified holdings are discounted to 60%, and exit-announced holdings to 30%.
+Only counted holdings are ranked. Companies carried on a peer estimate rather than their own scale are discounted by 20%.
 
 **Lighthouses (top 20).** These are taken from the top of the company ranking, with three conditions:
 
@@ -228,9 +247,10 @@ Every weight above is a judgement. The Excel workbook holds all the inputs, so t
 - **Firm coverage.** 40 firms, not 100–150. Several firms have far fewer holdings captured than they own, and the Coverage tab says which.
 - **Financials.** Private Japanese, Korean and Indian companies often do not publish revenue or headcount. EBITDA and current valuations are almost never public and are not shown.
 - **Ownership percentages** are rarely disclosed for consortium and minority deals.
+- **Revenue comparability.** A few revenue figures are partial-year (WuXi Clinical, nine months), older than FY2024 (each record shows its fiscal year), or include investment income (Kyobo Life). Two were removed as not being revenue: Tessolve's equalled the investment amount, and Smart Score's was a forecast.
 - **Executives.** CIO, CTO and transformation leaders are captured only where companies or reputable press name them publicly.
 - **Cloud and AI usage** is captured only where publicly evidenced. Absence on this site is not evidence of absence.
-- **Mainland China** holdings are included for completeness. A hyperscaler GTM should treat them separately, given market-access constraints.
+- **Mainland China** holdings are included for completeness. A vendor's GTM should treat them separately, given market-access constraints.
 
 ## Reproducing the dataset
 

@@ -83,7 +83,7 @@
    ]
   },
   {
-   "key": "rigaku",
+   "key": "リガク",
    "a": "Rigaku Holdings",
    "b": "Rigaku Holdings",
    "batches": [
@@ -110,7 +110,7 @@
    ]
   },
   {
-   "key": "waste services",
+   "key": "wsg",
    "a": "Waste Services Group",
    "b": "Waste Services Group",
    "batches": [
@@ -155,7 +155,7 @@
    ]
   },
   {
-   "key": "australian venue",
+   "key": "avc",
    "a": "Australian Venue Co.",
    "b": "Australian Venue Co",
    "batches": [
@@ -173,7 +173,7 @@
    ]
   },
   {
-   "key": "belle fashion",
+   "key": "belle international belle fashion",
    "a": "Belle International / Belle Fashion Group",
    "b": "Belle International / Belle Fashion Group",
    "batches": [
@@ -182,7 +182,7 @@
    ]
   },
   {
-   "key": "kmc",
+   "key": "kmc solutions",
    "a": "KMC Solutions",
    "b": "KMC Solutions",
    "batches": [
@@ -191,7 +191,7 @@
    ]
   },
   {
-   "key": "pt goto gojek tokopedia",
+   "key": "gojek",
    "a": "GoTo Gojek Tokopedia",
    "b": "GoTo Group",
    "batches": [
@@ -218,7 +218,7 @@
    ]
   },
   {
-   "key": "롯데카드",
+   "key": "lotte card",
    "a": "Lotte Card",
    "b": "Lotte Card",
    "batches": [
@@ -227,7 +227,7 @@
    ]
   },
   {
-   "key": "골프존카운티",
+   "key": "golfzon county",
    "a": "Golfzon County",
    "b": "Golfzon County",
    "batches": [
@@ -254,7 +254,7 @@
    ]
   },
   {
-   "key": "korea zinc",
+   "key": "고려아연",
    "a": "Korea Zinc",
    "b": "Korea Zinc",
    "batches": [
@@ -290,7 +290,7 @@
    ]
   },
   {
-   "key": "jwb",
+   "key": "japan wellbeing",
    "a": "Japan Wellbeing Corp",
    "b": "Japan Wellbeing Corp",
    "batches": [
@@ -314,6 +314,15 @@
    "batches": [
     "B16",
     "B3"
+   ]
+  },
+  {
+   "key": "smart score",
+   "a": "SMARTSCORE",
+   "b": "Smart Score",
+   "batches": [
+    "B16",
+    "B14"
    ]
   },
   {
@@ -368,6 +377,15 @@
    "batches": [
     "B17",
     "B15"
+   ]
+  },
+  {
+   "key": "quest global services",
+   "a": "Quest Global Services Pte Ltd",
+   "b": "Quest Global",
+   "batches": [
+    "B17",
+    "B13"
    ]
   },
   {
@@ -443,7 +461,7 @@
    ]
   },
   {
-   "key": "pharmeasy",
+   "key": "api",
    "a": "API Holdings Ltd (PharmEasy)",
    "b": "API Holdings (PharmEasy)",
    "batches": [
@@ -454,6 +472,13 @@
  ],
  "warnings": [
   "dropped by override: Crown Resorts",
+  "dropped by override: INFINIUM HOLDINGS, INC.",
+  "dropped by override: Twelve™",
+  "dropped by override: eNRG Tampere Holding Oy",
+  "enrichment E3: no company for key 'enrg tampere oy'",
+  "enrichment E3: no company for key 'infinium'",
+  "enrichment E3: no company for key 'twelvetm'",
+  "owner F-ADVENT removed from Japan Wellbeing Corp by override",
   "unclassified: AirPower Technologies (residual clean-energy assets) (airpower technologies)",
   "unclassified: CUE Group (cue)",
   "unclassified: Embio Ltd (embio)",
@@ -815,7 +840,6 @@
   "enewill",
   "eng kong",
   "enito",
-  "enrg tampere oy",
   "epack durable",
   "eps",
   "eruditus",
@@ -964,7 +988,6 @@
   "indomaret",
   "indosat ooredoo hutchison",
   "indostar capital finance",
-  "infinium",
   "infomedia",
   "inforich",
   "innovalues",
@@ -1265,7 +1288,6 @@
   "quality first",
   "quantios",
   "quantiphi",
-  "quest global",
   "quest global services",
   "quo card",
   "r systems international",
@@ -1362,7 +1384,6 @@
   "slater gordon",
   "slayback pharma",
   "sleep",
-  "smart score",
   "smartscore",
   "smartshift logistics solutions",
   "snow peak",
@@ -1459,7 +1480,6 @@
   "tryt",
   "tsa riley",
   "tsubaki nakashima",
-  "twelvetm",
   "twosvge",
   "tynor orthotics",
   "ubase",
