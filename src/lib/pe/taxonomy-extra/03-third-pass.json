@@ -1,0 +1,1298 @@
+{
+ "new_mvs": {
+  "c3_biopharma": [
+   "Healthcare",
+   "Pharmaceuticals",
+   "Innovative drugs",
+   "Innovative biopharma & clinical-stage drug developers",
+   "P-LS",
+   3,
+   5,
+   3,
+   "Research-based pharma and biotech companies whose value rests on proprietary pipelines of small-molecule, biologic or novel-formulation drugs (oncology, CNS, autoimmune, cardiometabolic), from clinical-stage developers to integrated R&D-to-commercial groups.",
+   "Industry-specific agentic workflows for discovery and clinical development (literature/target mining, protocol and study-report drafting), document-intensive regulatory-submission (IND/CTD) workflows, and medical-affairs knowledge-worker productivity."
+  ],
+  "c3_animalh": [
+   "Healthcare",
+   "Pharmaceuticals",
+   "Animal health",
+   "Animal-health pharmaceuticals & veterinary APIs",
+   "P-LS",
+   4,
+   4,
+   2,
+   "Makers of veterinary formulations, vaccines, feed additives and APIs for livestock, poultry and companion animals, sold through distributors and veterinarians.",
+   "Multi-country registration-dossier document workflows, field-sales & marketing copilots for vets and farmers, and demand-planning supply-chain AI."
+  ],
+  "c3_lab": [
+   "Healthcare",
+   "Healthcare services",
+   "Diagnostics",
+   "Clinical laboratory & pathology networks",
+   "P-HCP",
+   5,
+   4,
+   3,
+   "Independent clinical-laboratory and pathology operators running hub-and-spoke testing labs, collection networks and specimen logistics for hospitals, clinics and consumers.",
+   "AI-assisted result-reporting and lab-operations agentic workflows, test-requisition and billing document workflows, and customer-service / voice AI for physicians and patients."
+  ],
+  "c3_semidev": [
+   "Technology",
+   "Semiconductors",
+   "Semiconductor devices",
+   "Memory & semiconductor device manufacturers (IDMs)",
+   "P-MFG",
+   3,
+   3,
+   4,
+   "Integrated device makers that design and fabricate memory (NAND/DRAM) or other semiconductor devices, and SSDs, in their own fabs.",
+   "Fab yield and process-control agentic workflows (defect classification, recipe tuning), SDLC for controller firmware and design flows, and supply-chain & demand planning for capacity and inventory."
+  ],
+  "c3_aero": [
+   "Industrials",
+   "Aerospace",
+   "Aerostructures & interiors",
+   "Aerostructures, aircraft components & cabin-interiors manufacturing",
+   "P-MFG",
+   3,
+   4,
+   3,
+   "Build-to-print and design-and-build suppliers of aircraft structural parts, honeycomb panels, galleys, lavatories and seats to airframers and airlines, often with related MRO.",
+   "Document-intensive quality and certification workflows (first-article inspection, airworthiness conformity paperwork), engineering knowledge-worker copilots for design changes and bids, and supply-chain & operations planning for long-cycle programmes."
+  ],
+  "c3_fire": [
+   "Industrials",
+   "Building systems",
+   "Fire & life safety",
+   "Fire-protection equipment & life-safety services",
+   "P-FIELD",
+   4,
+   4,
+   2,
+   "Makers and installers of fire extinguishers, suppression, sprinkler and alarm systems and fire vehicles that earn recurring revenue from statutory inspection, testing and maintenance.",
+   "Field-service scheduling and inspection-report document workflows, system-design and estimating agentic workflows for tenders, and customer-service automation for compliance renewals."
+  ],
+  "c3_rentg": [
+   "Financial services",
+   "Insurance",
+   "Credit & rent guarantees",
+   "Rent-guarantee & credit-guarantee providers",
+   "P-INS",
+   4,
+   4,
+   3,
+   "Companies that guarantee residential rent (or trade receivables) for landlords, letting agents and sellers in return for fees, then screen applicants and collect arrears.",
+   "Document-intensive applicant-screening workflows, voice AI / contact-centre automation for arrears collection, and agentic credit-risk scoring of applicants."
+  ],
+  "c3_eqfin": [
+   "Financial services",
+   "Leasing",
+   "Equipment finance",
+   "Equipment leasing & captive commercial asset finance",
+   "P-FS",
+   4,
+   4,
+   3,
+   "Lessors and captive finance companies funding commercial vehicles, industrial machinery and medical equipment through finance leases, instalment loans and sale-leasebacks to businesses and institutions.",
+   "Credit-memo and lease-documentation document workflows, asset-risk and residual-value agentic workflows, and collections plus dealer/vendor service via contact-centre automation."
+  ],
+  "c3_util": [
+   "Energy & infrastructure",
+   "Energy",
+   "Utilities & power generation",
+   "Gas distribution utilities & renewable power producers",
+   "P-INFRA",
+   3,
+   5,
+   3,
+   "Owners and operators of city-gas distribution networks and grid-connected hydro, solar and other power plants selling under concessions or long-term offtake agreements.",
+   "Predictive-maintenance and asset-operations agentic workflows, customer-service / voice AI for connection and billing enquiries, and regulatory and PPA document-intensive workflows."
+  ],
+  "c3_agtrade": [
+   "Consumer",
+   "Food & beverage",
+   "Agri-commodities",
+   "Agricultural commodity origination, processing & trading",
+   "P-LOG",
+   4,
+   3,
+   3,
+   "Merchants that originate grains, oilseeds, sugar, rice and other soft commodities from farmers, process them (crushing, milling) and trade and ship them to food, feed and industrial buyers.",
+   "Supply chain & operations agentic workflows (origination forecasting, freight and inventory optimisation), trade-document workflows (contracts, letters of credit, bills of lading), and trading-desk knowledge-worker productivity."
+  ],
+  "c3_stream": [
+   "Media & telecom",
+   "Digital media",
+   "Streaming & content platforms",
+   "Online video-streaming & digital-content platforms",
+   "P-TMT",
+   4,
+   3,
+   5,
+   "Consumer internet platforms distributing long-form video, short video and local-language news content, monetised through subscriptions, advertising and content licensing.",
+   "AI subtitling, dubbing and localisation content workflows, recommendation and ad-sales sales & marketing, and member customer-service automation."
+  ],
+  "c3_vfx": [
+   "Media & telecom",
+   "Media production services",
+   "VFX & post-production",
+   "VFX, animation & post-production services",
+   "P-ITS",
+   4,
+   1,
+   4,
+   "Studios providing visual effects, animation, post-production and media-technology services to film, streaming and advertising producers, typically with large offshore artist teams.",
+   "Generative-AI production pipelines (rotoscoping, compositing, previs) as industry-specific agentic workflows, SDLC for pipeline tooling, and bid and production-scheduling knowledge-worker productivity."
+  ],
+  "c3_share": [
+   "Consumer",
+   "Consumer services",
+   "Shared-asset rental",
+   "Shared micromobility & device-sharing networks",
+   "P-FIELD",
+   4,
+   3,
+   4,
+   "App-based operators of public networks of shared e-scooters, e-bikes, power banks and similar assets, with field teams handling charging, rebalancing and maintenance under venue or city partnerships.",
+   "Supply chain & operations agentic workflows (demand forecasting, rebalancing and charging-route optimisation), customer-service automation for rentals and refunds, and venue/city-partner sales & marketing."
+  ]
+ },
+ "classify": {
+  "meril": [
+   "meddev",
+   "Diversified medtech maker (B2B, global)",
+   "Indian medtech platform in structural-heart, orthopaedic and endo-surgery devices, plus a diagnostics arm.",
+   [
+    "lsinst"
+   ]
+  ],
+  "adk": [
+   "salesm",
+   "Full-service advertising agency + anime IP (B2B)",
+   "Japanese advertising/marketing services group (Asatsu-DK) with a material anime and content-IP business.",
+   [
+    "ent"
+   ]
+  ],
+  "emberpoint": [
+   "prodsw",
+   "E-mail delivery & marketing SaaS (subscription)",
+   "Japan's largest e-mail delivery/marketing software vendor; sits with CRM and enterprise-messaging software.",
+   []
+  ],
+  "finetoday": [
+   "beauty",
+   "Mass personal-care FMCG brands (B2C)",
+   "Hair, skin and body-care brands carved out of Shiseido.",
+   []
+  ],
+  "enito": [
+   "match",
+   "Online dating apps (B2C subscription)",
+   "Holding company of the 'with' and 'Omiai' dating/matchmaking apps.",
+   []
+  ],
+  "evident": [
+   "inst",
+   "Microscope & NDT instrument maker (B2B, global)",
+   "Olympus carve-out making optical microscopes and non-destructive-testing equipment; life-science microscopy is a material second line.",
+   [
+    "lsinst"
+   ]
+  ],
+  "mcj": [
+   "cebrand",
+   "PC & monitor brands with own retail (B2C)",
+   "Japanese PC and IT-products group (own-brand PCs and peripherals); nearest code is consumer-electronics brands.",
+   []
+  ],
+  "idaj": [
+   "si",
+   "CAE software reseller & engineering SI (B2B)",
+   "Distributes and integrates MBD/CAE simulation software (e.g. Simcenter STAR-CCM+) for Japanese manufacturers.",
+   []
+  ],
+  "impact": [
+   "salesm",
+   "Field marketing & in-store promotion outsourcing (B2B)",
+   "Retail field-marketing and in-store sales-promotion services group.",
+   []
+  ],
+  "inforich": [
+   "c3_share",
+   "Power-bank sharing network (B2C, venue partners)",
+   "Operates the ChargeSPOT mobile-battery sharing network.",
+   []
+  ],
+  "baudroie": [
+   "si",
+   "Network & IT-infrastructure integrator (B2B)",
+   "Japanese network integration and IT-infrastructure engineering services.",
+   []
+  ],
+  "esol": [
+   "si",
+   "Embedded RTOS products + engineering services (B2B)",
+   "Real-time OS (eMCOS) and embedded software platforms for automotive and industrial devices; existing code covers embedded software.",
+   []
+  ],
+  "gong cha global": [
+   "cafe",
+   "Global bubble-tea franchisor (B2C, master franchise)",
+   "Bubble-tea franchise brand with ~2,200 stores in 33 markets.",
+   []
+  ],
+  "jamco": [
+   "c3_aero",
+   "Aircraft-interiors OEM + MRO (B2B)",
+   "Makes aircraft galleys, lavatories and seats, with an aircraft-maintenance business.",
+   [
+    "aero"
+   ]
+  ],
+  "kioxia": [
+   "c3_semidev",
+   "NAND flash & SSD IDM (B2B)",
+   "Former Toshiba Memory; designs and fabricates NAND flash memory and SSDs.",
+   []
+  ],
+  "kirindo": [
+   "phar",
+   "Drugstore + dispensing-pharmacy chain (B2C)",
+   "Kansai drugstore and dispensing-pharmacy chain.",
+   []
+  ],
+  "linc well": [
+   "hcops",
+   "Tech-enabled clinic-operations support + telehealth software (B2B2C)",
+   "Healthcare DX firm providing clinic-operations IT support plus telemedicine/e-pharmacy SaaS.",
+   [
+    "hcsw"
+   ]
+  ],
+  "mash": [
+   "fash",
+   "Multi-brand women's fashion + beauty retail (B2C)",
+   "Women's apparel brands (gelato pique, SNIDEL, FRAY I.D.) with material beauty and F&B lines.",
+   [
+    "beauty"
+   ]
+  ],
+  "tanabe pharma": [
+   "c3_biopharma",
+   "Integrated research-based pharma (Rx, B2B)",
+   "Integrated ethical-drug company (ex-Mitsubishi Tanabe) carved out of Mitsubishi Chemical, with its own R&D pipeline.",
+   []
+  ],
+  "nihon safety": [
+   "c3_rentg",
+   "Residential rent guarantor (B2B2C, fee-based)",
+   "Japanese residential rent-guarantee company.",
+   []
+  ],
+  "nissin": [
+   "3pl",
+   "International freight forwarding & logistics (B2B)",
+   "International logistics/freight-forwarding group with a small travel business.",
+   []
+  ],
+  "quo card": [
+   "pay",
+   "Prepaid gift-card issuer (B2B2C)",
+   "Issues the QUO Card prepaid gift card.",
+   []
+  ],
+  "red baron": [
+   "autosvc",
+   "Motorcycle dealership & service chain (B2C)",
+   "300+ store motorcycle retail chain with service workshops.",
+   []
+  ],
+  "showa aircraft industry": [
+   "c3_aero",
+   "Aircraft-parts & specialty-vehicle maker + property leasing (B2B)",
+   "Makes aircraft parts and specialty vehicles; real-estate leasing/facility operations are a material second business.",
+   [
+    "resi"
+   ]
+  ],
+  "snow peak": [
+   "spret",
+   "Outdoor-gear brand with own retail + glamping (B2C)",
+   "Camping-gear and outdoor-apparel brand selling through own stores and online; nearest code is D2C specialty retail.",
+   []
+  ],
+  "stores": [
+   "merch",
+   "SME commerce SaaS + embedded payments (subscription + take rate)",
+   "E-commerce site builder, POS and payments platform for Japanese SMEs.",
+   []
+  ],
+  "t gaia": [
+   "spret",
+   "Carrier-shop mobile sales agency + corporate ICT (B2B2C)",
+   "Mobile-phone sales agency with corporate ICT and payment/settlement services; nearest code is consumer-electronics specialty retail.",
+   []
+  ],
+  "t and k toka": [
+   "chem",
+   "Printing-ink & resin maker (B2B)",
+   "Printing-ink and resin manufacturer.",
+   []
+  ],
+  "trancom": [
+   "3pl",
+   "Logistics-centre operations + freight matching (B2B)",
+   "Logistics-centre operations, freight matching and logistics staffing.",
+   []
+  ],
+  "works human intelligence": [
+   "bosaas",
+   "Enterprise HR/payroll ERP (licence + SaaS)",
+   "Leading HR/payroll ERP ('COMPANY') for large Japanese enterprises and public bodies.",
+   []
+  ],
+  "york": [
+   "groc",
+   "Multi-format grocery retail group (B2C)",
+   "Ito-Yokado and York-Benimaru supermarkets plus Loft, Akachan Honpo and Denny's Japan.",
+   [
+    "spret"
+   ]
+  ],
+  "brexa": [
+   "staff",
+   "Manufacturing & engineering staffing (B2B)",
+   "Manufacturing/engineering staffing and outsourcing (formerly Outsourcing Inc.).",
+   []
+  ],
+  "resil": [
+   "UNCLASSIFIED",
+   "Unknown",
+   "Desc gives only the TSE Growth code (176A) and Bain take-private, with no business line or sector hint; public profile suggests condominium bulk-electricity/energy services - confirm before coding.",
+   []
+  ],
+  "hokuriku electric industry": [
+   "prec",
+   "Passive-component & sensor maker (B2B)",
+   "Resistors, sensors and electronic modules.",
+   []
+  ],
+  "all ads": [
+   "salesm",
+   "Performance & affiliate ad agency (B2B)",
+   "Performance/affiliate advertising agency and SNS ad services.",
+   []
+  ],
+  "hugel": [
+   "aesth",
+   "Botulinum-toxin & filler maker (B2B, export-led)",
+   "KOSDAQ-listed maker of botulinum toxin and aesthetic fillers.",
+   []
+  ],
+  "classys": [
+   "aesth",
+   "Energy-based aesthetic-device maker (B2B, export-led)",
+   "Korean maker of energy-based devices for non-invasive aesthetic treatments.",
+   []
+  ],
+  "echo marketing": [
+   "fash",
+   "D2C brand incubator built on performance marketing (B2C)",
+   "Digital-marketing agency whose revenue is led by its own brands, chiefly the Andar athleisure brand.",
+   [
+    "salesm"
+   ]
+  ],
+  "360 one wam": [
+   "wealth",
+   "Integrated wealth & alternatives manager (B2C, HNI)",
+   "Indian wealth-management platform (ex-IIFL Wealth) with a material alternative-asset-management arm.",
+   [
+    "am"
+   ]
+  ],
+  "dhoot transmission": [
+   "auto",
+   "Wiring-harness supplier (B2B, tier-1/2)",
+   "Two- and three-wheeler automotive wiring-harness manufacturer.",
+   []
+  ],
+  "manappuram finance": [
+   "msme",
+   "Gold-loan-led diversified retail NBFC (B2C)",
+   "India's #2 gold-loan financier with microfinance, vehicle, housing and SME lending; microfinance subsidiary is material.",
+   [
+    "mfi"
+   ]
+  ],
+  "rsb transmissions": [
+   "auto",
+   "Transmission & aggregates supplier (B2B)",
+   "Automotive, construction and off-highway transmissions and aggregates from 15 plants.",
+   []
+  ],
+  "novopor": [
+   "chem",
+   "Agrochemical & specialty-chemical CDMO (B2B)",
+   "Contract manufacturer of agrochemicals, specialty polymers and electronic chemicals; precedent places custom-synthesis CDMOs in specialty chemicals.",
+   []
+  ],
+  "brillio": [
+   "offs",
+   "Digital transformation & data/AI services (B2B, offshore)",
+   "Digital transformation and data/AI services with a large India delivery base.",
+   []
+  ],
+  "adani capital": [
+   "msme",
+   "MSME & agri NBFC + affordable housing (B2C)",
+   "NBFC lending to MSME and agriculture borrowers, with an affordable-housing finance arm (Adani Housing).",
+   [
+    "hfc"
+   ]
+  ],
+  "asia pacific medical": [
+   "hosp",
+   "Specialty hospital group (B2C, provider)",
+   "For-profit neurology and oncology specialty hospital group in China.",
+   []
+  ],
+  "avistone pharmaceuticals": [
+   "c3_biopharma",
+   "Clinical-stage oncology biotech (B2B)",
+   "Targeted oncology drug developer (lung cancer, GBM assets).",
+   []
+  ],
+  "chinapnr": [
+   "merch",
+   "Payment processing & financial infrastructure (B2B)",
+   "Payments and financial-infrastructure provider to China's financial-services market.",
+   []
+  ],
+  "newlink": [
+   "ecom",
+   "Fuel & EV-charging marketplace (B2B2C, take rate)",
+   "Platform matching drivers with gas stations and EV charging (Tuanyou, Kuaidian); existing code covers service-booking platforms.",
+   []
+  ],
+  "tenacia": [
+   "c3_biopharma",
+   "CNS biopharma platform (B2B)",
+   "Bain-founded biopharma platform focused on CNS drugs.",
+   []
+  ],
+  "vitalink": [
+   "prec",
+   "Cover-glass processing & surface treatment (B2B)",
+   "Cover glass and surface-treatment solutions for device makers; nearest code is precision/electronic components.",
+   []
+  ],
+  "ecoceres": [
+   "biof",
+   "Waste-biomass biorefinery (B2B offtake)",
+   "Converts waste biomass into HVO, SAF, biochemicals and biomaterials.",
+   []
+  ],
+  "positec": [
+   "appl",
+   "Cordless power-tool & outdoor-equipment brand-maker (B2C via retail)",
+   "Global maker of cordless power tools and outdoor power equipment (Worx, Kress); nearest code is consumer durables/appliances.",
+   []
+  ],
+  "wintrix dc": [
+   "dc",
+   "Data-centre developer/operator (B2B)",
+   "Data-centre platform remaining from Bain's ex-Chindata/Bridge DC group.",
+   []
+  ],
+  "mayapada healthcare": [
+   "hosp",
+   "Premium hospital chain (B2C, provider)",
+   "Premium private hospital group in Indonesia.",
+   []
+  ],
+  "vxi global solutions": [
+   "bpo",
+   "CX contact-centre BPO (B2B, multi-shore)",
+   "Contact-centre/BPO provider with 35,000+ staff across North America, Asia and Europe.",
+   []
+  ],
+  "trans maldivian airways": [
+   "air",
+   "Seaplane resort-transfer airline (B2B2C)",
+   "World's largest seaplane operator flying ~400k passengers a year to Maldives resorts.",
+   []
+  ],
+  "virgin australia": [
+   "air",
+   "Full-service/value airline (B2C)",
+   "Australia's second-largest airline.",
+   []
+  ],
+  "estia health": [
+   "eldc",
+   "Residential aged-care operator (B2C, publicly funded)",
+   "93 residential aged-care homes with ~9,250 residents.",
+   []
+  ],
+  "perpetual wealth management": [
+   "wealth",
+   "Private-wealth advice & planning (B2C)",
+   "Perpetual Private, Fordham and Jacaranda financial-planning businesses with AU$21.9bn FUA.",
+   []
+  ],
+  "cureapp": [
+   "hcsw",
+   "Prescription digital-therapeutics apps (B2B2C, reimbursed)",
+   "Prescription app medical devices for nicotine dependence and hypertension; nearest code is healthcare vertical software.",
+   []
+  ],
+  "spiber": [
+   "chem",
+   "Bio-based structural-protein materials developer (B2B)",
+   "Synthetic-biology developer of brewed protein materials; nearest code is specialty chemicals/materials.",
+   []
+  ],
+  "omron device and module solutions business": [
+   "prec",
+   "Electromechanical-component maker (B2B)",
+   "Relays, switches, connectors and sensors business carved out of OMRON.",
+   []
+  ],
+  "nippon dry chemical": [
+   "c3_fire",
+   "Fire-protection equipment maker + installation & maintenance (B2B)",
+   "Integrated fire-protection company: extinguishers, suppression systems, alarms, fire engines and design/installation/maintenance.",
+   []
+  ],
+  "a twosome place": [
+   "cafe",
+   "Café franchise chain (B2C)",
+   "Korean café franchise with 1,400+ stores.",
+   []
+  ],
+  "kfc korea": [
+   "qsr",
+   "Master franchisee / QSR operator (B2C)",
+   "Operates ~200 KFC restaurants in Korea.",
+   []
+  ],
+  "piramal pharma": [
+   "cdmo",
+   "CDMO + complex hospital generics + consumer health (B2B)",
+   "Integrated pharma led by CDMO, with material complex hospital generics and consumer-healthcare businesses.",
+   [
+    "estb",
+    "otc"
+   ]
+  ],
+  "highway roop": [
+   "auto",
+   "Forged & machined component supplier (B2B)",
+   "Forged and precision-machined auto components for EV, hybrid and ICE vehicles from 12 plants.",
+   []
+  ],
+  "knack rcm equalizercm platform": [
+   "rcm",
+   "AI-native RCM platform (B2B, offshore delivery)",
+   "Healthcare revenue-cycle management with delivery in the US, India and the Philippines.",
+   []
+  ],
+  "vlcc health care": [
+   "persvc",
+   "Beauty & wellness centres + skincare products (B2C)",
+   "Indian beauty and wellness services chain with a material skincare-products business.",
+   [
+    "beauty"
+   ]
+  ],
+  "quest global": [
+   "offs",
+   "Engineering R&D services (B2B, offshore)",
+   "ER&D outsourcing with large India delivery.",
+   []
+  ],
+  "nido home finance": [
+   "hfc",
+   "Affordable housing finance company (B2C)",
+   "Mass-market housing finance company (AUM INR 4,804 cr), Edelweiss subsidiary.",
+   []
+  ],
+  "sequent scientific": [
+   "c3_animalh",
+   "Animal-health formulations & APIs (B2B)",
+   "Listed animal-health pharmaceuticals and API maker.",
+   []
+  ],
+  "varmora granito": [
+   "bldg",
+   "Ceramic-tile & bathware maker (B2B2C via dealers)",
+   "Ceramic tiles and bathware manufacturer.",
+   []
+  ],
+  "verse innovation": [
+   "c3_stream",
+   "Local-language news & short-video platforms (ad-funded)",
+   "Runs Dailyhunt local-language content/news and the Josh short-video app.",
+   []
+  ],
+  "adicon": [
+   "c3_lab",
+   "Independent clinical-lab network (B2B)",
+   "HKEX-listed independent clinical laboratory services provider in China.",
+   []
+  ],
+  "hcp packaging": [
+   "pack",
+   "Cosmetics-packaging maker (B2B)",
+   "Cosmetics packaging manufacturer.",
+   []
+  ],
+  "sensors data": [
+   "datasw",
+   "Customer-data analytics / martech software (B2B)",
+   "Marketing-technology and customer-data analytics software provider.",
+   []
+  ],
+  "neiwai": [
+   "fash",
+   "Lingerie & loungewear brand (B2C)",
+   "Chinese lingerie and loungewear brand.",
+   []
+  ],
+  "abbisko therapeutics": [
+   "c3_biopharma",
+   "Clinical-stage oncology biotech (B2B)",
+   "HKEX-listed oncology drug developer.",
+   []
+  ],
+  "shenzhen salubris pharmaceuticals": [
+   "bgen",
+   "Domestic branded-generic Rx pharma (B2B, hospital channel)",
+   "Shenzhen-listed cardio-cerebrovascular drug maker; nearest code is domestic branded-formulations pharma.",
+   []
+  ],
+  "zhengxian": [
+   "qsr",
+   "Conveyor-belt sushi chain (B2C)",
+   "Taiwan-based Sushi Express conveyor-belt sushi chain.",
+   []
+  ],
+  "58 com": [
+   "ecom",
+   "Horizontal online classifieds (merchant memberships + ads)",
+   "China's largest local-services classifieds marketplace; recruitment classifieds are a material line.",
+   [
+    "jobplat"
+   ]
+  ],
+  "afiona": [
+   "spret",
+   "Self-operated beauty & personal-care store chain (B2C)",
+   "Premium beauty and personal-care store chain with a national self-operated network in China.",
+   []
+  ],
+  "ambilight": [
+   "chem",
+   "Electrochromic smart-glass film maker (B2B)",
+   "Develops and makes roll-to-roll electrochromic films; nearest code is specialty/performance materials.",
+   []
+  ],
+  "ant": [
+   "pay",
+   "Payments super-app + digital credit, wealth & insurance (B2B2C)",
+   "Operator of Alipay and digital financial services; consumer-credit platform is a material line.",
+   [
+    "dlend"
+   ]
+  ],
+  "apollo tyres": [
+   "auto",
+   "Tyre maker (OEM + replacement, B2B2C)",
+   "Indian tyre manufacturer (Apollo, Vredestein).",
+   []
+  ],
+  "biba apparels": [
+   "fash",
+   "Women's ethnic-wear brand & retailer (B2C)",
+   "Designs, makes and retails women's ethnic apparel.",
+   []
+  ],
+  "circles life": [
+   "telco",
+   "Digital MVNO + telco SaaS (B2C)",
+   "Cloud-based digital MVNO in Singapore, Taiwan and Australia.",
+   []
+  ],
+  "evolution data centres": [
+   "dc",
+   "Hyperscale-ready data-centre developer (B2B)",
+   "Sustainable data-centre platform in Thailand, Philippines and Vietnam.",
+   []
+  ],
+  "fusion finance": [
+   "mfi",
+   "Microfinance NBFC (B2C, joint-liability groups)",
+   "Microfinance NBFC lending to rural/semi-urban women.",
+   []
+  ],
+  "gcash": [
+   "pay",
+   "E-wallet + digital credit & investments (B2C)",
+   "Philippines' #1 e-wallet with payments, credit and investment products.",
+   [
+    "dlend"
+   ]
+  ],
+  "genki forest": [
+   "dairy",
+   "Beverage & food brand (B2C)",
+   "Chinese sparkling-water, tea and functional-drink company; existing code covers soft-drink makers.",
+   []
+  ],
+  "goto": [
+   "ecom",
+   "On-demand mobility/delivery + e-commerce super-app with fintech (platform)",
+   "Gojek on-demand services and Tokopedia e-commerce, with material GoTo Financial payments.",
+   [
+    "pay"
+   ]
+  ],
+  "haihe pharmaceutical": [
+   "c3_biopharma",
+   "Oncology drug-discovery biotech (B2B)",
+   "Shanghai innovative oncology drug discovery and development company.",
+   []
+  ],
+  "htdk": [
+   "meddist",
+   "Healthcare distribution & market-entry services (B2B)",
+   "DKSH China healthcare carve-out distributing devices, OTC, consumer health and pharma with cold-chain logistics.",
+   []
+  ],
+  "hwabao wp fund management": [
+   "amc",
+   "Mutual-fund manager (Sino-foreign JV)",
+   "Shanghai mutual-fund manager, one of China's first Sino-foreign JV fund companies.",
+   []
+  ],
+  "ola": [
+   "ecom",
+   "Ride-hailing platform (take rate)",
+   "App-based ride-hailing in India; precedent places mobility apps with service-booking platforms.",
+   []
+  ],
+  "oona insurance": [
+   "nonlife",
+   "Digital-first general insurer built by buy-and-build (B2B2C)",
+   "General insurance platform across Indonesia, Philippines and Thailand.",
+   []
+  ],
+  "parksons packaging": [
+   "pack",
+   "Folding-carton maker (B2B)",
+   "India's largest independent folding-carton manufacturer.",
+   []
+  ],
+  "united family healthcare": [
+   "hosp",
+   "Premium international hospital network (B2C, self-pay/insured)",
+   "Private premium hospital and clinic network across major Chinese cities.",
+   []
+  ],
+  "whatfix": [
+   "prodsw",
+   "Digital-adoption platform (B2B SaaS)",
+   "Digital adoption, product analytics and application-simulation software.",
+   []
+  ],
+  "zhongyuan consumer finance": [
+   "dlend",
+   "Licensed consumer-finance company (B2C)",
+   "Henan-licensed consumer-finance company offering instalment and credit loans.",
+   []
+  ],
+  "ziroom": [
+   "resi",
+   "Branded apartment sub-lessor + home services (B2C)",
+   "Technology-enabled branded apartment rental with O2O home services.",
+   []
+  ],
+  "zsm": [
+   "otc",
+   "Ophthalmic drugs & eye-care consumer health (B2C)",
+   "Eye-care company selling ophthalmic drugs and eye-related consumer-health products.",
+   [
+    "bgen"
+   ]
+  ],
+  "alternicq": [
+   "pack",
+   "Rigid plastic packaging maker (B2B)",
+   "India's largest rigid plastic packaging manufacturer (30 sites, 1,000+ customers).",
+   []
+  ],
+  "shanghai xingyi cinema": [
+   "venue",
+   "Cinema chain operator (B2C)",
+   "Leading Chinese cinema chain; precedent places cinema exhibition with leisure venues.",
+   []
+  ],
+  "yijiahao cheese": [
+   "dairy",
+   "Consumer cheese brand (B2C)",
+   "Fast-growing Chinese consumer cheese brand.",
+   []
+  ],
+  "patties foods": [
+   "food",
+   "Branded frozen pies & bakery maker (B2B2C)",
+   "Australian frozen-food maker (Four'N Twenty, Herbert Adams, Nanna's).",
+   []
+  ],
+  "iqiyi": [
+   "c3_stream",
+   "Long-form video streaming (subscription + ads)",
+   "Leading Chinese long-form video-streaming platform.",
+   []
+  ],
+  "shandong fengxiang": [
+   "agfood",
+   "Integrated white-feather chicken producer (B2B2C)",
+   "Fully integrated white-feather broiler producer and processor.",
+   []
+  ],
+  "huis ten bosch": [
+   "venue",
+   "Theme-park resort operator (B2C)",
+   "Large Japanese theme park with five hotels, restaurants and merchandise.",
+   [
+    "hotel"
+   ]
+  ],
+  "tlc biopharmaceuticals": [
+   "c3_biopharma",
+   "Clinical-stage nanomedicine specialty pharma (B2B)",
+   "Develops lipid-based nanomedicine formulations.",
+   []
+  ],
+  "acme formulation": [
+   "cdmo",
+   "Oral-solid & hormone formulations CDMO (B2B)",
+   "CDMO for complex oral pharmaceuticals (hormones, thyroid).",
+   []
+  ],
+  "immacule lifesciences": [
+   "cdmo",
+   "Sterile-injectables CDMO (B2B)",
+   "Vials, pre-filled syringes and cartridges CDMO.",
+   []
+  ],
+  "arabica": [
+   "cafe",
+   "Premium specialty-coffee chain (B2C)",
+   "Global premium coffee brand with cafes worldwide.",
+   []
+  ],
+  "digital communications": [
+   "bpo",
+   "Digital-publishing services & SaaS for book publishers (B2B)",
+   "Digital service provider for traditional Chinese book publishers; nearest code covers data/content operations for publishers.",
+   []
+  ],
+  "newland commercial management": [
+   "resi",
+   "Asset-light shopping-mall manager (B2B, fee-based)",
+   "World's largest mall manager by GFA (~496 malls in China).",
+   []
+  ],
+  "eyedeal medical": [
+   "meddev",
+   "Ophthalmic device developer (B2B)",
+   "Develops innovative eye-care medical devices.",
+   []
+  ],
+  "nuvama wealth management": [
+   "wealth",
+   "Integrated wealth-management platform (B2C, HNI)",
+   "Indian wealth-management platform (ex-Edelweiss Wealth).",
+   []
+  ],
+  "bioray pharmaceutical": [
+   "c3_biopharma",
+   "Integrated biologics biopharma (B2B)",
+   "Biologics for autoimmune and oncology indications.",
+   []
+  ],
+  "craveable brands": [
+   "qsr",
+   "QSR franchisor/operator (B2C)",
+   "Red Rooster, Oporto, Chicken Treat and Chargrill Charlie's.",
+   []
+  ],
+  "rongchang pharmaceuticals": [
+   "bgen",
+   "TCM pharma + biologics development & CDMO (B2B)",
+   "Traditional Chinese medicine group with innovative-biologics development and a biologics CDMO.",
+   [
+    "c3_biopharma",
+    "cdmo"
+   ]
+  ],
+  "rosino": [
+   "c3_eqfin",
+   "Healthcare-equipment financial leasing (B2B)",
+   "Healthcare-focused financial-leasing business of Sinopharm.",
+   []
+  ],
+  "airpower technologies": [
+   "UNCLASSIFIED",
+   "Residual holdco",
+   "Former Yingde/Baosteel industrial-gas platform: onshore gas operations divested Jan-2025 and fertiliser unit sold Jan-2026; remaining clean-energy assets not described (historically chem).",
+   []
+  ],
+  "nashtech": [
+   "offs",
+   "Software-engineering outsourcing (B2B, Vietnam/India delivery)",
+   "Custom software, managed services and digital BPO from Vietnam and India.",
+   []
+  ],
+  "pravesha industries": [
+   "pack",
+   "Pharma packaging maker (B2B, export)",
+   "Pharma bottles, closures, cartons, labels and leaflets, ~95% for US/EU markets.",
+   []
+  ],
+  "sekhmet pharmaventures": [
+   "cdmo",
+   "Merchant API & intermediates platform (B2B, regulated markets)",
+   "PAG API platform (Anjan Drug, Optimus); nearest code is pharma CDMO, sharing its cGMP chemistry model.",
+   []
+  ],
+  "evergrande property services": [
+   "resi",
+   "Residential property-management services (B2B2C)",
+   "Listed Chinese property-management services company.",
+   []
+  ],
+  "gyro": [
+   "qsr",
+   "Multi-brand themed izakaya operator (B2C)",
+   "Japanese restaurant operator with 90+ themed izakaya brands.",
+   []
+  ],
+  "unispace": [
+   "bldg",
+   "Workplace design & fit-out contractor (B2B, project-based)",
+   "Global workplace strategy, design and construction firm; existing code covers interior fit-out.",
+   []
+  ],
+  "zhenai com": [
+   "match",
+   "Online + offline matchmaking (B2C membership)",
+   "China's largest online matchmaking service with offline matchmakers.",
+   []
+  ],
+  "sk rent a car": [
+   "fleet",
+   "Long-term car rental & leasing (B2B2C)",
+   "Korea's second-largest car-rental operator serving corporate and individual customers.",
+   []
+  ],
+  "serveone": [
+   "mro",
+   "B2B MRO procurement & distribution (B2B)",
+   "Former LG Group MRO procurement and distribution platform.",
+   []
+  ],
+  "jobkorea": [
+   "jobplat",
+   "Online recruitment platform (employer fees + ads)",
+   "Korea's leading online job platform.",
+   []
+  ],
+  "ubase": [
+   "bpo",
+   "Contact-centre BPO (B2B)",
+   "Korean customer-contact-centre outsourcer.",
+   []
+  ],
+  "m daq global": [
+   "merch",
+   "Cross-border FX & payments infrastructure (B2B)",
+   "Singapore cross-border FX and payments technology platform.",
+   []
+  ],
+  "lock and lock": [
+   "hhgoods",
+   "Food-storage & kitchenware brand (B2C)",
+   "Korean airtight food-storage container and kitchenware brand.",
+   []
+  ],
+  "bkr": [
+   "qsr",
+   "Master franchisee / QSR operator (B2C)",
+   "Operates ~550 Burger King and ~25 Tim Hortons stores in Korea.",
+   []
+  ],
+  "yogiyo": [
+   "ecom",
+   "Food-delivery marketplace (take rate)",
+   "Korean food-delivery app.",
+   []
+  ],
+  "hyundai commercial": [
+   "c3_eqfin",
+   "Captive commercial-vehicle & equipment finance (B2B)",
+   "Hyundai Motor Group's commercial-vehicle and industrial-equipment finance company.",
+   []
+  ],
+  "lumus imaging": [
+   "dximg",
+   "Diagnostic imaging network (B2C, provider)",
+   "127-site Australian diagnostic-imaging operator.",
+   []
+  ],
+  "scotpac business finance": [
+   "msme",
+   "SME invoice & asset finance (B2B)",
+   "Non-bank SME lender in Australia and NZ.",
+   []
+  ],
+  "pacific west": [
+   "food",
+   "Branded value-added seafood maker (B2B)",
+   "Seafood producer for foodservice and retail (Aldi, Coles) with Penang manufacturing.",
+   []
+  ],
+  "pt yupi indo jelly gum": [
+   "food",
+   "Confectionery manufacturer (B2C via trade)",
+   "Indonesian gummy/jelly confectionery maker (Yupi).",
+   []
+  ],
+  "vidio": [
+   "c3_stream",
+   "Video streaming (subscription + ads)",
+   "Emtek group's Indonesian video-streaming platform.",
+   []
+  ],
+  "towngas smart energy": [
+   "c3_util",
+   "City-gas distribution + distributed solar (regulated utility)",
+   "Towngas group's listed city-gas distribution business with a growing distributed-solar arm.",
+   [
+    "energy"
+   ]
+  ],
+  "ramkhamhaeng hospital": [
+   "hosp",
+   "Hospital group (B2C, provider)",
+   "Bangkok private hospital group.",
+   []
+  ],
+  "plaza premium": [
+   "hotel",
+   "Airport lounges, transit hotels & meet-and-assist (B2B2C)",
+   "Airport hospitality group; nearest code is hotels and leisure venues.",
+   []
+  ],
+  "hdbank": [
+   "bank",
+   "Commercial bank (B2C)",
+   "Listed Vietnamese commercial bank.",
+   []
+  ],
+  "beam": [
+   "c3_share",
+   "Shared e-scooter / micromobility operator (B2C, city permits)",
+   "Desc gives only the region; sector hint identifies shared e-scooter micromobility in Asia Pacific.",
+   []
+  ],
+  "belstar microfinance": [
+   "mfi",
+   "Microfinance NBFC (B2C)",
+   "Microfinance NBFC.",
+   []
+  ],
+  "bright nusantara energy": [
+   "c3_util",
+   "Renewable IPP (B2B, long-term PPAs)",
+   "Operating mini-hydro and solar projects across Indonesia.",
+   []
+  ],
+  "cek": [
+   "waste",
+   "Waste-to-energy incineration (B2B)",
+   "One of Korea's largest waste-to-energy incineration operators.",
+   []
+  ],
+  "cofco international": [
+   "c3_agtrade",
+   "Global agri-commodity merchant (B2B)",
+   "COFCO's international grain, oilseed and soft-commodity trading platform.",
+   []
+  ],
+  "epack durable": [
+   "appl",
+   "Room-AC & small-appliance ODM (B2B)",
+   "Design manufacturer of room air-conditioners and small home appliances for brands.",
+   []
+  ],
+  "hwasung cosmetics": [
+   "beauty",
+   "Colour-cosmetics ODM (B2B contract manufacturing)",
+   "Leading colour-cosmetics ODM; nearest code is beauty brands.",
+   []
+  ],
+  "j entec": [
+   "waste",
+   "Landfill operator (B2B)",
+   "Korea's largest landfill waste-management operator.",
+   []
+  ],
+  "kwangjin chemical": [
+   "waste",
+   "Designated-waste treatment + chemical materials (B2B)",
+   "Treats designated sulfuric/phosphoric-acid waste and produces chemical materials from it.",
+   [
+    "chem"
+   ]
+  ],
+  "loc troi": [
+   "agchem",
+   "Agri-input distribution + rice production/export (B2B2C)",
+   "Distributes plant-protection chemicals and seeds in Vietnam, with a material rice business.",
+   [
+    "c3_agtrade"
+   ]
+  ],
+  "metanet t platform": [
+   "msp",
+   "Hybrid-cloud integrator & MSP (B2B)",
+   "End-to-end hybrid-cloud integrator in Korea.",
+   []
+  ],
+  "multi concepts link restaurant": [
+   "cafe",
+   "Chinese-style dessert café chain (B2C)",
+   "Chinese dessert café chain operator.",
+   []
+  ],
+  "neolix technologies": [
+   "autooem",
+   "L4 autonomous delivery-vehicle maker (B2B)",
+   "China's largest autonomous intra-city delivery-vehicle company; nearest code is vehicle OEMs.",
+   []
+  ],
+  "new lifestyle service": [
+   "venue",
+   "Family-entertainment centres + toy distribution (B2C)",
+   "Vietnamese family-entertainment-centre operator with a toy-distribution business.",
+   [
+    "wdist"
+   ]
+  ],
+  "northern arc capital": [
+   "msme",
+   "Financial-inclusion NBFC: on-lending + direct MSME/retail (B2B)",
+   "Indian NBFC focused on financial-inclusion lending.",
+   []
+  ],
+  "paddington enterprises": [
+   "care",
+   "Preschool chain (B2C)",
+   "Little Paddington and Growing Up Gifted preschools in Singapore.",
+   []
+  ],
+  "phoon huat": [
+   "wdist",
+   "Bakery-ingredients distributor + retail stores (B2B2C)",
+   "Bakery-ingredients supplier with its own retail chain.",
+   [
+    "spret"
+   ]
+  ],
+  "prime focus": [
+   "c3_vfx",
+   "VFX & post-production services + media tech (B2B, offshore)",
+   "Global media services and technology company (DNEG VFX and post-production).",
+   []
+  ],
+  "prodapt": [
+   "offs",
+   "Telecom-focused IT services (B2B, offshore)",
+   "IT services for telcos, cablecos and other digital service providers.",
+   []
+  ],
+  "rmsi": [
+   "offs",
+   "Geospatial, engineering & AI-data services (B2B, offshore)",
+   "Geospatial and engineering data services plus AI/ML data annotation.",
+   []
+  ],
+  "sieu viet": [
+   "jobplat",
+   "Online recruitment classifieds (employer fees)",
+   "Leading Vietnamese online recruitment platform.",
+   []
+  ],
+  "sinolending": [
+   "dlend",
+   "Online P2P lending platform (B2C)",
+   "Operates the Dianrong P2P lending platform in China.",
+   []
+  ],
+  "sung gyung food": [
+   "food",
+   "Seasoned-laver snack maker (B2C)",
+   "Leading Korean seasoned/toasted laver maker and distributor.",
+   []
+  ],
+  "sunwoo": [
+   "agfood",
+   "Premium-beef importer, processor & distributor (B2B)",
+   "Imports, processes and distributes premium-grade beef.",
+   []
+  ],
+  "t map mobility": [
+   "ecom",
+   "Navigation & MaaS platform (ads + mobility services)",
+   "Korea's leading navigation/MaaS app; precedent places mobility apps with service-booking platforms.",
+   []
+  ],
+  "tat hong": [
+   "const",
+   "Crane rental & lifting solutions (B2B)",
+   "Asia Pacific's largest crane rental and lifting provider.",
+   []
+  ],
+  "terapin studios": [
+   "ent",
+   "Web-fiction & webtoon IP studio (B2C via platforms)",
+   "Produces web fiction and webtoon content IP.",
+   []
+  ],
+  "travira air": [
+   "air",
+   "Rotary & fixed-wing charter for energy/mining (B2B)",
+   "Indonesian helicopter and fixed-wing charter operator; nearest code is airlines.",
+   []
+  ],
+  "smart score": [
+   "ecom",
+   "Golf-course SaaS + golfer booking/commerce app + course O&M (B2B2C)",
+   "Course-management software for ~80% of Korean golf courses plus a golfer app and course operations.",
+   [
+    "hotel"
+   ]
+  ],
+  "jtc": [
+   "spret",
+   "Tax-free retailer for inbound tourists (B2C)",
+   "Japan's #1 tax-free shop operator (16 stores).",
+   []
+  ]
+ }
+}
