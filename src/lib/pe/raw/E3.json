@@ -1,0 +1,3123 @@
+{
+ "batch": "E3",
+ "enrich": {
+  "aavas financiers": {
+   "website": "https://www.aavas.in/",
+   "revenue": {
+    "value": 26848,
+    "currency": "INR",
+    "unit": "m",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-002",
+    "confidence": "medium"
+   },
+   "employees": {
+    "value": 7549,
+    "as_of": "2026-09",
+    "basis": "D",
+    "source_id": "S-E3-002"
+   },
+   "executives": [
+    {
+     "name": "Manu Yeshpal Singh",
+     "title": "Managing Director and Chief Executive Officer",
+     "source_id": "S-E3-001"
+    },
+    {
+     "name": "Jijy Oommen",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E3-001"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Revenue = gross total income FY26 computed from presentation P&L: interest income 24,610 + fees & other income 1,377 + net gain on de-recognition 861 (INR m). 435 branches FY26 (presentation); about page says 445 branches in 15 states/UTs. [notes/countries source: S-E3-003]"
+  },
+  "aig hospitals": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Dr. D. Nageshwar Reddy",
+     "title": "Founder (AIG founded under his leadership)",
+     "source_id": "S-E3-004"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Company says it is at the forefront of adopting digital innovations including artificial intelligence-enabled diagnostics and next-generation clinical systems.",
+     "source_id": "S-E3-004"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "About page: three units with 1,400+ beds, 350+ ICU beds, 600+ doctors (doctor count, not total employees)."
+  },
+  "airalo": {
+   "website": "https://www.airalo.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Site returned Cloudflare 403 to curl; no facts fetched."
+  },
+  "altimetrik": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Raj Sundaresan",
+     "title": "CEO",
+     "source_id": "S-E3-005"
+    },
+    {
+     "name": "Niraj Nigrani",
+     "title": "CDAO",
+     "source_id": "S-E3-005"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Positions itself as 'AI Native Engineering' with its ALTi AIOS platform; press release on achieving the AWS Agentic AI Specialization; launch partner for Google Cloud's Gemini for Healthcare.",
+     "source_id": "S-E3-005"
+    },
+    {
+     "text": "Partner ecosystem lists Anthropic, OpenAI and Databricks.",
+     "source_id": "S-E3-005"
+    }
+   ],
+   "cloud_signals": [
+    {
+     "provider": "AWS",
+     "text": "Press release: Altimetrik achieves the AWS Agentic AI Specialization; AWS listed in partner ecosystem.",
+     "source_id": "S-E3-005"
+    },
+    {
+     "provider": "Google Cloud",
+     "text": "Launch partner with Google Cloud's Gemini for Healthcare; agentic AI on Google Cloud content.",
+     "source_id": "S-E3-005"
+    },
+    {
+     "provider": "Azure",
+     "text": "Azure listed in Altimetrik partner ecosystem.",
+     "source_id": "S-E3-005"
+    }
+   ],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "api": {
+   "website": "https://www.apiholdings.in/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "apiholdings.in homepage: owner of Aknamed, Docon, PharmEasy, Retailio and Thyrocare; investor page is JS-rendered (Wix), no figures extracted."
+  },
+  "aseem infrastructure finance": {
+   "website": "https://aseeminfra.in/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Virender Pankaj",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E3-006"
+    },
+    {
+     "name": "Manish Gupta",
+     "title": "Senior Vice President - IT",
+     "source_id": "S-E3-006"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "FY2025-26 results/annual report PDFs on investors.html are scanned or font-garbled; revenue not extractable."
+  },
+  "asia pacific university of technology and innovation": {
+   "website": "https://www.apu.edu.my/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "MY"
+   ],
+   "notes": "Website confirmed (homepage: global community from over 130 countries)."
+  },
+  "atain": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Katie Stein",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E3-007"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Rebrand release: TechBud.AI, a GenAI foundation built on zero-pilot architecture and ISO 42001-certified standards for responsible AI; SMART Framework for 'AI-redefined work'; AI Customer Experience services.",
+     "source_id": "S-E3-007"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "avanse financial services": {
+   "website": null,
+   "revenue": {
+    "value": 2892.45,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-008",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Amit Gainda",
+     "title": "Managing Director & Chief Executive Officer",
+     "source_id": "S-E3-009"
+    },
+    {
+     "name": "Samir Kumar Mohanty",
+     "title": "Chief Technology & Digital Transformation Officer and Chief People Officer",
+     "source_id": "S-E3-008"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Annual Report FY26: during the year Avanse expanded the use of AI-powered solutions to automate routine interactions, improve responsiveness and service availability; AI-enabled customer support and intelligent voice technology.",
+     "source_id": "S-E3-008"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Revenue = consolidated total revenue from operations FY26 INR 2,89,244.95 lakh (total income 2,89,705.92 lakh); standalone RfO 2,88,198.72 lakh. AWS re/Start mention in AR is a CSR skilling programme, not company cloud use."
+  },
+  "billease": {
+   "website": "https://billease.ph/",
+   "revenue": {
+    "value": 151.2,
+    "currency": "USD",
+    "unit": "m",
+    "fiscal_year": "FY2025",
+    "basis": "R",
+    "source_id": "S-E3-010",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Georg Steiger",
+     "title": "Co-founder and CEO",
+     "source_id": "S-E3-010"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "PH"
+   ],
+   "notes": "Audited consolidated FY to 31-Dec-2025 (First Digital Finance Corp.); net profit US$13.6m, gross loan book US$212.1m. Homepage links this release."
+  },
+  "care hospitals": {
+   "website": "https://www.carehospitals.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Varun Khanna",
+     "title": "CEO (per homepage award 'Visionary Healthcare CEO - Mr. Varun Khanna')",
+     "source_id": "S-E3-011"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Homepage: 16 healthcare facilities, 7 cities, 6 states. About page: 'across the enterprise' 39 hospitals, 10,600+ beds, 7,400+ clinicians, 28 cities in 9 states (enlarged platform)."
+  },
+  "citiustech": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Dhaval Shah",
+     "title": "Acting CEO",
+     "source_id": "S-E3-012"
+    },
+    {
+     "name": "Shyam Karunakaran",
+     "title": "President",
+     "source_id": "S-E3-012"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Offers GenAI services and solutions: PERFORM+ clinical convergence platform with 'industry's first GenAI HEDIS solution', GenAI Agent Assist, Healthcare Insight Agents, AI-led Revenue Cycle Management Suite.",
+     "source_id": "S-E3-013"
+    }
+   ],
+   "cloud_signals": [
+    {
+     "provider": "AWS",
+     "text": "Listed as CitiusTech partner.",
+     "source_id": "S-E3-013"
+    },
+    {
+     "provider": "Azure",
+     "text": "Microsoft Azure listed as partner.",
+     "source_id": "S-E3-013"
+    },
+    {
+     "provider": "Google Cloud",
+     "text": "Google Cloud Platform (GCP) listed as partner.",
+     "source_id": "S-E3-013"
+    },
+    {
+     "provider": "Snowflake",
+     "text": "Snowflake and Databricks listed as data-platform partners.",
+     "source_id": "S-E3-013"
+    }
+   ],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "cohizon life sciences": {
+   "website": "https://www.cohizon.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Rajesh Srivastava",
+     "title": "Managing Director & CEO",
+     "source_id": "S-E3-014"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Manufacturing in Ankleshwar, Gujarat; serves customers in 35+ countries (about page). [notes/countries source: S-E3-015]"
+  },
+  "credila financial services": {
+   "website": "https://www.credila.com/",
+   "revenue": {
+    "value": 6061.49,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-016",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Arijit Sanyal",
+     "title": "Managing Director & CEO",
+     "source_id": "S-E3-017"
+    },
+    {
+     "name": "Amit Jain",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E3-017"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Total revenue from operations FY to 31-Mar-2026 INR 6,06,148.84 lakh (total income 6,06,703.30 lakh approx incl. other income 554.46 lakh); PAT 1,31,630.18 lakh. hdfccredila.com fails TLS hostname check; credila.com is current domain."
+  },
+  "cue": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 2000,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-E3-018"
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Company site: technology solutions include big data, artificial intelligence and visual analytics; uses 'big data and proprietary artificial intelligence' for travel clients.",
+     "source_id": "S-E3-018"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Employees = 'More than 2,000 talented staff' (homepage counter); 50+ languages, 2,500+ clients & partners. Offices incl. Singapore, Kuala Lumpur, Taguig, Jakarta (about page)."
+  },
+  "dholic commerce": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "鄭白山",
+     "title": "代表取締役 (Representative Director), 株式会社DHOLIC FBL (Japan operating company)",
+     "source_id": "S-E3-019"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "JP"
+   ],
+   "notes": "Japan operating entity 株式会社DHOLIC FBL, HQ Shinjuku, Tokyo; capital JPY 25m; established 2007-02-06."
+  },
+  "douzone bizon": {
+   "website": "https://www.douzone.com/",
+   "revenue": {
+    "value": 4463,
+    "currency": "KRW",
+    "unit": "억",
+    "fiscal_year": "FY2025",
+    "basis": "D",
+    "source_id": "S-E3-020",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 1820,
+    "as_of": "2026-06-30",
+    "basis": "D",
+    "source_id": "S-E3-020"
+   },
+   "executives": [
+    {
+     "name": "이강수",
+     "title": "대표이사 (Co-CEO)",
+     "source_id": "S-E3-021"
+    },
+    {
+     "name": "지용구",
+     "title": "대표이사 (Co-CEO)",
+     "source_id": "S-E3-021"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Half-year report history: Jan-2024 'AX, beyond DX' AI-transformation slogan; Mar-2025 Private AI MOU with LG AI Research; Jul-2025 global AI cooperation MOU with AWS and Anthropic; Feb-2026 NPU-based AI solution MOU with FuriosaAI; Mar-2026 MOU with EY Hanyoung on AI-based next-gen ERP; May-2026 MOU with Replit on AI software development.",
+     "source_id": "S-E3-020"
+    }
+   ],
+   "cloud_signals": [
+    {
+     "provider": "AWS",
+     "text": "Jul-2025 MOU with AWS and Anthropic for global AI cooperation (half-year report company history).",
+     "source_id": "S-E3-020"
+    },
+    {
+     "provider": "Douzone D-Cloud (own)",
+     "text": "Operates own D-Cloud center; Jan-2024 listed as first in Korea on 'SPEC Cloud IaaS'.",
+     "source_id": "S-E3-020"
+    }
+   ],
+   "operating_countries": [
+    "KR"
+   ],
+   "notes": "Revenue = consolidated 매출액 FY2025 KRW 446,299,245,964 (separate 401,581m). Employees = separate-entity 직원 합계 1,820 (1,774 permanent + 46 fixed-term) at 30-Jun-2026."
+  },
+  "dr agarwal s health care": {
+   "website": "https://www.dragarwal.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Dr. Adil Agarwal",
+     "title": "Chief Executive Officer & Whole-Time Director",
+     "source_id": "S-E3-022"
+    },
+    {
+     "name": "Prof. Amar Agarwal",
+     "title": "Chairman",
+     "source_id": "S-E3-022"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Eye-care chain (confirms desc): homepage cites 325+ hospitals in India; also has an eye-hospital page for Nairobi. Investor section is a JS menu; no revenue extracted."
+  },
+  "du xiaoman financial": {
+   "website": "https://www.duxiaoman.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Company site: applies artificial intelligence (通过人工智能的创新应用) to help financial institutions with risk control and cost efficiency; fintech products used by ICBC, Agricultural Bank of China and joint-stock banks.",
+     "source_id": "S-E3-023"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "CN"
+   ],
+   "notes": "Spun off and independently operating since Apr/May 2018 after US$1.9bn financing."
+  },
+  "enrg tampere oy": {
+   "website": "https://ren-gas.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "FI"
+   ],
+   "notes": "Website is the parent Ren-Gas Oy site; homepage says Tampere Power-to-Gas e-methane plant reached final investment decision and secured wind PPAs with TOWII Renewables (Ketunperä, Kopsa III). No leadership names on about page. [notes/countries source: S-E3-024]"
+  },
+  "eruditus": {
+   "website": "https://eruditus.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Ashwin Damera",
+     "title": "Co-Founder and Executive Director",
+     "source_id": "S-E3-025"
+    },
+    {
+     "name": "Chaitanya Kalipatnapu",
+     "title": "Co-Founder and Executive Director",
+     "source_id": "S-E3-025"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Emeritus about page cites learners across 80+ countries; no CEO title published on the page (co-founders listed as Executive Directors)."
+  },
+  "five star business finance": {
+   "website": "https://fivestargroup.in/",
+   "revenue": {
+    "value": 32460,
+    "currency": "INR",
+    "unit": "m",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-026",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 15172,
+    "as_of": "2026-09-30",
+    "basis": "D",
+    "source_id": "S-E3-026"
+   },
+   "executives": [
+    {
+     "name": "Lakshmipathy Deenadayalan",
+     "title": "Chairman & Managing Director",
+     "source_id": "S-E3-027"
+    },
+    {
+     "name": "Vanamali Sridharan",
+     "title": "Chief Technology Officer",
+     "source_id": "S-E3-027"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Total Income FY26 INR 32,460 mn; employees 14,159 at FY26 end and 15,172 at Q2FY27 (875 branches, 11 states/UT)."
+  },
+  "fourth partner energy": {
+   "website": "https://fourthpartner.co/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Vivek Subramanian",
+     "title": "Co-Founder & ED",
+     "source_id": "S-E3-028"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": ""
+  },
+  "fractal analytics": {
+   "website": "https://fractal.ai/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 6173,
+    "as_of": "2026-09-30",
+    "basis": "D",
+    "source_id": "S-E3-029"
+   },
+   "executives": [
+    {
+     "name": "Srikanth Velamakanni",
+     "title": "Whole-Time Director and Group Chief Executive and Executive Vice-Chairman",
+     "source_id": "S-E3-030"
+    },
+    {
+     "name": "Pranay Agrawal",
+     "title": "Non-Executive Director and Chief Executive Officer, Fractal USA",
+     "source_id": "S-E3-030"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "AI/analytics company; about page cites multiple AI innovation labs and 6% of revenue invested in R&D.",
+     "source_id": "S-E3-030"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Listed (NSE/BSE); quarterly revenue Q1 FY27 INR 9,125 mn (fact sheet); FY26 annual results PDF not located. About page: 6,000+ Fractalites across 10 countries."
+  },
+  "golfzon county": {
+   "website": "https://www.golfzoncounty.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "서상현",
+     "title": "대표자 (CEO)",
+     "source_id": "S-E3-031"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "KR"
+   ],
+   "notes": "HQ: Golfzon Joymaru, Yuseong-gu, Daejeon."
+  },
+  "good choice": {
+   "website": "https://www.gccompany.co.kr/",
+   "revenue": {
+    "value": 2794,
+    "currency": "KRW",
+    "unit": "억",
+    "fiscal_year": "FY2025",
+    "basis": "D",
+    "source_id": "S-E3-032",
+    "confidence": "medium"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "정명훈",
+     "title": "대표이사 (CEO)",
+     "source_id": "S-E3-032"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "KR"
+   ],
+   "notes": "Company homepage growth chart (2021-2025): 2025 매출 2,794억, 영업이익 732억, 연 거래액 2조 1,385억 (chart values read in descending-year order; GAAP/IFRS toggle). 440만+ MAU, 5,560만+ downloads."
+  },
+  "grihum housing finance": {
+   "website": "https://grihumhousing.com/",
+   "revenue": {
+    "value": 1253.6,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-033",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 4036,
+    "as_of": "2026-03-31",
+    "basis": "D",
+    "source_id": "S-E3-033"
+   },
+   "executives": [
+    {
+     "name": "Varun Guliani",
+     "title": "Chief Information Officer",
+     "source_id": "S-E3-034"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Annual Report FY26 digital focus areas: AI-based borrower profiling and personal-discussion analytics, AI/ML-powered underwriting scoring models, self-service AI-enabled onboarding.",
+     "source_id": "S-E3-033"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Total Income FY2025-26 INR 1,253.60 cr (FY25 1,272.35 cr). Employees '4,036 employees' in AR highlights (as_of assumed FY-end)."
+  },
+  "guardian shanghai hygiene service": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "CN"
+   ],
+   "notes": "Homepage: service network in 400+ cities covering almost all of mainland China except Xinjiang and Tibet; offers IoT-based pest-management technology (物联网技术应用). [notes/countries source: S-E3-035]"
+  },
+  "gujarat titans": {
+   "website": "https://www.gujarattitansipl.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Official site (title 'Home of Gujarat Titans'); JS-heavy, no officer names in static HTML."
+  },
+  "haier india": {
+   "website": "https://www.haier.com/in/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Manufacturing at Ranjangaon (Pune, since 2007) and 122-acre industrial park at DMIC Greater Noida (AC 1m, refrigerator 2m units/yr capacity); corporate office Greater Noida. [notes/countries source: S-E3-036]"
+  },
+  "haksan": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "김의열",
+     "title": "대표이사 (CEO)",
+     "source_id": "S-E3-037"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "KR"
+   ],
+   "notes": "Legal entity (주)학산, HQ Gangneung, Gangwon-do."
+  },
+  "hero fincorp": {
+   "website": "https://www.herofincorp.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Abhimanyu Munjal",
+     "title": "Managing Director & CEO",
+     "source_id": "S-E3-038"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": ""
+  },
+  "idfc first bank": {
+   "website": "https://www.idfcfirst.bank.in/",
+   "revenue": {
+    "value": 48422,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-039",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "V. Vaidyanathan",
+     "title": "MD & CEO",
+     "source_id": "S-E3-039"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Annual Report FY26: the Bank scaled deployment of Generative AI-led conversational and humanoid voice bots across sales, collections and customer service in Hindi, English and vernacular languages; internal symposium showcased data and GenAI capabilities.",
+     "source_id": "S-E3-039"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Revenue = 'Total Income' FY26 INR 48,422 cr (FY25 43,523 cr) from Board's Report financial summary (gross: interest earned + other income). 1,147 branches. Domain moved to idfcfirst.bank.in."
+  },
+  "indium software": {
+   "website": "https://www.indium.tech/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Positions itself as 'an AI Services company'; offers Agentic AI, Gen AI, AI/ML solutions and AI/MLOps (custom LLMs, multi-modal RAG); case studies on agentic-AI investment research and RFP analysis.",
+     "source_id": "S-E3-040"
+    }
+   ],
+   "cloud_signals": [
+    {
+     "provider": "AWS",
+     "text": "AWS listed under Indium 'Partners'.",
+     "source_id": "S-E3-040"
+    },
+    {
+     "provider": "Databricks",
+     "text": "Databricks listed under Indium 'Partners'.",
+     "source_id": "S-E3-040"
+    }
+   ],
+   "operating_countries": [],
+   "notes": "indiumsoftware.com redirects to indium.tech."
+  },
+  "infinium": {
+   "website": "https://www.infiniumco.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Homepage: technology company with two platforms, Infinium Energy (waste-emissions-to-products e-fuels) and Infinium Edge (digital infrastructure/computing). infiniumglobal.com is unrelated. [notes/countries source: S-E3-041]"
+  },
+  "jio platforms": {
+   "website": "https://www.jio.com/",
+   "revenue": {
+    "value": 146885,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-042",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Akash M Ambani",
+     "title": "Chairman of Reliance Jio Infocomm",
+     "source_id": "S-E3-042"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "RIL Q4 FY26 release: Jio positioned as 'the digital gateway to the Intelligence era'; its connectivity and edge-compute infrastructure is the principal gateway through which AI services reach Indian consumers and businesses; working to democratize access to AI tools.",
+     "source_id": "S-E3-042"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Consolidated JPL FY26: Revenue from Operations INR 146,885 cr; Gross Revenue 172,317 cr; 524m+ subscribers. RIL states it is advancing towards listing of Jio Platforms."
+  },
+  "reliance retail ventures": {
+   "website": "https://www.relianceretail.com/",
+   "revenue": {
+    "value": 327143,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-042",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Isha M. Ambani",
+     "title": "Executive Director, Reliance Retail Ventures Limited",
+     "source_id": "S-E3-042"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Consolidated RRVL FY26: Revenue from Operations INR 327,143 cr; Gross Revenue 370,026 cr; EBITDA 27,033 cr; 20,160 stores, 387m registered customers."
+  },
+  "kakao mobility": {
+   "website": "https://www.kakaomobility.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Company positioning 'Physical AI for Urban Life': building an AI-based operating platform ('AI orchestrator') that connects and coordinates people, vehicles, robots and services in real time using its mobility data.",
+     "source_id": "S-E3-043"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "KR"
+   ],
+   "notes": ""
+  },
+  "keywords studios": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Bertrand Bodson",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E3-044"
+    },
+    {
+     "name": "Dan McCormick",
+     "title": "Chief Digital Information Officer",
+     "source_id": "S-E3-044"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Runs an 'AI Solutions' business line: AI training data services, AI data annotation & labeling, physical AI & robotics services, AI testing & evaluation, AI red teaming and AI localization; publishes a Keywords Studios AI Statement of Purpose.",
+     "source_id": "S-E3-045"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "kmc solutions": {
+   "website": "https://kmc.solutions/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "PH",
+    "CO"
+   ],
+   "notes": "Homepage markets employer-of-record and offshore teams in the Philippines and Colombia, plus flexible workspaces and employee housing. [notes/countries source: S-E3-046]"
+  },
+  "korea zinc": {
+   "website": "https://www.koreazinc.co.kr/",
+   "revenue": {
+    "value": 165879,
+    "currency": "KRW",
+    "unit": "억",
+    "fiscal_year": "FY2025",
+    "basis": "D",
+    "source_id": "S-E3-047",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 2054,
+    "as_of": "2025-12-31",
+    "basis": "D",
+    "source_id": "S-E3-048"
+   },
+   "executives": [
+    {
+     "name": "박기덕",
+     "title": "대표이사 (CEO)",
+     "source_id": "S-E3-048"
+    },
+    {
+     "name": "최윤범",
+     "title": "회장 (Chairman)",
+     "source_id": "S-E3-049"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "KR"
+   ],
+   "notes": "Revenue = 매출 (연결, 2025) 16조 5,879억원 per homepage IR widget. Employees = 임직원수 (25년 말 기준) 2,054 (likely standalone). Global network 22 sites (Feb-2025)."
+  },
+  "lumenis": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Tzipi Ozer-Armon",
+     "title": "Chief Executive Officer (CEO)",
+     "source_id": "S-E3-050"
+    },
+    {
+     "name": "Assaf Preiss",
+     "title": "VP Aesthetics R&D and CTO",
+     "source_id": "S-E3-050"
+    },
+    {
+     "name": "Daniel Shemesh",
+     "title": "Vice President, Data & Digital",
+     "source_id": "S-E3-050"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "About page: installed base of 80,000+ systems, sales in 100+ countries."
+  },
+  "manipal health enterprises": {
+   "website": "https://www.manipalhospitals.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Dilip Jose",
+     "title": "Managing Director & CEO",
+     "source_id": "S-E3-051"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "About page: 12,600+ beds across 49-50 hospitals in 24+ cities; second-largest hospital chain in India."
+  },
+  "medicover hospitals india": {
+   "website": "https://www.medicoverhospitals.in/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Site reachable but about-us returns 404 to curl; no facts extracted."
+  },
+  "micro life sciences": {
+   "website": "https://www.merillife.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 12000,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-E3-052"
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "About page: 'strong foundation in robotics and AI-driven interventions and diagnostics'.",
+     "source_id": "S-E3-052"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Employees = 'Over 12,000+ passionate individuals ... within the Meril ecosystem'. Serves 150+ countries; 35+ owned subsidiaries (USA, Germany, Brazil, Russia, South Africa...)."
+  },
+  "niwas housing finance": {
+   "website": null,
+   "revenue": {
+    "value": 560.68,
+    "currency": "INR",
+    "unit": "cr",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-053",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 2034,
+    "as_of": "2026-03-31",
+    "basis": "D",
+    "source_id": "S-E3-053"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "Total income FY26 INR 560.68 cr (+37%); PAT 86.61 cr; AUM 4,138 cr. Workforce 2,034 incl. 216 off-roll personnel. Homepage: 208 branches."
+  },
+  "notta": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Product is an AI note taker: AI meeting transcription, AI Notes summaries and action items, cross-meeting Q&A, bilingual transcription/translation, and a Notta MCP & CLI to give AI agents meeting context.",
+     "source_id": "S-E3-054"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Security & compliance claims: SOC 2, ISO 27001, GDPR, HIPAA."
+  },
+  "novotech": {
+   "website": "https://novotech-cro.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Our Story page: Novotech says it powers clinical trials through cutting-edge technology, AI-driven insights and real-time data.",
+     "source_id": "S-E3-055"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "oasis market": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "안준형",
+     "title": "대표자 (CEO)",
+     "source_id": "S-E3-056"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "KR"
+   ],
+   "notes": "Legal entity 주식회사 오아시스; HQ Seongnam (성남본사) with Seoul office."
+  },
+  "propertyguru": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Lewis Ng",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E3-057"
+    },
+    {
+     "name": "Yi-Wei Ang",
+     "title": "Chief Product & Technology Officer",
+     "source_id": "S-E3-057"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "SG",
+    "MY",
+    "VN",
+    "TH"
+   ],
+   "notes": "About page: products for home seekers in Singapore, Malaysia, Vietnam and Thailand (Batdongsan.com.vn in Vietnam; PropertyGuru Malaysia and iProperty Malaysia)."
+  },
+  "pt mitra adiperkasa": {
+   "website": "https://www.map.co.id/",
+   "revenue": {
+    "value": 43083,
+    "currency": "IDR",
+    "unit": "bn",
+    "fiscal_year": "FY2025",
+    "basis": "D",
+    "source_id": "S-E3-058",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": 31000,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-E3-059"
+   },
+   "executives": [
+    {
+     "name": "Herman Bernhard Leopold Mantiri",
+     "title": "President Director / Presiden Direktur",
+     "source_id": "S-E3-058"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "ID"
+   ],
+   "notes": "Net revenues 2025 Rp43,083 bn (+13.9%); net profit Rp2.7 tn. Employees 'over 31,000' (company overview). Annual report also shows a Malaysia operation."
+  },
+  "pt samator indo gas": {
+   "website": "https://www.samatorgas.com/",
+   "revenue": {
+    "value": 3008803,
+    "currency": "IDR",
+    "unit": "m",
+    "fiscal_year": "FY2025",
+    "basis": "D",
+    "source_id": "S-E3-060",
+    "confidence": "high"
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "ID"
+   ],
+   "notes": "Consolidated sales 2025 IDR 3,008,803 million (~Rp3.0 tn). Formerly PT Aneka Gas Industri Tbk (AGII); 55 plants and 103 filling stations across 29 provinces (site meta). [notes/countries source: S-E3-061]"
+  },
+  "quantios": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Positions as an 'AI-native platform' for corporate, trust and fund services providers; product 'Quantios AI' using agentic intelligence; Klea AI-powered legal entity management.",
+     "source_id": "S-E3-062"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "razer": {
+   "website": "https://www.razer.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Min-Liang Tan",
+     "title": "Co-Founder & CEO",
+     "source_id": "S-E3-063"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Razer AI product line: AI hardware (Razer Forge AI Dev Workstation, Project Motoko, Razer Ava), AI developer tools (Razer QA Companion-AI, Game-Companion-AI, Razer AIKit).",
+     "source_id": "S-E3-063"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Dual HQ Irvine/Singapore per history; regional HQs in Hamburg and Shanghai; 19 offices worldwide."
+  },
+  "remember and": {
+   "website": "https://www.rememberapp.co.kr/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "최재호",
+     "title": "대표자 (Co-CEO)",
+     "source_id": "S-E3-064"
+    },
+    {
+     "name": "송기홍",
+     "title": "대표자 (Co-CEO)",
+     "source_id": "S-E3-064"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "KR"
+   ],
+   "notes": ""
+  },
+  "sagility": {
+   "website": "https://sagility.com/",
+   "revenue": {
+    "value": 71929,
+    "currency": "INR",
+    "unit": "m",
+    "fiscal_year": "FY2026",
+    "basis": "D",
+    "source_id": "S-E3-065",
+    "confidence": "medium"
+   },
+   "employees": {
+    "value": 51486,
+    "as_of": "2026-09-30",
+    "basis": "D",
+    "source_id": "S-E3-065"
+   },
+   "executives": [
+    {
+     "name": "Ramesh Gopalan",
+     "title": "Managing Director and Group CEO",
+     "source_id": "S-E3-066"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Company site markets Agentic Platforms, AI Digital Engagement and 'Sagility Synchrony', an integrated AI-led orchestration architecture for healthcare operations; investor deck cites an award for AI adoption.",
+     "source_id": "S-E3-067"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "FY26 revenue INR 71,929 M read from deck's long-term snapshot (FY25 55,699 M; growth 29.1%); Q2 FY27 revenue from operations INR 20,321 M (US$212.6M). sagilityhealth.com redirects to sagility.com."
+  },
+  "sai life sciences": {
+   "website": "https://sailife.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 4400,
+    "as_of": "2026-09-30",
+    "basis": "D",
+    "source_id": "S-E3-068"
+   },
+   "executives": [
+    {
+     "name": "Krishna Kanumuri",
+     "title": "Managing Director and CEO",
+     "source_id": "S-E3-069"
+    },
+    {
+     "name": "Damodharen M",
+     "title": "Chief Digital Officer",
+     "source_id": "S-E3-069"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Q2 FY27 earnings deck: >65% of discovery programs integrated with active use of next-gen biology, automation and AI; AI-enabled retrosynthesis tools; AI/ML used to accelerate delivery.",
+     "source_id": "S-E3-068"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN",
+    "US",
+    "GB"
+   ],
+   "notes": "Employees '4,400+' (deck key highlights). H1 FY27 revenue from operations INR 1,213 cr; FY26 annual figure not in deck. Sites: Hyderabad and Bidar (India), Greater Boston (US), Manchester (UK) per deck."
+  },
+  "securonix": {
+   "website": "https://www.securonix.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Markets an AI-powered SIEM/UEBA with 'Securonix Agentic AI', 'Sam - The AI SOC Analyst' and agentic guardrails.",
+     "source_id": "S-E3-070"
+    }
+   ],
+   "cloud_signals": [
+    {
+     "provider": "AWS",
+     "text": "'Securonix Cloud Advantage' offered on Amazon Web Services; 'Securonix + AWS' partner programme.",
+     "source_id": "S-E3-070"
+    },
+    {
+     "provider": "Snowflake",
+     "text": "'Securonix Cloud Advantage' offered on Snowflake.",
+     "source_id": "S-E3-070"
+    }
+   ],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "silicon2": {
+   "website": "https://www.siliconii.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "김성운",
+     "title": "대표자 (CEO)",
+     "source_id": "S-E3-071"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "KR",
+    "US",
+    "PL",
+    "NL",
+    "FR",
+    "GB",
+    "AE",
+    "PT",
+    "IT",
+    "ES",
+    "VN",
+    "SG"
+   ],
+   "notes": "Entity list on vision page: Korea HQ (Pangyo) + logistics centre, STYLEKOREAN subsidiaries in US (CA, NJ), Poland, Netherlands, France, UK, Dubai, Portugal, Italy, Spain, Vietnam, Singapore (list may continue). [notes/countries source: S-E3-072]"
+  },
+  "straive": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 19500,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-E3-073"
+   },
+   "executives": [
+    {
+     "name": "Ankor Rai",
+     "title": "President and Chief Executive Officer",
+     "source_id": "S-E3-073"
+    },
+    {
+     "name": "Namit Sureka",
+     "title": "President and Chief Analytics & AI Officer",
+     "source_id": "S-E3-073"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "About page positions Straive as a data/AI solutions partner serving AI-enabled industry segments; has a Chief Analytics & AI Officer.",
+     "source_id": "S-E3-073"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "About page: 'over 19,500 employees across 10 countries of operation', clients in 35 countries."
+  },
+  "tessolve": {
+   "website": "https://www.tessolve.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 4000,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-E3-074"
+   },
+   "executives": [],
+   "ai_signals": [
+    {
+     "text": "Offers 'AI Solutions' industry vertical and verification services for AI-processor SoCs (pre-silicon MLPerf benchmarking, work with AI processor providers).",
+     "source_id": "S-E3-074"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "About page: 'over 4000+ employees across 12 countries', 22+ years history."
+  },
+  "upl": {
+   "website": "https://www.upl-ltd.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Mike Frank",
+     "title": "CEO, UPL Corporation Ltd.",
+     "source_id": "S-E3-075"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "UPL Ltd AR FY26: UPL Corp (international pure-play crop protection platform) delivered 11% top-line revenue growth in FY26 (absolute UPL Corp revenue not stated in extracted text). Website is parent UPL Ltd."
+  },
+  "vistra": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 9000,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-E3-076"
+   },
+   "executives": [
+    {
+     "name": "Kim Jenkins",
+     "title": "Chief Executive Officer",
+     "source_id": "S-E3-076"
+    },
+    {
+     "name": "Damian Leach",
+     "title": "Chief AI & Digital Officer",
+     "source_id": "S-E3-076"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "About page: 'Over 9000 experts in more than 50 markets'; ~20 offices in Americas, 50+ in Asia-Pacific, 40+ in EMEA."
+  },
+  "wso2": {
+   "website": "https://choreolabs.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "wso2.com/about/ now redirects (HTTP) to choreolabs.com (Cloudflare 403 to curl); Indium Software's partner list names 'Choreo Labs (formerly WSO2)' — apparent rebrand to Choreo Labs (source: https://www.indium.tech/, partner menu). [source: S-E3-040]"
+  },
+  "world freight": {
+   "website": null,
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 2490,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-E3-077"
+   },
+   "executives": [
+    {
+     "name": "Vikram Singh",
+     "title": "Group Chief Executive Officer",
+     "source_id": "S-E3-077"
+    }
+   ],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": "Employees = sum of regional 'Team members' on about page: Americas 399 + Europe 1,222 + Africa 30 + APAC & Middle East 839 = 2,490 (260 entities). Homepage: manages cargo capacity for 300+ airlines on 3,500+ trade lanes."
+  },
+  "plus": {
+   "website": "https://pluscompany.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [
+    {
+     "name": "Brett Marchand",
+     "title": "CEO",
+     "source_id": "S-E3-078"
+    }
+   ],
+   "ai_signals": [
+    {
+     "text": "Unified 'AIOS' all-in-one marketing system platform; 'Ask AIOS, Your AI Marketing Agent' (article dated 2025-03-06).",
+     "source_id": "S-E3-079"
+    }
+   ],
+   "cloud_signals": [],
+   "operating_countries": [],
+   "notes": ""
+  },
+  "schott poonawalla": {
+   "website": "https://www.schott-pharma-india.com/en",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 2000,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-E3-080"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "IN"
+   ],
+   "notes": "schott-poonawalla.com redirects to schott-pharma-india.com (entity now 'SCHOTT Pharma India Pvt Ltd'). 'Three manufacturing sites with over 2,000 committed employees across India' (Mumbai, Gujarat/Jambusar, Himachal)."
+  },
+  "twelvetm": {
+   "website": "https://www.twelve.co/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "US"
+   ],
+   "notes": "Homepage: AirPlant One eManufacturing facility operating commercially in Moses Lake (Washington, US); products E-Jet SAF (power-to-liquid jet fuel) and eMade. [notes/countries source: S-E3-081]"
+  },
+  "soho global health": {
+   "website": "https://www.sohoglobalhealth.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": 2500,
+    "as_of": null,
+    "basis": "D",
+    "source_id": "S-E3-083"
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "ID"
+   ],
+   "notes": "About page: 'Supported by over 2500 employees, SGH maintains coverage of ~90% of the targeted doctors'. Herbal-based medicine pioneer."
+  },
+  "phuong chau": {
+   "website": "https://phuongchau.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "VN"
+   ],
+   "notes": "Homepage: 04 Phuong Chau hospital facilities (incl. Bệnh viện Phương Nam); Phuong Chau International Hospital Can Tho JCI-accredited 24-Sep-2022 (first in Mekong Delta); 45,000+ babies delivered. [notes/countries source: S-E3-082]"
+  },
+  "chongho bridge": {
+   "website": "https://www.chongho.net/en/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "CN"
+   ],
+   "notes": "Homepage: businesses cover 100,000+ villages in nearly 500 counties (banners) across 21 provincial-level regions in China. Website identified via web search (AVPN/AIIB references). [notes/countries source: S-E3-084]"
+  },
+  "star vision": {
+   "website": "https://www.o-lens.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "KR"
+   ],
+   "notes": "OLENS brand site (title '오렌즈 - 아름답고 건강한 아이 스타일링'); company footer not in static HTML."
+  },
+  "xcl education": {
+   "website": "https://xcledu.com/",
+   "revenue": {
+    "value": null,
+    "currency": null,
+    "unit": null,
+    "fiscal_year": null,
+    "basis": null,
+    "source_id": null,
+    "confidence": null
+   },
+   "employees": {
+    "value": null,
+    "as_of": null,
+    "basis": null,
+    "source_id": null
+   },
+   "executives": [],
+   "ai_signals": [],
+   "cloud_signals": [],
+   "operating_countries": [
+    "SG",
+    "MY"
+   ],
+   "notes": "XWA page: XCL Education is a Southeast Asian K-12 network with 21,000 students across 19 K-12 schools and 38 preschools in 4 countries; 2,000 educators (educators only, not total headcount); group site given as xcledu.com (not fetched). SG (XCL World Academy) and MY (Sri KDU/REAL schools per search) — other two countries not listed on page. [notes/countries source: S-E3-085]"
+  }
+ },
+ "sources": [
+  {
+   "source_id": "S-E3-001",
+   "url": "https://www.aavas.in/our-leadership",
+   "title": "Our Leadership | Aavas Financiers Ltd.",
+   "publisher": "Aavas Financiers Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-002",
+   "url": "https://www.aavas.in/uploads/pdf/aavas-investor-presentation-h1fy27-63769596.pdf",
+   "title": "Aavas Financiers Investor Presentation H1FY27",
+   "publisher": "Aavas Financiers Ltd",
+   "date_published": "2026-10",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-003",
+   "url": "https://www.aavas.in/about-us",
+   "title": "About Aavas Financiers Ltd.",
+   "publisher": "Aavas Financiers Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-004",
+   "url": "https://aighospitals.com/about-us",
+   "title": "About Us | AIG Hospitals",
+   "publisher": "AIG Hospitals",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-005",
+   "url": "https://www.altimetrik.com/",
+   "title": "AI Native Engineering | Building What's Next | Altimetrik",
+   "publisher": "Altimetrik",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-006",
+   "url": "https://aseeminfra.in/company.html",
+   "title": "Company - Aseem Infra Finance",
+   "publisher": "Aseem Infrastructure Finance Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-007",
+   "url": "https://atain.com/media/igt-solutions-rebrands-as-atain-marking-a-new-era-as-an-enterprise-orchestration-partner/",
+   "title": "IGT Solutions Rebrands as Atain, Marking a New Era as an Enterprise Orchestration Partner",
+   "publisher": "Atain",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E3-008",
+   "url": "https://www.avanse.com/pdf/financials/AFSL%20Annual%20Report%20FY26%20and%20AGM%20Notice.pdf",
+   "title": "Avanse Financial Services Annual Report 2025-26 and AGM Notice",
+   "publisher": "Avanse Financial Services Ltd",
+   "date_published": "2026",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-009",
+   "url": "https://www.avanse.com/about-avanse",
+   "title": "About Avanse Financial Services",
+   "publisher": "Avanse Financial Services Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-010",
+   "url": "https://www.manilatimes.net/2026/07/30/tmt-newswire/billeasegrows-fy2025-revenue-over-80-to-us151-million-as-net-profit-rises-to-us136-million/2394847",
+   "title": "Billease grows FY2025 revenue over 80% to US$151 million as net profit rises to US$13.6 million",
+   "publisher": "The Manila Times (TMT Newswire / Media OutReach)",
+   "date_published": "2026-07-30",
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E3-011",
+   "url": "https://www.carehospitals.com/",
+   "title": "CARE Hospitals - Best Multispeciality Hospital",
+   "publisher": "CARE Hospitals",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-012",
+   "url": "https://www.citiustech.com/about-us/leadership",
+   "title": "Healthcare Leadership & Management Team | CitiusTech",
+   "publisher": "CitiusTech",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-013",
+   "url": "https://www.citiustech.com/about-us",
+   "title": "CitiusTech | A leader in healthcare technology services",
+   "publisher": "CitiusTech",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-014",
+   "url": "https://www.cohizon.com/about-us/leadership/",
+   "title": "Leadership | Cohizon Life Sciences",
+   "publisher": "Cohizon Life Sciences",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-015",
+   "url": "https://www.cohizon.com/about-us/",
+   "title": "About Cohizon Life Sciences",
+   "publisher": "Cohizon Life Sciences",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-016",
+   "url": "https://www.credila.com/pdfs/Financial-Results-March-31-2026.pdf",
+   "title": "Credila Financial Services - Statement of Audited Financial Results for the Quarter and Year Ended 31 March 2026",
+   "publisher": "Credila Financial Services Ltd",
+   "date_published": "2026",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-017",
+   "url": "https://www.credila.com/leadership-team",
+   "title": "Our leadership Team | Credila",
+   "publisher": "Credila Financial Services Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-018",
+   "url": "https://cue.group/en/",
+   "title": "CUE Group",
+   "publisher": "CUE Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-019",
+   "url": "https://www.dholic.co.jp/introduction/introduction.asp",
+   "title": "会社概要 - DHOLIC",
+   "publisher": "株式会社DHOLIC FBL",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-020",
+   "url": "https://www.douzone.com/main/download_file.jsp?file=WPLUSuNlOyhtOu5hOymiOyYqF3rsJjquLDrs7Tqs6DshJwoMjAyNi4wOC4xNCkucGRm&ek=8ad5a630aba12ee0d41d9f1a98f6aa1a",
+   "title": "더존비즈온 2026년 반기보고서 (DART filing, via company IR page)",
+   "publisher": "(주)더존비즈온",
+   "date_published": "2026-08-14",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-021",
+   "url": "https://www.douzone.com/main/index.jsp",
+   "title": "더존ICT그룹 - homepage",
+   "publisher": "(주)더존비즈온",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-022",
+   "url": "https://www.dragarwal.com/health-care-leaders/",
+   "title": "Health Care Leaders | Dr Agarwals Eye Hospital",
+   "publisher": "Dr. Agarwal's Health Care Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-023",
+   "url": "https://www.duxiaoman.com/",
+   "title": "度小满",
+   "publisher": "度小满 (Du Xiaoman)",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-024",
+   "url": "https://ren-gas.com/",
+   "title": "Home - Ren-Gas Oy",
+   "publisher": "Ren-Gas Oy",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-025",
+   "url": "https://emeritus.org/about-us/",
+   "title": "About Us | Emeritus",
+   "publisher": "Emeritus (Eruditus)",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-026",
+   "url": "https://fivestargroup.in/wp-content/uploads/2026/10/InvestorPresentation.pdf",
+   "title": "Five Star Business Finance Investor Presentation Q2FY27",
+   "publisher": "Five Star Business Finance Ltd",
+   "date_published": "2026-10",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-027",
+   "url": "https://fivestargroup.in/management-team/",
+   "title": "Management - Five Star Group",
+   "publisher": "Five Star Business Finance Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-028",
+   "url": "https://fourthpartner.co/investors/",
+   "title": "Investor Relations | Fourth Partner Energy",
+   "publisher": "Fourth Partner Energy",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-029",
+   "url": "https://fractal.ai/docs/Investor-Relations/Financial-Statements-and-Annual-Reports/2027/Q2/Fractal-Financial-Handbook-Q2-27.pdf",
+   "title": "Fractal Analytics Financial Handbook Q2 FY27",
+   "publisher": "Fractal Analytics Ltd",
+   "date_published": "2026-10",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-030",
+   "url": "https://fractal.ai/about-us/",
+   "title": "About Fractal",
+   "publisher": "Fractal Analytics Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-031",
+   "url": "https://company.golfzoncounty.com/common/enjoy",
+   "title": "골프존카운티 회사소개",
+   "publisher": "주식회사 골프존카운티",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-032",
+   "url": "https://www.gccompany.co.kr/",
+   "title": "여기어때컴퍼니 - 놀라운 경험이 삶에 끊이지 않도록",
+   "publisher": "(주)여기어때컴퍼니",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-033",
+   "url": "https://grihumhousing.com/pdf/investor-governance/annual-report-fy-2025-26-designed-version.pdf",
+   "title": "Grihum Housing Finance Annual Report FY 2025-26",
+   "publisher": "Grihum Housing Finance Ltd",
+   "date_published": "2026",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-034",
+   "url": "https://grihumhousing.com/about-us",
+   "title": "About Us - Grihum Housing Finance",
+   "publisher": "Grihum Housing Finance Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-035",
+   "url": "https://www.guardian-hygiene.com/",
+   "title": "佳得安Guardian｜A级资质全国商业虫害防制服务商",
+   "publisher": "上海佳得安环境科技发展有限公司",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-036",
+   "url": "https://www.haier.com/in/about-haier/haier-in/",
+   "title": "Haier India Corporate Office",
+   "publisher": "Haier Appliances India",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-037",
+   "url": "https://www.terarosa.com/",
+   "title": "TERAROSA :: 테라로사",
+   "publisher": "(주)학산",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-038",
+   "url": "https://www.herofincorp.com/about-us",
+   "title": "About Us - Hero FinCorp",
+   "publisher": "Hero FinCorp Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-039",
+   "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/annual-report/Integrated-Annual-Report-FY-2025-2026.pdf",
+   "title": "IDFC FIRST Bank Integrated Annual Report FY 2025-26",
+   "publisher": "IDFC FIRST Bank Ltd",
+   "date_published": "2026",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-040",
+   "url": "https://www.indium.tech/",
+   "title": "Indium is an AI Services company",
+   "publisher": "Indium Software",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-041",
+   "url": "https://www.infiniumco.com/",
+   "title": "Infinium",
+   "publisher": "Infinium",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-042",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-04/24042026_Media_Release_RIL_Q4_FY2025-26_Financial_and_Operational_Performance.pdf",
+   "title": "Reliance Industries Media Release: Q4 FY2025-26 Financial and Operational Performance",
+   "publisher": "Reliance Industries Ltd",
+   "date_published": "2026-04-24",
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E3-043",
+   "url": "https://www.kakaomobility.com/",
+   "title": "카카오모빌리티",
+   "publisher": "카카오모빌리티",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-044",
+   "url": "https://www.keywordsstudios.com/en/about-us/global-offer/leadership/",
+   "title": "Our Leadership | Keywords Studios Limited",
+   "publisher": "Keywords Studios Limited",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-045",
+   "url": "https://www.keywordsstudios.com/en/about-us/",
+   "title": "About Us | Keywords Studios Limited",
+   "publisher": "Keywords Studios Limited",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-046",
+   "url": "https://kmc.solutions/",
+   "title": "Employer of Record & Offshore Teams | Philippines & Colombia",
+   "publisher": "KMC Solutions",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-047",
+   "url": "https://www.koreazinc.co.kr/",
+   "title": "고려아연 - homepage (투자 정보)",
+   "publisher": "고려아연 주식회사",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-048",
+   "url": "https://www.koreazinc.co.kr/company/our-business/overview/",
+   "title": "개요 & 역사 – 고려아연",
+   "publisher": "고려아연 주식회사",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-049",
+   "url": "https://www.koreazinc.co.kr/company/our-business/greetings/",
+   "title": "인사말 – 고려아연",
+   "publisher": "고려아연 주식회사",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-050",
+   "url": "https://lumenis.com/about/lumenis-leadership/",
+   "title": "Lumenis Leadership",
+   "publisher": "Lumenis",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-051",
+   "url": "https://www.manipalhospitals.com/about-us/",
+   "title": "About Manipal Hospitals, India",
+   "publisher": "Manipal Health Enterprises Pvt Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-052",
+   "url": "https://www.merillife.com/about-us",
+   "title": "About Us | Meril",
+   "publisher": "Meril Life Sciences",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-053",
+   "url": "https://www.niwashfc.com/assets/pdfs/Investor-corner/Investor-relation/Annual-Reports/Niwas-Housing_AR-2025-26.pdf",
+   "title": "Niwas Housing Finance Annual Report 2025-26",
+   "publisher": "Niwas Housing Finance Ltd",
+   "date_published": "2026",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-054",
+   "url": "https://www.notta.ai/en",
+   "title": "AI Note Taker | Free AI Meeting Transcription | Notta",
+   "publisher": "Notta Inc.",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-055",
+   "url": "https://novotech-cro.com/about-us/our-story",
+   "title": "Our Story | Novotech CRO",
+   "publisher": "Novotech",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-056",
+   "url": "https://www.oasis.co.kr/main",
+   "title": "오아시스마켓::세상에 없는 가격",
+   "publisher": "주식회사 오아시스",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-057",
+   "url": "https://www.propertygurugroup.com/about-us/",
+   "title": "About us - Reimagining property | PropertyGuru Group",
+   "publisher": "PropertyGuru Group",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-058",
+   "url": "https://www.map.co.id/wp-content/uploads/2026/06/AR-MAP-25highrNb.pdf",
+   "title": "MAP Annual Report 2025",
+   "publisher": "PT Mitra Adiperkasa Tbk",
+   "date_published": "2026-06",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-059",
+   "url": "https://www.map.co.id/about-us/company-overview/",
+   "title": "Company Overview – MAP Indonesia",
+   "publisher": "PT Mitra Adiperkasa Tbk",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-060",
+   "url": "https://www.samatorgas.com/investor/investor/financial-highlights",
+   "title": "Financial Highlights | PT Samator Indo Gas Tbk",
+   "publisher": "PT Samator Indo Gas Tbk",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-061",
+   "url": "https://www.samatorgas.com/investor",
+   "title": "Dividend Policy | PT Samator Indo Gas Tbk",
+   "publisher": "PT Samator Indo Gas Tbk",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-062",
+   "url": "https://quantios.com/",
+   "title": "Quantios - AI-native platform for Global Corporate, Trust and Fund Services Providers",
+   "publisher": "Quantios",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-063",
+   "url": "https://www.razer.com/about-razer",
+   "title": "About Razer - Company History and Identity",
+   "publisher": "Razer Inc.",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-064",
+   "url": "https://career.rememberapp.co.kr/job/postings",
+   "title": "리멤버 - 경력직 채용 플랫폼",
+   "publisher": "리멤버앤컴퍼니",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-065",
+   "url": "https://sagility.com/wp-content/uploads/2026/10/sagility-ir-intimation-investor-presentation-signed-q2-2026.pdf",
+   "title": "Sagility Investor Presentation Q2 FY27",
+   "publisher": "Sagility Ltd",
+   "date_published": "2026-10",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-066",
+   "url": "https://sagility.com/wp-content/uploads/2026/10/sagility-ir-press-release-on-earnings-q2-fy27.pdf",
+   "title": "Sagility Q2 FY27 Earnings Press Release",
+   "publisher": "Sagility Ltd",
+   "date_published": "2026-10",
+   "date_accessed": "2026-11-29",
+   "type": "press-release"
+  },
+  {
+   "source_id": "S-E3-067",
+   "url": "https://sagility.com/",
+   "title": "Decision Intelligence & Outcomes Engine for Healthcare Operations | Sagility",
+   "publisher": "Sagility Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-068",
+   "url": "https://sailife.com/wp-content/uploads/2026/11/Earnings-Presentation-Q2.pdf",
+   "title": "Sai Life Sciences Earnings Presentation Q2 FY27",
+   "publisher": "Sai Life Sciences Ltd",
+   "date_published": "2026-11",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-069",
+   "url": "https://sailife.com/leadership/",
+   "title": "Leadership | Sai Life Sciences",
+   "publisher": "Sai Life Sciences Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-070",
+   "url": "https://www.securonix.com/",
+   "title": "Securonix | AI-Powered SIEM, UEBA & Autonomous Security",
+   "publisher": "Securonix",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-071",
+   "url": "https://www.siliconii.com/",
+   "title": "(주)실리콘투",
+   "publisher": "(주)실리콘투",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-072",
+   "url": "https://www.siliconii.com/vision",
+   "title": "Company & Vision - (주)실리콘투",
+   "publisher": "(주)실리콘투",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-073",
+   "url": "https://www.straive.com/about-us/",
+   "title": "About Us | Data Solutions, Content Services and EdTech Solutions - Straive",
+   "publisher": "Straive",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-074",
+   "url": "https://www.tessolve.com/about-us/",
+   "title": "About us | Tessolve",
+   "publisher": "Tessolve Semiconductor",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-075",
+   "url": "https://www.upl-ltd.com/financial_result_and_report_pdfs/UPL_AR26_Webupload%20final.pdf",
+   "title": "UPL Limited Annual Report 2025-26",
+   "publisher": "UPL Limited",
+   "date_published": "2026-07-16",
+   "date_accessed": "2026-11-29",
+   "type": "filing"
+  },
+  {
+   "source_id": "S-E3-076",
+   "url": "https://www.vistra.com/about-us",
+   "title": "About Us | Vistra",
+   "publisher": "Vistra",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-077",
+   "url": "https://www.worldfreightcompany.com/about",
+   "title": "About — WFC",
+   "publisher": "World Freight Company",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-078",
+   "url": "https://pluscompany.com/en/who-we-are",
+   "title": "Who we are | Plus Company",
+   "publisher": "Plus Company",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-079",
+   "url": "https://pluscompany.com/en",
+   "title": "Homepage | Plus Company",
+   "publisher": "Plus Company",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-080",
+   "url": "https://www.schott-pharma-india.com/en/about-us",
+   "title": "About us | SCHOTT Pharma India",
+   "publisher": "SCHOTT Pharma India Pvt Ltd",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-081",
+   "url": "https://www.twelve.co/",
+   "title": "Twelve | A New Era for Industry",
+   "publisher": "Twelve",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-082",
+   "url": "https://phuongchau.com/",
+   "title": "Tập đoàn Y tế Phương Châu",
+   "publisher": "Tập đoàn Y tế Phương Châu",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-083",
+   "url": "https://www.sohoglobalhealth.com/en/about/glances",
+   "title": "SOHO Global Health - At a Glance",
+   "publisher": "SOHO Global Health",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-084",
+   "url": "https://www.chongho.net/en/",
+   "title": "Chongho Bridge | Serve the Last Hundred Meters of Rural China",
+   "publisher": "Chongho Bridge",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  },
+  {
+   "source_id": "S-E3-085",
+   "url": "https://www.xwa.edu.sg/about-us/xcl-education",
+   "title": "XCL Education | XCL World Academy",
+   "publisher": "XCL World Academy (XCL Education)",
+   "date_published": null,
+   "date_accessed": "2026-11-29",
+   "type": "company-site"
+  }
+ ]
+}
