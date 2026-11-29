@@ -28,6 +28,7 @@ import {
 } from "@/lib/korea-fy27/routes";
 import { isAgentifyPath, toAppPath as toAgentifyAppPath } from "@/lib/agentify/routes";
 import { isUnderTheHoodHost, toAppPath as toUnderTheHoodAppPath } from "@/lib/under-the-hood/routes";
+import { isPeHost, toAppPath as toPeAppPath } from "@/lib/pe/routes";
 
 function rewriteWithLanguage(url: URL) {
   return NextResponse.rewrite(url, {
@@ -586,6 +587,13 @@ export async function proxy(request: NextRequest) {
     const underTheHoodUrl = request.nextUrl.clone();
     underTheHoodUrl.pathname = toUnderTheHoodAppPath(underTheHoodUrl.pathname);
     return rewriteWithLanguage(underTheHoodUrl);
+  }
+
+  // JAPAC PE INTELLIGENCE — PE firm × micro-vertical portfolio map and AI GTM.
+  if (isPeHost(hostname)) {
+    const peUrl = request.nextUrl.clone();
+    peUrl.pathname = toPeAppPath(peUrl.pathname);
+    return rewriteWithLanguage(peUrl);
   }
 
   const japanese = isJapaneseSite(host, request.nextUrl.search);

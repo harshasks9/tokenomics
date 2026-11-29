@@ -1,0 +1,755 @@
+#!/usr/bin/env python3
+"""
+JAPAC PE Intelligence — build pipeline.
+
+  python3 scripts/pe/build.py
+
+Reads   src/lib/pe/raw/B*.json      cited research batches (one per agent batch)
+        src/lib/pe/raw/REF.json     cited FX rates and wage benchmarks
+        src/lib/pe/taxonomy.json    L1-L4 micro-vertical taxonomy (+ workload profile, attributes, play)
+        src/lib/pe/classification.json  company key -> primary/secondary micro-vertical, L5 model, rationale
+        src/lib/pe/overrides.json   manual entity merges, status corrections, firm additions
+        src/lib/pe/assumptions.json AI workload model parameters
+Writes  public/pe/data/pe.json                    dashboard dataset
+        public/pe/downloads/*.csv + .xlsx         outputs A-H
+        src/lib/pe/build/audit.json               merge log, warnings, dropped records
+
+Deterministic: same inputs -> same outputs. No network access.
+"""
+from __future__ import annotations
+
+import csv
+import glob
+import io
+import json
+import math
+import os
+import re
+import statistics
+import sys
+import unicodedata
+from collections import Counter, defaultdict
+from datetime import date
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+LIB = os.path.join(ROOT, "src", "lib", "pe")
+RAW = os.path.join(LIB, "raw")
+PUB = os.path.join(ROOT, "public", "pe")
+AS_OF = "2026-11-28"
+
+COUNTRY = {
+    "JP": "Japan", "KR": "South Korea", "CN": "China (mainland)", "HK": "Hong Kong", "TW": "Taiwan", "MO": "Macau",
+    "IN": "India", "LK": "Sri Lanka", "BD": "Bangladesh", "PK": "Pakistan", "NP": "Nepal",
+    "SG": "Singapore", "ID": "Indonesia", "MY": "Malaysia", "TH": "Thailand", "PH": "Philippines", "VN": "Vietnam",
+    "KH": "Cambodia", "MM": "Myanmar", "LA": "Laos", "AU": "Australia", "NZ": "New Zealand", "MN": "Mongolia",
+    "US": "United States", "GB": "United Kingdom", "SE": "Sweden", "NL": "Netherlands", "FR": "France", "DE": "Germany", "CH": "Switzerland", "XX": "Unknown",
+}
+JAPAC = {k for k in COUNTRY if k not in {"US", "GB", "SE", "NL", "FR", "DE", "CH", "XX"}}
+
+warnings: list[str] = []
+merges: list[dict] = []
+
+
+def load(path, default=None):
+    if not os.path.exists(path):
+        return default
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+# ---------------------------------------------------------------- entity keys
+
+SUFFIX = re.compile(
+    r"\b(co|company|corp|corporation|inc|incorporated|ltd|limited|llc|plc|pte|pty|pvt|private|sa|ag|nv|bv|gmbh|kk|k k|"
+    r"kabushiki kaisha|holdings?|hd|hldgs|group|the|jsc|tbk|bhd|sdn|public|jsc|ojsc)\b"
+)
+
+
+def norm_key(name: str) -> str:
+    s = unicodedata.normalize("NFKC", name or "").lower()
+    s = s.replace("株式会社", " ").replace("ホールディングス", " ").replace("(株)", " ")
+    s = s.replace("&", " and ")
+    s = re.sub(r"\(.*?\)", " ", s)
+    s = re.sub(r"[^\w\s]", " ", s)
+    s = SUFFIX.sub(" ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+# ---------------------------------------------------------------- FX / units
+
+UNIT = {
+    None: 1e6, "": 1e6, "m": 1e6, "mn": 1e6, "mm": 1e6, "million": 1e6, "millions": 1e6,
+    "bn": 1e9, "b": 1e9, "billion": 1e9, "k": 1e3, "thousand": 1e3, "cr": 1e7, "crore": 1e7, "lakh": 1e5,
+    "oku": 1e8, "億": 1e8, "eok": 1e8, "억": 1e8, "tn": 1e12, "trillion": 1e12, "兆": 1e12, "jo": 1e12, "units": 1.0, "unit": 1.0,
+}
+
+FX_FALLBACK = {  # used only if REF.json lacks a currency; flagged in audit
+    "USD": 1.0, "JPY": 159.7, "INR": 89.0, "KRW": 1470.0, "AUD": 1.55, "NZD": 1.75, "CNY": 7.15, "HKD": 7.78, "TWD": 31.5,
+    "SGD": 1.31, "IDR": 16700.0, "MYR": 4.2, "THB": 33.0, "VND": 26300.0, "PHP": 58.5, "EUR": 0.87, "GBP": 0.76,
+}
+
+
+def build_fx(ref):
+    fx, rows = {"USD": 1.0}, []
+    for r in (ref or {}).get("fx", []):
+        try:
+            v = float(r["per_usd"])
+        except (TypeError, ValueError, KeyError):
+            continue
+        if v > 0:
+            fx[r["ccy"]] = v
+            rows.append({"ccy": r["ccy"], "perUsd": v, "date": r.get("date") or "", "src": r.get("source_url") or ""})
+    for c, v in FX_FALLBACK.items():
+        if c not in fx:
+            fx[c] = v
+            rows.append({"ccy": c, "perUsd": v, "date": "fallback", "src": ""})
+            if c != "USD":
+                warnings.append(f"FX fallback used for {c}")
+    return fx, sorted(rows, key=lambda r: r["ccy"])
+
+
+def to_usd_m(value, ccy, unit, fx):
+    if value is None:
+        return None
+    try:
+        v = float(value)
+    except (TypeError, ValueError):
+        return None
+    u = (unit or "m").strip().lower() if isinstance(unit, str) else unit
+    mult = UNIT.get(u)
+    if mult is None:
+        warnings.append(f"unknown unit {unit!r}; assumed millions")
+        mult = 1e6
+    c = (ccy or "USD").upper()
+    rate = fx.get(c)
+    if rate is None:
+        warnings.append(f"no FX for {c}")
+        return None
+    return v * mult / rate / 1e6
+
+
+# ---------------------------------------------------------------- helpers
+
+def pctile(values: list[float]):
+    """Return f(x) -> percentile rank 0..100 (ties averaged) against values."""
+    s = sorted(values)
+    n = len(s)
+
+    def f(x):
+        if n <= 1:
+            return 50.0
+        lo = sum(1 for v in s if v < x)
+        eq = sum(1 for v in s if v == x)
+        return round(100.0 * (lo + 0.5 * max(eq - 1, 0)) / (n - 1), 1) if n > 1 else 50.0
+
+    return f
+
+
+BASIS_RANK = {"D": 3, "R": 2, "E": 1, None: 0}
+CONF_RANK = {"high": 3, "medium": 2, "low": 1, None: 0}
+STATUS_RANK = {"exit-announced": 3, "active": 2, "unverified": 1}
+
+
+def fy_num(fy):
+    m = re.search(r"(19|20)\d\d", str(fy or ""))
+    return int(m.group(0)) if m else 0
+
+
+def best_fact(a, b):
+    """Pick the better of two revenue/employee facts: has value, then basis, then recency, then confidence."""
+    def score(x):
+        if not x or x.get("value") is None:
+            return (-1,)
+        return (1, BASIS_RANK.get(x.get("basis")), fy_num(x.get("fiscal_year") or x.get("as_of")), CONF_RANK.get(x.get("confidence")))
+    return a if score(a) >= score(b) else b
+
+
+# ---------------------------------------------------------------- load + consolidate
+
+def consolidate():
+    batches = sorted(glob.glob(os.path.join(RAW, "B*.json")), key=lambda p: int(re.sub(r"\D", "", os.path.basename(p)) or 0))
+    overrides = load(os.path.join(LIB, "overrides.json"), {}) or {}
+    sources, url_to_id, src_alias = {}, {}, {}
+    firms: dict[str, dict] = {}
+    raw_pcs, exits, coverage = [], [], {}
+    fetch_notes = []
+    for path in batches:
+        b = load(path)
+        bid = b.get("batch") or os.path.basename(path)[:-5]
+        fetch_notes.append({"batch": bid, **(b.get("fetch_status") or {})})
+        for s in b.get("sources", []):
+            url = (s.get("url") or "").strip()
+            if not url:
+                continue
+            if url in url_to_id:
+                src_alias[s["source_id"]] = url_to_id[url]
+                continue
+            url_to_id[url] = s["source_id"]
+            sources[s["source_id"]] = {"url": url, "title": s.get("title") or url, "pub": s.get("publisher"), "date": s.get("date_published"), "type": s.get("type") or "other", "accessed": s.get("date_accessed") or AS_OF}
+        for f in b.get("firms", []):
+            fid = f.get("firm_id")
+            if not fid:
+                continue
+            filled = sum(1 for v in json.dumps(f).split("null"))  # crude: fewer nulls = more complete
+            if fid not in firms or filled < firms[fid]["_nulls"]:
+                firms[fid] = {**f, "_nulls": filled, "_batch": bid}
+        for p in b.get("portcos", []):
+            p = dict(p)
+            p["_batch"] = bid
+            raw_pcs.append(p)
+        for e in b.get("exited", []):
+            exits.append({**e, "_batch": bid})
+        for c in b.get("coverage", []):
+            if c.get("firm_id"):
+                coverage[c["firm_id"]] = c
+
+    def sid(x):
+        if not x:
+            return None
+        x = src_alias.get(x, x)
+        return x if x in sources else None
+
+    # ---- entity resolution: union-find on normalized name + alias keys + manual merges
+    parent = list(range(len(raw_pcs)))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    key_owner = {}
+    manual = {norm_key(k): norm_key(v) for k, v in (overrides.get("merge") or {}).items()}
+    for i, p in enumerate(raw_pcs):
+        keys = {norm_key(p.get("name", ""))} | {norm_key(a) for a in p.get("aliases") or []}
+        keys = {manual.get(k, k) for k in keys if k and len(k) >= 3}
+        for k in keys:
+            if k in key_owner:
+                a, b2 = find(i), find(key_owner[k])
+                if a != b2:
+                    parent[a] = b2
+                    merges.append({"key": k, "a": raw_pcs[i]["name"], "b": raw_pcs[key_owner[k]]["name"], "batches": [raw_pcs[i]["_batch"], raw_pcs[key_owner[k]]["_batch"]]})
+            else:
+                key_owner[k] = i
+    groups = defaultdict(list)
+    for i in range(len(raw_pcs)):
+        groups[find(i)].append(raw_pcs[i])
+
+    exit_pairs = {(norm_key(e.get("name", "")), e.get("firm_id")) for e in exits}
+    status_over = {norm_key(k): v for k, v in (overrides.get("status") or {}).items()}
+    drop = {norm_key(k) for k in overrides.get("drop") or []}
+
+    portcos = []
+    for members in groups.values():
+        members.sort(key=lambda p: (-CONF_RANK.get(p.get("confidence")), p["_batch"]))
+        head = members[0]
+        key = norm_key(head["name"])
+        if key in drop:
+            warnings.append(f"dropped by override: {head['name']}")
+            continue
+        aliases = []
+        for m in members:
+            for a in [m["name"], *(m.get("aliases") or [])]:
+                if a and a != head["name"] and a not in aliases:
+                    aliases.append(a)
+        owners = {}
+        for m in members:
+            for o in m.get("owners") or []:
+                fid = o.get("firm_id") or "X-Unknown"
+                cur = owners.get(fid)
+                cand = {"firm": fid, "fund": o.get("fund"), "stake": o.get("stake_type") or "unknown", "pct": o.get("stake_pct"), "year": o.get("entry_year"),
+                        "ev": o.get("entry_ev"), "evCcy": o.get("entry_ev_currency"), "src": sid(o.get("source_id"))}
+                if cur is None or sum(v is not None for v in cand.values()) > sum(v is not None for v in cur.values()):
+                    owners[fid] = cand
+        # a sponsor whose exit is recorded for this company is not a current owner (unless partial)
+        for fid in list(owners):
+            if (key, fid) in exit_pairs and not any(e.get("exit_type") == "partial" and norm_key(e.get("name", "")) == key and e.get("firm_id") == fid for e in exits):
+                warnings.append(f"owner {fid} removed from {head['name']}: exit recorded")
+                owners.pop(fid)
+        if not owners:
+            warnings.append(f"no current owner left for {head['name']}; kept out of active set")
+            continue
+        status = max((m.get("status") or "unverified" for m in members), key=lambda s: STATUS_RANK.get(s, 0))
+        status = status_over.get(key, status)
+        rev = None
+        emp = None
+        for m in members:
+            rev = best_fact(rev, m.get("revenue"))
+            emp = best_fact(emp, m.get("employees"))
+        execs, seen = [], set()
+        for m in members:
+            for e in m.get("executives") or []:
+                k2 = (e.get("name") or "").strip().lower()
+                if k2 and k2 not in seen:
+                    seen.add(k2)
+                    execs.append({"name": e["name"], "title": e.get("title") or "", "src": sid(e.get("source_id"))})
+        sig = [{"text": s.get("text") or "", "src": sid(s.get("source_id"))} for m in members for s in m.get("ai_signals") or [] if s.get("text")]
+        cloud = [{"provider": s.get("provider") or "other", "text": s.get("text") or "", "src": sid(s.get("source_id"))} for m in members for s in m.get("cloud_signals") or []]
+        countries = []
+        for m in members:
+            for c in m.get("operating_countries") or []:
+                if c and c not in countries:
+                    countries.append(c)
+        hq = head.get("hq_country") or next((m.get("hq_country") for m in members if m.get("hq_country")), None) or "XX"
+        if hq not in countries:
+            countries.insert(0, hq)
+        srcs = set()
+        for m in members:
+            for v in re.findall(r"S-B\d+-\d+", json.dumps(m)):
+                s2 = sid(v)
+                if s2:
+                    srcs.add(s2)
+        portcos.append({
+            "key": key, "name": head["name"], "aliases": aliases[:8], "hq": hq, "countries": countries,
+            "web": next((m.get("website") for m in members if m.get("website")), None),
+            "desc": next((m.get("description") for m in members if m.get("description")), ""),
+            "sector_hint": " | ".join(sorted({m.get("sector_hint") or "" for m in members} - {""})),
+            "bm_hint": head.get("business_model_hint") or "",
+            "asset": head.get("asset_class") or "buyout",
+            "owners": list(owners.values()),
+            "rev_raw": rev or {}, "emp_raw": emp or {},
+            "listed": any((m.get("listed") or {}).get("is_listed") for m in members),
+            "ticker": next(((m.get("listed") or {}).get("ticker") for m in members if (m.get("listed") or {}).get("ticker")), None),
+            "execs": execs, "aiSignals": sig, "cloud": cloud,
+            "status": status, "statusSrc": sid(head.get("status_source_id")),
+            "conf": head.get("confidence") or "low",
+            "notes": " ".join(n for n in dict.fromkeys(m.get("notes") or "" for m in members) if n),
+            "srcs": sorted(srcs), "batches": sorted({m["_batch"] for m in members}),
+        })
+
+    ex_out, seen_ex = [], set()
+    for e in exits:
+        k = (norm_key(e.get("name", "")), e.get("firm_id"))
+        if k in seen_ex:
+            continue
+        seen_ex.add(k)
+        ex_out.append({"name": e.get("name"), "firm": e.get("firm_id"), "year": e.get("exit_year"), "type": e.get("exit_type") or "unknown", "src": sid(e.get("source_id"))})
+
+    for f in firms.values():
+        for fu in f.get("japac_funds") or []:
+            fu["source_id"] = sid(fu.get("source_id"))
+        for k in ("global_aum_usd_bn", "japac_aum"):
+            if isinstance(f.get(k), dict):
+                f[k]["source_id"] = sid(f[k].get("source_id"))
+        om = f.get("operating_model") or {}
+        om["source_ids"] = [x for x in (sid(s) for s in om.get("source_ids") or []) if x]
+        f["operating_model"] = om
+        f["key_people_japac"] = [{**p, "source_id": sid(p.get("source_id"))} for p in f.get("key_people_japac") or []]
+    for fid, extra in (overrides.get("firms") or {}).items():
+        if fid in firms:
+            firms[fid].update(extra)
+    return firms, portcos, ex_out, sources, coverage, fetch_notes
+
+
+# ---------------------------------------------------------------- AI model
+
+def wage_table(ref, fx, asm):
+    on = asm["on_cost_multiplier"]["value"]
+    out = {}
+    for w in (ref or {}).get("wages", []):
+        # office/professional earnings where published (the functions modelled are office roles), else the all-employee average
+        usd = w.get("office_worker_usd") or w.get("usd")
+        if usd is None and w.get("local_value") and w.get("ccy") in fx:
+            usd = float(w["local_value"]) / fx[w["ccy"]]
+        if usd:
+            out[w["country"]] = float(usd) * on
+    defaults = {"JP": 38000, "KR": 40000, "AU": 62000, "NZ": 50000, "SG": 52000, "HK": 40000, "TW": 22000, "CN": 17000, "IN": 6000,
+                "ID": 4000, "MY": 8000, "TH": 6500, "VN": 4000, "PH": 4500, "LK": 3000, "BD": 2500, "PK": 2500, "KH": 2500, "MM": 2000, "MO": 30000}
+    for c, v in defaults.items():
+        if c not in out:
+            out[c] = v * on
+            warnings.append(f"wage fallback used for {c}")
+    return out
+
+
+def size_company(p, prof, asm, wages):
+    """Driver-based AI sizing for one company -> seat, api, total, ebitda (USD m, low/base/high) and per-workload lines."""
+    emp = p["emp"]["v"]
+    if not emp:
+        return None
+    em = p["hq"] in set(asm["emerging_markets"])
+    loaded = wages.get(p["hq"], wages.get("JP"))
+    adopt = asm["adoption_at_maturity"]["value"]
+    seat_f = asm["emerging_seat_price_factor"]["value"] if em else 1.0
+    seat, api, eb = [0.0] * 3, [0.0] * 3, [0.0] * 3
+    lines = []
+    for w in asm["workloads"]:
+        wid = w["id"]
+        share = prof["kw"] if wid == "W2" else prof.get(wid, 0.0)
+        pop = emp * share
+        cost = loaded * w["wage_premium"]
+        pool = pop * cost / 1e6
+        ai_l, eb_l = [0.0] * 3, [0.0] * 3
+        for s in range(3):
+            if wid == "W2":
+                seats = pop * w["seat_adoption"][s]
+                spend = seats * w["seat_price"][s] * seat_f / 1e6
+                gain = seats * cost * w["automatable"][s] * w["realization"] / 1e6
+                ai_l[s], eb_l[s] = spend, gain - spend
+                seat[s] += spend
+            elif wid == "W1":
+                seats = pop * w["seat_adoption"][s]
+                spend_seat = seats * w["seat_price"][s] * seat_f / 1e6
+                spend_api = seats * w["api_per_seat"][s] * seat_f / 1e6
+                gain = seats * cost * w["automatable"][s] * w["realization"] / 1e6
+                ai_l[s], eb_l[s] = spend_seat + spend_api, gain - spend_seat - spend_api
+                seat[s] += spend_seat
+                api[s] += spend_api
+            else:
+                addressed = pool * w["automatable"][s] * adopt[s]
+                spend = addressed * w["cost_ratio"]
+                ai_l[s], eb_l[s] = spend, addressed * w["realization"] - spend
+                api[s] += spend
+            eb[s] += eb_l[s]
+        lines.append({"w": wid, "pop": round(pop, 1), "pool": round(pool, 3), "ai": [round(x, 4) for x in ai_l], "ebitda": [round(x, 4) for x in eb_l]})
+    total = [seat[i] + api[i] for i in range(3)]
+    return {"seat": r4(seat), "api": r4(api), "total": r4(total), "ebitda": r4(eb), "lines": lines, "sized": True}
+
+
+def r4(xs):
+    return [round(x, 4) for x in xs]
+
+
+# ---------------------------------------------------------------- main
+
+def main():
+    asm = load(os.path.join(LIB, "assumptions.json"))
+    ref = load(os.path.join(RAW, "REF.json"), {}) or {}
+    tax = load(os.path.join(LIB, "taxonomy.json"), {"mvs": []}) or {"mvs": []}
+    cls = load(os.path.join(LIB, "classification.json"), {}) or {}
+    fx, fx_rows = build_fx(ref)
+    wages = wage_table(ref, fx, asm)
+    firms_raw, pcs, exits, sources, coverage, fetch_notes = consolidate()
+
+    mvs = {m["id"]: m for m in tax["mvs"]}
+    UNC = {"id": "MV-000", "l1": "Unclassified", "l2": "Unclassified", "l3": "Unclassified", "name": "Not yet classified", "def": "Awaiting classification.", "profile": "P-PRO", "similarity": 1, "regulatory": 3, "maturity": 2, "growth": None, "play": "—"}
+    profiles = asm["profiles"]
+
+    # ---- per-company facts, classification, sizing
+    for i, p in enumerate(sorted(pcs, key=lambda x: x["key"])):
+        p["id"] = f"PC-{i + 1:04d}"
+        c = cls.get(p["key"]) or {}
+        mv = c.get("mv") if c.get("mv") in mvs else None
+        if not mv:
+            if pcs and tax["mvs"]:
+                warnings.append(f"unclassified: {p['name']} ({p['key']})")
+            mvs.setdefault("MV-000", UNC)
+            mv = "MV-000"
+        p["mv"] = mv
+        p["mv2"] = [m for m in c.get("mv2") or [] if m in mvs and m != mv]
+        p["bm"] = c.get("bm") or p["bm_hint"] or "—"
+        p["why"] = c.get("why") or "—"
+        r = p.pop("rev_raw")
+        usd = to_usd_m(r.get("value"), r.get("currency"), r.get("unit"), fx) if r.get("value") is not None else None
+        p["rev"] = {"v": usd, "usd": usd, "orig": r.get("value"), "ccy": r.get("currency"), "unit": r.get("unit"), "fy": r.get("fiscal_year"),
+                    "basis": r.get("basis"), "conf": r.get("confidence"), "src": r.get("source_id") if r.get("source_id") in sources else None}
+        e = p.pop("emp_raw")
+        prof = profiles.get(mvs[mv]["profile"], profiles["P-PRO"])
+        ev = e.get("value")
+        try:
+            ev = float(ev) if ev is not None else None
+        except (TypeError, ValueError):
+            ev = None
+        p["emp"] = {"v": ev, "basis": e.get("basis"), "src": e.get("source_id") if e.get("source_id") in sources else None, "asOf": e.get("as_of"), "estimated": False}
+        if ev is None and usd:
+            rpe = prof["rpe_em"] if p["hq"] in set(asm["emerging_markets"]) else prof["rpe_dev"]
+            p["emp"] = {"v": round(usd * 1000 / rpe), "basis": "E", "src": None, "asOf": None, "estimated": True, "note": f"revenue ÷ {rpe}k USD per employee ({prof['name']})"}
+        sized = size_company(p, prof, asm, wages)
+        p["ai"] = sized or {"seat": [0, 0, 0], "api": [0, 0, 0], "total": [0, 0, 0], "ebitda": [0, 0, 0], "lines": [], "sized": False}
+
+    pc_by_id = {p["id"]: p for p in pcs}
+    universe = set(firms_raw)
+
+    # ---- micro-vertical stats
+    mv_list = []
+    for mid, m in mvs.items():
+        members = [p for p in pcs if p["mv"] == mid]
+        if not members and mid != "MV-000":
+            pass
+        revs = [p["rev"]["usd"] for p in members if p["rev"]["usd"]]
+        emps = [p["emp"]["v"] for p in members if p["emp"]["v"] and not p["emp"]["estimated"]]
+        tot_rev = sum(revs)
+        hhi = round(sum((r / tot_rev) ** 2 for r in revs), 3) if len(revs) >= 2 else None
+        firms_c = Counter(o["firm"] for p in members for o in p["owners"] if o["firm"] in universe)
+        ctry = Counter(p["hq"] for p in members)
+        both = [p for p in members if p["rev"]["usd"] and p["emp"]["v"] and not p["emp"]["estimated"]]
+        li = (sum(p["emp"]["v"] for p in both) / sum(p["rev"]["usd"] for p in both)) if both else None
+        agg = lambda k, s: sum(p["ai"][k][s] for p in members)  # noqa: E731
+        wl_tot = Counter()
+        for p in members:
+            for ln in p["ai"]["lines"]:
+                wl_tot[ln["w"]] += ln["ai"][1]
+        mv_list.append({
+            "id": mid, "l1": m["l1"], "l2": m["l2"], "l3": m["l3"], "name": m["name"], "def": m.get("def", ""), "profile": m.get("profile", "P-PRO"),
+            "attrs": {"similarity": m.get("similarity", 3), "regulatory": m.get("regulatory", profiles.get(m.get("profile", "P-PRO"), {}).get("regulatory", 3)),
+                      "maturity": m.get("maturity", profiles.get(m.get("profile", "P-PRO"), {}).get("maturity", 2)), "growth": m.get("growth")},
+            "stats": {"n": len(members), "nFirms": len(firms_c), "nCountries": len(ctry), "revenue": round(tot_rev, 1), "employees": int(sum(emps)), "hhi": hhi,
+                      "laborIntensity": round(li, 2) if li else None, "countries": dict(ctry), "firms": dict(firms_c),
+                      "consolidation": sum(1 for p in members if re.search(r"add-on|bolt-on|roll-up|platform|buy-and-build|consolidat", (p["notes"] + p["desc"]).lower()))},
+            "ai": {"total": [round(agg("total", s), 3) for s in range(3)], "ebitda": [round(agg("ebitda", s), 3) for s in range(3)],
+                   "seat": [round(agg("seat", s), 3) for s in range(3)], "api": [round(agg("api", s), 3) for s in range(3)],
+                   "top": [w for w, _ in wl_tot.most_common(3)]},
+            "play": m.get("play", ""),
+        })
+    live = [m for m in mv_list if m["stats"]["n"] > 0]
+    wts = asm["scores"]["weights"]
+    rp = asm["scores"]["repeat_parts"]
+    ttp_mid = {"W1": 2, "W2": 2, "W3": 4.5, "W4": 6.5, "W5": 4.5, "W6": 3, "W7": 4.5, "W8": 6, "W9": 9, "W10": 9}
+    f_tam = pctile([m["ai"]["total"][1] for m in live])
+    f_eb = pctile([m["ai"]["ebitda"][1] for m in live])
+    f_n = pctile([m["stats"]["n"] for m in live])
+    f_fi = pctile([m["stats"]["nFirms"] for m in live])
+    f_co = pctile([m["stats"]["nCountries"] for m in live])
+
+    def months(m):
+        lines = Counter()
+        for p in pcs:
+            if p["mv"] == m["id"]:
+                for ln in p["ai"]["lines"]:
+                    lines[ln["w"]] += ln["ai"][1]
+        tot = sum(lines.values())
+        return sum(ttp_mid[w] * v for w, v in lines.items()) / tot if tot else 9.0
+
+    mo = {m["id"]: months(m) for m in live}
+    f_sp = pctile([-v for v in mo.values()])
+    for m in mv_list:
+        if m["stats"]["n"] == 0:
+            m["scores"] = {"tam": 0, "ebitda": 0, "repeat": 0, "feas": 0, "speed": 0, "composite": 0}
+            continue
+        rep = rp["companies"] * f_n(m["stats"]["n"]) + rp["sponsors"] * f_fi(m["stats"]["nFirms"]) + rp["countries"] * f_co(m["stats"]["nCountries"]) + rp["similarity"] * (m["attrs"]["similarity"] - 1) / 4 * 100
+        feas = 100 * (0.5 * (m["attrs"]["maturity"] - 1) / 4 + 0.5 * (5 - m["attrs"]["regulatory"]) / 4)
+        sc = {"tam": round(f_tam(m["ai"]["total"][1])), "ebitda": round(f_eb(m["ai"]["ebitda"][1])), "repeat": round(rep), "feas": round(feas), "speed": round(f_sp(-mo[m["id"]]))}
+        sc["composite"] = round(sum(wts[k] * sc[k] for k in wts))
+        m["scores"] = sc
+    order = sorted(mv_list, key=lambda m: (-(m["id"] != "MV-000"), -m["scores"]["composite"], -m["stats"]["n"], m["name"]))
+    for i, m in enumerate(order):
+        m["rank"] = i + 1
+    mv_by = {m["id"]: m for m in mv_list}
+
+    # ---- firms
+    firms_out = []
+    fund_usd = lambda fu: to_usd_m(fu.get("size"), fu.get("currency"), fu.get("unit") or "bn", fx)  # noqa: E731
+    for fid, f in firms_raw.items():
+        held = [p for p in pcs if any(o["firm"] == fid for o in p["owners"])]
+        own = {p["id"]: next(o for o in p["owners"] if o["firm"] == fid) for p in held}
+        n_ctrl = sum(1 for p in held if own[p["id"]]["stake"] in ("majority", "co-control"))
+        n_min = sum(1 for p in held if own[p["id"]]["stake"] == "minority")
+        n_unk = len(held) - n_ctrl - n_min
+        attr = 0.0
+        for p in held:
+            if not p["rev"]["usd"]:
+                continue
+            o = own[p["id"]]
+            if o["pct"] is not None:
+                try:
+                    attr += p["rev"]["usd"] * float(o["pct"]) / 100
+                    continue
+                except (TypeError, ValueError):
+                    pass
+            if o["stake"] in ("majority",):
+                attr += p["rev"]["usd"]
+            elif o["stake"] in ("co-control", "consortium"):
+                k = max(1, sum(1 for x in p["owners"] if x["firm"] in universe and x["stake"] in ("co-control", "consortium", "majority")))
+                attr += p["rev"]["usd"] / k
+        topmv = Counter(p["mv"] for p in held)
+        years = [own[p["id"]]["year"] for p in held if own[p["id"]]["year"]]
+        funds = []
+        dp = 0.0
+        dp_any = False
+        for fu in f.get("japac_funds") or []:
+            u = fund_usd(fu)
+            funds.append({"id": fu.get("fund_id") or fu.get("name"), "name": fu.get("name"), "vintage": fu.get("vintage"), "size": fu.get("size"), "ccy": fu.get("currency"), "unit": fu.get("unit"),
+                          "sizeUsdBn": round(u / 1000, 2) if u else None, "strategy": fu.get("strategy"), "status": fu.get("status"), "src": fu.get("source_id")})
+            vint = fu.get("vintage")
+            if u and vint and fu.get("status") in ("investing", "fundraising", None, "unknown") and 2026 - int(vint) <= 4:
+                age = max(0, 2026 - int(vint))
+                deployed = [0.15, 0.35, 0.55, 0.75, 0.9][min(age, 4)]
+                dp += u / 1000 * (1 - deployed)
+                dp_any = True
+        om = f.get("operating_model") or {}
+        programs = [as_text(x) for x in om.get("digital_ai_programs") or [] if as_text(x)]
+        ops_team = om.get("has_japac_ops_team")
+        infl_parts = {
+            "control share": round(30 * (n_ctrl / len(held)) if held else 0, 1),
+            "JAPAC operating team": 20 if ops_team else 0,
+            "digital / AI programme": 20 if len(programs) >= 2 else 12 if len(programs) == 1 else 0,
+            "group purchasing": 10 if om.get("group_purchasing") else 0,
+            "portfolio scale": round(min(20, 20 * math.log1p(len(held)) / math.log1p(60)), 1),
+        }
+        firms_out.append({
+            "id": fid, "name": f.get("name") or fid, "aliases": f.get("aliases") or [], "type": f.get("firm_type") or "—", "hq": f.get("hq_country") or "—", "offices": f.get("japac_offices") or [],
+            "globalAum": fact(f.get("global_aum_usd_bn")), "japacAum": {**fact(f.get("japac_aum")), "definition": (f.get("japac_aum") or {}).get("definition"), "ccy": (f.get("japac_aum") or {}).get("currency")},
+            "funds": funds, "dryPowder": {"v": round(dp, 1) if dp_any else None, "basis": "E" if dp_any else None, "note": "JAPAC funds of vintage 2022+ × assumed undeployed share by age (85% yr0 → 10% yr4)" if dp_any else "no recent JAPAC fund size disclosed"},
+            "assetClasses": f.get("asset_classes_japac") or [],
+            "ops": {"team": ops_team, "desc": om.get("description"), "programs": programs, "gpo": om.get("group_purchasing"), "partners": [as_text(x) for x in om.get("named_operating_partners") or [] if as_text(x)], "srcs": om.get("source_ids") or []},
+            "people": [{"name": x.get("name"), "title": x.get("title") or "", "src": x.get("source_id")} for x in f.get("key_people_japac") or [] if x.get("name")],
+            "influence": {"score": round(sum(infl_parts.values())), "parts": infl_parts, "note": influence_note(infl_parts, n_ctrl, len(held))},
+            "stats": {
+                "nActive": len(held), "nExited": sum(1 for e in exits if e["firm"] == fid), "nControl": n_ctrl, "nMinority": n_min, "nUnknownStake": n_unk,
+                "countries": dict(Counter(p["hq"] for p in held)), "l1": dict(Counter(mv_by[p["mv"]]["l1"] for p in held)),
+                "revenueGross": round(sum(p["rev"]["usd"] or 0 for p in held), 1), "revenueAttr": round(attr, 1), "revenueCovered": sum(1 for p in held if p["rev"]["usd"]),
+                "employeesGross": int(sum(p["emp"]["v"] or 0 for p in held if not p["emp"]["estimated"])), "employeesCovered": sum(1 for p in held if p["emp"]["v"] and not p["emp"]["estimated"]),
+                "ai": [round(sum(p["ai"]["total"][s] for p in held), 3) for s in range(3)], "ebitda": [round(sum(p["ai"]["ebitda"][s] for p in held), 3) for s in range(3)],
+                "aiSeat": [round(sum(p["ai"]["seat"][s] for p in held), 3) for s in range(3)], "aiApi": [round(sum(p["ai"]["api"][s] for p in held), 3) for s in range(3)],
+                "topMvs": [{"mv": k, "n": v} for k, v in topmv.most_common(12)], "recentEntries": sum(1 for y in years if y >= 2023), "medianHold": None,
+            },
+            "notes": f.get("notes") or "",
+            "_aum_usd": japac_aum_usd(f.get("japac_aum"), fx),
+        })
+
+    # ---- portco scores
+    infl = {f["id"]: f["influence"]["score"] for f in firms_out}
+    f_ai = pctile([p["ai"]["total"][1] for p in pcs]) if pcs else (lambda x: 0)
+    for p in pcs:
+        sponsor = max((infl.get(o["firm"], 0) for o in p["owners"]), default=0)
+        ctrl = any(o["stake"] in ("majority", "co-control") and o["firm"] in universe for o in p["owners"])
+        ev = 100 if (p["aiSignals"] or p["cloud"]) else 0
+        conf = {"high": 100, "medium": 60, "low": 20}.get(p["conf"], 20)
+        act = 1.0 if p["status"] == "active" else 0.6 if p["status"] == "unverified" else 0.3
+        s = 0.35 * f_ai(p["ai"]["total"][1]) + 0.2 * sponsor + 0.2 * mv_by[p["mv"]]["scores"]["repeat"] + 0.1 * ev + 0.1 * (100 if ctrl else 0) + 0.05 * conf
+        p["score"] = round(s * act)
+    ranked = sorted([p for p in pcs if p["ai"]["sized"]], key=lambda p: -p["score"])
+    for i, p in enumerate(ranked):
+        p["rank"] = i + 1
+    for p in pcs:
+        p.setdefault("rank", None)
+
+    # ---- firm rankings (five independent + engage composite)
+    def rank_by(key, items, reverse=True, allow_none=False):
+        vals = [(key(x), x["id"]) for x in items]
+        ok = sorted([v for v in vals if v[0] is not None], key=lambda v: (-v[0] if reverse else v[0], v[1]))
+        out = {fid: i + 1 for i, (_, fid) in enumerate(ok)}
+        return out
+    r_aum = rank_by(lambda f: f["_aum_usd"], firms_out)
+    r_cnt = rank_by(lambda f: f["stats"]["nActive"], firms_out)
+    r_rev = rank_by(lambda f: f["stats"]["revenueAttr"] or f["stats"]["revenueGross"], firms_out)
+    r_emp = rank_by(lambda f: f["stats"]["employeesGross"], firms_out)
+    r_inf = rank_by(lambda f: f["influence"]["score"], firms_out)
+    top_mvs = {m["id"] for m in order[:25]}
+    f_fai = pctile([f["stats"]["ai"][1] for f in firms_out])
+    f_ftop = pctile([sum(1 for p in pcs if p["mv"] in top_mvs and any(o["firm"] == f["id"] for o in p["owners"])) for f in firms_out])
+    f_rec = pctile([f["stats"]["recentEntries"] for f in firms_out])
+    eng = {}
+    for f in firms_out:
+        ntop = sum(1 for p in pcs if p["mv"] in top_mvs and any(o["firm"] == f["id"] for o in p["owners"]))
+        eng[f["id"]] = 0.4 * f_fai(f["stats"]["ai"][1]) + 0.3 * f["influence"]["score"] + 0.2 * f_ftop(ntop) + 0.1 * f_rec(f["stats"]["recentEntries"])
+    r_eng = {fid: i + 1 for i, fid in enumerate(sorted(eng, key=lambda k: -eng[k]))}
+    for f in firms_out:
+        fid = f["id"]
+        f["ranks"] = {"aum": r_aum.get(fid), "count": r_cnt.get(fid), "revenue": r_rev.get(fid), "employees": r_emp.get(fid), "influence": r_inf.get(fid), "engage": r_eng[fid]}
+        held = sorted([p for p in pcs if any(o["firm"] == fid for o in p["owners"]) and p["rank"]], key=lambda p: p["rank"])
+        f["top5"] = [p["id"] for p in held[:5]]
+        f.pop("_aum_usd", None)
+
+    # ---- priorities
+    pr_firms = [f["id"] for f in sorted(firms_out, key=lambda f: f["ranks"]["engage"])][:25]
+    pr_mvs = [m["id"] for m in order if m["id"] != "MV-000" and m["stats"]["n"] > 0][:25]
+    pr_pcs = [p["id"] for p in ranked[:100]]
+    light, per_mv, per_firm = [], Counter(), Counter()
+    for p in ranked:
+        if len(light) >= 20:
+            break
+        if p["status"] != "active" or p["mv"] == "MV-000":
+            continue
+        ctrl_owner = next((o for o in p["owners"] if o["stake"] in ("majority", "co-control") and o["firm"] in universe), None)
+        if not ctrl_owner:
+            continue
+        m = mv_by[p["mv"]]
+        if per_mv[m["id"]] >= 2 or per_firm[ctrl_owner["firm"]] >= 3:
+            continue
+        per_mv[m["id"]] += 1
+        per_firm[ctrl_owner["firm"]] += 1
+        fname = next((f["name"] for f in firms_out if f["id"] == ctrl_owner["firm"]), ctrl_owner["firm"])
+        wl = {w["id"]: w["name"] for w in asm["workloads"]}
+        lead = wl.get(m["ai"]["top"][0], "") if m["ai"]["top"] else ""
+        why = f"{fname} has control; {m['stats']['n']} PE-backed peers in {m['name'].lower()} across {m['stats']['nFirms']} sponsor(s) and {m['stats']['nCountries']} countr{'y' if m['stats']['nCountries'] == 1 else 'ies'}; lead workload: {lead.lower()}"
+        if p["aiSignals"] or p["cloud"]:
+            why += "; public AI/cloud activity on record"
+        light.append({"pc": p["id"], "why": why + "."})
+
+    # ---- coverage
+    cov_firm = []
+    for f in firms_out:
+        c = coverage.get(f["id"], {})
+        cov_firm.append({"firm": f["id"], "listed": c.get("japac_holdings_listed_by_firm"), "captured": f["stats"]["nActive"], "revenue": f["stats"]["revenueCovered"],
+                         "execs": sum(1 for p in pcs if p["execs"] and any(o["firm"] == f["id"] for o in p["owners"])), "page": c.get("portfolio_page_url"), "gaps": c.get("gaps") or ""})
+    cov_firm.sort(key=lambda c: -c["captured"])
+    cov_c = []
+    for cc, n in Counter(p["hq"] for p in pcs).most_common():
+        mem = [p for p in pcs if p["hq"] == cc]
+        cov_c.append({"country": cc, "n": n, "withRevenue": sum(1 for p in mem if p["rev"]["usd"]), "withEmployees": sum(1 for p in mem if p["emp"]["v"] and not p["emp"]["estimated"]),
+                      "firms": len({o["firm"] for p in mem for o in p["owners"] if o["firm"] in universe})})
+
+    wl_out = [{"id": w["id"], "name": w["name"], "kind": w["kind"], "ttp": w["ttp"], "complexity": w["complexity"], "data": w["data"], "reg": w["reg"]} for w in asm["workloads"]]
+    pcs_out = []
+    for p in sorted(pcs, key=lambda x: x["id"]):
+        q = {k: v for k, v in p.items() if k not in ("key", "sector_hint", "bm_hint", "batches")}
+        pcs_out.append(q)
+    data = {
+        "meta": {
+            "asOf": AS_OF, "generated": date.today().isoformat(), "firms": len(firms_out), "portcos": len(pcs), "exited": len(exits), "sources": len(sources), "mvs": sum(1 for m in mv_list if m["stats"]["n"] > 0 and m["id"] != "MV-000"),
+            "sized": sum(1 for p in pcs if p["ai"]["sized"]), "withRevenue": sum(1 for p in pcs if p["rev"]["usd"]), "withEmployees": sum(1 for p in pcs if p["emp"]["v"] and not p["emp"]["estimated"]),
+            "fx": fx_rows,
+            "totals": {"revenue": round(sum(p["rev"]["usd"] or 0 for p in pcs), 1), "employees": int(sum(p["emp"]["v"] or 0 for p in pcs if not p["emp"]["estimated"])),
+                       "ai": [round(sum(p["ai"]["total"][s] for p in pcs), 2) for s in range(3)], "ebitda": [round(sum(p["ai"]["ebitda"][s] for p in pcs), 2) for s in range(3)],
+                       "aiSeat": [round(sum(p["ai"]["seat"][s] for p in pcs), 2) for s in range(3)], "aiApi": [round(sum(p["ai"]["api"][s] for p in pcs), 2) for s in range(3)]},
+        },
+        "firms": sorted(firms_out, key=lambda f: f["ranks"]["engage"]), "portcos": pcs_out, "exited": exits, "mvs": sorted(mv_list, key=lambda m: m["rank"]), "workloads": wl_out,
+        "sources": {k: {kk: vv for kk, vv in v.items() if kk != "accessed"} for k, v in sources.items()},
+        "priorities": {"firms": pr_firms, "mvs": pr_mvs, "portcos": pr_pcs, "lighthouses": light},
+        "coverage": {"byFirm": cov_firm, "byCountry": cov_c},
+        "countryNames": COUNTRY,
+    }
+    os.makedirs(os.path.join(PUB, "data"), exist_ok=True)
+    with open(os.path.join(PUB, "data", "pe.json"), "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
+    os.makedirs(os.path.join(LIB, "build"), exist_ok=True)
+    with open(os.path.join(LIB, "build", "audit.json"), "w", encoding="utf-8") as fh:
+        json.dump({"generated": AS_OF, "merges": merges, "warnings": sorted(set(warnings)), "fetch": fetch_notes,
+                   "classify_queue": [{"key": p["key"], "name": p["name"], "hq": p["hq"], "desc": p["desc"], "sector": p["sector_hint"], "bm": p["bm_hint"]} for p in pcs if p["mv"] == "MV-000"]},
+                  fh, ensure_ascii=False, indent=1)
+    import exports  # noqa: E402  (sibling module)
+    exports.write_all(data, sources, asm, PUB)
+    print(f"firms {len(firms_out)} · portcos {len(pcs)} · exits {len(exits)} · sources {len(sources)} · mvs live {data['meta']['mvs']} · sized {data['meta']['sized']}")
+    print(f"AI total low/base/high USD m: {data['meta']['totals']['ai']}  · warnings {len(set(warnings))} · merges {len(merges)}")
+
+
+def as_text(x):
+    if x is None:
+        return ""
+    if isinstance(x, str):
+        return x
+    if isinstance(x, dict):
+        name = x.get("name") or x.get("text") or x.get("description") or x.get("program") or ""
+        extra = x.get("title") or x.get("role") or ""
+        return f"{name} ({extra})" if name and extra else name or json.dumps(x, ensure_ascii=False)
+    return str(x)
+
+
+def fact(x):
+    x = x or {}
+    return {"v": x.get("value"), "basis": x.get("basis"), "conf": x.get("confidence"), "src": x.get("source_id"), "asOf": x.get("as_of")}
+
+
+def japac_aum_usd(x, fx):
+    if not x or x.get("value") is None:
+        return None
+    return to_usd_m(x["value"], x.get("currency") or "USD", x.get("unit") or "bn", fx)
+
+
+def influence_note(parts, n_ctrl, n):
+    bits = []
+    if n:
+        bits.append(f"{n_ctrl} of {n} captured holdings are control positions")
+    bits.append("JAPAC operating team on record" if parts["JAPAC operating team"] else "no JAPAC operating team found in public sources")
+    if parts["digital / AI programme"]:
+        bits.append("digital/AI value-creation programme on record")
+    if parts["group purchasing"]:
+        bits.append("group purchasing on record")
+    return "; ".join(bits) + ". Absence of evidence is scored as zero, not as absence."
+
+
+if __name__ == "__main__":
+    sys.path.insert(0, os.path.dirname(__file__))
+    main()

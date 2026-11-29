@@ -1,0 +1,84 @@
+{
+ "generated": "2026-11-28",
+ "merges": [
+  {
+   "key": "오스템임플란트",
+   "a": "Osstem Implant",
+   "b": "Osstem Implant Co., Ltd.",
+   "batches": [
+    "B8",
+    "B7"
+   ]
+  }
+ ],
+ "warnings": [
+  "unclassified: Enewill (enewill)",
+  "unclassified: RABWIN Industries (rabwin industries)",
+  "wage fallback used for BD",
+  "wage fallback used for KH",
+  "wage fallback used for LK",
+  "wage fallback used for MM",
+  "wage fallback used for MO",
+  "wage fallback used for PK"
+ ],
+ "fetch": [
+  {
+   "batch": "B1",
+   "webfetch_ok": false,
+   "notes": "WebFetch failed with DNS ENOTFOUND for www.kkr.com and www.blackstone.com (hosts outside the session's allowed network); per tool guidance no further hosts were tried - both need allow-listing. Fallback: WebSearch result summaries/snippets (~27 queries) until the shared 200-call-per-turn WebSearch budget was exhausted. All facts come from search-result summaries of the cited URLs, not from reading the pages directly; Blackstone was not researched."
+  },
+  {
+   "batch": "B2",
+   "webfetch_ok": false,
+   "notes": "WebFetch failed with DNS ENOTFOUND for www.carlyle.com, www.baincapital.com and www.adventinternational.com (outside sandbox network allowlist); per tool guidance no further hosts were tried. Fallback: WebSearch result summaries (~22 queries), all Carlyle-focused, after which the session-wide WebSearch budget (200 calls shared by all agents) was exhausted, so Bain Capital and Advent International could not be researched at all. All facts come from search-result summaries of the cited URLs, not from reading the pages directly; treat as needing spot-checks. Hosts to allow for a re-run: www.carlyle.com, www.baincapital.com, www.adventinternational.com."
+  },
+  {
+   "batch": "B4",
+   "webfetch_ok": false,
+   "notes": "WebFetch failed with DNS ENOTFOUND (host outside session network allowlist) for www.warburgpincus.com and www.pagasia.com; per tool guidance no further hosts were tried. Fallback = WebSearch result summaries (firm press releases, Business Standard, DealStreetAsia, AVCJ, law-firm deal notes, exchange filings). The SHARED WebSearch budget (200/turn across all agents) ran out after ~33 searches by this agent, all spent on Warburg Pincus. PAG, Affinity and Affirma were therefore NOT researched (skeleton firm records only). Source titles/dates come from search snippets; pages were not opened, so treat 'basis D' items as primary-source-indicated rather than read in full."
+  },
+  {
+   "batch": "B5",
+   "webfetch_ok": false,
+   "notes": "WebFetch failed with DNS/ENOTFOUND (host outside session network allowlist) for www.hillhouseinvestment.com/en/portfolio and www.naviscapital.com/portfolio; per tool guidance no further hosts were attempted. Fallback was WebSearch result summaries (English, Japanese, Chinese queries). The shared per-turn WebSearch budget (200 calls across all agents) was exhausted partway through Hillhouse research, BEFORE any research on Navis, Northstar or Creador could begin. Consequently F-NAVIS, F-NORTHSTAR and F-CREADOR have NO verified holdings in this file (left empty by rule 1, not because they have none). All Hillhouse facts below come from search-result summaries of the cited URLs; article bodies were not read directly, so figures should be spot-checked before publication."
+  },
+  {
+   "batch": "B7",
+   "webfetch_ok": false,
+   "notes": "WebFetch failed with DNS ENOTFOUND for every host tried (integralkk.com, unisoncap.com, jpx.co.jp). Fallback: direct HTTPS via curl through the session proxy worked for firm sites, company sites, TDnet/JPX and EDINET PDFs; pages parsed locally (BeautifulSoup/pdftotext/pypdf). WebSearch was used for 3 queries before the shared per-turn search budget was exhausted; no search-engine queries thereafter. Some hosts refused via proxy (502) e.g. unisoncapital.co.jp, jic-capital.co.jp (wrong/nonexistent domains)."
+  },
+  {
+   "batch": "B8",
+   "webfetch_ok": false,
+   "notes": "WebFetch failed with DNS ENOTFOUND for www.mbkpartnerslp.com and www.hahnco.com (hosts outside the session's allowed network domains); per tool guidance no further sites were tried. Fell back to WebSearch result snippets (press, press releases, deal databases). After ~30 searches by this agent the WebSearch budget shared by all agents (200 calls per turn) was exhausted, so only MBK Partners was (partially) researched; Hahn & Co, IMM PE, VIG Partners and STIC have no verified data. To finish: allow the firm/press hosts in network settings and/or raise CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION, then re-run B8 for those four firms. Convention: owners[].entry_ev is in millions of entry_ev_currency and is press-reported deal value unless stated otherwise in notes."
+  },
+  {
+   "batch": "B9",
+   "webfetch_ok": false,
+   "notes": "WebFetch failed with DNS ENOTFOUND for www.chryscapital.com and www.chryscap.com (outside the session's allowed network domains); stopped trying other hosts per tool guidance. Fell back to WebSearch result summaries (about 37 queries, all on ChrysCapital) until the shared per-turn WebSearch budget (200 calls across all agents) ran out. Kedaara, True North, Multiples and Everstone could not be researched, and no facts were entered for them from memory. Every ChrysCapital fact comes from search-result summaries of the cited URLs, not full page reads. Spot-check high-value items."
+  },
+  {
+   "batch": "B10",
+   "webfetch_ok": false,
+   "notes": ""
+  }
+ ],
+ "classify_queue": [
+  {
+   "key": "enewill",
+   "name": "Enewill",
+   "hq": "JP",
+   "desc": "Japanese company described by Toyo Keizai as a Carlyle investee; business not verified in gathered sources.",
+   "sector": "",
+   "bm": ""
+  },
+  {
+   "key": "rabwin industries",
+   "name": "RABWIN Industries",
+   "hq": "XX",
+   "desc": "Industrial supplies/parts company listed by PitchBook as ChrysCapital's investment dated 2026-08-03.",
+   "sector": "industrial - supplies and parts",
+   "bm": "B2B"
+  }
+ ]
+}
