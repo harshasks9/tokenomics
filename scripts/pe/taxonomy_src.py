@@ -482,7 +482,26 @@ C = {
 }
 
 
+def load_extra():
+    """Merge agent-produced classification files (src/lib/pe/taxonomy-extra/*.json), in file order.
+    New micro-verticals are appended after the hand-written ones so existing IDs stay stable."""
+    import glob
+    for path in sorted(glob.glob(os.path.join(LIB, "taxonomy-extra", "*.json"))):
+        d = json.load(open(path, encoding="utf-8"))
+        for code, row in (d.get("new_mvs") or {}).items():
+            if code not in MV:
+                MV[code] = tuple(row)
+        for key, row in (d.get("classify") or {}).items():
+            if key in C or not row or row[0] == "UNCLASSIFIED":
+                continue
+            code, bm, why, *rest = row
+            if code in MV:
+                sec = [x for x in (rest[0] if rest else []) if x in MV and x != code]
+                C[key] = (code, bm, why, sec) if sec else (code, bm, why)
+
+
 def main():
+    load_extra()
     codes = list(MV)
     mvs = []
     for i, code in enumerate(codes):
@@ -497,7 +516,7 @@ def main():
     miss = []
     for p in audit["classify_queue"]:
         k = p["key"]
-        hit = C.get(k) or next((v for kk, v in C.items() if k.startswith(kk) or kk.startswith(k)), None)
+        hit = C.get(k) or next((v for kk, v in C.items() if len(kk) >= 4 and (k.startswith(kk + " ") or k.startswith(kk) and len(kk) >= 8)), None)
         if not hit:
             miss.append(k)
             continue

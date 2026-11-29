@@ -42,9 +42,9 @@ COUNTRY = {
     "IN": "India", "LK": "Sri Lanka", "BD": "Bangladesh", "PK": "Pakistan", "NP": "Nepal",
     "SG": "Singapore", "ID": "Indonesia", "MY": "Malaysia", "TH": "Thailand", "PH": "Philippines", "VN": "Vietnam",
     "KH": "Cambodia", "MM": "Myanmar", "LA": "Laos", "AU": "Australia", "NZ": "New Zealand", "MN": "Mongolia",
-    "US": "United States", "GB": "United Kingdom", "SE": "Sweden", "NL": "Netherlands", "FR": "France", "DE": "Germany", "CH": "Switzerland", "XX": "Unknown",
+    "US": "United States", "GB": "United Kingdom", "FI": "Finland", "IE": "Ireland", "IL": "Israel", "CA": "Canada", "DK": "Denmark", "IT": "Italy", "ES": "Spain", "BE": "Belgium", "AE": "UAE", "SE": "Sweden", "NL": "Netherlands", "FR": "France", "DE": "Germany", "CH": "Switzerland", "XX": "Unknown",
 }
-JAPAC = {k for k in COUNTRY if k not in {"US", "GB", "SE", "NL", "FR", "DE", "CH", "XX"}}
+JAPAC = {k for k in COUNTRY if k not in {"US", "GB", "SE", "NL", "FR", "DE", "CH", "XX", "FI", "IE", "IL", "CA", "DK", "IT", "ES", "BE", "AE"}}
 
 warnings: list[str] = []
 merges: list[dict] = []
@@ -174,9 +174,28 @@ def consolidate():
     firms: dict[str, dict] = {}
     raw_pcs, exits, coverage = [], [], {}
     fetch_notes = []
-    for path in batches:
-        b = load(path)
+    # A later batch may re-research firms an earlier batch covered thinly: it lists them in
+    # "supersedes_firms", and the earlier batch's firm records, exits and ownership edges for
+    # those firms are dropped (its sources are kept; co-owners' edges are kept).
+    loaded = [(path, load(path)) for path in batches]
+    later_super: list[set] = []
+    acc: set = set()
+    for _, b in reversed(loaded):
+        later_super.append(set(acc))
+        acc |= set(b.get("supersedes_firms") or [])
+    later_super.reverse()
+    for (path, b), sup in zip(loaded, later_super):
         bid = b.get("batch") or os.path.basename(path)[:-5]
+        if sup:
+            b["firms"] = [f for f in b.get("firms", []) if f.get("firm_id") not in sup]
+            b["exited"] = [e for e in b.get("exited", []) if e.get("firm_id") not in sup]
+            kept = []
+            for p0 in b.get("portcos", []):
+                owners = [o for o in p0.get("owners") or [] if o.get("firm_id") not in sup]
+                if owners:
+                    kept.append({**p0, "owners": owners})
+            b["portcos"] = kept
+            b["coverage"] = [c for c in b.get("coverage", []) if c.get("firm_id") not in sup]
         fetch_notes.append({"batch": bid, **(b.get("fetch_status") or {})})
         for s in b.get("sources", []):
             url = (s.get("url") or "").strip()

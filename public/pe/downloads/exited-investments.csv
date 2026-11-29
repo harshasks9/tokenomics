@@ -1,7 +1,7 @@
 ﻿name,firm_id,firm,exit_year,exit_type,source
 Seiyu,F-KKR,KKR,2025,trade-sale,https://www.tipranks.com/news/company-announcements/trial-holdings-completes-acquisition-of-seiyu-co-ltd
 Kokusai Electric (formerly Hitachi Kokusai Electric),F-KKR,KKR,2026,IPO,https://www.bloomberg.com/news/articles/2026-05-19/kkr-to-sell-down-kokusai-electric-stake-after-ai-fueled-recovery
-Bushu Pharmaceuticals,F-EQT,F-EQT,2023,trade-sale,https://dealstreetasia.com/stories/kkr-buys-japanese-drugmaker-bushu-pharmaceuticals-from-bpea-eqt-322493
+Bushu Pharmaceuticals,F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2023,trade-sale,https://dealstreetasia.com/stories/kkr-buys-japanese-drugmaker-bushu-pharmaceuticals-from-bpea-eqt-322493
 Orion Breweries,F-CARLYLE,The Carlyle Group,2025,IPO,https://toyokeizai.net/articles/-/910053
 TOTOKU,F-CARLYLE,The Carlyle Group,2025,trade-sale,https://news.balentic.com/news/article/AZbEebuYs_yZXQLFpA3MDA/carlyle-to-sell-totoku-to-swcc
 Kokusai Kogyo,F-CARLYLE,The Carlyle Group,2023,unknown,https://www.sec.gov/Archives/edgar/data/1527166/000152716624000046/arsfiling2023ar_carlyle.pdf
@@ -9,12 +9,119 @@ Rigaku Holdings,F-CARLYLE,The Carlyle Group,2026,partial,https://www.businesswir
 Indegene,F-CARLYLE,The Carlyle Group,2025,IPO,https://hdfcsky.com/news/carlyle-group-sells-its-entire-stake-in-indegene
 Delhivery,F-CARLYLE,The Carlyle Group,,IPO,https://www.multibagg.ai/market-pulse/articles/delhivery-carlyle-exit-block-deal-cmrlmxp6cbp79qt0je0xwigk0
 "McDonald's China (mainland China, HK, Macau)",F-CARLYLE,The Carlyle Group,2024,trade-sale,https://www.carlyle.com/media-room/news-release-archive/mcdonald%E2%80%99s-acquire-carlyle%E2%80%99s-stake-mcdonald%E2%80%99s-china
+TRYT (Japan),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2025,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vii
+Pioneer Corporation (Japan),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2025,trade-sale,https://eqtgroup.com/news/eqt-to-sell-pioneer-corporation-a-leading-japanese-provider-of-in-car-sound-and-multimedia-products-and-solutions-to-carux-for-usd-11-billion-2025-06-26
+"Shinhan Financial Group (Korea, minority stake)",F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2024,secondary,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vii
+RBL Bank (India),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2024,secondary,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vii
+JD Health (China),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2025,secondary,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vii
+Hutchmed (Hong Kong),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2025,secondary,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vii
+Horizon Robotics (China),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2025,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vii
+Hexaware (India),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2021,secondary,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vii
+Coforge (India),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2023,secondary,https://eqtgroup.com/news/bpea-eqt-exits-coforge-a-multinational-digital-it-solutions-and-technology-consulting-services-provider-2023-08-24
+Codemao (China),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2026,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vii
+AGS Health (India/US),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2025,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vii
+TELUS Digital (formerly TELUS International),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2025,trade-sale,https://eqtgroup.com/news/eqt-to-exit-remaining-stake-in-telus-digital-a-global-ai-driven-customer-experience-and-digital-solutions-leader-in-connection-with-telus-corporations-proposed-acquisition-of-telus-digital-2025-09-22
+SAI360 (Australia),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2023,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vi
+HCP Global (China),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2022,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vi
+CMS Info Systems (India),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2024,secondary,https://eqtgroup.com/news/eqt-private-capital-asia-exits-cms-one-of-indias-leading-business-services-company
+Clarivate Analytics,F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2022,secondary,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-vi
+TBS Energi (Indonesia),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2023,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-v
+Rich Healthcare (China),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2023,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-v
+Logen (Korea),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2021,trade-sale,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-v
+Kangda Holdings (China),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2022,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-v
+Jakarta Eye Center (Indonesia),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2021,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-v
+Impro Precision (China),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2024,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-v
+Interplex (Singapore),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2022,secondary,https://eqtgroup.com/news/bpea-sells-singapore-based-customized-technology-solutions-provider-interplex-to-blackstone
+Cath Kidston,F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2022,unknown,https://eqtgroup.com/about/current-portfolio/funds/bpea-private-equity-fund-v
+O2 Power (India),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2025,trade-sale,https://eqtgroup.com/news/eqt-to-exit-indian-renewable-energy-platform-o2-power-2024-12-27
+Nexon Asia Pacific (Australia),F-EQT,"EQT (incl. EQT Private Capital Asia, formerly BPEA / BPEA EQT / Baring Private Equity Asia)",2025,secondary,https://eqtgroup.com/news/eqt-to-sell-nexon-asia-pacific-to-adamantem-capital-2025-08-12
+Samhwa (Korea),F-TPG,"TPG (incl. TPG Capital Asia, TPG Emerging Companies Asia, TPG Growth, The Rise Funds, TPG Rise Climate)",2025,secondary,https://www.tpg.com/news/tpg-completes-sale-of-samhwa-to-kkr-following-a-successful-partnership/
+Manipal Health Enterprises - TPG Asia VI stake (re-invested ~11% via Asia VIII),F-TPG,"TPG (incl. TPG Capital Asia, TPG Emerging Companies Asia, TPG Growth, The Rise Funds, TPG Rise Climate)",2023,partial,https://www.tpg.com/news/manipal-health-enterprises-announces-agreement-temasek-acquire/
+Inghams (Australia),F-TPG,"TPG (incl. TPG Capital Asia, TPG Emerging Companies Asia, TPG Growth, The Rise Funds, TPG Rise Climate)",,unknown,https://www.tpg.com/our-people/vincent-wong/
+Healthscope (Australia),F-TPG,"TPG (incl. TPG Capital Asia, TPG Emerging Companies Asia, TPG Growth, The Rise Funds, TPG Rise Climate)",,unknown,https://www.tpg.com/our-people/vincent-wong/
+"FineToday (Japan, ex-Shiseido personal care)",F-CVC,CVC Capital Partners - Asia (CVC Asia),2026,secondary,https://www.cvc.com/media/news/2026/cvc-capital-partners-completes-the-sale-of-leading-personal-care-business-finetoday-to-bain-capital-1/
+"Healthcare Global Enterprises (HCG, India)",F-CVC,CVC Capital Partners - Asia (CVC Asia),2025,secondary,https://www.cvc.com/media/news/2025/cvc-agrees-the-sale-of-up-to-54-stake-in-healthcare-global-enterprises-for-up-to-us-400m/
+"AHAM Capital (formerly Affin Hwang AM, Malaysia)",F-CVC,CVC Capital Partners - Asia (CVC Asia),2025,trade-sale,https://www.cvc.com/media/news/2025/amova-asset-management-expands-asian-and-regional-footprint-through-full-controlling-stake-in-aham-capital/
+Fast Logistics Group (Philippines),F-CVC,CVC Capital Partners - Asia (CVC Asia),2026,trade-sale,https://www.cvc.com/media/news/2026/cvc-agrees-sale-of-fast-logistics-group-in-the-philippines/
+Gujarat Titans (67% sold to Torrent; 33% retained),F-CVC,CVC Capital Partners - Asia (CVC Asia),2025,partial,https://www.cvc.com/media/news/2025/torrent-group-to-acquire-majority-stake-in-gujarat-titans/
 Kalyan Jewellers,F-WARBURG,Warburg Pincus,2024,secondary,https://www.business-standard.com/companies/news/warburg-pincus-to-sell-entire-9-17-stake-in-kalyan-jewellers-india-124082201161_1.html
 CarTrade Tech,F-WARBURG,Warburg Pincus,2024,secondary,https://investing.com/news/stock-market-news/warburg-pincus-exits-indias-cartrade-tech-in-45-million-share-sale-3630356
 Home First Finance,F-WARBURG,Warburg Pincus,2025,secondary,https://www.business-standard.com/companies/news/warburg-pincus-exits-home-first-finance-block-deal-125081101688_1.html
 Ecom Express,F-WARBURG,Warburg Pincus,2025,trade-sale,https://nsearchives.nseindia.com/corporate/DELHIVERYLTD_23072025195118_Reg_30_Disclosure_Acquisition_Completion.pdf
 Gree Electric Appliances (partial sell-down),F-HILLHOUSE,Hillhouse Investment,2026,partial,https://www.yicaiglobal.com/news/hillhouse-cuts-its-stake-in-chinese-white-goods-giant-gree-by-only-38-of-initial-plan
 SK Eco Prime,F-HAHN,Hahn & Company,2023,secondary,https://www.theasset.com/article/50668/hahn-co-completes-sale-of-sk-eco-prime
+VAIO Corporation,F-JIP,Japan Industrial Partners,2025,trade-sale,https://en.wikipedia.org/wiki/Japan_Industrial_Partners
+"Kyushu Mitsui Aluminium (KM Aluminium Co., Ltd.)",F-JIP,Japan Industrial Partners,2025,trade-sale,https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20250304/20250304587779.pdf
+Hitachi Kokusai Electric (video & communications business),F-JIP,Japan Industrial Partners,2023,trade-sale,https://pefund.jp/funds/%E6%97%A5%E6%9C%AC%E7%94%A3%E6%A5%AD%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%BA/
+Ichikawa Kankyo Holdings,F-JIP,Japan Industrial Partners,2021,trade-sale,https://pefund.jp/funds/%E6%97%A5%E6%9C%AC%E7%94%A3%E6%A5%AD%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%BA/
+ALAXALA Networks,F-JIP,Japan Industrial Partners,2021,trade-sale,https://pefund.jp/funds/%E6%97%A5%E6%9C%AC%E7%94%A3%E6%A5%AD%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%82%BA/
+"Caregiver Japan Co., Ltd. (sold to JGIA-backed CG-01)",F-JSTAR,J-STAR,2026,secondary,https://www.j-star.co.jp/archives/news/5878
+"Senior Life Create Co., Ltd. (sale to DM Mitsui Sugar agreed; closing end-Sep 2026)",F-JSTAR,J-STAR,2026,trade-sale,https://www.j-star.co.jp/archives/news/5847
+"Honest Co., Ltd. (アーネスト; sold to Ant Capital-backed C6-9)",F-JSTAR,J-STAR,2026,secondary,https://www.j-star.co.jp/archives/news/5682
+"Shinpachi Co., Ltd. / Echigoya (しんぱち; sale to Skylark HD, closing 2026-04-30)",F-JSTAR,J-STAR,2026,trade-sale,https://www.j-star.co.jp/archives/news/5675
+"MWT Holdings Co., Ltd. (sold to Merry Electronics, TW)",F-JSTAR,J-STAR,2026,trade-sale,https://www.j-star.co.jp/archives/news/5644
+Sun Smile Inc. (sold to AnyMind Japan),F-JSTAR,J-STAR,2026,trade-sale,https://www.j-star.co.jp/archives/news/5602
+Yachiyo Care Holdings / Yachiyo Care Support (sold to KSK),F-JSTAR,J-STAR,2025,trade-sale,https://www.j-star.co.jp/archives/news/5576
+"Mattrz Co., Ltd. (sold to BIPROGY)",F-JSTAR,J-STAR,2025,trade-sale,https://www.j-star.co.jp/archives/news/5483
+DAINICHI Corporation (sold to Maruichi Sansho),F-JSTAR,J-STAR,2024,trade-sale,https://www.j-star.co.jp/archives/news/5220
+"WEGO Co., Ltd. (sold to Onward Holdings)",F-JSTAR,J-STAR,2024,trade-sale,https://www.j-star.co.jp/archives/news/5199
+"WOLVES HAND Co., Ltd. (TSE Growth listing 194A)",F-JSTAR,J-STAR,2024,IPO,https://www.j-star.co.jp/archives/news/4917
+"J-CEP Co., Ltd.",F-JSTAR,J-STAR,2023,unknown,https://www.j-star.co.jp/archives/news/4490
+ALPHA Corporation,F-JSTAR,J-STAR,2023,unknown,https://www.j-star.co.jp/archives/news/4223
+"Platia Co., Ltd.",F-JSTAR,J-STAR,2022,unknown,https://www.j-star.co.jp/archives/news/3863
+ASIRO Inc.,F-JSTAR,J-STAR,2021,IPO,https://www.j-star.co.jp/archives/news/93
+"Nakai Industrial Co., Ltd.",F-JSTAR,J-STAR,2021,unknown,https://www.j-star.co.jp/archives/news/753
+"aki-japan corporation (holding company, partial sale)",F-JSTAR,J-STAR,2021,partial,https://www.j-star.co.jp/archives/news/751
+KUGAMI Holdings (国上精機工業HD),F-JSTAR,J-STAR,2021,unknown,https://www.j-star.co.jp/archives/news/750
+"ESCO Co., Ltd.",F-JSTAR,J-STAR,2021,unknown,https://www.j-star.co.jp/archives/news/747
+YOKOI Manufacturing (holding company),F-JSTAR,J-STAR,2021,unknown,https://www.j-star.co.jp/archives/news/746
+NHS Insurance Group Inc.,F-JSTAR,J-STAR,2021,unknown,https://www.j-star.co.jp/archives/news/745
+Shih An Farm,F-ADVANTAGE,Advantage Partners,2026,unknown,https://www.advantagepartners.com/news/20260831-2/
+"OISHES Co., Ltd. (オイシーズ)",F-ADVANTAGE,Advantage Partners,2026,unknown,https://www.advantagepartners.com/news/20260803-2/
+"Qit Co., Ltd. (キット)",F-ADVANTAGE,Advantage Partners,2025,unknown,https://www.advantagepartners.com/news/20251222-2/
+MP Kitchen Holdings (sale agreed),F-ADVANTAGE,Advantage Partners,2025,unknown,https://www.advantagepartners.com/news/20251114-2/
+KAJI Corporation (sale agreed),F-ADVANTAGE,Advantage Partners,2025,unknown,https://www.advantagepartners.com/news/20251010-2/
+Hoken Minaoshi Hompo Group,F-ADVANTAGE,Advantage Partners,2025,unknown,https://www.advantagepartners.com/news/20250916-2/
+"Via Mechanics, Ltd.",F-ADVANTAGE,Advantage Partners,2025,unknown,https://www.advantagepartners.com/news/20250417-2/
+FICT LIMITED (ex-Fujitsu Interconnect Technologies),F-ADVANTAGE,Advantage Partners,2025,unknown,https://www.advantagepartners.com/news/20250206-2/
+Kizuna Holdings (tendered to San Holdings),F-ADVANTAGE,Advantage Partners,2024,trade-sale,https://www.advantagepartners.com/news/240828-2/
+Premier Centre Group Sdn. Bhd.,F-ADVANTAGE,Advantage Partners,2024,unknown,https://www.advantagepartners.com/news/premier-centre-group-sdn-bhd_20240229/
+YARUKI Switch Group Holdings,F-ADVANTAGE,Advantage Partners,2023,unknown,https://www.advantagepartners.com/news/2023-6-29/
+United Precision Technologies,F-ADVANTAGE,Advantage Partners,2023,unknown,https://www.advantagepartners.com/news/2023-6-23/
+"Cosmo Life Co., Ltd.",F-ADVANTAGE,Advantage Partners,2021,unknown,https://www.advantagepartners.com/news/2021-12-14/
+Asia Gourmet Group,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+"KURAYA CO., LTD.",F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+"ICI Ishii Sports Co., Ltd.",F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+"ICHIBOSHI CO., LTD.",F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+"Japan Popcorn Co., Ltd.",F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+FEED Corporation,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+"Taisei Oncho Co., Ltd.",F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+The Monogatari Corporation,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+Saint Marc Holdings,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+Ferrotec Holdings,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+ITOKI CORPORATION,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+SUNCORPORATION,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+Metaps Inc.,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+"CanBas Co., Ltd.",F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+SLD Entertainment,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+Estore Corporation,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+Aplix Corporation,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+ARCLAND SERVICE HOLDINGS,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+"ASAHI EITO CO., LTD.",F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+"Japan Power Fastening Co., Ltd.",F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+Hiramatsu Inc. (InfleXion II stake),F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+ISHIGAKI FOODS,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+AppBank Inc.,F-ADVANTAGE,Advantage Partners,,unknown,https://www.advantagepartners.com/en/portfolio/
+"Eclasia Co., Ltd. (エクラシア)",F-POLARIS,Polaris Capital Group,2026,unknown,https://polaris-cg.com/wp2024/wp-content/uploads/2026/08/20260831_J.pdf
+Space Value Holdings (sold to Advantage Partners),F-POLARIS,Polaris Capital Group,2025,secondary,https://polaris-cg.com/wp2024/wp-content/uploads/2025/06/20250616_J.pdf
+Sogo Medical Group (総合メディカルグループ),F-POLARIS,Polaris Capital Group,2024,unknown,https://polaris-cg.com/wp2024/wp-content/uploads/2024/05/20231215_J.pdf
+HITOWA Holdings,F-POLARIS,Polaris Capital Group,2024,unknown,https://polaris-cg.com/wp2024/wp-content/uploads/2024/05/20231225_J.pdf
+"Novarese, Inc. (ノバレーゼ)",F-POLARIS,Polaris Capital Group,2024,unknown,https://polaris-cg.com/wp2024/wp-content/uploads/2016/10/20240621_J.pdf
+Factory Japan Group (ファクトリージャパングループ),F-POLARIS,Polaris Capital Group,2022,unknown,https://polaris-cg.com/wp2024/wp-content/uploads/2024/05/20220330_J.pdf
+Tokico System Solutions (トキコシステムソリューションズ),F-POLARIS,Polaris Capital Group,2022,unknown,https://polaris-cg.com/wp2024/wp-content/uploads/2019/02/20220128_J-1.pdf
+"AI Mechatec (AIメカテック; partial 2021, full 2022)",F-POLARIS,Polaris Capital Group,2022,unknown,https://polaris-cg.com/wp2024/wp-content/uploads/2024/05/20220926_J-2.pdf
+FCNT / Japan EM Solutions (JEMS),F-POLARIS,Polaris Capital Group,,unknown,https://polaris-cg.com/portfolio/
+"Lincstech Co., Ltd. (リンクステック)",F-POLARIS,Polaris Capital Group,2025,unknown,https://polaris-cg.com/portfolio/
 "BPS Co., Ltd. (ビー・ピー・エス)",F-INTEGRAL,Integral Corporation,2021,trade-sale,https://www.integralkk.com/portfolio/
 Ohizumi Mfg. (大泉製作所),F-INTEGRAL,Integral Corporation,2021,trade-sale,https://www.integralkk.com/portfolio/
 Convano (コンヴァノ),F-INTEGRAL,Integral Corporation,2023,trade-sale,https://www.integralkk.com/portfolio/
@@ -65,11 +172,52 @@ Infogain,F-CHRYS,ChrysCapital,2021,unknown,https://www.avcj.com/avcj/analysis/30
 Cranky Health (The Man Shake),F-PEP,Pacific Equity Partners,,unknown,https://www.pep.com.au/strategies/private-equity/
 Zenith Energy,F-PEP,Pacific Equity Partners,2025,trade-sale,https://www.pep.com.au/insights/pep-secure-assets-announces-sale-of-zenith-energy-to-kkr/
 Patties Foods,F-PEP,Pacific Equity Partners,,unknown,https://www.pep.com.au/strategies/private-equity/
-LifeHealthcare,F-PEP,Pacific Equity Partners,,trade-sale,https://www.pep.com.au/strategies/private-equity/
-Evolution Healthcare,F-PEP,Pacific Equity Partners,,unknown,https://www.pep.com.au/strategies/private-equity/
-AutoPacific Group,F-PEP,Pacific Equity Partners,,unknown,https://www.pep.com.au/strategies/private-equity/
+LifeHealthcare,F-PEP,Pacific Equity Partners,2021,trade-sale,https://www.pep.com.au/wp-content/uploads/2021/12/2021-12-09-Pacific-Equity-Partners-reaps-1.17bn-from-LifeHealthcare-sale-to-Ebos.pdf
+Evolution Healthcare,F-PEP,Pacific Equity Partners,2021,trade-sale,https://www.pep.com.au/wp-content/uploads/2021/12/2021-12-01-QIC-buys-Evolution-Healthcare-for-between-700m-and-800m.pdf
+AutoPacific Group,F-PEP,Pacific Equity Partners,2021,trade-sale,https://www.pep.com.au/wp-content/uploads/2021/12/2021-12-01-Auto-Pacific-deal-the-first-of-many-as-PEP-puts-pedal-to-the-metal-on-sales.pdf
 WINconnect,F-PEP,Pacific Equity Partners,,unknown,https://www.pep.com.au/strategies/private-equity/
 American Stock Transfer & Trust Company (AST),F-PEP,Pacific Equity Partners,,unknown,https://www.pep.com.au/strategies/private-equity/
 Allied Pinnacle,F-PEP,Pacific Equity Partners,2019,trade-sale,https://www.pep.com.au/strategies/private-equity/
 Manuka Health,F-PEP,Pacific Equity Partners,2019,trade-sale,https://www.pep.com.au/strategies/private-equity/
 ACG Schools,F-PEP,Pacific Equity Partners,2019,trade-sale,https://www.pep.com.au/strategies/private-equity/
+Prime100,F-QUADRANT,Quadrant Private Equity,2025,trade-sale,https://www.quadrantpe.com.au/news-insights/afr-colgate-palmolive-swoops-on-quadrants-500m-pets-business
+Quad Lock,F-QUADRANT,Quadrant Private Equity,2024,trade-sale,https://www.quadrantpe.com.au/news-insights/afr-quadrant-strikes-500m-deal-to-offload-outdoor-phone-group-quad-lock
+myHomecare,F-QUADRANT,Quadrant Private Equity,2024,trade-sale,https://www.quadrantpe.com.au/news-insights/afr-quadrant-in-exit-mode-jettisons-myhomecare
+Superior Food Services,F-QUADRANT,Quadrant Private Equity,2024,trade-sale,https://www.quadrantpe.com.au/news-insights/metcash-enters-into-558-5-million-acquisition-agreements
+QMS Media,F-QUADRANT,Quadrant Private Equity,2026,trade-sale,https://www.quadrantpe.com.au/news-insights/afr-nine-pivots-away-from-radio-regional-tv-with-850m-qms-deal
+Modibodi,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+ARQ Group,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Grays,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Adore Beauty,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+ProbeCX,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Peter Warren Automotive,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Journey Beyond,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Qscan,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Real Pet Food Company,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Canberra Data Centres (CDC),F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Icon Group,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Enrich Health Group,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Hunter St,F-QUADRANT,Quadrant Private Equity,,unknown,https://www.quadrantpe.com.au/funds-investments
+Micromine,F-POTENTIA,Potentia Capital,,unknown,https://potentiacap.com/portfolio/
+Vista Group,F-POTENTIA,Potentia Capital,,unknown,https://potentiacap.com/portfolio/
+Education Horizons,F-POTENTIA,Potentia Capital,,unknown,https://potentiacap.com/portfolio/
+NewBook,F-POTENTIA,Potentia Capital,,unknown,https://potentiacap.com/portfolio/
+CompliSpace,F-POTENTIA,Potentia Capital,,trade-sale,https://potentiacap.com/portfolio/
+Commerce Vision,F-POTENTIA,Potentia Capital,,unknown,https://potentiacap.com/portfolio/
+SuperChoice,F-POTENTIA,Potentia Capital,,unknown,https://potentiacap.com/portfolio/
+Ascender,F-POTENTIA,Potentia Capital,2021,trade-sale,https://potentiacap.com/news/potentia-announces-first-and-final-close-of-fund-ii-at-aud-670-million-hard-cap/
+Questas,F-ALLEGRO,Allegro Funds,2025,secondary,https://allegrofunds.com.au/news/allegro-exits-questas-group-to-five-v-capital
+JSW Australia (JSW Drilling),F-ALLEGRO,Allegro Funds,2024,trade-sale,https://allegrofunds.com.au/investments/jsw-drilling
+Terrex Seismic,F-ALLEGRO,Allegro Funds,2025,trade-sale,https://allegrofunds.com.au/investments/terrex-seismic
+Everest Ice Cream,F-ALLEGRO,Allegro Funds,2024,secondary,https://allegrofunds.com.au/investments/everest-ice-cream
+Best & Less Group,F-ALLEGRO,Allegro Funds,2023,IPO,https://allegrofunds.com.au/investments/best-less
+Pizza Hut Australia,F-ALLEGRO,Allegro Funds,2023,trade-sale,https://allegrofunds.com.au/investments/pizza-hut
+Great Southern Rail (Journey Beyond Rail),F-ALLEGRO,Allegro Funds,2022,secondary,https://allegrofunds.com.au/investments/great-southern-rail
+Ngahuia (Number One Shoes / Hannahs),F-ALLEGRO,Allegro Funds,2021,secondary,https://allegrofunds.com.au/investments/ngahuia
+The Interiors Group (Carpet Court NZ),F-ALLEGRO,Allegro Funds,2021,secondary,https://allegrofunds.com.au/investments/carpet-court
+Healthy Life Group,F-ALLEGRO,Allegro Funds,,unknown,https://allegrofunds.com.au/investments/healthy-life-group
+Strait Link (unit of Team Global Express; sale agreed Dec 2025),F-ALLEGRO,Allegro Funds,2025,partial,https://allegrofunds.com.au/investments/team-global-express
+Hygain Holdings,F-ADAMANTEM,Adamantem Capital,2026,unknown,https://adamantem.com.au/portfolio/hygain-holdings/
+Linen Services Australia,F-ADAMANTEM,Adamantem Capital,2025,unknown,https://adamantem.com.au/portfolio/linen-services-australia/
+Servian,F-ADAMANTEM,Adamantem Capital,2021,unknown,https://adamantem.com.au/portfolio/servian/
+Plena (division of Zenitas),F-ADAMANTEM,Adamantem Capital,2026,partial,https://adamantem.com.au/wp-content/uploads/2026/10/Sustainability-Report-2026.pdf
