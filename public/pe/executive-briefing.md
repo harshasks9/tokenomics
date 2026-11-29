@@ -15,9 +15,9 @@
 
   Several of these micro-verticals have 10–18 sponsors each. That is the matrix's main finding: one build can be distributed through many owners.
 - **The money is modest per company and real in aggregate.** Modelled annual AI spend at maturity (all vendors, base case) is:
-  - **$408m** across the 254 companies that publish enough scale data to size;
-  - **$949m** once similar unsized peers are included (range $257m–$2.2bn);
-  - linked to roughly **$2.2bn a year of EBITDA improvement**.
+  - **$457m** across the 286 companies that publish enough scale data to size;
+  - **$1.0bn** once similar unsized peers are included (range $272m–$2.4bn);
+  - linked to roughly **$2.4bn a year of EBITDA improvement**.
 
   It is a services-and-agents opportunity, not a seat opportunity: seats are about 18% of the sized total.
 - **The sponsor-level race has started.** In 2026 at least four of these firms struck firm-wide AI alliances:
@@ -27,13 +27,13 @@
   - Advent as a founding partner of the OpenAI Deployment Company.
 
   A sponsor-led motion is therefore competitive, not greenfield.
-- **Recommended focus.** Ten firms and ten micro-vertical clusters (Q7) together reach **490 controlled or significant-minority companies** (about $734m/yr of modelled AI spend). The 107 companies at their intersection are the first-wave pipeline.
+- **Recommended focus.** Ten firms and ten micro-vertical clusters (Q7) together reach **490 controlled or significant-minority companies** (about $753m/yr of modelled AI spend). The 107 companies at their intersection are the first-wave pipeline.
 
-> **Read this as a cited floor, not a census.** As of 2026-11-28, the dataset holds 993 companies, 482 separately recorded exits and 2,313 sources.
+> **Read this as a cited floor, not a census.** As of 2026-11-28, the dataset holds 993 companies, 482 separately recorded exits and 2,408 sources.
 >
 > - It covers the 40 most active JAPAC sponsors' **publicly verifiable** holdings, not the full 100–150-firm universe the brief envisaged.
 > - KKR's coverage is materially incomplete (see *Limits*).
-> - Revenue is public for only 147 companies and headcount for 205; everything else is estimated and tagged.
+> - Revenue is public for only 169 companies and headcount for 254; everything else is estimated and tagged.
 
 ## 1. Who controls the largest addressable pool of PE-backed businesses?
 
@@ -41,25 +41,25 @@ Ranked by the modelled AI opportunity in their holdings (control and significant
 
 | Firm | Active JAPAC holdings | Control | Employees (disclosed) | AI base/yr (incl. est.) | Influence | JAPAC AUM (USD, where disclosed) |
 |---|---:|---:|---:|---:|---:|---:|
-| EQT (incl. BPEA EQT) | 63 | 30 | 143,237 | $133m | 54 | n/d |
-| Bain Capital | 62 | 38 | 151,724 | $123m | 58 | n/d |
+| EQT (incl. BPEA EQT) | 63 | 30 | 156,315 | $136m | 54 | n/d |
+| Bain Capital | 62 | 38 | 151,724 | $125m | 58 | n/d |
 | Everstone | 18 | 6 | 43,900 | $61m | 44 | $3.5bn |
-| Blackstone | 27 | 20 | 74,106 | $45m | 58 | n/d |
+| Blackstone | 27 | 20 | 74,106 | $46m | 58 | n/d |
+| KKR | 10 | 8 | 138,925 | $44m | 36 | n/d |
 | ChrysCapital | 32 | 2 | 42,700 | $41m | 39 | n/d |
-| TPG | 45 | 10 | 43,781 | $39m | 45 | $35.0bn |
-| PAG | 28 | 17 | 9,700 | $33m | 55 | $21.0bn |
+| TPG | 45 | 10 | 43,781 | $37m | 45 | $35.0bn |
+| CVC Capital Partners | 30 | 8 | 77,519 | $37m | 45 | $13.2bn |
+| PAG | 28 | 17 | 9,700 | $35m | 55 | $21.0bn |
+| Affinity Equity Partners | 18 | 10 | 2,000 | $32m | 63 | n/d |
 | Carlyle | 41 | 23 | 18,054 | $32m | 55 | n/d |
-| CVC Capital Partners | 30 | 8 | 49,349 | $31m | 45 | $13.2bn |
-| Affinity Equity Partners | 18 | 10 | 2,000 | $31m | 63 | n/d |
 | Kedaara Capital | 22 | 2 | 10,500 | $31m | 58 | $6.0bn |
-| Unison Capital | 26 | 21 | 3,462 | $30m | 80 | n/d |
-| Japan Industrial Partners | 11 | 6 | 110,507 | $27m | 28 | n/d |
-| Pacific Equity Partners | 20 | 15 | 41,210 | $25m | 67 | $13.3bn |
-| MBK Partners | 37 | 26 | 18,565 | $24m | 59 | $33.0bn |
+| Unison Capital | 26 | 21 | 7,586 | $30m | 80 | n/d |
+| Japan Industrial Partners | 11 | 6 | 116,146 | $29m | 28 | n/d |
+| Pacific Equity Partners | 20 | 15 | 41,210 | $26m | 67 | $13.3bn |
 
 **What the evidence supports:**
 
-- **EQT (including BPEA EQT) and Bain Capital** control the largest *addressable* pools in this data: 63 and 62 active JAPAC holdings, 30 and 38 control positions, and the two largest modelled AI pools ($133m and $123m a year).
+- **EQT (including BPEA EQT) and Bain Capital** control the largest *addressable* pools in this data: 63 and 62 active JAPAC holdings, 30 and 38 control positions, and the two largest modelled AI pools ($136m and $125m a year).
 - **The second tier** is Blackstone, TPG, Carlyle, MBK Partners and Warburg Pincus.
 - **India specialists** ChrysCapital and Everstone rank high on AI value because they own large IT-services and BPO businesses, but they hold few control positions.
 - **Regional AUM is disclosed by fewer than half the firms, so it ranks poorly as a proxy.** Among those that disclose a comparable figure:
@@ -137,25 +137,25 @@ The composite ranks size, EBITDA impact, repeatability (companies, sponsors, cou
 | # | Micro-vertical | Cos / sponsors | AI base/yr (incl. est.) | EBITDA base/yr | Repeatability | Feasibility | Lead workloads |
 |---:|---|---:|---:|---:|---:|---:|---|
 | 1 | Offshore IT, digital & engineering R&D services | 27 / 14 | $67m | $196m | 93 | 75 | Software development & SDLC, Knowledge-worker productivity |
-| 2 | E-commerce platforms & online marketplaces | 22 / 14 | $7.4m | $16m | 93 | 88 | Software development & SDLC, Knowledge-worker productivity |
-| 3 | Regional system integrators, cloud partners & managed IT services | 7 / 8 | $16m | $36m | 77 | 75 | Software development & SDLC, Knowledge-worker productivity |
+| 2 | E-commerce platforms & online marketplaces | 22 / 14 | $6.8m | $16m | 93 | 88 | Software development & SDLC, Knowledge-worker productivity |
+| 3 | Regional system integrators, cloud partners & managed IT services | 7 / 8 | $16m | $35m | 77 | 75 | Software development & SDLC, Knowledge-worker productivity |
 | 4 | Omnichannel specialty retail & D2C brands | 18 / 14 | $6.0m | $15m | 93 | 75 | Customer service & contact centres, Sales & marketing |
 | 5 | Sales BPO, digital-marketing & content-production services | 8 / 6 | $75m | $165m | 72 | 62 | Knowledge-worker productivity, Customer service & contact centres |
-| 6 | QSR & restaurant franchise operators | 22 / 15 | $13m | $32m | 99 | 50 | Customer service & contact centres, Industry-specific agentic workflows |
-| 7 | Productivity, CRM, communications & design software | 13 / 10 | $2.6m | $8.1m | 87 | 100 | Software development & SDLC, Sales & marketing |
-| 8 | CX, collections & knowledge-process outsourcing | 8 / 7 | $171m | $387m | 76 | 50 | Customer service & contact centres, Voice AI |
-| 9 | Japanese system integrators & SaaS implementation partners | 9 / 6 | $17m | $54m | 67 | 62 | Software development & SDLC, Knowledge-worker productivity |
-| 10 | Accounting, tax & HR SaaS for SMEs and mid-market | 8 / 7 | $6.4m | $20m | 77 | 62 | Software development & SDLC, Sales & marketing |
-| 11 | MSME & diversified retail NBFCs | 13 / 12 | $31m | $31m | 84 | 25 | Knowledge-worker productivity, Software development & SDLC |
-| 12 | Automotive components | 13 / 8 | $23m | $52m | 82 | 38 | Industry-specific agentic workflows, Software development & SDLC |
-| 13 | Elderly-care, nursing-home & home-visit nursing operators | 14 / 12 | $53m | $136m | 94 | 12 | Document-intensive workflows, Industry-specific agentic workflows |
+| 6 | Contract logistics & 3PL | 11 / 8 | $17m | $43m | 86 | 62 | Document-intensive workflows, Customer service & contact centres |
+| 7 | QSR & restaurant franchise operators | 22 / 15 | $13m | $32m | 99 | 50 | Customer service & contact centres, Industry-specific agentic workflows |
+| 8 | Japanese system integrators & SaaS implementation partners | 9 / 6 | $21m | $68m | 67 | 62 | Software development & SDLC, Knowledge-worker productivity |
+| 9 | CX, collections & knowledge-process outsourcing | 8 / 7 | $171m | $387m | 76 | 50 | Customer service & contact centres, Voice AI |
+| 10 | Productivity, CRM, communications & design software | 13 / 10 | $2.6m | $8.1m | 87 | 100 | Software development & SDLC, Sales & marketing |
+| 11 | Automotive components | 13 / 8 | $33m | $77m | 82 | 38 | Industry-specific agentic workflows, Software development & SDLC |
+| 12 | MSME & diversified retail NBFCs | 13 / 12 | $31m | $31m | 84 | 25 | Knowledge-worker productivity, Software development & SDLC |
+| 13 | Accounting, tax & HR SaaS for SMEs and mid-market | 8 / 7 | $5.2m | $16m | 77 | 62 | Software development & SDLC, Sales & marketing |
 | 14 | Multi-specialty & specialty hospital chains | 28 / 16 | $47m | $119m | 95 | 12 | Document-intensive workflows, Industry-specific agentic workflows |
-| 15 | Apparel, footwear & fashion brands | 18 / 13 | $3.3m | $6.5m | 92 | 62 | Software development & SDLC, Customer service & contact centres |
+| 15 | Elderly-care, nursing-home & home-visit nursing operators | 14 / 12 | $45m | $113m | 94 | 12 | Document-intensive workflows, Industry-specific agentic workflows |
 | 16 | Healthcare revenue-cycle management & payer/provider BPO | 7 / 5 | $85m | $179m | 67 | 38 | Customer service & contact centres, Voice AI |
-| 17 | Home appliances & appliance rental | 7 / 7 | $15m | $37m | 70 | 62 | Industry-specific agentic workflows, Supply chain & operations |
-| 18 | Surgical, ophthalmic, cardiovascular & blood-purification devices | 12 / 11 | $7.0m | $14m | 83 | 25 | Knowledge-worker productivity, Document-intensive workflows |
-| 19 | Contract logistics & 3PL | 11 / 8 | $4.5m | $12m | 86 | 62 | Document-intensive workflows, Customer service & contact centres |
-| 20 | Digital consumer-lending & BNPL platforms | 9 / 6 | $5.4m | $5.6m | 77 | 62 | Knowledge-worker productivity, Software development & SDLC |
+| 17 | Property development, leasing & management | 9 / 8 | $7.2m | $17m | 78 | 38 | Customer service & contact centres, Document-intensive workflows |
+| 18 | Home appliances & appliance rental | 7 / 7 | $17m | $42m | 70 | 62 | Industry-specific agentic workflows, Supply chain & operations |
+| 19 | Apparel, footwear & fashion brands | 18 / 13 | $3.3m | $6.5m | 92 | 62 | Software development & SDLC, Customer service & contact centres |
+| 20 | Surgical, ophthalmic, cardiovascular & blood-purification devices | 12 / 11 | $7.0m | $14m | 83 | 25 | Knowledge-worker productivity, Document-intensive workflows |
 
 **Large versus repeatable markets.** The two are not the same:
 
@@ -197,16 +197,16 @@ These are base-case figures for the companies sized from their own data, by work
 
 | Workload | Process cost in scope | AI spend (base) | EBITDA effect (base) | Time to production |
 |---|---:|---:|---:|---|
-| Software development & SDLC | $4.6bn | $63m | $238m | 1-3 months |
-| Document-intensive workflows | $2.8bn | $54m | $193m | 3-6 months |
-| Customer service & contact centres | $3.7bn | $74m | $174m | 3-6 months |
-| Industry-specific agentic workflows | $4.5bn | $55m | $82m | 6-12+ months |
-| Knowledge-worker productivity | $25bn | $55m | $78m | 1-3 months |
-| Voice AI | $1.9bn | $38m | $67m | 4-9 months |
-| Finance & accounting | $1.3bn | $14m | $46m | 3-6 months |
-| Supply chain & operations | $3.3bn | $23m | $45m | 6-12 months |
-| Sales & marketing | $2.5bn | $25m | $42m | 2-4 months |
-| Procurement | $686m | $7.4m | $23m | 4-8 months |
+| Software development & SDLC | $5.2bn | $71m | $270m | 1-3 months |
+| Document-intensive workflows | $3.3bn | $62m | $221m | 3-6 months |
+| Customer service & contact centres | $3.9bn | $79m | $185m | 3-6 months |
+| Industry-specific agentic workflows | $5.2bn | $63m | $94m | 6-12+ months |
+| Knowledge-worker productivity | $28bn | $61m | $87m | 1-3 months |
+| Voice AI | $2.0bn | $40m | $70m | 4-9 months |
+| Supply chain & operations | $4.1bn | $28m | $55m | 6-12 months |
+| Finance & accounting | $1.5bn | $17m | $52m | 3-6 months |
+| Sales & marketing | $2.9bn | $29m | $49m | 2-4 months |
+| Procurement | $804m | $8.7m | $27m | 4-8 months |
 
 Within a four-to-six-year hold, the **fast, measurable** gains come from:
 
@@ -275,15 +275,15 @@ All figures are annual AI spend at maturity, across all vendors, for **this data
 
 | View | Base | Range | What it rests on |
 |---|---:|---:|---|
-| Bottom-up, sized companies | $408m | $110m–$971m | 254 companies with public revenue or headcount; driver model |
-| Including peer estimates for unsized companies | $949m | $257m–$2.2bn | Adds 593 companies at the median of sized peers (E) |
-| Control positions only | $488m | — | Where a sponsor can most credibly sponsor adoption |
-| Ten firms ∪ ten clusters | $734m | — | 490 companies reachable through either axis |
-| Ten firms ∩ ten clusters | $295m | — | 107 first-wave companies |
+| Bottom-up, sized companies | $457m | $124m–$1.1bn | 286 companies with public revenue or headcount; driver model |
+| Including peer estimates for unsized companies | $1.0bn | $272m–$2.4bn | Adds 579 companies at the median of sized peers (E) |
+| Control positions only | $531m | — | Where a sponsor can most credibly sponsor adoption |
+| Ten firms ∪ ten clusters | $753m | — | 490 companies reachable through either axis |
+| Ten firms ∩ ten clusters | $292m | — | 107 first-wave companies |
 
-**The defensible statement:** the companies these 40 sponsors visibly own would spend roughly **$408m–$949m a year** on AI at maturity, in the base case. A single provider should plan on winning a share of that, not all of it. The figure is not extrapolated to undisclosed holdings, smaller sponsors or KKR's unverified book, all of which would raise it.
+**The defensible statement:** the companies these 40 sponsors visibly own would spend roughly **$457m–$1.0bn a year** on AI at maturity, in the base case. A single provider should plan on winning a share of that, not all of it. The figure is not extrapolated to undisclosed holdings, smaller sponsors or KKR's unverified book, all of which would raise it.
 
-The associated EBITDA effect (base $2.2bn, range $645m–$5.0bn) is what makes the case to a sponsor. AI spend at roughly 15% of the labour value it addresses pays back several times inside a hold.
+The associated EBITDA effect (base $2.4bn, range $682m–$5.3bn) is what makes the case to a sponsor. AI spend at roughly 15% of the labour value it addresses pays back several times inside a hold.
 
 ## 9. The 90-day and 12-month plan
 
@@ -319,11 +319,11 @@ The associated EBITDA effect (base $2.2bn, range $645m–$5.0bn) is what makes t
 | FMH Group | AU | Pacific Equity Partners | Contract logistics & 3PL | 11 PE-backed peers in contract logistics & 3pl across 8 sponsor(s) and 6 countries; lead workload: document-intensive workflows; public AI/cloud activity on record. |
 | CMIC Holdings | JP | Blackstone | Clinical research organisations & site management (CRO/SMO) | 9 PE-backed peers in clinical research organisations & site management (cro/smo) across 6 sponsor(s) and 5 countries; lead workload: document-intensive workflows; public AI/cloud activity on record. |
 | Xoriant Corporation | US | ChrysCapital | Offshore IT, digital & engineering R&D services | 27 PE-backed peers in offshore it, digital & engineering r&d services across 14 sponsor(s) and 6 countries; lead workload: software development & sdlc; public AI/cloud activity on record. |
-| GeBBS Healthcare Solutions | US | EQT (incl. BPEA EQT) | Healthcare revenue-cycle management & payer/provider BPO | 7 PE-backed peers in healthcare revenue-cycle management & payer/provider bpo across 5 sponsor(s) and 3 countries; lead workload: customer service & contact centres; public AI/cloud activity on record. |
 | Altimetrik | US | TPG | Offshore IT, digital & engineering R&D services | 27 PE-backed peers in offshore it, digital & engineering r&d services across 14 sponsor(s) and 6 countries; lead workload: software development & sdlc; public AI/cloud activity on record. |
+| Sogo Medical Group | JP | CVC Capital Partners | Community pharmacy chains & roll-ups | 8 PE-backed peers in community pharmacy chains & roll-ups across 6 sponsor(s) and 5 countries; lead workload: document-intensive workflows; public AI/cloud activity on record. |
 | TechnoPro Holdings | JP | Blackstone | Staffing & workforce-outsourcing platforms | 6 PE-backed peers in staffing & workforce-outsourcing platforms across 6 sponsor(s) and 1 country; lead workload: knowledge-worker productivity; public AI/cloud activity on record. |
+| GeBBS Healthcare Solutions | US | EQT (incl. BPEA EQT) | Healthcare revenue-cycle management & payer/provider BPO | 7 PE-backed peers in healthcare revenue-cycle management & payer/provider bpo across 5 sponsor(s) and 3 countries; lead workload: customer service & contact centres; public AI/cloud activity on record. |
 | Fusion5 | NZ | BGH Capital | Regional system integrators, cloud partners & managed IT services | 7 PE-backed peers in regional system integrators, cloud partners & managed it services across 8 sponsor(s) and 4 countries; lead workload: software development & sdlc; public AI/cloud activity on record. |
-| Nexon Asia Pacific | AU | Adamantem Capital | Regional system integrators, cloud partners & managed IT services | 7 PE-backed peers in regional system integrators, cloud partners & managed it services across 8 sponsor(s) and 4 countries; lead workload: software development & sdlc; public AI/cloud activity on record. |
 
 ## Limits and what would change these conclusions
 
