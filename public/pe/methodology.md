@@ -180,7 +180,15 @@ Seat-based workloads (knowledge-worker assistants, developer tools) are sized fr
 
 Low and high scenarios move the task share and adoption together, so the range brackets genuine uncertainty rather than a single point. Implementation complexity, data requirements, regulatory constraints and time to production are recorded per workload. The *workload-sizing* sheet shows, for every company, the people in scope, today's process cost, and the AI spend and EBITDA effect for each workload.
 
-**How to read the totals.** The AI figures are an **annual run-rate at maturity across all vendors**, summed only over companies we could size. They are not a single vendor's revenue, not a year-one number, and not extrapolated to companies we did not find.
+**Coverage adjustment (E).** Many private companies publish neither revenue nor headcount, so they cannot be sized from their own data. Left at zero, they would push data-poor micro-verticals down every ranking, whatever their real size. Each such company (control or significant-minority sponsor only) therefore carries the **median** AI figures of sized peers. The peer group is chosen in this order:
+
+1. its micro-vertical, if it has at least 3 sized peers;
+2. otherwise its vertical, if it has at least 4;
+3. otherwise its workload profile, if it has at least 5.
+
+The dashboard shows both figures: *sized* (bottom-up, the company's own scale) and *incl. peer estimates*. Rankings use the latter. Medians, not means, keep a few large companies from setting the level for everyone.
+
+**How to read the totals.** The AI figures are an **annual run-rate at maturity across all vendors**, covering only the companies in this dataset. They are not a single vendor's revenue, not a year-one number, and not extrapolated to companies we did not find.
 
 ## Prioritisation
 

@@ -16,5 +16,19 @@
   "drop_reasons": {
     "Crown Resorts": "Held by Blackstone real-estate funds; real-estate fund holdings are out of scope."
   },
-  "status": {}
+  "status": {},
+  "firms": {
+    "F-BX": {
+      "japac_aum_rankable": false,
+      "japac_aum_rank_note": "Figure is India exposure across all strategies incl. real estate, not AUM."
+    },
+    "F-CREADOR": {
+      "japac_aum_rankable": false,
+      "japac_aum_rank_note": "Figure is cumulative capital raised, not AUM."
+    },
+    "F-STIC": {
+      "japac_aum_rankable": false,
+      "japac_aum_rank_note": "Figure is total fund commitments, not AUM."
+    }
+  }
 }

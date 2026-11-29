@@ -549,6 +549,31 @@ def main():
     pc_by_id = {p["id"]: p for p in pcs}
     universe = set(firms_raw)
 
+    # ---- coverage adjustment (E): an unsized, non-passive company is assigned the median AI figures of sized
+    # non-passive peers in its micro-vertical (>= 3 peers), else its L2 vertical (>= 4), else its workload profile (>= 5).
+    def med(vals):
+        return statistics.median(vals) if vals else 0.0
+    sized_np = [p for p in pcs if p["ai"]["sized"] and p["lev"] != "passive"]
+    pools = {}
+    for p in sized_np:
+        m = mvs[p["mv"]]
+        for key in (("mv", p["mv"]), ("l2", m["l1"] + "|" + m["l2"]), ("prof", m.get("profile", "P-PRO"))):
+            pools.setdefault(key, []).append(p)
+    for p in pcs:
+        p["ai"]["imputed"] = None
+        if p["ai"]["sized"] or p["lev"] == "passive" or p["mv"] == "MV-000":
+            continue
+        m = mvs[p["mv"]]
+        for key, need in ((("mv", p["mv"]), 3), (("l2", m["l1"] + "|" + m["l2"]), 4), (("prof", m.get("profile", "P-PRO")), 5)):
+            peers = pools.get(key, [])
+            if len(peers) >= need:
+                p["ai"]["imputed"] = {
+                    "total": [round(med([q["ai"]["total"][s] for q in peers]), 4) for s in range(3)],
+                    "ebitda": [round(med([q["ai"]["ebitda"][s] for q in peers]), 4) for s in range(3)],
+                    "basis": key[0], "peers": len(peers),
+                }
+                break
+
     # ---- micro-vertical stats
     mv_list = []
     for mid, m in mvs.items():
@@ -577,6 +602,8 @@ def main():
             "stats": {"n": len(members), "nFirms": len(firms_c), "nCountries": len(ctry), "revenue": round(tot_rev, 1), "employees": int(sum(emps)), "hhi": hhi,
                       "laborIntensity": round(li, 2) if li else None, "countries": dict(ctry), "firms": dict(firms_c),
                       "consolidation": sum(1 for p in members if re.search(r"add-on|bolt-on|roll-up|platform|buy-and-build|consolidat", (p["notes"] + p["desc"]).lower()))},
+            "aiAdj": {"total": [round(sum(AA(p, "total", s) for p in members), 3) for s in range(3)], "ebitda": [round(sum(AA(p, "ebitda", s) for p in members), 3) for s in range(3)],
+                      "imputed": sum(1 for p in members if not p["ai"]["sized"] and p["ai"].get("imputed"))},
             "ai": {"total": [round(agg("total", s), 3) for s in range(3)], "ebitda": [round(agg("ebitda", s), 3) for s in range(3)],
                    "seat": [round(agg("seat", s), 3) for s in range(3)], "api": [round(agg("api", s), 3) for s in range(3)],
                    "top": [w for w, _ in wl_tot.most_common(3)]},
@@ -586,8 +613,8 @@ def main():
     wts = asm["scores"]["weights"]
     rp = asm["scores"]["repeat_parts"]
     ttp_mid = {"W1": 2, "W2": 2, "W3": 4.5, "W4": 6.5, "W5": 4.5, "W6": 3, "W7": 4.5, "W8": 6, "W9": 9, "W10": 9}
-    f_tam = pctile([m["ai"]["total"][1] for m in live])
-    f_eb = pctile([m["ai"]["ebitda"][1] for m in live])
+    f_tam = pctile([m["aiAdj"]["total"][1] for m in live])
+    f_eb = pctile([m["aiAdj"]["ebitda"][1] for m in live])
     f_n = pctile([m["stats"]["n"] for m in live])
     f_fi = pctile([m["stats"]["nFirms"] for m in live])
     f_co = pctile([m["stats"]["nCountries"] for m in live])
@@ -609,7 +636,7 @@ def main():
             continue
         rep = rp["companies"] * f_n(m["stats"]["n"]) + rp["sponsors"] * f_fi(m["stats"]["nFirms"]) + rp["countries"] * f_co(m["stats"]["nCountries"]) + rp["similarity"] * (m["attrs"]["similarity"] - 1) / 4 * 100
         feas = 100 * (0.5 * (m["attrs"]["maturity"] - 1) / 4 + 0.5 * (5 - m["attrs"]["regulatory"]) / 4)
-        sc = {"tam": round(f_tam(m["ai"]["total"][1])), "ebitda": round(f_eb(m["ai"]["ebitda"][1])), "repeat": round(rep), "feas": round(feas), "speed": round(f_sp(-mo[m["id"]]))}
+        sc = {"tam": round(f_tam(m["aiAdj"]["total"][1])), "ebitda": round(f_eb(m["aiAdj"]["ebitda"][1])), "repeat": round(rep), "feas": round(feas), "speed": round(f_sp(-mo[m["id"]]))}
         sc["composite"] = round(sum(wts[k] * sc[k] for k in wts))
         m["scores"] = sc
     order = sorted(mv_list, key=lambda m: (-(m["id"] != "MV-000"), -m["scores"]["composite"], -m["stats"]["n"], m["name"]))
@@ -683,26 +710,28 @@ def main():
                 "revenueGross": round(sum(p["rev"]["usd"] or 0 for p in held), 1), "revenueAttr": round(attr, 1), "revenueCovered": sum(1 for p in held if p["rev"]["usd"]),
                 "employeesGross": int(sum(p["emp"]["v"] or 0 for p in held if not p["emp"]["estimated"])), "employeesCovered": sum(1 for p in held if p["emp"]["v"] and not p["emp"]["estimated"]),
                 "ai": [round(sum(A(p, "total", s) for p in held), 3) for s in range(3)], "ebitda": [round(sum(A(p, "ebitda", s) for p in held), 3) for s in range(3)],
+                "aiAdj": [round(sum(AA(p, "total", s) for p in held), 3) for s in range(3)], "ebitdaAdj": [round(sum(AA(p, "ebitda", s) for p in held), 3) for s in range(3)],
                 "aiSeat": [round(sum(A(p, "seat", s) for p in held), 3) for s in range(3)], "aiApi": [round(sum(A(p, "api", s) for p in held), 3) for s in range(3)],
                 "topMvs": [{"mv": k, "n": v} for k, v in topmv.most_common(12)], "recentEntries": sum(1 for y in years if y >= 2023), "medianHold": None,
             },
             "notes": f.get("notes") or "",
-            "_aum_usd": japac_aum_usd(f.get("japac_aum"), fx),
+            "_aum_usd": japac_aum_usd(f.get("japac_aum"), fx) if f.get("japac_aum_rankable", True) else None,
+            "aumRankNote": f.get("japac_aum_rank_note"),
             "japacAumUsdBn": round(japac_aum_usd(f.get("japac_aum"), fx) / 1000, 1) if japac_aum_usd(f.get("japac_aum"), fx) else None,
         })
 
     # ---- portco scores
     infl = {f["id"]: f["influence"]["score"] for f in firms_out}
-    f_ai = pctile([p["ai"]["total"][1] for p in pcs]) if pcs else (lambda x: 0)
+    f_ai = pctile([AA(p, "total", 1) for p in pcs]) if pcs else (lambda x: 0)
     for p in pcs:
         sponsor = max((infl.get(o["firm"], 0) for o in p["owners"]), default=0)
         ctrl = {"control": 100, "significant": 50}.get(p["lev"], 0) / 100
         ev = 100 if (p["aiSignals"] or p["cloud"]) else 0
         conf = {"high": 100, "medium": 60, "low": 20}.get(p["conf"], 20)
         act = (1.0 if p["status"] == "active" else 0.6 if p["status"] == "unverified" else 0.3) * (0.4 if p["lev"] == "passive" else 1.0)
-        s = 0.35 * f_ai(p["ai"]["total"][1]) + 0.2 * sponsor + 0.2 * mv_by[p["mv"]]["scores"]["repeat"] + 0.1 * ev + 0.1 * 100 * ctrl + 0.05 * conf
+        s = 0.35 * f_ai(AA(p, "total", 1)) * (1.0 if p["ai"]["sized"] else 0.8) + 0.2 * sponsor + 0.2 * mv_by[p["mv"]]["scores"]["repeat"] + 0.1 * ev + 0.1 * 100 * ctrl + 0.05 * conf
         p["score"] = round(s * act)
-    ranked = sorted([p for p in pcs if p["ai"]["sized"] and p["lev"] != "passive"], key=lambda p: -p["score"])
+    ranked = sorted([p for p in pcs if (p["ai"]["sized"] or p["ai"].get("imputed")) and p["lev"] != "passive"], key=lambda p: -p["score"])
     for i, p in enumerate(ranked):
         p["rank"] = i + 1
     for p in pcs:
@@ -720,13 +749,13 @@ def main():
     r_emp = rank_by(lambda f: f["stats"]["employeesGross"], firms_out)
     r_inf = rank_by(lambda f: f["influence"]["score"], firms_out)
     top_mvs = {m["id"] for m in order[:25]}
-    f_fai = pctile([f["stats"]["ai"][1] for f in firms_out])
+    f_fai = pctile([f["stats"]["aiAdj"][1] for f in firms_out])
     f_ftop = pctile([sum(1 for p in pcs if p["mv"] in top_mvs and any(o["firm"] == f["id"] for o in p["owners"])) for f in firms_out])
     f_rec = pctile([f["stats"]["recentEntries"] for f in firms_out])
     eng = {}
     for f in firms_out:
         ntop = sum(1 for p in pcs if p["mv"] in top_mvs and any(o["firm"] == f["id"] for o in p["owners"]))
-        eng[f["id"]] = 0.4 * f_fai(f["stats"]["ai"][1]) + 0.3 * f["influence"]["score"] + 0.2 * f_ftop(ntop) + 0.1 * f_rec(f["stats"]["recentEntries"])
+        eng[f["id"]] = 0.4 * f_fai(f["stats"]["aiAdj"][1]) + 0.3 * f["influence"]["score"] + 0.2 * f_ftop(ntop) + 0.1 * f_rec(f["stats"]["recentEntries"])
     r_eng = {fid: i + 1 for i, fid in enumerate(sorted(eng, key=lambda k: -eng[k]))}
     for f in firms_out:
         fid = f["id"]
@@ -786,6 +815,8 @@ def main():
             "fx": fx_rows,
             "totals": {"revenue": round(sum(p["rev"]["usd"] or 0 for p in pcs), 1), "employees": int(sum(p["emp"]["v"] or 0 for p in pcs if not p["emp"]["estimated"])),
                        "ai": [round(sum(A(p, "total", s) for p in pcs), 2) for s in range(3)], "ebitda": [round(sum(A(p, "ebitda", s) for p in pcs), 2) for s in range(3)],
+                       "aiAdj": [round(sum(AA(p, "total", s) for p in pcs), 2) for s in range(3)], "ebitdaAdj": [round(sum(AA(p, "ebitda", s) for p in pcs), 2) for s in range(3)],
+                       "imputed": sum(1 for p in pcs if not p["ai"]["sized"] and p["ai"].get("imputed")),
                        "aiSeat": [round(sum(A(p, "seat", s) for p in pcs), 2) for s in range(3)], "aiApi": [round(sum(A(p, "api", s) for p in pcs), 2) for s in range(3)]},
         },
         "firms": sorted(firms_out, key=lambda f: f["ranks"]["engage"]), "portcos": pcs_out, "exited": exits, "mvs": sorted(mv_list, key=lambda m: m["rank"]), "workloads": wl_out,
@@ -806,6 +837,16 @@ def main():
     exports.write_all(data, sources, asm, PUB)
     print(f"firms {len(firms_out)} · portcos {len(pcs)} · exits {len(exits)} · sources {len(sources)} · mvs live {data['meta']['mvs']} · sized {data['meta']['sized']}")
     print(f"AI total low/base/high USD m: {data['meta']['totals']['ai']}  · warnings {len(set(warnings))} · merges {len(merges)}")
+
+
+def AA(p, k, s):
+    """Coverage-adjusted figure: sized value, else the imputed peer median (E); passive holdings count zero."""
+    if p.get("lev") == "passive":
+        return 0.0
+    if p["ai"]["sized"]:
+        return p["ai"][k][s]
+    imp = p["ai"].get("imputed")
+    return imp[k][s] if imp and k in imp else 0.0
 
 
 def A(p, k, s):

@@ -26,7 +26,7 @@ def tables(data, sources, asm):
          "active_japac_holdings", "control_holdings", "minority_holdings", "stake_undisclosed", "exits_recorded", "countries", "top_micro_verticals",
          "holdings_revenue_gross_usd_m", "holdings_revenue_ownership_adj_usd_m", "holdings_with_revenue", "holdings_employees", "recent_entries_2023plus",
          "ops_team_japac", "ops_description", "digital_ai_programs", "group_purchasing", "operating_partners", "japac_leaders",
-         "influence_score", "influence_components", "ai_low_usd_m", "ai_base_usd_m", "ai_high_usd_m", "ai_seat_base_usd_m", "ai_api_base_usd_m", "ebitda_base_usd_m",
+         "influence_score", "influence_components", "ai_low_usd_m", "ai_base_usd_m", "ai_high_usd_m", "ai_seat_base_usd_m", "ai_api_base_usd_m", "ebitda_base_usd_m", "ai_base_incl_peer_estimates_usd_m", "ebitda_base_incl_peer_estimates_usd_m",
          "rank_regional_aum", "rank_holdings", "rank_revenue", "rank_employees", "rank_influence", "rank_engage", "top5_portcos", "notes"]]
     for f in data["firms"]:
         s = f["stats"]
@@ -39,7 +39,7 @@ def tables(data, sources, asm):
             _r(s["revenueGross"], 1), _r(s["revenueAttr"], 1), s["revenueCovered"], s["employeesGross"], s["recentEntries"],
             f["ops"]["team"], f["ops"]["desc"], "; ".join(f["ops"]["programs"]), f["ops"]["gpo"], "; ".join(f["ops"]["partners"]), "; ".join(f"{p['name']} ({p['title']})" for p in f["people"]),
             f["influence"]["score"], "; ".join(f"{k} {v}" for k, v in f["influence"]["parts"].items()),
-            _r(s["ai"][0]), _r(s["ai"][1]), _r(s["ai"][2]), _r(s["aiSeat"][1]), _r(s["aiApi"][1]), _r(s["ebitda"][1]),
+            _r(s["ai"][0]), _r(s["ai"][1]), _r(s["ai"][2]), _r(s["aiSeat"][1]), _r(s["aiApi"][1]), _r(s["ebitda"][1]), _r(s["aiAdj"][1]), _r(s["ebitdaAdj"][1]),
             f["ranks"]["aum"], f["ranks"]["count"], f["ranks"]["revenue"], f["ranks"]["employees"], f["ranks"]["influence"], f["ranks"]["engage"],
             "; ".join(next((p["name"] for p in data["portcos"] if p["id"] == i), i) for i in f["top5"]), f["notes"]])
 
@@ -48,7 +48,7 @@ def tables(data, sources, asm):
          "secondary_micro_verticals", "business_model_l5", "classification_rationale", "asset_class", "sponsors", "sponsor_leverage", "status", "listed", "ticker",
          "revenue_usd_m", "revenue_original", "revenue_ccy", "revenue_unit", "revenue_fy", "revenue_basis", "revenue_confidence", "revenue_source",
          "employees", "employees_basis", "employees_as_of", "employees_source", "executives", "ai_signals", "cloud_signals",
-         "ai_seat_low", "ai_seat_base", "ai_seat_high", "ai_api_low", "ai_api_base", "ai_api_high", "ai_total_low", "ai_total_base", "ai_total_high", "ebitda_low", "ebitda_base", "ebitda_high",
+         "ai_seat_low", "ai_seat_base", "ai_seat_high", "ai_api_low", "ai_api_base", "ai_api_high", "ai_total_low", "ai_total_base", "ai_total_high", "ebitda_low", "ebitda_base", "ebitda_high", "sponsor_leverage_counted", "ai_peer_estimate_base", "peer_estimate_basis",
          "priority_score", "priority_rank", "confidence", "notes", "sources"]]
     for p in data["portcos"]:
         m = mvs.get(p["mv"], {})
@@ -59,7 +59,7 @@ def tables(data, sources, asm):
             _r(p["rev"]["usd"], 1), p["rev"]["orig"], p["rev"]["ccy"], p["rev"]["unit"], p["rev"]["fy"], p["rev"]["basis"], p["rev"]["conf"], url(p["rev"]["src"]),
             p["emp"]["v"], "E" if p["emp"].get("estimated") else p["emp"]["basis"], p["emp"].get("asOf"), url(p["emp"].get("src")),
             "; ".join(f"{e['name']} ({e['title']})" for e in p["execs"]), " | ".join(s["text"] for s in p["aiSignals"]), " | ".join(f"{c['provider']}: {c['text']}" for c in p["cloud"]),
-            *[_r(a["seat"][i], 3) for i in range(3)], *[_r(a["api"][i], 3) for i in range(3)], *[_r(a["total"][i], 3) for i in range(3)], *[_r(a["ebitda"][i], 3) for i in range(3)],
+            *[_r(a["seat"][i], 3) for i in range(3)], *[_r(a["api"][i], 3) for i in range(3)], *[_r(a["total"][i], 3) for i in range(3)], *[_r(a["ebitda"][i], 3) for i in range(3)], p["lev"] != "passive", _r(a["imputed"]["total"][1], 3) if a.get("imputed") else None, (a.get("imputed") or {}).get("basis"),
             p["score"], p["rank"], p["conf"], p["notes"], " ".join(filter(None, (url(s) for s in p["srcs"])))])
 
     T["C-ownership-relationships"] = [["edge_id", "firm_id", "firm_name", "in_universe", "fund", "portco_id", "portco_name", "stake_type", "stake_pct", "entry_year", "entry_ev_m", "entry_ev_ccy", "source"]]
@@ -71,13 +71,13 @@ def tables(data, sources, asm):
 
     T["D-micro-vertical-master"] = [["mv_id", "industry_l1", "vertical_l2", "subvertical_l3", "micro_vertical_l4", "definition", "workload_profile", "companies", "sponsors", "countries",
                                       "revenue_usd_m", "employees", "hhi", "employees_per_usd_m_revenue", "consolidation_signals", "process_similarity_1_5", "regulatory_complexity_1_5", "digital_maturity_1_5",
-                                      "ai_low_usd_m", "ai_base_usd_m", "ai_high_usd_m", "ai_seat_base_usd_m", "ai_api_base_usd_m", "ebitda_base_usd_m", "lead_workloads", "repeatable_play"]]
+                                      "ai_low_usd_m", "ai_base_usd_m", "ai_high_usd_m", "ai_seat_base_usd_m", "ai_api_base_usd_m", "ebitda_base_usd_m", "ai_base_incl_peer_estimates_usd_m", "ebitda_base_incl_peer_estimates_usd_m", "companies_on_peer_estimates", "lead_workloads", "repeatable_play"]]
     wl = {w["id"]: w["name"] for w in data["workloads"]}
     for m in data["mvs"]:
         s = m["stats"]
         T["D-micro-vertical-master"].append([m["id"], m["l1"], m["l2"], m["l3"], m["name"], m["def"], m["profile"], s["n"], s["nFirms"], s["nCountries"], s["revenue"], s["employees"], s["hhi"], s["laborIntensity"], s["consolidation"],
                                               m["attrs"]["similarity"], m["attrs"]["regulatory"], m["attrs"]["maturity"], _r(m["ai"]["total"][0]), _r(m["ai"]["total"][1]), _r(m["ai"]["total"][2]),
-                                              _r(m["ai"]["seat"][1]), _r(m["ai"]["api"][1]), _r(m["ai"]["ebitda"][1]), "; ".join(wl.get(w, w) for w in m["ai"]["top"]), m["play"]])
+                                              _r(m["ai"]["seat"][1]), _r(m["ai"]["api"][1]), _r(m["ai"]["ebitda"][1]), _r(m["aiAdj"]["total"][1]), _r(m["aiAdj"]["ebitda"][1]), m["aiAdj"]["imputed"], "; ".join(wl.get(w, w) for w in m["ai"]["top"]), m["play"]])
 
     live = [m for m in data["mvs"] if m["stats"]["n"] > 0]
     T["E-firm-x-micro-vertical"] = [["firm", *[m["name"] for m in live], "total"]]
@@ -90,10 +90,10 @@ def tables(data, sources, asm):
         row = [sum(1 for p in data["portcos"] if p["mv"] == m["id"] and p["hq"] == c) for m in live]
         T["F-country-x-micro-vertical"].append([data["countryNames"].get(c, c), *row, sum(row)])
 
-    T["G-ai-opportunity-matrix"] = [["rank", "mv_id", "micro_vertical", "industry_l1", "companies", "sponsors", "countries", "ai_base_usd_m", "ebitda_base_usd_m", "score_size", "score_ebitda", "score_repeatability", "score_feasibility", "score_speed", "composite", "lead_workloads", "repeatable_play"]]
+    T["G-ai-opportunity-matrix"] = [["rank", "mv_id", "micro_vertical", "industry_l1", "companies", "sponsors", "countries", "ai_base_incl_peer_estimates_usd_m", "ebitda_base_incl_peer_estimates_usd_m", "score_size", "score_ebitda", "score_repeatability", "score_feasibility", "score_speed", "composite", "lead_workloads", "repeatable_play"]]
     for m in live:
         sc = m["scores"]
-        T["G-ai-opportunity-matrix"].append([m["rank"], m["id"], m["name"], m["l1"], m["stats"]["n"], m["stats"]["nFirms"], m["stats"]["nCountries"], _r(m["ai"]["total"][1]), _r(m["ai"]["ebitda"][1]),
+        T["G-ai-opportunity-matrix"].append([m["rank"], m["id"], m["name"], m["l1"], m["stats"]["n"], m["stats"]["nFirms"], m["stats"]["nCountries"], _r(m["aiAdj"]["total"][1]), _r(m["aiAdj"]["ebitda"][1]),
                                               sc["tam"], sc["ebitda"], sc["repeat"], sc["feas"], sc["speed"], sc["composite"], "; ".join(wl.get(w, w) for w in m["ai"]["top"]), m["play"]])
 
     pc = {p["id"]: p for p in data["portcos"]}

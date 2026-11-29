@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { fmtInt, fmtK, fmtRange, fmtUsdM, ownClass, pct } from "@/lib/pe/explore";
+import { aiBase, fmtInt, fmtK, fmtRange, fmtUsdM, ownClass, pct } from "@/lib/pe/explore";
 import type { Firm, MicroVertical, PeData, PortCo } from "@/lib/pe/types";
 import { Bars, SourceList, SrcLink, Tag } from "./ui";
 
@@ -51,7 +51,7 @@ function CompanyRows({ ctx, list, firm }: { ctx: Ctx; list: PortCo[]; firm?: str
                 <td><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "mv", id: p.mv })}>{ctx.mvById.get(p.mv)?.name ?? p.mv}</button></td>
                 {firm && <td>{o?.stake ?? "—"}{o?.pct != null ? ` ${o.pct}%` : ""}</td>}
                 <td className="num">{fmtUsdM(p.rev.usd)}</td>
-                <td className="num">{p.ai.sized ? fmtUsdM(p.ai.total[1]) : "n/s"}</td>
+                <td className="num">{p.ai.sized ? fmtUsdM(p.ai.total[1]) : p.ai.imputed ? `~${fmtUsdM(p.ai.imputed.total[1])}` : "n/s"}</td>
               </tr>
             );
           })}
@@ -64,7 +64,7 @@ function CompanyRows({ ctx, list, firm }: { ctx: Ctx; list: PortCo[]; firm?: str
 export function FirmDetail({ ctx, id, fund }: { ctx: Ctx; id: string; fund?: string }) {
   const { d } = ctx;
   const f = ctx.firmById.get(id);
-  const holdings = useMemo(() => d.portcos.filter((p) => p.owners.some((o) => o.firm === id && (!fund || o.fund === fund))).sort((a, b) => b.ai.total[1] - a.ai.total[1]), [d.portcos, id, fund]);
+  const holdings = useMemo(() => d.portcos.filter((p) => p.owners.some((o) => o.firm === id && (!fund || o.fund === fund))).sort((a, b) => aiBase(b) - aiBase(a)), [d.portcos, id, fund]);
   if (!f) return <p>Unknown firm.</p>;
   const exits = d.exited.filter((e) => e.firm === id);
   const s = f.stats;
@@ -81,7 +81,7 @@ export function FirmDetail({ ctx, id, fund }: { ctx: Ctx; id: string; fund?: str
         <dt>Active JAPAC holdings</dt><dd>{s.nActive} captured · {s.nControl} control · {s.nMinority} minority · {s.nUnknownStake} stake n/d · {s.nExited} exits recorded</dd>
         <dt>Holdings revenue</dt><dd>{fmtUsdM(s.revenueGross)} gross ({s.revenueCovered} of {s.nActive} with revenue) · {fmtUsdM(s.revenueAttr)} ownership-adjusted <Tag b="E" title="Disclosed stake, else control = 100% / consortium = equal split; minority stakes without a disclosed % excluded" /></dd>
         <dt>Employees</dt><dd>{fmtInt(s.employeesGross)} ({s.employeesCovered} companies reporting)</dd>
-        <dt>AI opportunity</dt><dd>{fmtUsdM(s.ai[1])}/yr base · range {fmtRange(s.ai)} <Tag b="A" /> · seat {fmtUsdM(s.aiSeat[1])} / API & agents {fmtUsdM(s.aiApi[1])}</dd>
+        <dt>AI opportunity</dt><dd>{fmtUsdM(s.aiAdj[1])}/yr base incl. peer estimates · range {fmtRange(s.aiAdj)} <Tag b="A" /> · sized on own data {fmtUsdM(s.ai[1])} (seat {fmtUsdM(s.aiSeat[1])} / API & agents {fmtUsdM(s.aiApi[1])})</dd>
         <dt>Operating influence</dt><dd><b>{f.influence.score}</b>/100 — {f.influence.note}</dd>
         <dt>Typical hold</dt><dd>{s.medianHold != null ? `${s.medianHold.toFixed(1)} yrs (median of recorded exits)` : "—"}</dd>
       </dl>
@@ -117,7 +117,7 @@ export function FirmDetail({ ctx, id, fund }: { ctx: Ctx; id: string; fund?: str
       </div>
 
       {f.top5.length > 0 && <div className="pe-section"><h3>Top five portfolio companies to approach first</h3>
-        <ol className="pe-small">{f.top5.map((pid) => { const p = ctx.pcById.get(pid); return p ? <li key={pid}><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "pc", id: pid })}>{p.name}</button> — {ctx.mvById.get(p.mv)?.name} · {fmtUsdM(p.ai.total[1])}/yr base</li> : null; })}</ol>
+        <ol className="pe-small">{f.top5.map((pid) => { const p = ctx.pcById.get(pid); return p ? <li key={pid}><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "pc", id: pid })}>{p.name}</button> — {ctx.mvById.get(p.mv)?.name} · {p.ai.sized ? fmtUsdM(p.ai.total[1]) : `~${fmtUsdM(aiBase(p))}`}/yr base</li> : null; })}</ol>
       </div>}
 
       <div className="pe-section"><h3>{fund ? `Holdings in ${fund}` : "Active JAPAC holdings"} ({holdings.length})</h3>
@@ -187,7 +187,8 @@ export function PcDetail({ ctx, id }: { ctx: Ctx; id: string }) {
             </table></div>
             {p.emp.estimated && <p className="pe-small pe-muted">Headcount is estimated from revenue for sizing, so this range is wider than it looks.</p>}
           </>
-        ) : <p className="pe-small pe-muted">Not sized: neither revenue nor headcount could be established from public sources.</p>}
+        ) : p.ai.imputed ? <p className="pe-small">Not sized from company data (neither revenue nor headcount is public). For portfolio totals it carries the median of {p.ai.imputed.peers} sized peers in its {p.ai.imputed.basis === "mv" ? "micro-vertical" : p.ai.imputed.basis === "l2" ? "vertical" : "workload profile"}: <b>~{fmtUsdM(p.ai.imputed.total[1])}</b>/yr base, range {fmtRange(p.ai.imputed.total)} <Tag b="E" />.</p>
+          : <p className="pe-small pe-muted">Not sized: neither revenue nor headcount could be established from public sources{p.lev === "passive" ? ", and passive minority stakes are excluded from totals" : ""}.</p>}
       </div>
 
       <div className="pe-section"><h3>Executives &amp; technology signals</h3>
@@ -206,7 +207,7 @@ export function MvDetail({ ctx, id }: { ctx: Ctx; id: string }) {
   const { d } = ctx;
   const mv = ctx.mvById.get(id);
   const [sort, setSort] = useState<"ai" | "rev">("ai");
-  const list = useMemo(() => d.portcos.filter((p) => p.mv === id || p.mv2.includes(id)).sort((a, b) => (sort === "ai" ? b.ai.total[1] - a.ai.total[1] : (b.rev.usd ?? -1) - (a.rev.usd ?? -1))), [d.portcos, id, sort]);
+  const list = useMemo(() => d.portcos.filter((p) => p.mv === id || p.mv2.includes(id)).sort((a, b) => (sort === "ai" ? aiBase(b) - aiBase(a) : (b.rev.usd ?? -1) - (a.rev.usd ?? -1))), [d.portcos, id, sort]);
   if (!mv) return <p>Unknown micro-vertical.</p>;
   const wl = new Map(d.workloads.map((w) => [w.id, w]));
   const s = mv.stats;
@@ -221,7 +222,7 @@ export function MvDetail({ ctx, id }: { ctx: Ctx; id: string }) {
         <dt>Fragmentation (HHI)</dt><dd>{s.hhi != null ? s.hhi.toFixed(2) : "—"} <span className="pe-muted pe-small">revenue concentration among PE-backed companies here; 1 = one company</span></dd>
         <dt>Labour intensity</dt><dd>{s.laborIntensity != null ? `${s.laborIntensity.toFixed(1)} employees per $1m revenue` : "—"}</dd>
         <dt>Process similarity</dt><dd>{mv.attrs.similarity}/5 · regulatory complexity {mv.attrs.regulatory}/5 · digital maturity {mv.attrs.maturity}/5 <Tag b="A" /></dd>
-        <dt>AI opportunity</dt><dd>{fmtUsdM(mv.ai.total[1])}/yr base · {fmtRange(mv.ai.total)} · EBITDA {fmtUsdM(mv.ai.ebitda[1])}/yr <Tag b="A" /></dd>
+        <dt>AI opportunity</dt><dd>{fmtUsdM(mv.aiAdj.total[1])}/yr base · {fmtRange(mv.aiAdj.total)} · EBITDA {fmtUsdM(mv.aiAdj.ebitda[1])}/yr <Tag b="A" /> <span className="pe-small pe-muted">({mv.aiAdj.imputed} of {mv.stats.n} companies on peer-median estimates <Tag b="E" />)</span></dd>
         <dt>Scores</dt><dd className="pe-small">size {mv.scores.tam} · EBITDA {mv.scores.ebitda} · repeatability {mv.scores.repeat} · feasibility {mv.scores.feas} · speed {mv.scores.speed} → composite <b>{mv.scores.composite}</b> (rank {mv.rank})</dd>
       </dl>
       <div className="pe-section"><h3>Repeatable AI play</h3><p>{mv.play}</p>
@@ -239,6 +240,6 @@ export function MvDetail({ ctx, id }: { ctx: Ctx; id: string }) {
 }
 
 function ListDetail({ ctx, title, ids }: { ctx: Ctx; title: string; ids: string[] }) {
-  const list = ids.map((i) => ctx.pcById.get(i)).filter((p): p is PortCo => !!p).sort((a, b) => b.ai.total[1] - a.ai.total[1]);
+  const list = ids.map((i) => ctx.pcById.get(i)).filter((p): p is PortCo => !!p).sort((a, b) => aiBase(b) - aiBase(a));
   return (<div><h2>{title}</h2><CompanyRows ctx={ctx} list={list} /></div>);
 }

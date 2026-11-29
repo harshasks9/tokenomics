@@ -17,7 +17,7 @@ export interface FirmStats {
   countries: Record<string, number>; l1: Record<string, number>;
   revenueGross: number; revenueAttr: number; revenueCovered: number;
   employeesGross: number; employeesCovered: number;
-  ai: Scen; ebitda: Scen; aiSeat: Scen; aiApi: Scen;
+  ai: Scen; ebitda: Scen; aiAdj: Scen; ebitdaAdj: Scen; aiSeat: Scen; aiApi: Scen;
   topMvs: { mv: string; n: number }[];
   recentEntries: number; // entries 2023+
   medianHold: number | null;
@@ -25,7 +25,7 @@ export interface FirmStats {
 
 export interface Firm {
   id: string; name: string; aliases: string[]; type: string; hq: string; offices: string[];
-  globalAum: Fact; japacAum: Fact & { definition?: string | null; ccy?: string | null }; japacAumUsdBn: number | null;
+  globalAum: Fact; japacAum: Fact & { definition?: string | null; ccy?: string | null }; japacAumUsdBn: number | null; aumRankNote?: string | null;
   funds: Fund[]; dryPowder: Fact; assetClasses: string[];
   ops: { team: boolean | null; desc: string | null; programs: string[]; gpo: boolean | null; partners: string[]; srcs: string[] };
   people: { name: string; title: string; src: string }[];
@@ -51,7 +51,7 @@ export interface PortCo {
   aiSignals: { text: string; src: string }[];
   cloud: { provider: string; text: string; src: string }[];
   status: string; statusSrc: string | null; conf: Conf; notes: string;
-  ai: { seat: Scen; api: Scen; total: Scen; ebitda: Scen; lines: WorkloadLine[]; sized: boolean };
+  ai: { seat: Scen; api: Scen; total: Scen; ebitda: Scen; lines: WorkloadLine[]; sized: boolean; imputed: { total: Scen; ebitda: Scen; basis: string; peers: number } | null };
   lev: "control" | "significant" | "passive";
   score: number; rank: number | null; srcs: string[];
 }
@@ -63,6 +63,7 @@ export interface MicroVertical {
   attrs: { similarity: number; regulatory: number; maturity: number; growth: string | null };
   stats: { n: number; nFirms: number; nCountries: number; revenue: number; employees: number; hhi: number | null; laborIntensity: number | null; countries: Record<string, number>; firms: Record<string, number>; consolidation: number };
   ai: { total: Scen; ebitda: Scen; seat: Scen; api: Scen; top: string[] };
+  aiAdj: { total: Scen; ebitda: Scen; imputed: number };
   play: string;
   scores: { tam: number; ebitda: number; repeat: number; feas: number; speed: number; composite: number };
   rank: number;
@@ -76,7 +77,7 @@ export interface PeData {
   meta: {
     asOf: string; generated: string; firms: number; portcos: number; exited: number; sources: number; mvs: number;
     sized: number; sizedCounted: number; leverage: Record<string, number>; withRevenue: number; withEmployees: number; fx: { ccy: string; perUsd: number; date: string; src: string }[];
-    totals: { revenue: number; employees: number; ai: Scen; ebitda: Scen; aiSeat: Scen; aiApi: Scen };
+    totals: { revenue: number; employees: number; ai: Scen; ebitda: Scen; aiAdj: Scen; ebitdaAdj: Scen; imputed: number; aiSeat: Scen; aiApi: Scen };
   };
   firms: Firm[]; portcos: PortCo[]; exited: Exit[]; mvs: MicroVertical[]; workloads: Workload[];
   sources: Record<string, Source>;

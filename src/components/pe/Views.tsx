@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { addTo, downloadText, emptyAgg, fmtInt, fmtK, fmtRange, fmtUsdM, portcoCsvRows, toCsv, type Agg } from "@/lib/pe/explore";
+import { addTo, aiBase, downloadText, emptyAgg, fmtInt, fmtK, fmtRange, fmtUsdM, portcoCsvRows, toCsv, type Agg } from "@/lib/pe/explore";
 import type { Firm, MicroVertical, PortCo } from "@/lib/pe/types";
 import type { Ctx } from "./Detail";
 import { Bars, Stat, Tag, useTip } from "./ui";
@@ -20,7 +20,7 @@ export function Overview({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
         <Stat label="PE firms researched" value={m.firms} sub="top-40 by JAPAC presence; see Method for selection" />
         <Stat label="Active JAPAC portfolio companies" value={fmtInt(tot.n)} sub={`${fmtInt(m.portcos)} in dataset · ${fmtInt(m.exited)} exits kept separately`} />
         <Stat label="Revenue of holdings (where disclosed)" value={fmtUsdM(tot.revenue, 0)} sub={`${tot.withRev} of ${tot.n} companies have a revenue figure`} />
-        <Stat label="Modelled AI spend at maturity" value={fmtUsdM(tot.ai, 0)} sub={<>base case per year, {m.sizedCounted} sized companies with control or significant-minority sponsors · <Tag b="A" /> full range {fmtRange(m.totals.ai)}</>} />
+        <Stat label="Modelled AI spend at maturity" value={fmtUsdM(tot.ai, 0)} sub={<>base case per year <Tag b="A" /> · {fmtUsdM(m.totals.ai[1], 0)} from {m.sizedCounted} companies sized on their own data, the rest peer-median estimates <Tag b="E" /> · range {fmtRange(m.totals.aiAdj)}</>} />
       </div>
       <div className="pe-grid c2">
         <div className="pe-card"><h3>Holdings by headquarters country</h3>
@@ -52,7 +52,7 @@ export function FirmsView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
   const filteredCounts = useMemo(() => { const m = new Map<string, Agg>(); for (const p of list) for (const o of p.owners) { const a = m.get(o.firm) ?? emptyAgg(); if (!a.ids.includes(p.id)) addTo(a, p); m.set(o.firm, a); } return m; }, [list]);
   const key: Record<FirmSort, (f: Firm) => number> = {
     engage: (f) => -f.ranks.engage, aum: (f) => -(f.ranks.aum ?? 999), count: (f) => -f.ranks.count, revenue: (f) => -f.ranks.revenue,
-    employees: (f) => -f.ranks.employees, influence: (f) => -f.ranks.influence, ai: (f) => f.stats.ai[1],
+    employees: (f) => -f.ranks.employees, influence: (f) => -f.ranks.influence, ai: (f) => f.stats.aiAdj[1],
   };
   const firms = [...d.firms].sort((a, b) => key[sort](b) - key[sort](a));
   const exportCsv = () => downloadText("pe-firms.csv", toCsv([
@@ -86,7 +86,7 @@ export function FirmsView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
                 <td className="num">{fmtUsdM(f.stats.revenueGross, 0)}</td>
                 <td className="num">{fmtK(f.stats.employeesGross)}</td>
                 <td className="num">{f.influence.score}</td>
-                <td className="num">{fmtUsdM(f.stats.ai[1], 0)}</td>
+                <td className="num" title={`Sized from company data: ${fmtUsdM(f.stats.ai[1])}; incl. peer-median estimates: ${fmtUsdM(f.stats.aiAdj[1])}`}>{fmtUsdM(f.stats.aiAdj[1], 0)}</td>
                 {cols.map((c) => <td key={c.id} className="num">{c.id === "ai" ? "" : (f.ranks[c.id as keyof Firm["ranks"]] ?? "—")}</td>)}
               </tr>
             );
@@ -103,7 +103,7 @@ export function CompaniesView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
   const { d } = ctx;
   const [n, setN] = useState(100);
   const [sort, setSort] = useState<"ai" | "rev" | "emp" | "name">("ai");
-  const sorted = useMemo(() => [...list].sort((a, b) => sort === "name" ? a.name.localeCompare(b.name) : sort === "rev" ? (b.rev.usd ?? -1) - (a.rev.usd ?? -1) : sort === "emp" ? (b.emp.v ?? -1) - (a.emp.v ?? -1) : b.ai.total[1] - a.ai.total[1]), [list, sort]);
+  const sorted = useMemo(() => [...list].sort((a, b) => sort === "name" ? a.name.localeCompare(b.name) : sort === "rev" ? (b.rev.usd ?? -1) - (a.rev.usd ?? -1) : sort === "emp" ? (b.emp.v ?? -1) - (a.emp.v ?? -1) : aiBase(b) - aiBase(a)), [list, sort]);
   const sh = (k: typeof sort, l: string, num = true) => <th className={num ? "num" : undefined}><button type="button" className="pe-link" style={{ fontWeight: sort === k ? 800 : 600 }} onClick={() => setSort(k)}>{l}{sort === k ? " ▾" : ""}</button></th>;
   return (
     <div className="pe-card">
@@ -122,7 +122,7 @@ export function CompaniesView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
               <td className="pe-small"><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "mv", id: p.mv })}>{ctx.mvById.get(p.mv)?.name ?? p.mv}</button></td>
               <td className="num">{fmtUsdM(p.rev.usd)} {p.rev.basis ? <Tag b={p.rev.basis} /> : null}</td>
               <td className="num">{p.emp.v != null ? fmtK(p.emp.v) : "—"} {p.emp.estimated ? <Tag b="E" /> : null}</td>
-              <td className="num">{p.ai.sized ? fmtUsdM(p.ai.total[1]) : "n/s"}</td>
+              <td className="num">{p.ai.sized ? fmtUsdM(p.ai.total[1]) : p.ai.imputed ? <span title="Peer-median estimate — company scale not disclosed">~{fmtUsdM(p.ai.imputed.total[1])} <Tag b="E" /></span> : "n/s"}{p.lev === "passive" ? <span className="pe-chip" title="Passive minority — excluded from totals">passive</span> : null}</td>
             </tr>
           ))}</tbody>
         </table>
@@ -138,10 +138,10 @@ export function MvView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
   const { d } = ctx;
   const live = useMemo(() => group(list, (p) => [p.mv]), [list]);
   const [sort, setSort] = useState<"rank" | "n" | "firms" | "ai">("rank");
-  const mvs = [...d.mvs].filter((m) => live.has(m.id)).sort((a, b) => sort === "rank" ? a.rank - b.rank : sort === "n" ? (live.get(b.id)?.n ?? 0) - (live.get(a.id)?.n ?? 0) : sort === "firms" ? b.stats.nFirms - a.stats.nFirms : b.ai.total[1] - a.ai.total[1]);
+  const mvs = [...d.mvs].filter((m) => live.has(m.id)).sort((a, b) => sort === "rank" ? a.rank - b.rank : sort === "n" ? (live.get(b.id)?.n ?? 0) - (live.get(a.id)?.n ?? 0) : sort === "firms" ? b.stats.nFirms - a.stats.nFirms : b.aiAdj.total[1] - a.aiAdj.total[1]);
   const exportCsv = () => downloadText("pe-micro-verticals.csv", toCsv([
     ["mv_id", "industry_l1", "vertical_l2", "subvertical_l3", "micro_vertical_l4", "definition", "workload_profile", "companies", "sponsors", "countries", "revenue_usd_m", "employees", "hhi", "employees_per_usd_m", "process_similarity", "regulatory_complexity", "digital_maturity", "ai_low_usd_m", "ai_base_usd_m", "ai_high_usd_m", "ebitda_base_usd_m", "score_size", "score_ebitda", "score_repeatability", "score_feasibility", "score_speed", "composite", "rank", "repeatable_play"],
-    ...d.mvs.map((m) => [m.id, m.l1, m.l2, m.l3, m.name, m.def, m.profile, m.stats.n, m.stats.nFirms, m.stats.nCountries, Math.round(m.stats.revenue), m.stats.employees, m.stats.hhi, m.stats.laborIntensity, m.attrs.similarity, m.attrs.regulatory, m.attrs.maturity, r1(m.ai.total[0]), r1(m.ai.total[1]), r1(m.ai.total[2]), r1(m.ai.ebitda[1]), m.scores.tam, m.scores.ebitda, m.scores.repeat, m.scores.feas, m.scores.speed, m.scores.composite, m.rank, m.play]),
+    ...d.mvs.map((m) => [m.id, m.l1, m.l2, m.l3, m.name, m.def, m.profile, m.stats.n, m.stats.nFirms, m.stats.nCountries, Math.round(m.stats.revenue), m.stats.employees, m.stats.hhi, m.stats.laborIntensity, m.attrs.similarity, m.attrs.regulatory, m.attrs.maturity, r1(m.aiAdj.total[0]), r1(m.aiAdj.total[1]), r1(m.aiAdj.total[2]), r1(m.aiAdj.ebitda[1]), m.scores.tam, m.scores.ebitda, m.scores.repeat, m.scores.feas, m.scores.speed, m.scores.composite, m.rank, m.play]),
   ]));
   const sh = (k: typeof sort, l: string) => <th className="num"><button type="button" className="pe-link" style={{ fontWeight: sort === k ? 800 : 600 }} onClick={() => setSort(k)}>{l}{sort === k ? " ▾" : ""}</button></th>;
   return (
@@ -159,7 +159,7 @@ export function MvView({ ctx, list }: { ctx: Ctx; list: PortCo[] }) {
               <td><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "mv", id: m.id })}><b>{m.name}</b></button></td>
               <td className="pe-small pe-muted">{m.l1} › {m.l2} › {m.l3}</td>
               <td className="num">{live.get(m.id)?.n ?? 0}</td><td className="num">{m.stats.nFirms}</td>
-              <td className="num">{fmtUsdM(m.stats.revenue, 0)}</td><td className="num">{fmtUsdM(m.ai.total[1])}</td><td className="num">{m.scores.repeat}</td>
+              <td className="num">{fmtUsdM(m.stats.revenue, 0)}</td><td className="num" title={`Sized: ${fmtUsdM(m.ai.total[1])}; ${m.aiAdj.imputed} companies carry a peer-median estimate`}>{fmtUsdM(m.aiAdj.total[1])}</td><td className="num">{m.scores.repeat}</td>
             </tr>
           ))}</tbody>
         </table>
@@ -175,7 +175,7 @@ export function AiView({ ctx }: { ctx: Ctx }) {
   const tip = useTip();
   const mvs = [...d.mvs].filter((m) => m.stats.n > 0).sort((a, b) => a.rank - b.rank);
   const W = 760, H = 420, P = 46;
-  const maxAi = Math.max(1, ...mvs.map((m) => m.ai.total[1]));
+  const maxAi = Math.max(1, ...mvs.map((m) => m.aiAdj.total[1]));
   const x = (v: number) => P + (v / 100) * (W - P - 16);
   const y = (v: number) => H - P - (Math.sqrt(v / maxAi)) * (H - P - 16);
   const r = (m: MicroVertical) => 4 + Math.sqrt(m.stats.n) * 2.2;
@@ -192,25 +192,25 @@ export function AiView({ ctx }: { ctx: Ctx }) {
             <line className="axis" x1={P} x2={W - 16} y1={H - P} y2={H - P} />
             <text x={(W + P) / 2} y={H - 8} textAnchor="middle">Repeatability score →</text>
             {mvs.map((m) => (
-              <circle key={m.id} cx={x(m.scores.repeat)} cy={y(m.ai.total[1])} r={r(m)} tabIndex={0}
-                onMouseMove={(e) => tip.show(e, <div><b>{m.name}</b><div>{m.stats.n} companies · {m.stats.nFirms} sponsors · {m.stats.nCountries} countries</div><div>AI base {fmtUsdM(m.ai.total[1])}/yr · repeatability {m.scores.repeat}</div></div>)}
+              <circle key={m.id} cx={x(m.scores.repeat)} cy={y(m.aiAdj.total[1])} r={r(m)} tabIndex={0}
+                onMouseMove={(e) => tip.show(e, <div><b>{m.name}</b><div>{m.stats.n} companies · {m.stats.nFirms} sponsors · {m.stats.nCountries} countries</div><div>AI base {fmtUsdM(m.aiAdj.total[1])}/yr (incl. estimates) · repeatability {m.scores.repeat}</div></div>)}
                 onMouseLeave={tip.hide} onClick={() => ctx.push({ kind: "mv", id: m.id })} onKeyDown={(e) => { if (e.key === "Enter") ctx.push({ kind: "mv", id: m.id }); }} />
             ))}
-            {mvs.slice(0, 10).map((m) => <text key={m.id} x={x(m.scores.repeat) + r(m) + 3} y={y(m.ai.total[1]) + 4} style={{ fill: "var(--ink)" }}>{m.name.length > 28 ? `${m.name.slice(0, 27)}…` : m.name}</text>)}
+            {mvs.slice(0, 10).map((m) => <text key={m.id} x={x(m.scores.repeat) + r(m) + 3} y={y(m.aiAdj.total[1]) + 4} style={{ fill: "var(--ink)" }}>{m.name.length > 28 ? `${m.name.slice(0, 27)}…` : m.name}</text>)}
           </svg>
         </div>
         {tip.node}
       </div>
       <div className="pe-card">
         <h3>G · AI opportunity matrix — micro-verticals ranked</h3>
-        <p className="pe-small pe-muted">Scores 0–100, each a percentile within the taxonomy. Composite = 25% size + 20% EBITDA impact + 30% repeatability + 15% feasibility + 10% speed to value. Weights are a judgement; change them in the Excel model.</p>
+        <p className="pe-small pe-muted">AI and EBITDA columns include peer-median estimates (E) for companies whose scale is not public. Scores 0–100, each a percentile within the taxonomy. Composite = 25% size + 20% EBITDA impact + 30% repeatability + 15% feasibility + 10% speed to value. Weights are a judgement; change them in the Excel model.</p>
         <div className="pe-table-wrap tall"><table>
           <thead><tr><th className="num">#</th><th>Micro-vertical</th><th className="num">Cos / sponsors</th><th className="num">AI base/yr</th><th className="num">EBITDA base/yr</th><th className="num">Size</th><th className="num">EBITDA</th><th className="num">Repeat</th><th className="num">Feasible</th><th className="num">Speed</th><th className="num">Composite</th><th>Lead workloads</th></tr></thead>
           <tbody>{mvs.slice(0, 80).map((m) => (
             <tr key={m.id}>
               <td className="num">{m.rank}</td>
               <td><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "mv", id: m.id })}>{m.name}</button></td>
-              <td className="num">{m.stats.n} / {m.stats.nFirms}</td><td className="num">{fmtUsdM(m.ai.total[1])}</td><td className="num">{fmtUsdM(m.ai.ebitda[1])}</td>
+              <td className="num">{m.stats.n} / {m.stats.nFirms}</td><td className="num">{fmtUsdM(m.aiAdj.total[1])}</td><td className="num">{fmtUsdM(m.aiAdj.ebitda[1])}</td>
               <td className="num">{m.scores.tam}</td><td className="num">{m.scores.ebitda}</td><td className="num">{m.scores.repeat}</td><td className="num">{m.scores.feas}</td><td className="num">{m.scores.speed}</td><td className="num"><b>{m.scores.composite}</b></td>
               <td className="pe-small">{m.ai.top.slice(0, 2).map((w) => wl.get(w)?.name ?? w).join(", ")}</td>
             </tr>
@@ -237,7 +237,7 @@ export function PrioritiesView({ ctx }: { ctx: Ctx }) {
     <div className="pe-grid" style={{ gap: 16 }}>
       <div className="pe-grid c2">
         <div className="pe-card"><h3>Top 25 PE firms to engage</h3>
-          <ol className="pe-small">{pr.firms.map((id) => { const f = ctx.firmById.get(id); return f ? <li key={id}><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "firm", id })}><b>{f.name}</b></button> — {f.stats.nActive} holdings · influence {f.influence.score} · AI base {fmtUsdM(f.stats.ai[1], 0)}/yr</li> : null; })}</ol>
+          <ol className="pe-small">{pr.firms.map((id) => { const f = ctx.firmById.get(id); return f ? <li key={id}><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "firm", id })}><b>{f.name}</b></button> — {f.stats.nActive} holdings · influence {f.influence.score} · AI base {fmtUsdM(f.stats.aiAdj[1], 0)}/yr</li> : null; })}</ol>
         </div>
         <div className="pe-card"><h3>Top 25 micro-verticals to build for</h3>
           <ol className="pe-small">{pr.mvs.map((id) => { const m = ctx.mvById.get(id); return m ? <li key={id}><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "mv", id })}><b>{m.name}</b></button> — {m.stats.n} cos · {m.stats.nFirms} sponsors · {m.play.split(".")[0]}</li> : null; })}</ol>
@@ -249,7 +249,7 @@ export function PrioritiesView({ ctx }: { ctx: Ctx }) {
           <tbody>{pr.lighthouses.map((l, i) => { const p = ctx.pcById.get(l.pc); return p ? (
             <tr key={l.pc}><td className="num">{i + 1}</td><td><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "pc", id: p.id })}><b>{p.name}</b></button> <span className="pe-muted pe-small">{p.hq}</span></td>
               <td className="pe-small">{p.owners.map((o) => ctx.firmById.get(o.firm)?.name ?? o.firm.replace(/^X-/, "")).join(", ")}</td>
-              <td className="pe-small">{ctx.mvById.get(p.mv)?.name}</td><td className="num">{fmtUsdM(p.ai.total[1])}</td><td className="pe-small">{l.why}</td></tr>
+              <td className="pe-small">{ctx.mvById.get(p.mv)?.name}</td><td className="num">{p.ai.sized ? fmtUsdM(p.ai.total[1]) : `~${fmtUsdM(p.ai.imputed?.total[1])}`}</td><td className="pe-small">{l.why}</td></tr>
           ) : null; })}</tbody>
         </table></div>
       </div>
@@ -260,7 +260,7 @@ export function PrioritiesView({ ctx }: { ctx: Ctx }) {
           <tbody>{pr.portcos.map((id, i) => { const p = ctx.pcById.get(id); return p ? (
             <tr key={id}><td className="num">{i + 1}</td><td><button type="button" className="pe-link" onClick={() => ctx.push({ kind: "pc", id })}>{p.name}</button></td><td>{p.hq}</td>
               <td className="pe-small">{p.owners.map((o) => ctx.firmById.get(o.firm)?.name ?? o.firm.replace(/^X-/, "")).join(", ")}</td>
-              <td className="pe-small">{ctx.mvById.get(p.mv)?.name}</td><td className="num">{fmtUsdM(p.rev.usd)}</td><td className="num">{fmtUsdM(p.ai.total[1])}</td><td className="num">{p.score}</td></tr>
+              <td className="pe-small">{ctx.mvById.get(p.mv)?.name}</td><td className="num">{fmtUsdM(p.rev.usd)}</td><td className="num">{p.ai.sized ? fmtUsdM(p.ai.total[1]) : `~${fmtUsdM(p.ai.imputed?.total[1])}`}</td><td className="num">{p.score}</td></tr>
           ) : null; })}</tbody>
         </table></div>
       </div>
