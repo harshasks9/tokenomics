@@ -1,0 +1,3286 @@
+{
+  "agent": "sea-b",
+  "as_of": "2026-12-04",
+  "facts": [
+    {
+      "id": "VN-001",
+      "region": "VN",
+      "topic": "funding",
+      "claim": "AI startup funding in Vietnam reached $130M across 23 deals in 2025 (13x vs 2023).",
+      "value": 130,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Viet Nam Innovation & Private Capital Report 2026",
+      "publisher": "Do Ventures / NIC / VPCA / BCG",
+      "url": "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf",
+      "pub_date": "2026-05-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-002",
+      "region": "VN",
+      "topic": "funding",
+      "claim": "AI startup funding in Vietnam was $80M across 13 deals in 2024.",
+      "value": 80,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Viet Nam Innovation & Private Capital Report 2026",
+      "publisher": "Do Ventures / NIC / VPCA / BCG",
+      "url": "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf",
+      "pub_date": "2026-05-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-003",
+      "region": "VN",
+      "topic": "funding",
+      "claim": "AI startup funding in Vietnam was $10M across 12 deals in 2023.",
+      "value": 10,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Viet Nam Innovation & Private Capital Report 2026",
+      "publisher": "Do Ventures / NIC / VPCA / BCG",
+      "url": "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf",
+      "pub_date": "2026-05-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-004",
+      "region": "VN",
+      "topic": "funding",
+      "claim": "Total VC into Vietnamese startups was $509M across 103 deals in 2025 (+28% YoY).",
+      "value": 509,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Viet Nam Innovation & Private Capital Report 2026",
+      "publisher": "Do Ventures / NIC / VPCA / BCG",
+      "url": "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf",
+      "pub_date": "2026-05-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-005",
+      "region": "VN",
+      "topic": "funding",
+      "claim": "2025 VC stage mix (all sectors): 70 Pre-A, 23 Series A, 6 C+ deals (Series B ~4 by residual).",
+      "value": null,
+      "unit": "deals",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Viet Nam Innovation & Private Capital Report 2026",
+      "publisher": "Do Ventures / NIC / VPCA / BCG",
+      "url": "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf",
+      "pub_date": "2026-05-27",
+      "stale": false,
+      "note": "B count derived as residual of 103 total."
+    },
+    {
+      "id": "VN-006",
+      "region": "VN",
+      "topic": "funding",
+      "claim": "Bain digital-economy private funding for Vietnam fell to $0.2B (32 deals) in 2025 and ~$0.1B (11 deals) in H1 2026.",
+      "value": 0.2,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "e-Conomy SEA 2026: Vietnam",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/vietnam_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Read from chart; narrower definition than Do Ventures/NIC. Release date approximate (coverage from 2026-11-06)."
+    },
+    {
+      "id": "VN-007",
+      "region": "VN",
+      "topic": "funding",
+      "claim": "Notable 2025 AI deals: AI Hay, LEXengine, NamiTech, MovianAI (VinAI), Mirai Labs; notable AI investors include Do Ventures, Argor, AVV, Square Peg, Qualcomm.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Viet Nam Innovation & Private Capital Report 2026",
+      "publisher": "Do Ventures / NIC / VPCA / BCG",
+      "url": "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf",
+      "pub_date": "2026-05-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-008",
+      "region": "VN",
+      "topic": "cross-border",
+      "claim": "Vietnam-founded startups with global operations raised a record $51M in 2025 (incl. NamiTech Series A, Fastrak AI and Bootloader Studio seed).",
+      "value": 51,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Viet Nam Innovation & Private Capital Report 2026",
+      "publisher": "Do Ventures / NIC / VPCA / BCG",
+      "url": "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf",
+      "pub_date": "2026-05-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-009",
+      "region": "VN",
+      "topic": "regulation",
+      "claim": "Vietnam's Law on Artificial Intelligence (No. 134/2025/QH15) passed 2025-12-10 and took effect 2026-03-01.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Vietnam's new Law on AI: risk-based framework in force 1 March 2026",
+      "publisher": "Allen & Gledhill",
+      "url": "https://www.allenandgledhill.com/perspectives/publications/bulletins-vietnam/2026/vietnam-s-new-law-on-artificial-intelligence-risk-based-regulatory-framework-in-force-1-march-2026/",
+      "pub_date": "2026-03-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-010",
+      "region": "VN",
+      "topic": "regulation",
+      "claim": "AI Law: providers of high-risk systems requiring pre-market conformity must have a commercial presence or authorised representative in Vietnam; 12-month grace for existing systems, 18 months (to 2027-09-01) for health, education, finance.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Vietnam: Artificial Intelligence Law - foundation and outlook",
+      "publisher": "Baker McKenzie",
+      "url": "https://www.bakermckenzie.com/en/insight/publications/2026/02/vietnam-artificial-intelligence-law-foundation-and-outlook",
+      "pub_date": "2026-02-24",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-011",
+      "region": "VN",
+      "topic": "gov-program",
+      "claim": "AI Law requires AI applications designated 'important' in essential sectors to be deployed on national AI infrastructure; also creates AI sandbox, national AI database and portal.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Vietnam's new Law on AI: risk-based framework in force 1 March 2026",
+      "publisher": "Allen & Gledhill",
+      "url": "https://www.allenandgledhill.com/perspectives/publications/bulletins-vietnam/2026/vietnam-s-new-law-on-artificial-intelligence-risk-based-regulatory-framework-in-force-1-march-2026/",
+      "pub_date": "2026-03-30",
+      "stale": false,
+      "note": "Classified for Google: headwind in regulated sectors / partner channel via Viettel, FPT (HYPOTHESIS)."
+    },
+    {
+      "id": "VN-012",
+      "region": "VN",
+      "topic": "gov-program",
+      "claim": "AI provisions of the Digital Technology Industry Law (No. 71/2025/QH15) continue to apply alongside the AI Law.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Vietnam's new Law on AI: risk-based framework in force 1 March 2026",
+      "publisher": "Allen & Gledhill",
+      "url": "https://www.allenandgledhill.com/perspectives/publications/bulletins-vietnam/2026/vietnam-s-new-law-on-artificial-intelligence-risk-based-regulatory-framework-in-force-1-march-2026/",
+      "pub_date": "2026-03-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-013",
+      "region": "VN",
+      "topic": "gov-program",
+      "claim": "Vietnam policy includes a National AI Development Fund, compute infrastructure investment and a target of 8,000 specialist graduates annually by 2030.",
+      "value": 8000,
+      "unit": "graduates/yr",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "e-Conomy SEA 2026: Vietnam",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/vietnam_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Tailwind. Release date approximate (coverage from 2026-11-06)."
+    },
+    {
+      "id": "VN-014",
+      "region": "VN",
+      "topic": "regulation",
+      "claim": "Personal Data Protection Law (Law 91/2025/QH15) effective 2026-01-01 with Decree 356/2025; cross-border transfers need an impact assessment; fines up to 5% of prior-year revenue.",
+      "value": 5,
+      "unit": "% of revenue (max fine)",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Making Sense of Vietnam's Latest Data Protection and Governance Regime",
+      "publisher": "Future of Privacy Forum",
+      "url": "https://fpf.org/wp-content/uploads/2026/01/January-2026-FPF-Issue-Brief-Making-Sense-of-Vietnams-Latest-Data-Protection-and-Governance-Regime-1.pdf",
+      "pub_date": "2026-01-15",
+      "stale": false,
+      "note": "Month-level date; day approximate."
+    },
+    {
+      "id": "VN-015",
+      "region": "VN",
+      "topic": "competition",
+      "claim": "FPT and Viettel Solutions are NVIDIA Cloud Partners; Viettel AI is fine-tuning Nemotron 3 Super; FPT built Nemotron-Personas-Vietnam.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Vietnam's tech giants FPT, Viettel join Nvidia's sovereign AI push",
+      "publisher": "TNGlobal",
+      "url": "https://technode.global/2026/06/03/vietnams-tech-giant-fpt-viettel-join-nvidias-sovereign-ai-push/",
+      "pub_date": "2026-06-03",
+      "stale": false,
+      "note": "Competitor for GPU/startup spend."
+    },
+    {
+      "id": "VN-016",
+      "region": "VN",
+      "topic": "competition",
+      "claim": "G42 signed a framework agreement with an FPT / Viet Thai consortium backed by consumption commitments of up to $1B for sovereign AI and cloud across three Vietnamese DC sites.",
+      "value": 1000,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "G42 signs US$1bn agreement with Vietnamese consortium",
+      "publisher": "Abu Dhabi Media Office",
+      "url": "https://mediaoffice.abudhabi/en/technology/g42-signs-us1bn-agreement-with-vietnamese-consortium-to-deploy-national-ai-and-cloud-infrastructure-across-vietnam",
+      "pub_date": "2026-02-09",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-017",
+      "region": "VN",
+      "topic": "competition",
+      "claim": "Zalo (VNG) has 77.8M MAU; Zalo AI built KiLM, a from-scratch Vietnamese LLM; VNG's GreenNode runs a GPU AI cloud cluster in Bangkok.",
+      "value": 77.8,
+      "unit": "MAU m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "VNG Annual Report 2024",
+      "publisher": "VNG Corporation",
+      "url": "https://investgame.net/wp-content/uploads/2026/02/2026-02-05-VNG_Annual_Report_2024-12-31_compressed.pdf",
+      "pub_date": "2025-04-01",
+      "stale": true,
+      "note": "FY2024 annual report; publication date approximate (2025); hosted copy dated 2026-02-05."
+    },
+    {
+      "id": "VN-018",
+      "region": "VN",
+      "topic": "talent",
+      "claim": "AI engineers with 2-4 years' experience earn VND30-60M/month, ~1.5x standard tech engineers; AI engineers are the hardest tech role to hire.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Vietnamese firms struggle to hire AI engineers despite salaries 50% above other tech roles",
+      "publisher": "VnExpress International",
+      "url": "https://e.vnexpress.net/news/tech/tech-news/vietnamese-firms-struggle-to-hire-ai-engineers-despite-salaries-50-above-other-tech-roles-5129806.html",
+      "pub_date": "2026-10-08",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-019",
+      "region": "VN",
+      "topic": "talent",
+      "claim": "Vietnam has ~530,000-600,000 software engineers within a 1.2M+ ICT workforce.",
+      "value": null,
+      "unit": "engineers",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Vietnam's tech talent market is broken",
+      "publisher": "e27",
+      "url": "https://e27.co/vietnams-tech-talent-market-is-broken-and-most-companies-are-still-hiring-the-wrong-way-20260727/",
+      "pub_date": "2026-07-27",
+      "stale": false,
+      "note": "Secondary; definitions vary across sources (Microsoft cited ~1M IT engineers). Page fetch blocked; figures taken from search snippet."
+    },
+    {
+      "id": "VN-020",
+      "region": "VN",
+      "topic": "language",
+      "claim": "65% of Vietnam's working population use GenAI; 80% of AI conversations are in Vietnamese (highest local-language share in SEA-6).",
+      "value": 65,
+      "unit": "% working pop.",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "e-Conomy SEA 2026: Vietnam",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/vietnam_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Release date approximate (coverage from 2026-11-06)."
+    },
+    {
+      "id": "VN-021",
+      "region": "VN",
+      "topic": "google-position",
+      "claim": "17% of Gemini prompts in Vietnam relate to study, highest in SEA.",
+      "value": 17,
+      "unit": "% of prompts",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "e-Conomy SEA 2026",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-022",
+      "region": "VN",
+      "topic": "google-position",
+      "claim": "No Google Cloud region in Vietnam; SEA regions are Singapore, Jakarta and Bangkok.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Regions and zones",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/compute/docs/regions-zones",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Accessed date."
+    },
+    {
+      "id": "VN-023",
+      "region": "VN",
+      "topic": "google-position",
+      "claim": "Google for Startups Accelerator SEA 2026 visible cohort includes 2 Vietnamese startups (Enfarm Agritech, Life AI) out of 24.",
+      "value": 2,
+      "unit": "startups",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Google for Startups Accelerator: Southeast Asia (2026 cohort page)",
+      "publisher": "Google",
+      "url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Page has 'load more'; visible list only. Accessed date; page shows 2026 cohort."
+    },
+    {
+      "id": "VN-024",
+      "region": "VN",
+      "topic": "funding",
+      "claim": "AI Hay raised a $10M Series A (July 2025) led by Argor Capital; total >$18M; 10M+ downloads and 100M+ queries/month.",
+      "value": 10,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Vietnam's AI Hay raises $10m Series A round led by Argor Capital",
+      "publisher": "DealStreetAsia",
+      "url": "https://dealstreetasia.com/stories/ai-hay-argor-capital-447525",
+      "pub_date": "2025-07-02",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "VN-025",
+      "region": "VN",
+      "topic": "pricing",
+      "claim": "AI Hay offers premium features free and is 'committed to keeping pricing extremely low'; selected for Amazon's startup programme in 2024.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Vietnamese AI must address local needs to compete globally: AI Hay COO",
+      "publisher": "VnExpress International",
+      "url": "https://e.vnexpress.net/news/business/vietnamese-ai-must-address-local-needs-to-compete-globally-ai-hay-coo-4884120.html",
+      "pub_date": "2025-05-11",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "PH-001",
+      "region": "PH",
+      "topic": "other",
+      "claim": "Philippine IT-BPM revenue was $40.3B in 2025 with 1.89M FTE.",
+      "value": 40.3,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "The Philippine IT-BPM Industry Overview 2026",
+      "publisher": "IBPAP",
+      "url": "https://admin.ibpap.org/storage/hub-resources/7Hv9U2uoLJVx2kxyRMObNm6W6L0MR57l9dZfrez7.pdf",
+      "pub_date": "2026-01-29",
+      "stale": false,
+      "note": "Undated IBPAP PDF; date set to first press report of the same figures (Philstar)."
+    },
+    {
+      "id": "PH-002",
+      "region": "PH",
+      "topic": "other",
+      "claim": "Contact centre & business process services: 1.68M FTE, $33.9B revenue, $20.1k revenue/FTE (2025).",
+      "value": 33.9,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "The Philippine IT-BPM Industry Overview 2026",
+      "publisher": "IBPAP",
+      "url": "https://admin.ibpap.org/storage/hub-resources/7Hv9U2uoLJVx2kxyRMObNm6W6L0MR57l9dZfrez7.pdf",
+      "pub_date": "2026-01-29",
+      "stale": false,
+      "note": "Undated IBPAP PDF; date set to first press report of the same figures (Philstar)."
+    },
+    {
+      "id": "PH-003",
+      "region": "PH",
+      "topic": "cross-border",
+      "claim": "IT-BPM buyers are 65-70% North America; 75-80% of delivery is by service providers vs 20-25% GCCs.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "The Philippine IT-BPM Industry Overview 2026",
+      "publisher": "IBPAP",
+      "url": "https://admin.ibpap.org/storage/hub-resources/7Hv9U2uoLJVx2kxyRMObNm6W6L0MR57l9dZfrez7.pdf",
+      "pub_date": "2026-01-29",
+      "stale": false,
+      "note": "Undated IBPAP PDF; date set to first press report of the same figures (Philstar)."
+    },
+    {
+      "id": "PH-004",
+      "region": "PH",
+      "topic": "other",
+      "claim": "IBPAP targets ~$42B revenue and ~1.97M jobs in 2026 (fact sheet: 1.94M FTE, $42.3B forecast).",
+      "value": 42,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "IT-BPM eyes $42B exports, near 2 million jobs in 2026",
+      "publisher": "SunStar",
+      "url": "https://www.sunstar.com.ph/cebu/it-bpm-eyes-42b-exports-near-2-million-jobs-in-2026",
+      "pub_date": "2026-01-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "PH-005",
+      "region": "PH",
+      "topic": "other",
+      "claim": "IBPAP cut 2028 best case to $50.5B / 2.14M workers; downside 1.85M.",
+      "value": 50.5,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "IBPAP cut its 2028 targets: what it means for Filipino BPO workers",
+      "publisher": "BLVD",
+      "url": "https://blvd.ph/article/ibpap-2028-forecast-bpo-workers",
+      "pub_date": "2026-07-15",
+      "stale": false,
+      "note": "Secondary source; month approximate."
+    },
+    {
+      "id": "PH-006",
+      "region": "PH",
+      "topic": "other",
+      "claim": "IBPAP: basic customer service, simple back-office, data entry face greatest AI exposure; World Bank WDR 2026 warns of automation pressure on call-centre economies.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "AI seen as 'significant but manageable' threat to Philippine BPO industry",
+      "publisher": "BusinessWorld",
+      "url": "https://bworldonline.com/top-stories/2026/08/19/770985/ai-seen-as-significant-but-manageable-threat-to-philippine-bpo-industry/",
+      "pub_date": "2026-08-19",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "PH-007",
+      "region": "PH",
+      "topic": "funding",
+      "claim": "Philippine startups raised ~$120M in 2025.",
+      "value": 120,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Southeast Asia startup funding hits $5.4 billion in 2025",
+      "publisher": "Thailand Business News (DealStreetAsia data)",
+      "url": "https://www.thailand-business-news.com/startups/289511-southeast-asia-startup-funding-hits-5-4-billion-in-2025",
+      "pub_date": "2026-02-26",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "PH-008",
+      "region": "PH",
+      "topic": "funding",
+      "claim": "Filipino companies have raised 'close to 300 million' in 2026 YTD, mostly growth stage (Gobi Partners).",
+      "value": 300,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "PH startups need more funding, regional links",
+      "publisher": "The Manila Times",
+      "url": "https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ph-startups-need-more-funding-regional-links/2470027",
+      "pub_date": "2026-11-15",
+      "stale": false,
+      "note": "Currency not stated; source not named."
+    },
+    {
+      "id": "PH-009",
+      "region": "PH",
+      "topic": "funding",
+      "claim": "Bain digital-economy private funding for PH: ~$0.3B (20 deals) in 2025; ~$0.2B (8 deals) in H1 2026.",
+      "value": 0.3,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "e-Conomy SEA 2026: Philippines",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Read from chart. Release date approximate (assumed same release as VN edition)."
+    },
+    {
+      "id": "PH-010",
+      "region": "PH",
+      "topic": "language",
+      "claim": "53% of PH working population use GenAI; 14% use daily (lowest in SEA-6); 21% of AI conversations in a local language; adoption driven by Western apps.",
+      "value": 53,
+      "unit": "% working pop.",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "e-Conomy SEA 2026: Philippines",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Release date approximate (assumed same release as VN edition)."
+    },
+    {
+      "id": "PH-011",
+      "region": "PH",
+      "topic": "google-position",
+      "claim": "In the Philippines, Gemini prompts for customer-support content are nearly 3x the SEA average.",
+      "value": 3,
+      "unit": "x SEA avg",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "e-Conomy SEA 2026: Philippines",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Release date approximate (assumed same release as VN edition)."
+    },
+    {
+      "id": "PH-012",
+      "region": "PH",
+      "topic": "gov-program",
+      "claim": "NAICRI (National AI Center for Research and Innovation) is rolling out in 2026 for AI research and computing.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "e-Conomy SEA 2026: Philippines",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Tailwind / partner channel. Release date approximate (assumed same release as VN edition)."
+    },
+    {
+      "id": "PH-013",
+      "region": "PH",
+      "topic": "regulation",
+      "claim": "No AI law enacted; House substitute bill consolidates 26 bills into a phased Philippine AI Commission under DICT.",
+      "value": 26,
+      "unit": "bills consolidated",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Proposed AI bill gains momentum in Congress",
+      "publisher": "Philstar",
+      "url": "https://www.philstar.com/opinion/2026/07/14/2542095/proposed-ai-bill-gains-momentum-congress",
+      "pub_date": "2026-07-14",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "PH-014",
+      "region": "PH",
+      "topic": "gov-program",
+      "claim": "National AI Strategy Roadmap 2.0 (NAISR 2.0) recognises gaps in AI governance, IP and synthetic media regulation.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "National AI Strategy Roadmap 2.0 (NAISR 2.0)",
+      "publisher": "OECD.AI",
+      "url": "https://oecd.ai/en/dashboards/policy-initiatives/national-ai-strategy-roadmap-20-naisr-20",
+      "pub_date": "2024-07-02",
+      "stale": true,
+      "note": "NAISR 2.0 launched July 2024; OECD.AI entry referenced in 2026."
+    },
+    {
+      "id": "PH-015",
+      "region": "PH",
+      "topic": "competition",
+      "claim": "Thinking Machines Data Science (PH-HQ) is an OpenAI Advanced Partner serving PH, SG and TH; first OpenAI services partner in APAC (2025).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Thinking Machines Data Science - OpenAI partner page; Thinking Machines partners with OpenAI",
+      "publisher": "OpenAI; Manila Bulletin",
+      "url": "https://openai.com/business/partners/thinking-machines-data-science/",
+      "pub_date": "2025-09-16",
+      "stale": false,
+      "note": "Competitor channel for Google. Date of OpenAI partnership announcement (Manila Bulletin 2025-09-16); partner page accessed 2026-12-04."
+    },
+    {
+      "id": "PH-016",
+      "region": "PH",
+      "topic": "funding",
+      "claim": "Temus (Temasek-established) made a strategic investment in Thinking Machines (Aug 2026).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Temus invests in Philippine-founded Thinking Machines",
+      "publisher": "Daily Tribune",
+      "url": "https://tribune.net.ph/2026/08/07/temus-invests-in-philippine-founded-thinking-machines",
+      "pub_date": "2026-08-07",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "PH-017",
+      "region": "PH",
+      "topic": "funding",
+      "claim": "Kickstart Ventures participated in Featherless.ai's $20M round (May 2026) and Sprouts.ai's $9M pre-Series A (July 2026); both non-Philippine companies.",
+      "value": 20,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Artificial intelligence startup raises $20M",
+      "publisher": "The Manila Times",
+      "url": "https://www.manilatimes.net/2026/05/04/business/corporate-news/artificial-intelligence-startup-raises-20m/2334462",
+      "pub_date": "2026-05-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "PH-018",
+      "region": "PH",
+      "topic": "competition",
+      "claim": "Aolani is partnering with NVIDIA to deploy 22,000 GPUs across Malaysia and the Philippines in early 2027.",
+      "value": 22000,
+      "unit": "GPUs",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "e-Conomy SEA 2026",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "PH-019",
+      "region": "PH",
+      "topic": "competition",
+      "claim": "Vendor source: Microsoft Copilot for Service and Google CCAI are the agent-assist platforms most often evaluated by Philippine BPOs.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "AI-Powered Agents for Contact Centers in Philippines (vendor blog)",
+      "publisher": "Twilio",
+      "url": "https://www.twilio.com/en-us/blog/insights/AI-Powered-Agents-for-Contact-Centers-in-Philippines",
+      "pub_date": null,
+      "stale": false,
+      "note": "Vendor blog; treat as weak evidence. Undated vendor blog (2026)."
+    },
+    {
+      "id": "PH-020",
+      "region": "PH",
+      "topic": "google-position",
+      "claim": "No Google Cloud region in the Philippines; no PH startup in visible GfSA SEA 2026 cohort.",
+      "value": 0,
+      "unit": "startups",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Google for Startups Accelerator: Southeast Asia (2026 cohort page)",
+      "publisher": "Google",
+      "url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Accessed date; page shows 2026 cohort."
+    },
+    {
+      "id": "TH-001",
+      "region": "TH",
+      "topic": "google-position",
+      "claim": "Google Cloud launched its Bangkok region (3 zones) on 2026-01-21 as part of a $1B Thailand investment.",
+      "value": 1000,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google Cloud Launches New Cloud Region in Thailand",
+      "publisher": "Google Cloud Press Corner",
+      "url": "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+      "pub_date": "2026-01-21",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-002",
+      "region": "TH",
+      "topic": "google-position",
+      "claim": "Vertex AI generative AI locations list Singapore as the only SEA region; Bangkok (asia-southeast3) not listed, so Gemini inference is not in-country.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Vertex AI generative AI locations",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Launch release positions Bangkok as an 'on-ramp' to AI from global regions. Page 'last updated' date."
+    },
+    {
+      "id": "TH-003",
+      "region": "TH",
+      "topic": "google-position",
+      "claim": "PanyaThAI charter members (15) include Bitazza, Finnomena, Skooldio, KBTG-linked quotes, True Digital Group, SET, TISCO; ChaiyoGCP: 110,000+ labs, >70% AI-focused.",
+      "value": 110000,
+      "unit": "labs",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google Cloud Launches New Cloud Region in Thailand",
+      "publisher": "Google Cloud Press Corner",
+      "url": "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+      "pub_date": "2026-01-21",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-004",
+      "region": "TH",
+      "topic": "competition",
+      "claim": "AWS Asia Pacific (Thailand) Region (ap-southeast-7, 3 AZs) generally available 2025-01-07.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Announcing the new AWS Asia Pacific (Thailand) Region",
+      "publisher": "AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/announcing-the-new-aws-asia-pacific-thailand-region/",
+      "pub_date": "2025-01-07",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "TH-005",
+      "region": "TH",
+      "topic": "competition",
+      "claim": "BOI received 36 data-centre applications worth THB 728B in 2025; approved 7 DC projects worth THB 96B (368 MW) in Jan 2026 incl. True IDC 223 MW, GSA (Gulf/Singtel/AIS) 120 MW.",
+      "value": 728,
+      "unit": "THB bn",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "BOI approves THB 96bn data centre investments",
+      "publisher": "Nation Thailand",
+      "url": "https://www.nationthailand.com/business/tech/40061267",
+      "pub_date": "2026-01-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-006",
+      "region": "TH",
+      "topic": "competition",
+      "claim": "BOI May 2026: TikTok THB 842B (~$25B) servers/DC in Bangkok, Samut Prakan, Chachoengsao; Skyline (DAMAC) 200 MW; Bridge 134 MW.",
+      "value": 842,
+      "unit": "THB bn",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Thailand approves $29 billion investment wave as data center demand surges",
+      "publisher": "Nation Thailand (Media OutReach)",
+      "url": "https://www.nationthailand.com/pr-news/40065898",
+      "pub_date": "2026-05-06",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-007",
+      "region": "TH",
+      "topic": "competition",
+      "claim": "H1 2026 BOI digital-industry applications: THB 1.115T across 90 projects (incl. DCs, hosting, cloud).",
+      "value": 1115,
+      "unit": "THB bn",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "BOI says first-half investment tops B1.47tn",
+      "publisher": "Nation Thailand",
+      "url": "https://www.nationthailand.com/business/economy/40068948",
+      "pub_date": "2026-07-23",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-008",
+      "region": "TH",
+      "topic": "gov-program",
+      "claim": "ThaiLLM (NSTDA/NECTEC; 8B and 30B; >100B tokens) launched 2026-04-20 on ThaiSC with OpenAI-SDK-compatible API; sub-models from OpenThaiGPT, Pathumma, Typhoon-S (SCB 10X), THaLLE (KBTG).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "ThaiLLM launched to strengthen Thailand's national AI capacity",
+      "publisher": "Nation Thailand",
+      "url": "https://www.nationthailand.com/business/tech/40065259",
+      "pub_date": "2026-04-20",
+      "stale": false,
+      "note": "Competitor for government workloads."
+    },
+    {
+      "id": "TH-009",
+      "region": "TH",
+      "topic": "language",
+      "claim": "Typhoon 2.1 (SCB 10X) is a fine-tune of Google's Gemma 3 12B.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Gemmaverse: Typhoon",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/models/gemma/gemmaverse/typhoon/",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Partner channel via Gemma. Accessed date."
+    },
+    {
+      "id": "TH-010",
+      "region": "TH",
+      "topic": "gov-program",
+      "claim": "Thailand's newly endorsed National AI Strategy has four pillars (digital sovereignty, AI governance, talent, domestic industry) and 12 working groups.",
+      "value": 4,
+      "unit": "pillars",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "e-Conomy SEA 2026: Thailand",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Tailwind. Release date approximate (assumed same release as VN edition)."
+    },
+    {
+      "id": "TH-011",
+      "region": "TH",
+      "topic": "regulation",
+      "claim": "ETDA published a Draft AI Act (risk-based, extraterritorial) for consultation 2026-07-09 to 2026-08-14; enactment expected in 6-24 months.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Thailand draft AI Act: seven key implications",
+      "publisher": "Baker McKenzie",
+      "url": "https://www.bakermckenzie.com/en/insight/publications/2026/07/thailand-draft-ai-act--seven-key-implications",
+      "pub_date": "2026-07-15",
+      "stale": false,
+      "note": "Month-level date approximate."
+    },
+    {
+      "id": "TH-012",
+      "region": "TH",
+      "topic": "regulation",
+      "claim": "Bank of Thailand issued AI risk management guidelines on 2025-09-12 covering all financial service providers including third-party AI.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Thailand issues AI risk management guidelines for financial service providers",
+      "publisher": "Tilleke & Gibbins",
+      "url": "https://www.tilleke.com/insights/thailand-issues-ai-risk-management-guidelines-for-financial-service-providers/",
+      "pub_date": "2025-09-24",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-013",
+      "region": "TH",
+      "topic": "funding",
+      "claim": "Amity raised a $100M Series D (2026-03-25) led by EDBI; 2025 annualised revenue >$100M; >75% of 2025 EBITDA from European units; IPO targeted 2027.",
+      "value": 100,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Thai tech company Amity announces US$100 million Series D",
+      "publisher": "Amity",
+      "url": "https://www.amitysolutions.com/press-release/thai-tech-company-amity-announces-us-100-million-series-d",
+      "pub_date": "2026-03-25",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-014",
+      "region": "TH",
+      "topic": "funding",
+      "claim": "Krungsri Finnovate invested in Amity, extending the Series D to >$100M (Nov 2026).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Krungsri Finnovate invests in Thailand's AI company Amity",
+      "publisher": "TNGlobal",
+      "url": "https://technode.global/2026/11/03/krungsri-finnovate-invests-in-thailands-ai-company-amity-series-d-funding-exceeds-100m/",
+      "pub_date": "2026-11-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-015",
+      "region": "TH",
+      "topic": "funding",
+      "claim": "Siam Digital Lending raised a $7.8M Series A (2026-04-30) for agentic AI underwriting.",
+      "value": 7.8,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Siam Digital Lending raises USD 7.8M Series A",
+      "publisher": "EIN Presswire",
+      "url": "https://www.einnews.com/pr_news/909214080/thai-fintech-siam-digital-lending-raises-usd-7-8-million-in-series-a-funding-to-accelerate-ai-lending-in-thailand",
+      "pub_date": "2026-04-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-016",
+      "region": "TH",
+      "topic": "funding",
+      "claim": "Thai startups raised ~$80M in 2025 (Gobi Partners figure).",
+      "value": 80,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "PH startups need more funding, regional links",
+      "publisher": "The Manila Times",
+      "url": "https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ph-startups-need-more-funding-regional-links/2470027",
+      "pub_date": "2026-11-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-017",
+      "region": "TH",
+      "topic": "funding",
+      "claim": "Bain digital-economy private funding for TH: ~$0.2B (21 deals) in 2025, buoyed by one DC deal; H1 2026 ~$0.2B (11 deals).",
+      "value": 0.2,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "e-Conomy SEA 2026: Thailand",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Read from chart. Release date approximate (assumed same release as VN edition)."
+    },
+    {
+      "id": "TH-018",
+      "region": "TH",
+      "topic": "language",
+      "claim": "63% of Thai working population use GenAI; ~22% daily; SEA-high ~2.7 sessions/week; 78% of conversations in Thai.",
+      "value": 63,
+      "unit": "% working pop.",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "e-Conomy SEA 2026: Thailand",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-11-06",
+      "stale": false,
+      "note": "Release date approximate (assumed same release as VN edition)."
+    },
+    {
+      "id": "TH-019",
+      "region": "TH",
+      "topic": "funding",
+      "claim": "Beacon VC's 2026 direct deals (Sepio, Solidus Labs, ConnectX) and fund commitments (Raisewell Ventures, VitalBridge Fund III) are largely outside Thailand.",
+      "value": 3,
+      "unit": "direct deals",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Beacon VC 2026 investments (Thai)",
+      "publisher": "Brand Inside",
+      "url": "https://brandinside.asia/?p=320344",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "TH-020",
+      "region": "TH",
+      "topic": "funding",
+      "claim": "Tracxn: Bangkok AI companies raised ~$1M in equity funding in 2025 through July.",
+      "value": 1,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Artificial Intelligence startups in Bangkok",
+      "publisher": "Tracxn",
+      "url": "https://tracxn.com/d/artificial-intelligence/ai-startups-in-bangkok-in-thailand/__FmLbkVpARmVF3oQWD3KONAkT2bgafjIYE8CleqChK1Q",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Aggregator coverage incomplete. Accessed date; aggregator, low reliability."
+    },
+    {
+      "id": "SEA-001",
+      "region": "GLOBAL",
+      "topic": "pricing",
+      "claim": "Only 1-2% of SEA-6 population pay for GenAI vs 3% of US households (SEA-wide, not country-specific).",
+      "value": 1.5,
+      "unit": "% of population",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "e-Conomy SEA 2026",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": "Not like-for-like (population vs households)."
+    },
+    {
+      "id": "SEA-002",
+      "region": "GLOBAL",
+      "topic": "pricing",
+      "claim": "Experience-led AI apps (Dola, Kimi, Doubao) priced 3-3.5x cheaper per 1M tokens than model-centric platforms; their SEA downloads grew from 27M (Q3'25) to 85M (Q2'26).",
+      "value": 85,
+      "unit": "downloads m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "e-Conomy SEA 2026",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": "SEA-wide price elasticity signal."
+    },
+    {
+      "id": "SEA-003",
+      "region": "GLOBAL",
+      "topic": "funding",
+      "claim": "AI applications captured ~80% of SEA private funding in H1 2026 (vs ~30% H2 2024); AI app funding $3.2B in H1 2026 across 101 deals.",
+      "value": 3.2,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "e-Conomy SEA 2026",
+      "publisher": "Google / Temasek / Bain",
+      "url": "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SEA-004",
+      "region": "GLOBAL",
+      "topic": "language",
+      "claim": "SEA-HELM (2026-11-24) Thai: Gemini 4 Carbon 77.0 (#1), GPT-6 Astra 76.8, SEA-LION v5 (Qwen) 75.6, Claude Opus 4.8 74.4.",
+      "value": 77.0,
+      "unit": "score",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "SEA-HELM Leaderboard",
+      "publisher": "AI Singapore",
+      "url": "https://leaderboard.sea-lion.ai/",
+      "pub_date": "2026-11-24",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SEA-005",
+      "region": "GLOBAL",
+      "topic": "language",
+      "claim": "SEA-HELM (2026-11-24) Vietnamese: Gemini 3.8 Flash / Gemini 4 Hydrogen / GPT-6 Astra 80.7 (tie); GLM 5.2 79.1; SEA-LION v5 78.9.",
+      "value": 80.7,
+      "unit": "score",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "SEA-HELM Leaderboard",
+      "publisher": "AI Singapore",
+      "url": "https://leaderboard.sea-lion.ai/",
+      "pub_date": "2026-11-24",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SEA-006",
+      "region": "GLOBAL",
+      "topic": "language",
+      "claim": "SEA-HELM (2026-11-24) Tagalog: GPT-6 Astra 81.3 (#1), Gemini 3.1 Pro Preview 80.4, Gemma 4 31B 78.9 (best open-weights).",
+      "value": 81.3,
+      "unit": "score",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "SEA-HELM Leaderboard",
+      "publisher": "AI Singapore",
+      "url": "https://leaderboard.sea-lion.ai/",
+      "pub_date": "2026-11-24",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SEA-007",
+      "region": "GLOBAL",
+      "topic": "language",
+      "claim": "SEA-HELM: Gemini 3.1 Flash-Lite scores 73.0 Thai, 77.3 Vietnamese, 77.5 Tagalog.",
+      "value": null,
+      "unit": "score",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "SEA-HELM Leaderboard",
+      "publisher": "AI Singapore",
+      "url": "https://leaderboard.sea-lion.ai/",
+      "pub_date": "2026-11-24",
+      "stale": false,
+      "note": ""
+    }
+  ],
+  "startups": [
+    {
+      "name": "AI Hay",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": "VN",
+      "billing_entity_hint": "unknown",
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": 18,
+      "last_round": {
+        "date": "2025-07",
+        "stage": "A",
+        "amount_usd_m": 10,
+        "lead_investors": [
+          "Argor Capital"
+        ]
+      },
+      "category": "consumer-chat-companion",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": 10,
+        "unit": "downloads (m)",
+        "date": "2025-07",
+        "source": "https://dealstreetasia.com/stories/ai-hay-argor-capital-447525"
+      },
+      "models_documented": [
+        {
+          "model": "Proprietary Vietnamese language engine (underlying LLMs not disclosed)",
+          "evidence_url": "https://e.vnexpress.net/news/business/vietnamese-ai-must-address-local-needs-to-compete-globally-ai-hay-coo-4884120.html",
+          "date": "2025-05-11"
+        }
+      ],
+      "cloud_documented": [
+        {
+          "cloud": "AWS (selected for Amazon startup programme 2024; not confirmed as primary cloud)",
+          "evidence_url": "https://e.vnexpress.net/news/business/vietnamese-ai-must-address-local-needs-to-compete-globally-ai-hay-coo-4884120.html",
+          "date": "2025-05-11"
+        }
+      ],
+      "inference_intensity": "high",
+      "notes": "100M+ queries/month; free premium features, very low pricing. Total funding '>18M' used as value.",
+      "sources": [
+        "https://dealstreetasia.com/stories/ai-hay-argor-capital-447525",
+        "https://e.vnexpress.net/news/business/vietnamese-ai-must-address-local-needs-to-compete-globally-ai-hay-coo-4884120.html",
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "name": "Zalo AI (VNG)",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": "VN",
+      "billing_entity_hint": "VNG; GreenNode SG/TH entities",
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": 77.8,
+        "unit": "MAU (m, Zalo)",
+        "date": "2024-12",
+        "source": "https://investgame.net/wp-content/uploads/2026/02/2026-02-05-VNG_Annual_Report_2024-12-31_compressed.pdf"
+      },
+      "models_documented": [
+        {
+          "model": "KiLM (own LLM, 13B, trained from scratch)",
+          "evidence_url": "https://investgame.net/wp-content/uploads/2026/02/2026-02-05-VNG_Annual_Report_2024-12-31_compressed.pdf",
+          "date": "2025-04-01"
+        }
+      ],
+      "cloud_documented": [
+        {
+          "cloud": "GreenNode (VNG) NVIDIA GPU cluster, Bangkok",
+          "evidence_url": "https://investgame.net/wp-content/uploads/2026/02/2026-02-05-VNG_Annual_Report_2024-12-31_compressed.pdf",
+          "date": "2025-04-01"
+        }
+      ],
+      "inference_intensity": "high",
+      "notes": "DIGITAL NATIVE (not a startup). Source stale (FY2024 report).",
+      "sources": [
+        "https://investgame.net/wp-content/uploads/2026/02/2026-02-05-VNG_Annual_Report_2024-12-31_compressed.pdf"
+      ]
+    },
+    {
+      "name": "FPT AI / FPT AI Factory",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": "VN",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "ai-infra-tooling",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "NVIDIA Nemotron-Personas-Vietnam dataset",
+          "evidence_url": "https://technode.global/2026/06/03/vietnams-tech-giant-fpt-viettel-join-nvidias-sovereign-ai-push/",
+          "date": "2026-06-03"
+        }
+      ],
+      "cloud_documented": [
+        {
+          "cloud": "Own NVIDIA AI Factory (NVIDIA Cloud Partner)",
+          "evidence_url": "https://technode.global/2026/06/03/vietnams-tech-giant-fpt-viettel-join-nvidias-sovereign-ai-push/",
+          "date": "2026-06-03"
+        },
+        {
+          "cloud": "G42 consortium (up to $1B consumption commitments)",
+          "evidence_url": "https://mediaoffice.abudhabi/en/technology/g42-signs-us1bn-agreement-with-vietnamese-consortium-to-deploy-national-ai-and-cloud-infrastructure-across-vietnam",
+          "date": "2026-02-09"
+        }
+      ],
+      "inference_intensity": "high",
+      "notes": "CORPORATE. Competitor GPU cloud; potential partner channel under AI Law national-infrastructure rule.",
+      "sources": [
+        "https://technode.global/2026/06/03/vietnams-tech-giant-fpt-viettel-join-nvidias-sovereign-ai-push/",
+        "https://e.vnexpress.net/news/business/companies/fpt-and-nvidia-to-build-200m-ai-factory-in-vietnam-4737788.html",
+        "https://mediaoffice.abudhabi/en/technology/g42-signs-us1bn-agreement-with-vietnamese-consortium-to-deploy-national-ai-and-cloud-infrastructure-across-vietnam"
+      ]
+    },
+    {
+      "name": "Viettel AI",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": "VN",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "NVIDIA Nemotron 3 Super (fine-tuning, legal application)",
+          "evidence_url": "https://technode.global/2026/06/03/vietnams-tech-giant-fpt-viettel-join-nvidias-sovereign-ai-push/",
+          "date": "2026-06-03"
+        }
+      ],
+      "cloud_documented": [
+        {
+          "cloud": "Viettel own (NVIDIA DGX B200; Viettel Solutions NVIDIA Cloud Partner)",
+          "evidence_url": "https://technode.global/2026/06/03/vietnams-tech-giant-fpt-viettel-join-nvidias-sovereign-ai-push/",
+          "date": "2026-06-03"
+        }
+      ],
+      "inference_intensity": "high",
+      "notes": "CORPORATE (state-owned).",
+      "sources": [
+        "https://technode.global/2026/06/03/vietnams-tech-giant-fpt-viettel-join-nvidias-sovereign-ai-push/"
+      ]
+    },
+    {
+      "name": "NamiTech (Nami Technology)",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": "VN",
+      "billing_entity_hint": "global ops (Japan investor Toho Gas)",
+      "founded": 2022,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-01",
+        "stage": "A-extension",
+        "amount_usd_m": 4,
+        "lead_investors": [
+          "Toho Gas",
+          "Thien Viet Securities (TVS)"
+        ]
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "FPT spin-off (2022); AI-driven CRM. Prior $2M Series A (2023, TVS).",
+      "sources": [
+        "https://www.dealstreetasia.com/stories/namitech-funding-469591",
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "name": "MovianAI (VinAI)",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": "VN",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "acquired",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Listed among notable 2025 AI deals; Qualcomm listed among notable AI investors. Acquisition by Qualcomm not re-verified here.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "name": "LEXengine",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": "VN",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-legal",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Listed among notable 2025 AI deals; amount undisclosed in source.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "name": "Drylab AI",
+      "country_ops": "SG",
+      "founder_origin": "VN",
+      "legal_hq": "unknown (ops SG and US-SF)",
+      "billing_entity_hint": "SG or US",
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-10",
+        "stage": "seed",
+        "amount_usd_m": 3,
+        "lead_investors": [
+          "Vertex Ventures SEA & India"
+        ]
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Agentic AI for labs/pharma; can deploy on customer-controlled infra. PatSnap strategic investor.",
+      "sources": [
+        "https://vietnamnet.vn/en/vietnamese-founded-drylab-raises-3m-to-develop-self-improving-ai-2564385.html"
+      ]
+    },
+    {
+      "name": "N2TP",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": "VN",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-08",
+        "stage": "seed",
+        "amount_usd_m": null,
+        "lead_investors": [
+          "Touchstone Partners"
+        ]
+      },
+      "category": "vertical-other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Autonomous AI for scientific research.",
+      "sources": [
+        "https://backscoop.com/startups/vietnams-n2tp-raises-funding-to-build-ai-for-scientific-research"
+      ]
+    },
+    {
+      "name": "Vucar",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": "VN",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-11",
+        "stage": "pre-A",
+        "amount_usd_m": null,
+        "lead_investors": [
+          "OSK-SBI Venture Partners"
+        ]
+      },
+      "category": "vertical-other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "AI-enabled used-car valuation/auction; Monk's Hill and Antler participated.",
+      "sources": [
+        "https://vietnamnet.vn/en/vietnamese-ai-powered-used-car-startup-vucar-secures-fresh-funding-2576420.html"
+      ]
+    },
+    {
+      "name": "Life AI",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google (GfSA SEA 2026 cohort; programme tie, not confirmed primary cloud)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-12-04"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "AI-powered cloud for healthcare.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Enfarm Agritech",
+      "country_ops": "VN",
+      "founder_origin": "VN",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google (GfSA SEA 2026 cohort; programme tie)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-12-04"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "AI crop advisory + sensors.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Thinking Machines Data Science",
+      "country_ops": "PH",
+      "founder_origin": "PH",
+      "legal_hq": "PH",
+      "billing_entity_hint": "PH HQ; regional offices SG, TH",
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "OpenAI (ChatGPT Enterprise, agentic implementations; OpenAI Advanced Partner)",
+          "evidence_url": "https://openai.com/business/partners/thinking-machines-data-science/",
+          "date": "2025-09-16"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Stage and funding undisclosed; Temus strategic investment Aug 2026. Competitor channel (OpenAI-aligned).",
+      "sources": [
+        "https://openai.com/business/partners/thinking-machines-data-science/",
+        "https://tribune.net.ph/2026/08/07/temus-invests-in-philippine-founded-thinking-machines"
+      ]
+    },
+    {
+      "name": "Featherless.ai",
+      "country_ops": "GLOBAL",
+      "founder_origin": "unknown",
+      "legal_hq": "unknown",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-05",
+        "stage": "A",
+        "amount_usd_m": 20,
+        "lead_investors": []
+      },
+      "category": "ai-infra-tooling",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Open-source model inference; Kickstart Ventures (PH) investor; not established as a Philippine company.",
+      "sources": [
+        "https://www.manilatimes.net/2026/05/04/business/corporate-news/artificial-intelligence-startup-raises-20m/2334462"
+      ]
+    },
+    {
+      "name": "Sprouts.ai",
+      "country_ops": "GLOBAL",
+      "founder_origin": "unknown",
+      "legal_hq": "US",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": 14,
+      "last_round": {
+        "date": "2026-07",
+        "stage": "pre-A",
+        "amount_usd_m": 9,
+        "lead_investors": [
+          "True Global Ventures",
+          "Accel"
+        ]
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "US-HQ B2B sales AI; Kickstart Ventures (PH) participated.",
+      "sources": [
+        "https://incubees.com/philippines-kickstart-ventures-join-ai-native-firm-sprout-ais-pre-series-a-9-m-funding-round/"
+      ]
+    },
+    {
+      "name": "Senti AI",
+      "country_ops": "PH",
+      "founder_origin": "PH",
+      "legal_hq": "PH",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Institutional rounds undisclosed; evidence weak (secondary search snippet only).",
+      "sources": []
+    },
+    {
+      "name": "Amity (Amity Solutions / Amity Accentix)",
+      "country_ops": "TH",
+      "founder_origin": "TH",
+      "legal_hq": "TH",
+      "billing_entity_hint": "TH group; ARAC R&D HQ Singapore; European units",
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": 160,
+      "last_round": {
+        "date": "2026-03",
+        "stage": "D",
+        "amount_usd_m": 100,
+        "lead_investors": [
+          "EDBI"
+        ]
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": 100,
+        "date": "2025-12",
+        "label": "FACT",
+        "source": "https://www.amitysolutions.com/press-release/thai-tech-company-amity-announces-us-100-million-series-d"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "Own vertical AI models (ARAC); no third-party model named",
+          "evidence_url": "https://www.amitysolutions.com/press-release/thai-tech-company-amity-announces-us-100-million-series-d",
+          "date": "2026-03-25"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Annualised group revenue >$100M in 2025 (incl. non-AI units such as Tollring, EGG Digital); >75% of EBITDA from Europe; voice AI via Amity Accentix; 2026 target >$200M; IPO 2027; Krungsri Finnovate extension Nov 2026.",
+      "sources": [
+        "https://www.amitysolutions.com/press-release/thai-tech-company-amity-announces-us-100-million-series-d",
+        "https://technode.global/2026/11/03/krungsri-finnovate-invests-in-thailands-ai-company-amity-series-d-funding-exceeds-100m/"
+      ]
+    },
+    {
+      "name": "Typhoon (SCB 10X)",
+      "country_ops": "TH",
+      "founder_origin": "TH",
+      "legal_hq": "TH",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "Typhoon 2.1 fine-tuned from Gemma 3 12B",
+          "evidence_url": "https://deepmind.google/models/gemma/gemmaverse/typhoon/",
+          "date": "2026-12-04"
+        },
+        {
+          "model": "Typhoon-S-ThaiLLM-8B-Instruct (ThaiLLM component)",
+          "evidence_url": "https://www.nationthailand.com/business/tech/40065259",
+          "date": "2026-04-20"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "CORPORATE lab (SCBX). Partner channel via Gemma.",
+      "sources": [
+        "https://www.nationthailand.com/business/tech/40065259",
+        "https://deepmind.google/models/gemma/gemmaverse/typhoon/"
+      ]
+    },
+    {
+      "name": "KBTG (THaLLE)",
+      "country_ops": "TH",
+      "founder_origin": "TH",
+      "legal_hq": "TH",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "THaLLE-0.2-ThaiLLM-8B",
+          "evidence_url": "https://www.nationthailand.com/business/tech/40065259",
+          "date": "2026-04-20"
+        }
+      ],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud Bangkok region (quoted launch customer)",
+          "evidence_url": "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+          "date": "2026-01-21"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "CORPORATE (KASIKORNBANK tech arm).",
+      "sources": [
+        "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+        "https://www.nationthailand.com/business/tech/40065259"
+      ]
+    },
+    {
+      "name": "Siam Digital Lending",
+      "country_ops": "TH",
+      "founder_origin": "unknown",
+      "legal_hq": "TH",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-04",
+        "stage": "A",
+        "amount_usd_m": 7.8,
+        "lead_investors": []
+      },
+      "category": "vertical-fintech",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Agentic AI underwriting platform AiTHENA; investors German fund manager, family offices, HK investment house.",
+      "sources": [
+        "https://www.einnews.com/pr_news/909214080/thai-fintech-siam-digital-lending-raises-usd-7-8-million-in-series-a-funding-to-accelerate-ai-lending-in-thailand"
+      ]
+    },
+    {
+      "name": "Finnomena",
+      "country_ops": "TH",
+      "founder_origin": "TH",
+      "legal_hq": "TH",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-fintech",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google (PanyaThAI charter member)",
+          "evidence_url": "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+          "date": "2026-01-21"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "Scale-up; Google programme member.",
+      "sources": [
+        "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy"
+      ]
+    },
+    {
+      "name": "Bitazza",
+      "country_ops": "TH",
+      "founder_origin": "TH",
+      "legal_hq": "TH",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-fintech",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google (PanyaThAI charter member)",
+          "evidence_url": "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+          "date": "2026-01-21"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "Digital-asset exchange; Google programme member.",
+      "sources": [
+        "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy"
+      ]
+    },
+    {
+      "name": "Skooldio",
+      "country_ops": "TH",
+      "founder_origin": "TH",
+      "legal_hq": "TH",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google (PanyaThAI charter member)",
+          "evidence_url": "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+          "date": "2026-01-21"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "Edtech; Google programme member.",
+      "sources": [
+        "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy"
+      ]
+    }
+  ],
+  "vcs": [
+    {
+      "name": "Do Ventures",
+      "type": "local",
+      "hq": "VN",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": "seed-B",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Co-author of Viet Nam Innovation & Private Capital Report; named among notable AI investors 2025. AI portfolio names not itemised in source.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "name": "Argor Capital",
+      "type": "regional",
+      "hq": "unknown",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "AI Hay"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led AI Hay $10M Series A (Jul 2025).",
+      "sources": [
+        "https://dealstreetasia.com/stories/ai-hay-argor-capital-447525"
+      ]
+    },
+    {
+      "name": "AVV (Ascend Vietnam Ventures)",
+      "type": "local",
+      "hq": "VN",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": "early",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Named notable AI investor 2025.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "name": "Square Peg",
+      "type": "regional",
+      "hq": "AU",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "AI Hay"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Existing AI Hay investor.",
+      "sources": [
+        "https://dealstreetasia.com/stories/ai-hay-argor-capital-447525"
+      ]
+    },
+    {
+      "name": "Qualcomm Ventures",
+      "type": "cvc",
+      "hq": "US",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "MovianAI (VinAI) - nature of deal not re-verified"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Named notable AI investor in VN 2025.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "name": "Thien Viet Securities (TVS)",
+      "type": "cvc",
+      "hq": "VN",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "NamiTech"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Backed NamiTech 2023 and 2026.",
+      "sources": [
+        "https://www.dealstreetasia.com/stories/namitech-funding-469591"
+      ]
+    },
+    {
+      "name": "Touchstone Partners",
+      "type": "local",
+      "hq": "VN",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "N2TP"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "",
+      "sources": [
+        "https://backscoop.com/startups/vietnams-n2tp-raises-funding-to-build-ai-for-scientific-research"
+      ]
+    },
+    {
+      "name": "Vertex Ventures SEA & India (activity in VN only)",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "Drylab AI"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Covered by other analyst; noted for VN-founded Drylab seed lead (Oct 2026).",
+      "sources": [
+        "https://vietnamnet.vn/en/vietnamese-founded-drylab-raises-3m-to-develop-self-improving-ai-2564385.html"
+      ]
+    },
+    {
+      "name": "Monk's Hill / Antler (activity in VN only)",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "Vucar"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Covered by other analyst; participated in Vucar pre-A (Nov 2026).",
+      "sources": [
+        "https://vietnamnet.vn/en/vietnamese-ai-powered-used-car-startup-vucar-secures-fresh-funding-2576420.html"
+      ]
+    },
+    {
+      "name": "National Innovation Center (NIC)",
+      "type": "gov-fof",
+      "hq": "VN",
+      "regions": [
+        "VN"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Government innovation centre; co-produces VC data; involved in AI law policy work.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "name": "Google for Startups Accelerator: Southeast Asia",
+      "type": "accelerator",
+      "hq": "SG",
+      "regions": [
+        "VN",
+        "PH",
+        "TH",
+        "SG",
+        "ID",
+        "MY"
+      ],
+      "stage_focus": "seed-B",
+      "ai_portfolio": [
+        "Life AI (VN)",
+        "Enfarm Agritech (VN)"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "Google",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-12-04"
+        }
+      ],
+      "notes": "2026 visible cohort: 20 SG, 2 ID, 2 VN, 0 PH, 0 TH.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Kickstart Ventures (Globe)",
+      "type": "cvc",
+      "hq": "PH",
+      "regions": [
+        "PH",
+        "GLOBAL"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "Featherless.ai",
+        "Sprouts.ai"
+      ],
+      "ai_deals_12m": {
+        "value": 2,
+        "label": "FACT",
+        "source": "https://www.manilatimes.net/2026/05/04/business/corporate-news/artificial-intelligence-startup-raises-20m/2334462"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Lower bound; both AI deals are non-Philippine companies.",
+      "sources": [
+        "https://www.manilatimes.net/2026/05/04/business/corporate-news/artificial-intelligence-startup-raises-20m/2334462",
+        "https://incubees.com/philippines-kickstart-ventures-join-ai-native-firm-sprout-ais-pre-series-a-9-m-funding-round/"
+      ]
+    },
+    {
+      "name": "Gobi Partners",
+      "type": "regional",
+      "hq": "HK/MY",
+      "regions": [
+        "PH",
+        "VN",
+        "TH"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Manila office; public commentary on PH funding (~$120M 2025). No PH AI deals verified.",
+      "sources": [
+        "https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ph-startups-need-more-funding-regional-links/2470027"
+      ]
+    },
+    {
+      "name": "Temus",
+      "type": "cvc",
+      "hq": "SG",
+      "regions": [
+        "PH"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "Thinking Machines Data Science"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Temasek-established; strategic investment Aug 2026.",
+      "sources": [
+        "https://tribune.net.ph/2026/08/07/temus-invests-in-philippine-founded-thinking-machines"
+      ]
+    },
+    {
+      "name": "Foxmont Capital Partners",
+      "type": "local",
+      "hq": "PH",
+      "regions": [
+        "PH"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "No 2025-26 AI deals found in this research.",
+      "sources": []
+    },
+    {
+      "name": "IdeaSpace",
+      "type": "accelerator",
+      "hq": "PH",
+      "regions": [
+        "PH"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "No 2025-26 AI activity found in this research.",
+      "sources": []
+    },
+    {
+      "name": "Beacon VC (KBank)",
+      "type": "cvc",
+      "hq": "TH",
+      "regions": [
+        "TH",
+        "GLOBAL"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "Sepio",
+        "Solidus Labs",
+        "ConnectX",
+        "Raisewell Ventures (fund)",
+        "VitalBridge Fund III (fund)"
+      ],
+      "ai_deals_12m": {
+        "value": 3,
+        "label": "FACT",
+        "source": "https://brandinside.asia/?p=320344"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "2026 'AI trust layer' theme; investments largely outside Thailand.",
+      "sources": [
+        "https://brandinside.asia/?p=320344"
+      ]
+    },
+    {
+      "name": "SCB 10X",
+      "type": "cvc",
+      "hq": "TH",
+      "regions": [
+        "TH"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "Typhoon (in-house model)"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "Google (Gemma base model for Typhoon 2.1)",
+          "evidence_url": "https://deepmind.google/models/gemma/gemmaverse/typhoon/",
+          "date": "2026-12-04"
+        }
+      ],
+      "notes": "Acts more as model builder than AI startup investor in available evidence.",
+      "sources": [
+        "https://www.nationthailand.com/business/tech/40065259",
+        "https://deepmind.google/models/gemma/gemmaverse/typhoon/"
+      ]
+    },
+    {
+      "name": "Krungsri Finnovate",
+      "type": "cvc",
+      "hq": "TH",
+      "regions": [
+        "TH"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "Amity"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://technode.global/2026/11/03/krungsri-finnovate-invests-in-thailands-ai-company-amity-series-d-funding-exceeds-100m/"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "",
+      "sources": [
+        "https://technode.global/2026/11/03/krungsri-finnovate-invests-in-thailands-ai-company-amity-series-d-funding-exceeds-100m/"
+      ]
+    },
+    {
+      "name": "EDBI",
+      "type": "global",
+      "hq": "SG",
+      "regions": [
+        "TH"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "Amity"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led Amity $100M Series D.",
+      "sources": [
+        "https://www.amitysolutions.com/press-release/thai-tech-company-amity-announces-us-100-million-series-d"
+      ]
+    }
+  ],
+  "model_inputs": [
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "VN",
+      "value": {
+        "2023-FY": 10,
+        "2024-FY": 80,
+        "2025-FY": 130
+      },
+      "low": null,
+      "high": null,
+      "unit": "USD m per period",
+      "label": "FACT",
+      "confidence": "medium",
+      "method": "Annual only (Do Ventures/NIC). No quarterly split published; do not divide evenly. 2026 YTD unknown.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "VN",
+      "value": {
+        "2023-FY": 12,
+        "2024-FY": 13,
+        "2025-FY": 23
+      },
+      "low": null,
+      "high": null,
+      "unit": "deals per period",
+      "label": "FACT",
+      "confidence": "medium",
+      "method": "Annual only (Do Ventures/NIC).",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_seed",
+      "region": "VN",
+      "value": 30,
+      "low": 25,
+      "high": 35,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "24m window Dec-2024..Nov-2026: 23 AI deals in 2025 (FACT) + 2026 assumed 15-30 deals (ASSUMPTION, >=4 observed) ~ 38-53 deals, ~85% unique companies; stage mix from VN all-sector 2025 (Pre-A 68%, A 22%, B 4%, C+ 6%) skewed earlier for AI: seed/pre-A 70-80%.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_A",
+      "region": "VN",
+      "value": 7,
+      "low": 5,
+      "high": 9,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Same base; Series A 15-25% of AI deals.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf",
+        "https://www.dealstreetasia.com/stories/namitech-funding-469591",
+        "https://dealstreetasia.com/stories/ai-hay-argor-capital-447525"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_B",
+      "region": "VN",
+      "value": 1,
+      "low": 0,
+      "high": 2,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Same base; B 0-5%.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_Cplus",
+      "region": "VN",
+      "value": 0,
+      "low": 0,
+      "high": 1,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Same base; C+ 0-3%. No AI C+ round found.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "param": "ai_native_share",
+      "region": "VN",
+      "value": 0.6,
+      "low": 0.4,
+      "high": 0.75,
+      "unit": "share",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Share of ~10 named AI deals (AI Hay, LEXengine, NamiTech, MovianAI, Mirai Labs, Fastrak AI, Bootloader, Drylab, N2TP, Vucar) whose core product is a model/agent.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf",
+        "https://www.dealstreetasia.com/stories/namitech-funding-469591",
+        "https://vietnamnet.vn/en/vietnamese-founded-drylab-raises-3m-to-develop-self-improving-ai-2564385.html",
+        "https://backscoop.com/startups/vietnams-n2tp-raises-funding-to-build-ai-for-scientific-research",
+        "https://vietnamnet.vn/en/vietnamese-ai-powered-used-car-startup-vucar-secures-fresh-funding-2576420.html"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_1m",
+      "region": "VN",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "companies",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "No public ARR disclosures for VN AI startups found.",
+      "sources": []
+    },
+    {
+      "param": "cloud_share_signal_startups",
+      "region": "VN",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "qualitative",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "No share data. Signals: local NVIDIA-partner GPU clouds (FPT, Viettel, VNG GreenNode); AWS startup programme reach (AI Hay); Google: no VN region, 2 GfSA 2026 cohort members; AI Law 'important AI' must run on national AI infrastructure.",
+      "sources": [
+        "https://technode.global/2026/06/03/vietnams-tech-giant-fpt-viettel-join-nvidias-sovereign-ai-push/",
+        "https://investgame.net/wp-content/uploads/2026/02/2026-02-05-VNG_Annual_Report_2024-12-31_compressed.pdf",
+        "https://e.vnexpress.net/news/business/vietnamese-ai-must-address-local-needs-to-compete-globally-ai-hay-coo-4884120.html",
+        "https://startup.google.com/programs/accelerator/southeast-asia/",
+        "https://www.allenandgledhill.com/perspectives/publications/bulletins-vietnam/2026/vietnam-s-new-law-on-artificial-intelligence-risk-based-regulatory-framework-in-force-1-march-2026/"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "VN",
+      "value": 0.2,
+      "low": 0.1,
+      "high": 0.4,
+      "unit": "index (US=1)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Paid-penetration ratio SEA-6 (1-2% of population) vs US (3% of households) = 0.33-0.67 [FACT, SEA-wide]; x price-realisation ratio 0.3-0.6 [ASSUMPTION]; VN adjusted up slightly for high weekly usage/65% adoption. For API/infra spend, list prices are global so WTP shows as lower volume, not lower price.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf",
+        "https://services.google.com/fh/files/misc/vietnam_e_conomy_sea_2026_report.pdf",
+        "https://e.vnexpress.net/news/business/vietnamese-ai-must-address-local-needs-to-compete-globally-ai-hay-coo-4884120.html"
+      ]
+    },
+    {
+      "param": "ai_startup_cloud_spend_usd_m_annual",
+      "region": "VN",
+      "value": 26,
+      "low": 20,
+      "high": 33,
+      "unit": "USD m/yr (all providers)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025 AI funding $130M x 15-25% deployed to cloud/AI infra (ASSUMPTION). Excludes digital natives (VNG, MoMo) and VN-founded startups billing offshore.",
+      "sources": [
+        "https://web-assets.bcg.com/cc/84/ed0559de455884b1f77e4e082f94/8pm-270526-final-vietnam-innovation-private-capital-report-2026-eng.pdf"
+      ]
+    },
+    {
+      "param": "genai_adoption_working_pop",
+      "region": "VN",
+      "value": 0.65,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "e-Conomy SEA 2026 VN.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/vietnam_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "local_language_share_ai_conversations",
+      "region": "VN",
+      "value": 0.8,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "e-Conomy SEA 2026 VN.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/vietnam_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "PH",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "USD m per period",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "No AI-specific series exists. Proxy: all-startup funding ~$120M in 2025 (DealStreetAsia).",
+      "sources": [
+        "https://www.thailand-business-news.com/startups/289511-southeast-asia-startup-funding-hits-5-4-billion-in-2025",
+        "https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ph-startups-need-more-funding-regional-links/2470027"
+      ]
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "PH",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "deals per period",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "No AI-specific series. Proxy: Bain digital private funding deals 20 (2025), 8 (H1 2026).",
+      "sources": [
+        "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "startup_funding_total_usd_m_annual",
+      "region": "PH",
+      "value": {
+        "2025-FY": 120
+      },
+      "low": null,
+      "high": null,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "method": "DealStreetAsia full-year 2025 via TBN; Gobi cites same.",
+      "sources": [
+        "https://www.thailand-business-news.com/startups/289511-southeast-asia-startup-funding-hits-5-4-billion-in-2025",
+        "https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ph-startups-need-more-funding-regional-links/2470027"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_seed",
+      "region": "PH",
+      "value": 10,
+      "low": 6,
+      "high": 14,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bain PH digital deals Dec-24..Nov-26 ~38 (20 in 2025 + 8 H1'26 + ~8 H2'26 + ~2 Dec'24; ASSUMPTION for H2'26/Dec'24) x AI share 30-45% (ASSUMPTION, below SEA AI deal share ~43%) ~ 11-17 AI deals; ~75% seed.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf",
+        "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_A",
+      "region": "PH",
+      "value": 2,
+      "low": 1,
+      "high": 3,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Same base.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_B",
+      "region": "PH",
+      "value": 0,
+      "low": 0,
+      "high": 1,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Same base.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_Cplus",
+      "region": "PH",
+      "value": 0,
+      "low": 0,
+      "high": 0,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Same base; no PH AI C+ round found.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "ai_native_share",
+      "region": "PH",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "Insufficient sample.",
+      "sources": []
+    },
+    {
+      "param": "ai_startups_arr_gt_1m",
+      "region": "PH",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "companies",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "No disclosures (Thinking Machines revenue undisclosed).",
+      "sources": []
+    },
+    {
+      "param": "bpo_revenue_usd_bn",
+      "region": "PH",
+      "value": 40.3,
+      "low": null,
+      "high": null,
+      "unit": "USD bn (2025, IT-BPM total)",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "IBPAP 2026 overview; contact centre & BPS segment $33.9B; 2026F $42.3B.",
+      "sources": [
+        "https://admin.ibpap.org/storage/hub-resources/7Hv9U2uoLJVx2kxyRMObNm6W6L0MR57l9dZfrez7.pdf",
+        "https://www.philstar.com/business/2026/01/29/2504140/it-bpm-revenues-breach-40-billion-mark/amp/"
+      ]
+    },
+    {
+      "param": "bpo_headcount",
+      "region": "PH",
+      "value": 1890000,
+      "low": null,
+      "high": null,
+      "unit": "FTE (2025, IT-BPM total)",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "IBPAP; CC&BPS segment 1.68M FTE; 2026F 1.94M; 2028 scenarios 1.85-2.14M.",
+      "sources": [
+        "https://admin.ibpap.org/storage/hub-resources/7Hv9U2uoLJVx2kxyRMObNm6W6L0MR57l9dZfrez7.pdf",
+        "https://www.sunstar.com.ph/cebu/it-bpm-eyes-42b-exports-near-2-million-jobs-in-2026",
+        "https://blvd.ph/article/ibpap-2028-forecast-bpo-workers"
+      ]
+    },
+    {
+      "param": "bpo_voice_ai_inference_usd_m_fy2029",
+      "region": "PH",
+      "value": 175,
+      "low": 50,
+      "high": 500,
+      "unit": "USD m/yr",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "1.68M CC&BPS FTE (FACT) x 50% voice (ASSUMPTION) x ~60k handled min/FTE/yr (ASSUMPTION) = ~50B min; x 10-25% AI-handled/assisted by FY2029 (ASSUMPTION) x $0.01-0.04 inference/min (ASSUMPTION). Mostly billed by BPO HQs / US vendors, not PH startups (HYPOTHESIS).",
+      "sources": [
+        "https://admin.ibpap.org/storage/hub-resources/7Hv9U2uoLJVx2kxyRMObNm6W6L0MR57l9dZfrez7.pdf"
+      ]
+    },
+    {
+      "param": "cloud_share_signal_startups",
+      "region": "PH",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "qualitative",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "No share data. Signals: no hyperscaler region in PH; OpenAI services partner (Thinking Machines) is the most visible AI channel; BPOs evaluate Copilot for Service and Google CCAI (vendor source); Gemini customer-support prompts ~3x SEA avg.",
+      "sources": [
+        "https://openai.com/business/partners/thinking-machines-data-science/",
+        "https://www.twilio.com/en-us/blog/insights/AI-Powered-Agents-for-Contact-Centers-in-Philippines",
+        "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "PH",
+      "value": 0.15,
+      "low": 0.07,
+      "high": 0.3,
+      "unit": "index (US=1)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "As VN method; PH adjusted down: lowest daily usage (14%), second-lowest token use, Western-app-driven adoption.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf",
+        "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "genai_adoption_working_pop",
+      "region": "PH",
+      "value": 0.53,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "e-Conomy SEA 2026 PH.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "local_language_share_ai_conversations",
+      "region": "PH",
+      "value": 0.21,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "e-Conomy SEA 2026 PH.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/philippines_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "TH",
+      "value": {
+        "2026-Q1": 100,
+        "2026-Q2": 7.8
+      },
+      "low": null,
+      "high": null,
+      "unit": "USD m per period (disclosed lower bounds)",
+      "label": "FACT",
+      "confidence": "medium",
+      "method": "Disclosed rounds only: Amity $100M Series D (Mar 2026), Siam Digital Lending $7.8M (Apr 2026). Other quarters unknown (not zero). Krungsri extension (Nov 2026) undisclosed.",
+      "sources": [
+        "https://www.amitysolutions.com/press-release/thai-tech-company-amity-announces-us-100-million-series-d",
+        "https://www.einnews.com/pr_news/909214080/thai-fintech-siam-digital-lending-raises-usd-7-8-million-in-series-a-funding-to-accelerate-ai-lending-in-thailand",
+        "https://technode.global/2026/11/03/krungsri-finnovate-invests-in-thailands-ai-company-amity-series-d-funding-exceeds-100m/"
+      ]
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "TH",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "deals per period",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "No series. Bain TH digital deals: 21 (2025), 11 (H1 2026).",
+      "sources": [
+        "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "startup_funding_total_usd_m_annual",
+      "region": "TH",
+      "value": {
+        "2025-FY": 80
+      },
+      "low": null,
+      "high": null,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "Gobi Partners figure via Manila Times.",
+      "sources": [
+        "https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ph-startups-need-more-funding-regional-links/2470027"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_seed",
+      "region": "TH",
+      "value": 10,
+      "low": 6,
+      "high": 14,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bain TH digital deals Dec-24..Nov-26 ~44 (21 in 2025 + 11 H1'26 + ~10 H2'26 + ~2 Dec'24; ASSUMPTION) x AI share 30-45% (ASSUMPTION) ~ 13-20 AI deals; ~70% seed.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf",
+        "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_A",
+      "region": "TH",
+      "value": 3,
+      "low": 2,
+      "high": 4,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Same base; includes Siam Digital Lending.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf",
+        "https://www.einnews.com/pr_news/909214080/thai-fintech-siam-digital-lending-raises-usd-7-8-million-in-series-a-funding-to-accelerate-ai-lending-in-thailand"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_B",
+      "region": "TH",
+      "value": 0,
+      "low": 0,
+      "high": 1,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Same base.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_Cplus",
+      "region": "TH",
+      "value": 1,
+      "low": 1,
+      "high": 1,
+      "unit": "companies",
+      "label": "FACT",
+      "confidence": "medium",
+      "method": "Amity Series D (Mar 2026).",
+      "sources": [
+        "https://www.amitysolutions.com/press-release/thai-tech-company-amity-announces-us-100-million-series-d"
+      ]
+    },
+    {
+      "param": "ai_native_share",
+      "region": "TH",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "Insufficient sample.",
+      "sources": []
+    },
+    {
+      "param": "ai_startups_arr_gt_1m",
+      "region": "TH",
+      "value": 1,
+      "low": 1,
+      "high": null,
+      "unit": "companies (lower bound)",
+      "label": "FACT",
+      "confidence": "medium",
+      "method": "Amity group annualised revenue >$100M in 2025 (AI share of revenue not disclosed).",
+      "sources": [
+        "https://www.amitysolutions.com/press-release/thai-tech-company-amity-announces-us-100-million-series-d"
+      ]
+    },
+    {
+      "param": "cloud_share_signal_startups",
+      "region": "TH",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "qualitative",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "No share data. Signals: AWS region since Jan 2025; Google Bangkok region Jan 2026 but Gemini not served in-country; Google PanyaThAI members include Bitazza, Finnomena, Skooldio; Typhoon built on Gemma; GPU capacity from True IDC, GSA, GreenNode, Skyline.",
+      "sources": [
+        "https://aws.amazon.com/blogs/aws/announcing-the-new-aws-asia-pacific-thailand-region/",
+        "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+        "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+        "https://deepmind.google/models/gemma/gemmaverse/typhoon/",
+        "https://www.nationthailand.com/business/tech/40061267",
+        "https://www.nationthailand.com/pr-news/40065898"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "TH",
+      "value": 0.25,
+      "low": 0.1,
+      "high": 0.4,
+      "unit": "index (US=1)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "As VN method; TH adjusted up: highest session frequency (~2.7/wk), 22% daily use, token use above regional average. Counter-signal: Amity's profit mostly European.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/e_conomy_sea_2026_report.pdf",
+        "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf",
+        "https://www.amitysolutions.com/press-release/thai-tech-company-amity-announces-us-100-million-series-d"
+      ]
+    },
+    {
+      "param": "dc_investment_applications_thb_bn",
+      "region": "TH",
+      "value": {
+        "2025-FY applications": 728,
+        "2026-01 approvals": 96,
+        "2026-05 DC/hosting approvals": 913
+      },
+      "low": null,
+      "high": null,
+      "unit": "THB bn",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "BOI via Nation Thailand.",
+      "sources": [
+        "https://www.nationthailand.com/business/tech/40061267",
+        "https://www.nationthailand.com/pr-news/40065898"
+      ]
+    },
+    {
+      "param": "genai_adoption_working_pop",
+      "region": "TH",
+      "value": 0.63,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "e-Conomy SEA 2026 TH.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf"
+      ]
+    },
+    {
+      "param": "local_language_share_ai_conversations",
+      "region": "TH",
+      "value": 0.78,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "e-Conomy SEA 2026 TH.",
+      "sources": [
+        "https://services.google.com/fh/files/misc/thailand_e_conomy_sea_2026_report.pdf"
+      ]
+    }
+  ],
+  "gaps": [
+    "No quarterly or stage-level AI funding series for VN, PH or TH; only Vietnam has an annual AI series (Do Ventures/NIC). Tech in Asia and full DealStreetAsia reports paywalled; Cento Ventures and NIC raw data not obtained.",
+    "No ARR disclosures for AI startups in any of the three countries except Amity's group revenue.",
+    "Vietnam leads not verified this round: MoMo AI, Trusting Social, Got It, Cinnamon AI, VinAI/VinBrain status, NVIDIA's Dec-2024 Vietnam agreements; Decree 53 localisation details.",
+    "Philippines: no primary-source data on voice-AI adoption rates in contact centres; no funded local voice-AI startups serving BPOs identified; Foxmont/IdeaSpace AI activity not found; DTI/DICT AI programme budgets not retrieved.",
+    "Thailand: Microsoft Thailand region status unverified; depa/NIA startup programmes not checked; Typhoon eval / ThaiExam results not retrieved; Siam.AI not verified.",
+    "Language: VMLU, ThaiExam and Typhoon evals not retrieved; SEA-HELM used instead.",
+    "No startup cloud-share data for any provider in any of the three countries.",
+    "Unverified lead: TNGlobal related-link title 'Google Labs launches applied AI lab in Vietnam' - needs confirmation.",
+    "Country e-Conomy funding values read from charts; Bain and Do Ventures/NIC definitions differ and should not be mixed."
+  ]
+}

@@ -1,0 +1,3773 @@
+{
+  "agent": "aunz",
+  "as_of": "2026-12-04",
+  "facts": [
+    {
+      "id": "AU-001",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Australian startups announced A$5.1B across 390 deals in CY2025; capital +24% YoY, deal count -17% (470 in 2024). Top 20 deals = 58% of capital.",
+      "value": 5100,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "AI hides a drop in startup investments in 2025 as funding rose to $5.1 billion",
+      "publisher": "Startup Daily",
+      "url": "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-002",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "The 2025 report itself states A$5.4B for 2025 (revised/inclusive figure), third-largest year on record.",
+      "value": 5400,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": "Discrepancy vs A$5.1B press figure likely due to late-disclosed rounds."
+    },
+    {
+      "id": "AU-003",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Startups with AI in their stack raised A$3.1B across 214 deals in 2025 (61% of capital).",
+      "value": 3100,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-004",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "2025 AI capital by layer: application A$1.9B/198 deals; infrastructure A$871M/6; model A$210M/4; orchestration A$37M/3; data A$8M/3.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": "Infrastructure dominated by Firmus (A$830M in 2025)."
+    },
+    {
+      "id": "AU-005",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Companies tagged with the 'Artificial Intelligence' sector raised A$1.0B and were 6.4% of funded deals in 2025 (~25 deals); Firmus' two mega-rounds heavily influenced this.",
+      "value": 1000,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": "Proxy for AI-native core; sector tagging puts e.g. health AI under Healthtech/Medtech."
+    },
+    {
+      "id": "AU-006",
+      "region": "AU",
+      "topic": "pricing",
+      "claim": "2025 AI-in-stack median round sizes: pre-seed A$1.6M, seed A$2.5M, Series A A$15M, Series B+ A$36M (all deals: A$1.0M, A$2.5M, A$11M, A$30M).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-007",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Q1-2025: A$993M across 100 deals; 62% of companies raising referenced an AI-related product benefit; AI-first companies topped deal count.",
+      "value": 993,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Q1 funding rebounds as AI leads and sovereign risk weighs on investors' minds",
+      "publisher": "Capital Brief",
+      "url": "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/",
+      "pub_date": "2025-04-15",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "AU-008",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Q3-2025: A$1.0B across 116 rounds (85 venture, 31 accelerator). Top deals incl. Firmus A$330M, Lorikeet A$54M, Optain A$26M, Andromeda Robotics A$23M.",
+      "value": 1000,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Australian start-up funding rebounds to over $1 billion across Q3",
+      "publisher": "Forbes Australia",
+      "url": "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+      "pub_date": "2025-10-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-009",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Q2-2026: A$1.7B across 64 venture deals (lowest count since 2020) + 5 accelerator rounds; only 31 sub-A$5M rounds (record low). AI ~75% of capital and ~2/3 of deals (Q1-2026: 64% of both); AI in 81% of seed rounds. H1-2026 ~A$3.5B. Firmus A$725M and Airwallex A$460M = ~70% of capital.",
+      "value": 1700,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "AI made founding a startup easier than ever - but VC data shows funding is getting harder",
+      "publisher": "Forbes Australia",
+      "url": "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+      "pub_date": "2026-07-23",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-010",
+      "region": "AU",
+      "topic": "pricing",
+      "claim": "Q2-2026 record medians: pre-seed A$1.3M, seed A$4.0M, Series A A$18.6M, Series B+ A$41M.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "AI made founding a startup easier than ever - but VC data shows funding is getting harder",
+      "publisher": "Forbes Australia",
+      "url": "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+      "pub_date": "2026-07-23",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-011",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Q3-2026: A$4.2B across 78 venture deals + 14 accelerator rounds; Firmus = 69%; ex-Firmus A$1.3B (+80% YoY, flat QoQ); top 10 deals = 93% of capital. Heidi A$140M; AdvanCell A$452M; Cover Genius A$143M.",
+      "value": 4200,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Firmus absorbed 70% Australian startup funding before attempted IPO",
+      "publisher": "Forbes Australia",
+      "url": "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+      "pub_date": "2026-10-12",
+      "stale": false,
+      "note": "Article's 'by the numbers' box shows A$1.7B, conflicting with body; body arithmetic (1.3B ex-Firmus + ~2.9B Firmus) supports A$4.2B."
+    },
+    {
+      "id": "AU-012",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "Firmus (AI data-centre/GPU neocloud) raised US$2B in Aug-2026 backed by Nvidia and Blackstone (plus WAM, Ellerston); later pulled its ASX IPO application for lack of demand. No Australian VCs on cap table.",
+      "value": 2000,
+      "unit": "USD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Firmus absorbed 70% Australian startup funding before attempted IPO",
+      "publisher": "Forbes Australia",
+      "url": "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+      "pub_date": "2026-10-12",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-013",
+      "region": "AU",
+      "topic": "cross-border",
+      "claim": "66% of 2025 deals (ex-accelerator) included at least one international investor, up from 57% in 2024; founders' top reason: size of investment possible.",
+      "value": 0.66,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-014",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Heidi (AI clinical scribe/agents) raised US$100M Series C equity led by Blackbird plus US$240M from General Catalyst's Customer Value Fund; US$900M valuation (Sep-2026).",
+      "value": 340,
+      "unit": "USD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Heidi raises $340M to expand clinical AI into supervised agentic workflows",
+      "publisher": "HLTH",
+      "url": "https://hlth.com/insights/news/heidi-raises-340m-to-expand-clinical-ai-into-supervised-agentic-workflows",
+      "pub_date": "2026-09-23",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-015",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Heidi's Series B was A$98M led by Point72 (Oct-2025).",
+      "value": 98,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": "Company name inferred from report text and secondary coverage (US$65M Series B)."
+    },
+    {
+      "id": "AU-016",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Harrison.ai raised US$112M Series C (Feb-2025) led by Aware Super, ECP, Horizons; opened Boston office; developed radiology VLM Harrison.rad.1.",
+      "value": 112,
+      "unit": "USD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Australian healthtech startup Harrison.ai scores $112M Series C",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2025/02/11/australian-healthtech-startup-harrison-ai-scores-112m-series-c",
+      "pub_date": "2025-02-11",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "AU-017",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Lorikeet raised US$35M Series A led by QED (Aug-2025), with Square Peg, Blackbird, AirTree; customers include Airwallex, Linktree, Eucalyptus.",
+      "value": 35,
+      "unit": "USD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Lorikeet raises 35 million USD Series A",
+      "publisher": "PR Newswire",
+      "url": "https://www.prnewswire.com/apac/news-releases/lorikeet-raises-35-million-usd-series-a-to-deliver-ai-powered-universal-customer-concierges-able-to-solve-real-challenges-not-just-chatbots-302522834.html",
+      "pub_date": "2025-08-06",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-018",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Relevance AI raised US$24M Series B led by Bessemer (May-2025); described as San Francisco- and Sydney-based; ~US$37M total raised.",
+      "value": 24,
+      "unit": "USD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Relevance AI raises $24M Series B",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2025/05/06/relevance-ai-raises-24m-series-b-to-help-anyone-build-teams-of-ai-agents/",
+      "pub_date": "2025-05-06",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "AU-019",
+      "region": "AU",
+      "topic": "google-position",
+      "claim": "Leonardo.Ai (Canva) selected Google Cloud: runs Phoenix image generation on Google Cloud inference clusters, uses Vertex AI and Gemini on Vertex AI for prompt expansion; 29M+ registered users.",
+      "value": 29,
+      "unit": "million_registered_users",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Leonardo.AI Selects Google Cloud to Scale AI Image Generation",
+      "publisher": "Google Cloud Press Corner",
+      "url": "https://www.googlecloudpresscorner.com/2025-01-13-Leonardo-AI-Selects-Google-Cloud-to-Scale-AI-Image-Generation-Amid-Booming-User-Growth",
+      "pub_date": "2025-01-13",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "AU-020",
+      "region": "AU",
+      "topic": "google-position",
+      "claim": "Canva integrated Google's Veo 3 video model for paid users (reportedly via Vertex AI).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Google's Veo 3 video model is now live in Canva",
+      "publisher": "Tom's Guide",
+      "url": "https://www.tomsguide.com/ai/googles-veo-3-video-model-is-now-live-in-canva-heres-how-to-try-it",
+      "pub_date": null,
+      "stale": false,
+      "note": "Vertex AI path from secondary reporting. Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "AU-021",
+      "region": "AU",
+      "topic": "google-position",
+      "claim": "Canva design capability integrated into Google's Gemini app (alongside Claude, ChatGPT, Copilot integrations).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Canva Gemini integration",
+      "publisher": "Fast Company",
+      "url": "https://www.fastcompany.com/91545081/canva-gemini-integration",
+      "pub_date": null,
+      "stale": false,
+      "note": "Page returned 403; claim from search snippet. Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "AU-022",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "Maincode (Melbourne, founded 2025, backed by Ed Craven) builds the Matilda LLM on its own GPU infrastructure with no hyperscaler reliance; A$30M MC-2 facility on AMD Instinct MI355 GPUs.",
+      "value": 30,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Maincode announces $30 million investment to build Australia's most advanced AI factory, powered by AMD",
+      "publisher": "iTWire",
+      "url": "https://itwire.com/business-it-news/data/maincode-announces-$30-million-investment-to-build-australia's-most-advanced-ai-factory,-powered-by-amd.html",
+      "pub_date": null,
+      "stale": false,
+      "note": "Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "AU-023",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "Sovereign Australia AI ordered 256 Nvidia B200 GPUs via Sharon AI, hosted in NEXTDC data centres.",
+      "value": 256,
+      "unit": "GPUs",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Sovereign Australia AI secures $10m copyright fund to train models",
+      "publisher": "Business News Australia",
+      "url": "https://www.businessnewsaustralia.com/articles/sovereign-australia-ai-copyright-fund-to-train-models.html",
+      "pub_date": null,
+      "stale": false,
+      "note": "Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "AU-024",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "OpenAI for Australia (4 Dec 2025): MoU with NEXTDC for a hyperscale AI campus/GPU supercluster at S7 Eastern Creek with OpenAI as initial offtaker; first Australian startup program run with Blackbird, Square Peg and AirTree offering up to US$15K API credits; AI skills for 1.2M people with CBA, Coles, Wesfarmers.",
+      "value": 15000,
+      "unit": "USD_api_credits_per_startup",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "OpenAI for Australia",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/global-affairs/openai-for-australia/",
+      "pub_date": "2025-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-025",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "NEXTDC S7 expected to reach ~550MW with first phase in H2-2027; ~A$7B project.",
+      "value": 550,
+      "unit": "MW",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "NEXTDC to build AI campus and GPU supercluster in Sydney",
+      "publisher": "iTnews",
+      "url": "https://www.itnews.com.au/news/nextdc-to-build-ai-campus-and-gpu-supercluster-in-sydney-622380",
+      "pub_date": "2025-12-08",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-026",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "AWS plans A$20B investment in Australian data-centre infrastructure 2025-2029 (Sydney and Melbourne); one report says this includes ~A$13.2B previously committed plus ~A$7B new.",
+      "value": 20000,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "AWS to expand data centres in Sydney and Melbourne",
+      "publisher": "iTnews",
+      "url": "https://www.itnews.com.au/news/aws-to-expand-data-centres-in-sydney-and-melbourne-617878",
+      "pub_date": "2025-06-16",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-027",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "Anthropic announced Sydney as its fourth Asia-Pacific office (Mar-2026), citing data-residency demand from enterprises and government; assessing local compute via third-party partners.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Sydney: our fourth office in Asia-Pacific",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific",
+      "pub_date": "2026-03-10",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-028",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "Anthropic named Theo Hourmouzis General Manager ANZ (27 Apr 2026).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Theo Hourmouzis, General Manager Australia & New Zealand",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/theo-hourmouzis-general-manager-australia-new-zealand",
+      "pub_date": "2026-04-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-029",
+      "region": "AU",
+      "topic": "google-position",
+      "claim": "Vertex AI in-region ML-processing commitments in australia-southeast1 cover only Gemini 3.5 Flash, Gemini 2.5 Flash (128k) and text-embedding-004; Gemini 4 Neon/Hydrogen/Carbon/Argon, Gemini 3.8 Flash and Gemini 2.5 Pro have no Australia commitment (Gemini 4 Argon has UK and Singapore).",
+      "value": 3,
+      "unit": "models_with_AU_ML_processing",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Vertex AI data residency - ML processing tables",
+      "publisher": "Google Cloud docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-030",
+      "region": "AU",
+      "topic": "google-position",
+      "claim": "Claude (all versions) on Vertex AI has no Australian ML-processing location; APAC options are Singapore and Taiwan only.",
+      "value": 0,
+      "unit": "AU_regions",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Vertex AI data residency - ML processing tables",
+      "publisher": "Google Cloud docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-031",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "Amazon Bedrock Australia geographic cross-Region inference keeps Claude processing within Australia (Sydney<->Melbourne); launched for Sonnet 4.5/Haiku 4.5 and now covers Opus 4.6, Sonnet 4.6, Sonnet 4.5, Haiku 4.5.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Introducing Amazon Bedrock cross-Region inference for Claude Sonnet 4.5 and Haiku 4.5 in Japan and Australia",
+      "publisher": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-cross-region-inference-for-claude-sonnet-4-5-and-haiku-4-5-in-japan-and-australia",
+      "pub_date": "2025-10-31",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-032",
+      "region": "AU",
+      "topic": "google-position",
+      "claim": "Gemini Enterprise lists an Australian in-country multi-region ('au').",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Gemini Enterprise data residency / locations",
+      "publisher": "Google Cloud docs",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/locations",
+      "pub_date": null,
+      "stale": false,
+      "note": "Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "AU-033",
+      "region": "AU",
+      "topic": "gov-program",
+      "claim": "National AI Plan (Dec-2025): no standalone AI Act; proposed mandatory guardrails for high-risk AI not mandated; ~A$29.9M for an AI Safety Institute (2026); GovAI platform for APS; national data-centre principles and 'sovereign compute capability' focus; no TDM copyright exception.",
+      "value": 29.9,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Australia introduces a National AI Plan: four things leaders need to know",
+      "publisher": "MinterEllison",
+      "url": "https://www.minterellison.com/insights/2025/12/australia-introduces-a-national-ai-plan-four-things-leaders-need-to-know",
+      "pub_date": "2025-12-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-034",
+      "region": "AU",
+      "topic": "regulation",
+      "claim": "Privacy Act tranche 2: exposure draft (Privacy Amendment (Personal Data Protection) Bill 2026) released 31 Aug 2026, submissions closed 18 Sep 2026; single 'fair and reasonable' test; small-business exemption (<A$3M turnover) appears retained; not yet introduced to Parliament.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "The draft tranche 2 Privacy Act reforms: what's there, what's new and what's missing",
+      "publisher": "HSF Kramer",
+      "url": "https://www.hsfkramer.com/en_US/insights/2026-09/the-draft-tranche-2-privacy-act-reforms-whats-there-whats-new-and-whats-missing",
+      "pub_date": "2026-09-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-035",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Blackbird closed a record A$1.05B sixth fund (Aug-2026); becoming 'more cautious around AI' applications, favouring AI infrastructure and deep tech; first Fund 6 cheque US$200M into Baseten; ~25% of portfolio headquartered in the US.",
+      "value": 1050,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Blackbird closes record $1.05B sixth fund, grows cautious on AI",
+      "publisher": "Dealroom",
+      "url": "https://dealroom.co/news/145227-blackbird-closes-record-1-05b-sixth-fund-grows-cautious-on-ai/",
+      "pub_date": "2026-08-16",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-036",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Square Peg raised over A$1B across Fund 6 (~40%) and Opportunities Fund 3 (~60%) (Oct-2026); portfolio includes Thinking Machines Lab.",
+      "value": 1000,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Square Peg raises over $1 billion for new funds amid AI bonanza",
+      "publisher": "Forbes Australia",
+      "url": "https://www.forbes.com.au/news/investing/square-peg-raises-over-1-billion-for-new-funds-amid-ai-bonanza/",
+      "pub_date": "2026-10-08",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-037",
+      "region": "AU",
+      "topic": "program",
+      "claim": "Google for Startups Accelerator ANZ 2026 AI cohort: 14 startups (Blunge, Bower, Co Connect App, CounterCurrent, Eyes of AI, Gheorg, Mentana, Merchmix, Rainstick, RossOps, Terria, Tiliter, Totex Energy, Unseen); 10-week equity-free; Seed-Series A; part of Digital Future Initiative.",
+      "value": 14,
+      "unit": "startups",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google for Startups Accelerator: Introducing our 2026 Australia & New Zealand AI Cohort",
+      "publisher": "Google Australia blog",
+      "url": "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/",
+      "pub_date": "2026-08-31",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-038",
+      "region": "AU",
+      "topic": "talent",
+      "claim": "An investor (Unlock Capital) states Australian applied talent costs 50-70% of US rates with higher retention.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": "Single investor quote."
+    },
+    {
+      "id": "AU-039",
+      "region": "AU",
+      "topic": "cross-border",
+      "claim": "A US flip-up typically costs ~US$30K (legal + tax) and 4-6 weeks; AusCo typically retains IP and licenses it to the US TopCo.",
+      "value": 30,
+      "unit": "USD_k",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Aussie startups: the Delaware flip-up",
+      "publisher": "AirTree",
+      "url": "https://airtree.vc/open-source-vc/aussie-startups-delaware-flip-up",
+      "pub_date": "2024-05-20",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "AU-040",
+      "region": "AU",
+      "topic": "cross-border",
+      "claim": "A startup lawyer says ~a quarter of his clients took US investor funding, some re-domiciling (mostly Delaware).",
+      "value": 0.25,
+      "unit": "share_of_one_firm_clients",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Comment from Viridian Lawyers partner on US funding / re-domiciling",
+      "publisher": "Startup Daily",
+      "url": "https://www.startupdaily.net/?p=140711",
+      "pub_date": null,
+      "stale": false,
+      "note": "From search snippet; not fetched. Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "AU-041",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Dealroom shows Q3-2026 at $3.1B and AI leading 2026 Q1-3 at $3.4B (currency likely USD).",
+      "value": 3400,
+      "unit": "USD_m",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Australia deep-dive",
+      "publisher": "Dealroom",
+      "url": "https://dealroom.co/deep-dives/australia/",
+      "pub_date": null,
+      "stale": false,
+      "note": "From search snippet; scope differs from Cut Through. Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "AU-042",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Third-party estimate: Heidi reached ~US$50M ARR in March 2026.",
+      "value": 50,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "source_title": "Heidi Health company profile (ARR estimate)",
+      "publisher": "Sacra",
+      "url": "https://sacra.com/c/heidi-health/",
+      "pub_date": null,
+      "stale": false,
+      "note": "Sacra estimate, not company-disclosed. Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "AU-043",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Sphere (cross-border tax compliance AI) raised a US$21M Series A led by Andreessen Horowitz (2025).",
+      "value": 21,
+      "unit": "USD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "AU-044",
+      "region": "AU",
+      "topic": "competition",
+      "claim": "Microsoft committed ~A$5B (2023) to expand Australian data centres.",
+      "value": 5000,
+      "unit": "AUD_m",
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "source_title": null,
+      "publisher": null,
+      "url": null,
+      "pub_date": null,
+      "stale": true,
+      "note": "Background from prior knowledge; not re-verified this session."
+    },
+    {
+      "id": "AU-045",
+      "region": "AU",
+      "topic": "regulation",
+      "claim": "Privacy Act tranche 1 (Privacy and Other Legislation Amendment Act 2024) includes automated-decision-making transparency obligations commencing ~Dec-2026; statutory privacy tort from mid-2025.",
+      "value": null,
+      "unit": null,
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "source_title": null,
+      "publisher": null,
+      "url": null,
+      "pub_date": null,
+      "stale": true,
+      "note": "Prior knowledge; gov.au unreachable from sandbox."
+    },
+    {
+      "id": "AU-046",
+      "region": "AU",
+      "topic": "regulation",
+      "claim": "My Health Records Act 2012 s77 requires My Health Record data to be held and processed in Australia.",
+      "value": null,
+      "unit": null,
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "source_title": null,
+      "publisher": null,
+      "url": null,
+      "pub_date": null,
+      "stale": true,
+      "note": "Prior knowledge; not re-verified."
+    },
+    {
+      "id": "AU-047",
+      "region": "AU",
+      "topic": "regulation",
+      "claim": "Government workloads require IRAP-assessed and Hosting Certification Framework-certified providers; AWS, Microsoft and Google hold IRAP PROTECTED assessments for Australian regions.",
+      "value": null,
+      "unit": null,
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "source_title": null,
+      "publisher": null,
+      "url": null,
+      "pub_date": null,
+      "stale": true,
+      "note": "Prior knowledge; HCF tier by provider not verified."
+    },
+    {
+      "id": "AU-048",
+      "region": "AU",
+      "topic": "regulation",
+      "claim": "APRA CPS 230 (operational risk, material service providers) effective 1 Jul 2025; CPS 234 information security applies to APRA-regulated entities and flows down to AI vendors.",
+      "value": null,
+      "unit": null,
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "source_title": null,
+      "publisher": null,
+      "url": null,
+      "pub_date": null,
+      "stale": true,
+      "note": "Prior knowledge; not re-verified."
+    },
+    {
+      "id": "AU-049",
+      "region": "AU",
+      "topic": "regulation",
+      "claim": "TGA regulates AI software as a medical device (diagnostic AI such as radiology); pure transcription scribes likely outside scope unless they provide diagnosis/treatment recommendations; 2025 AI review outcome not verified.",
+      "value": null,
+      "unit": null,
+      "label": "HYPOTHESIS",
+      "confidence": "low",
+      "source_title": null,
+      "publisher": null,
+      "url": null,
+      "pub_date": null,
+      "stale": false,
+      "note": "TGA site unreachable."
+    },
+    {
+      "id": "AU-050",
+      "region": "AU",
+      "topic": "funding",
+      "claim": "Q4-2025 AU total derived as ~A$2.3B (annual A$5.4B minus Q1 A$0.99B, Q2 ~A$1.06B, Q3 A$1.0B); includes Firmus A$500M and Airwallex A$498M.",
+      "value": 2300,
+      "unit": "AUD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "source_title": "State of Australian Startup Funding 2025",
+      "publisher": "Cut Through Venture & Folklore Ventures",
+      "url": "https://2025.australianstartupfunding.com/",
+      "pub_date": "2026-02-03",
+      "stale": false,
+      "note": "Derived; quarterly figures get revised up."
+    },
+    {
+      "id": "AU-051",
+      "region": "AU",
+      "topic": "cross-border",
+      "claim": "Airwallex is described as Singapore-based in Australian startup data coverage.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Singapore-based Airwallex props up Australian startup data in Q2 as deal count falls",
+      "publisher": "Business News Australia",
+      "url": "https://www.businessnewsaustralia.com/articles/airwallex-props-up-australian-startup-data-in-q2-as-deal-count-falls.html",
+      "pub_date": null,
+      "stale": false,
+      "note": "Headline only. Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "NZ-001",
+      "region": "NZ",
+      "topic": "funding",
+      "claim": "NZ startup investment 2025: NZ$754M across 166 deals (+61% capital, +14% deals YoY; 2024 NZ$466.8M/146 deals); top 20 deals = 58% of funding.",
+      "value": 754,
+      "unit": "NZD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "The number everyone will quote and the number that matters (NZGCP YCF Autumn 2026)",
+      "publisher": "B2B News NZ",
+      "url": "https://b2bnews.co.nz/?p=73884",
+      "pub_date": "2026-04-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "NZ-002",
+      "region": "NZ",
+      "topic": "funding",
+      "claim": "47 new companies funded in 2025 (46 in 2024); H1-2025 distorted by a single NZ$170M mega-round; NZGCP dataset excludes rounds led by offshore investors.",
+      "value": 47,
+      "unit": "new_companies",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Start-ups need more support",
+      "publisher": "University of Auckland",
+      "url": "https://www.auckland.ac.nz/en/news/2026/05/26/start-ups-need-more-support.html",
+      "pub_date": "2026-05-26",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "NZ-003",
+      "region": "NZ",
+      "topic": "funding",
+      "claim": "Seven AI-related deals accounted for 9% of all H2-2025 NZ funding.",
+      "value": 7,
+      "unit": "deals",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "The number everyone will quote and the number that matters (NZGCP YCF Autumn 2026)",
+      "publisher": "B2B News NZ",
+      "url": "https://b2bnews.co.nz/?p=73884",
+      "pub_date": "2026-04-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "NZ-004",
+      "region": "NZ",
+      "topic": "gov-program",
+      "claim": "NZ Strategy for AI ('Investing with Confidence', 8 Jul 2025): light-touch, principles-based, relies on existing law; focus on adoption rather than development.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Government unveils its first-ever national artificial intelligence strategy",
+      "publisher": "RNZ",
+      "url": "https://www.rnz.co.nz/news/top/566320/government-unveils-its-first-ever-national-artificial-intelligence-strategy",
+      "pub_date": "2025-07-08",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "NZ-005",
+      "region": "NZ",
+      "topic": "funding",
+      "claim": "Soul Machines entered receivership (KPMG receivers appointed 5 Feb 2026), owing creditors >NZ$19.5M; had raised ~US$119.5M.",
+      "value": 19.5,
+      "unit": "NZD_m_owed",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Soul Machines owes $19.5m in receivership",
+      "publisher": "NBR",
+      "url": "https://www.nbr.co.nz/tech/soul-machines-owes-19-5m-in-receivership",
+      "pub_date": "2026-02-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "NZ-006",
+      "region": "NZ",
+      "topic": "cross-border",
+      "claim": "Ivo (AI contract review; Kiwi founders relocated to San Francisco) raised an A$82M (~US$55M) Series B led by Blackbird (Jan-2026) with Costanoa, Uncork, Fika, GD1, Icehouse Ventures; ARR +500% in 12 months; customers incl. Uber, Shopify, IBM, Canva.",
+      "value": 82,
+      "unit": "AUD_m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "AI contract review firm Ivo raises $82m Series B",
+      "publisher": "Forbes Australia",
+      "url": "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/",
+      "pub_date": "2026-01-21",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "NZ-007",
+      "region": "NZ",
+      "topic": "funding",
+      "claim": "Ideally (AI market research, founded NZ 2023) raised $13.4M Series A (Apr-2026).",
+      "value": 13.4,
+      "unit": "local_currency_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Ideally raises $13.4 million",
+      "publisher": "AdNews",
+      "url": "https://www.adnews.com.au/news/ideally-raises-13-4-million",
+      "pub_date": "2026-04-01",
+      "stale": false,
+      "note": "Currency not confirmed."
+    },
+    {
+      "id": "NZ-008",
+      "region": "NZ",
+      "topic": "funding",
+      "claim": "Sterling (NZ finance automation AI) raised NZ$3.8M in a Blackbird-led round (Aug-2026).",
+      "value": 3.8,
+      "unit": "NZD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "New Zealand AI startup Sterling raises NZ$3.8m in Blackbird-led round",
+      "publisher": "Crowdfund Insider",
+      "url": "https://www.crowdfundinsider.com/2026/08/297583-new-zealand-ai-startup-sterling-raises-nz3-8m-in-blackbird-led-round/",
+      "pub_date": "2026-08-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "NZ-009",
+      "region": "NZ",
+      "topic": "google-position",
+      "claim": "Google announced its first NZ cloud region (Aug-2022) as third in Australasia; no launch confirmation found in this research.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google Cloud Announces First Cloud Region in New Zealand",
+      "publisher": "Google Cloud Press Corner",
+      "url": "https://www.googlecloudpresscorner.com/2022-08-09-Google-Cloud-Announces-First-Cloud-Region-in-New-Zealand",
+      "pub_date": "2022-08-09",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "NZ-010",
+      "region": "NZ",
+      "topic": "competition",
+      "claim": "AWS Asia Pacific (New Zealand) region (Auckland, ap-southeast-6) is live and is a source Region for Bedrock's Australia geographic cross-Region inference for Claude.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Run generative AI inference with Amazon Bedrock in Asia Pacific (New Zealand)",
+      "publisher": "AWS Machine Learning Blog",
+      "url": "https://aws.amazon.com/blogs/machine-learning/run-generative-ai-inference-with-amazon-bedrock-in-asia-pacific-new-zealand/",
+      "pub_date": null,
+      "stale": false,
+      "note": "Publication date not retrieved. Publication date not retrieved; accessed 2026-12-04."
+    },
+    {
+      "id": "NZ-011",
+      "region": "NZ",
+      "topic": "regulation",
+      "claim": "NZ Privacy Act 2020 (principles-based) and the Algorithm Charter for Aotearoa NZ (government agencies) are the main AI-relevant rules; no AI-specific statute.",
+      "value": null,
+      "unit": null,
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "source_title": null,
+      "publisher": null,
+      "url": null,
+      "pub_date": null,
+      "stale": true,
+      "note": "Prior knowledge; consistent with light-touch AI strategy [34]."
+    },
+    {
+      "id": "NZ-012",
+      "region": "NZ",
+      "topic": "funding",
+      "claim": "Halter (NZ agtech AI) reportedly raised a Series E in Mar-2026 at a US$2B valuation; earlier reached US$1B valuation; the NZ$170M H1-2025 mega-round is probably Halter.",
+      "value": 2000,
+      "unit": "USD_m_valuation",
+      "label": "HYPOTHESIS",
+      "confidence": "low",
+      "source_title": null,
+      "publisher": null,
+      "url": null,
+      "pub_date": null,
+      "stale": false,
+      "note": "Single search snippet; not verified."
+    }
+  ],
+  "startups": [
+    {
+      "name": "Heidi (Heidi Health)",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU (Melbourne; legal entity not verified)",
+      "billing_entity_hint": "AU entity likely; US/UK/DACH expansion",
+      "founded": null,
+      "stage": "C",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-09",
+        "stage": "C",
+        "amount_usd_m": 100,
+        "lead_investors": [
+          "Blackbird"
+        ]
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 50,
+        "date": "2026-03",
+        "label": "ESTIMATE",
+        "source": "https://sacra.com/c/heidi-health/"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Plus US$240M non-equity General Catalyst CVF; US$900M valuation; A$98M Series B led by Point72 Oct-2025. Inference on every consult; data-residency sensitive. Borderline for strategic threshold.",
+      "sources": [
+        "https://hlth.com/insights/news/heidi-raises-340m-to-expand-clinical-ai-into-supervised-agentic-workflows",
+        "https://sacra.com/c/heidi-health/",
+        "https://2025.australianstartupfunding.com/"
+      ]
+    },
+    {
+      "name": "Harrison.ai",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU (Sydney)",
+      "billing_entity_hint": "AU; US office Boston",
+      "founded": null,
+      "stage": "C",
+      "total_funding_usd_m": 240,
+      "last_round": {
+        "date": "2025-02",
+        "stage": "C",
+        "amount_usd_m": 112,
+        "lead_investors": [
+          "Aware Super",
+          "ECP",
+          "Horizons Ventures"
+        ]
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "Harrison.rad.1 (own radiology VLM)",
+          "evidence_url": "https://techcrunch.com/2025/02/11/australian-healthtech-startup-harrison-ai-scores-112m-series-c",
+          "date": "2025-02-11"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Total funding reported as >US$240M. Regulated diagnostic AI (TGA/FDA). Cloud not publicly documented.",
+      "sources": [
+        "https://techcrunch.com/2025/02/11/australian-healthtech-startup-harrison-ai-scores-112m-series-c"
+      ]
+    },
+    {
+      "name": "Lorikeet",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU (Sydney)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": 49,
+      "last_round": {
+        "date": "2025-08",
+        "stage": "A",
+        "amount_usd_m": 35,
+        "lead_investors": [
+          "QED Investors"
+        ]
+      },
+      "category": "agent-platform",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": "customers",
+        "date": "2025-08",
+        "source": "https://www.prnewswire.com/apac/news-releases/lorikeet-raises-35-million-usd-series-a-to-deliver-ai-powered-universal-customer-concierges-able-to-solve-real-challenges-not-just-chatbots-302522834.html"
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Customers include Airwallex, Linktree, Eucalyptus. Total ~US$49M per trackers (Startup Daily: A$75M in 10 months). Team uses Claude Code internally (weak, non-production signal).",
+      "sources": [
+        "https://www.prnewswire.com/apac/news-releases/lorikeet-raises-35-million-usd-series-a-to-deliver-ai-powered-universal-customer-concierges-able-to-solve-real-challenges-not-just-chatbots-302522834.html",
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/"
+      ]
+    },
+    {
+      "name": "Relevance AI",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "US (San Francisco) + Sydney (legal HQ likely US; H)",
+      "billing_entity_hint": "US likely",
+      "founded": null,
+      "stage": "B",
+      "total_funding_usd_m": 37,
+      "last_round": {
+        "date": "2025-05",
+        "stage": "B",
+        "amount_usd_m": 24,
+        "lead_investors": [
+          "Bessemer Venture Partners"
+        ]
+      },
+      "category": "agent-platform",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "US flip (operational HQ San Francisco). Series A led by King River Capital.",
+      "sources": [
+        "https://techcrunch.com/2025/05/06/relevance-ai-raises-24m-series-b-to-help-anyone-build-teams-of-ai-agents/"
+      ]
+    },
+    {
+      "name": "Leonardo.Ai (Canva)",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU (part of Canva)",
+      "billing_entity_hint": "Canva",
+      "founded": null,
+      "stage": "acquired",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": 29,
+        "unit": "registered_users",
+        "date": "2025-01",
+        "source": "https://www.googlecloudpresscorner.com/2025-01-13-Leonardo-AI-Selects-Google-Cloud-to-Scale-AI-Image-Generation-Amid-Booming-User-Growth"
+      },
+      "models_documented": [
+        {
+          "model": "Gemini on Vertex AI (prompt expansion)",
+          "evidence_url": "https://www.googlecloudpresscorner.com/2025-01-13-Leonardo-AI-Selects-Google-Cloud-to-Scale-AI-Image-Generation-Amid-Booming-User-Growth",
+          "date": "2025-01-13"
+        },
+        {
+          "model": "Veo 3 (via Canva/Leonardo)",
+          "evidence_url": "https://www.tomsguide.com/ai/googles-veo-3-video-model-is-now-live-in-canva-heres-how-to-try-it",
+          "date": null
+        }
+      ],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (inference clusters, Vertex AI)",
+          "evidence_url": "https://www.googlecloudpresscorner.com/2025-01-13-Leonardo-AI-Selects-Google-Cloud-to-Scale-AI-Image-Generation-Amid-Booming-User-Growth",
+          "date": "2025-01-13"
+        }
+      ],
+      "inference_intensity": "high",
+      "notes": "Users = 29M registered users (schema unit enum lacks this). Strategic account via Canva; Google's strongest documented AU AI win.",
+      "sources": [
+        "https://www.googlecloudpresscorner.com/2025-01-13-Leonardo-AI-Selects-Google-Cloud-to-Scale-AI-Image-Generation-Amid-Booming-User-Growth",
+        "https://www.tomsguide.com/ai/googles-veo-3-video-model-is-now-live-in-canva-heres-how-to-try-it"
+      ]
+    },
+    {
+      "name": "Firmus (Sustainable Metal Cloud)",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": 3000,
+      "last_round": {
+        "date": "2026-08",
+        "stage": "D+",
+        "amount_usd_m": 2000,
+        "lead_investors": [
+          "Nvidia",
+          "Blackstone"
+        ]
+      },
+      "category": "ai-infra-tooling",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Own GPU data centres (Nvidia)",
+          "evidence_url": "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+          "date": "2026-10-12"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "GPU neocloud: competitor/capacity partner, not a consumption customer. total_funding is an ESTIMATE (A$330M+A$500M+A$725M+US$2B converted). Pulled ASX IPO.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/"
+      ]
+    },
+    {
+      "name": "Maincode",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU (Melbourne)",
+      "billing_entity_hint": null,
+      "founded": 2025,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "Matilda (own LLM)",
+          "evidence_url": "https://ia.acs.org.au/article/2025/maincode-debuts-matilda-ai-after-ditching--sovereign--label.html",
+          "date": null
+        }
+      ],
+      "cloud_documented": [
+        {
+          "cloud": "Own GPUs (AMD Instinct MI355, MC-2 facility)",
+          "evidence_url": "https://itwire.com/business-it-news/data/maincode-announces-$30-million-investment-to-build-australia's-most-advanced-ai-factory,-powered-by-amd.html",
+          "date": null
+        }
+      ],
+      "inference_intensity": "high",
+      "notes": "Founder-funded (Ed Craven); explicitly no hyperscaler reliance.",
+      "sources": [
+        "https://ia.acs.org.au/article/2025/maincode-debuts-matilda-ai-after-ditching--sovereign--label.html",
+        "https://itwire.com/business-it-news/data/maincode-announces-$30-million-investment-to-build-australia's-most-advanced-ai-factory,-powered-by-amd.html"
+      ]
+    },
+    {
+      "name": "Sovereign Australia AI",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "NEXTDC colocation via Sharon AI (256 Nvidia B200)",
+          "evidence_url": "https://www.businessnewsaustralia.com/articles/sovereign-australia-ai-copyright-fund-to-train-models.html",
+          "date": null
+        }
+      ],
+      "inference_intensity": "high",
+      "notes": "Sovereign LLM ('Australis'); hosting arrangement, funding not verified.",
+      "sources": [
+        "https://www.businessnewsaustralia.com/articles/sovereign-australia-ai-copyright-fund-to-train-models.html"
+      ]
+    },
+    {
+      "name": "Sphere",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2025",
+        "stage": "A",
+        "amount_usd_m": 21,
+        "lead_investors": [
+          "Andreessen Horowitz"
+        ]
+      },
+      "category": "vertical-fintech",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Cross-border tax compliance AI; Folklore portfolio; US legal HQ likely (H) given a16z lead.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/"
+      ]
+    },
+    {
+      "name": "Andromeda Robotics",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2025-Q3",
+        "stage": null,
+        "amount_usd_m": 15,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "A$23M round in Q3-2025 (~US$15M at 0.64); embodied/companion AI.",
+      "sources": [
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/"
+      ]
+    },
+    {
+      "name": "Optain",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2025-Q3",
+        "stage": null,
+        "amount_usd_m": 17,
+        "lead_investors": []
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "A$26M round in Q3-2025 (~US$17M); AI retinal screening (H).",
+      "sources": [
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/"
+      ]
+    },
+    {
+      "name": "Hullbot",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": "AU",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2025",
+        "stage": "A",
+        "amount_usd_m": 10,
+        "lead_investors": [
+          "Folklore Ventures"
+        ]
+      },
+      "category": "other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "A$16M Series A (~US$10M); autonomous hull-cleaning robots.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/"
+      ]
+    },
+    {
+      "name": "Blunge",
+      "country_ops": "AU",
+      "founder_origin": null,
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "2026 Google for Startups Accelerator ANZ AI cohort (Google tie; GCP usage not documented).",
+      "sources": [
+        "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/"
+      ]
+    },
+    {
+      "name": "Eyes of AI",
+      "country_ops": "AU",
+      "founder_origin": null,
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "2026 Google accelerator cohort; AI dental imaging.",
+      "sources": [
+        "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/"
+      ]
+    },
+    {
+      "name": "Mentana",
+      "country_ops": "AU",
+      "founder_origin": null,
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "agent-platform",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "2026 Google accelerator cohort; autonomous supply-chain agent.",
+      "sources": [
+        "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/"
+      ]
+    },
+    {
+      "name": "Merchmix",
+      "country_ops": "AU",
+      "founder_origin": null,
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "2026 Google accelerator cohort; AI retail inventory.",
+      "sources": [
+        "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/"
+      ]
+    },
+    {
+      "name": "Unseen",
+      "country_ops": "AU",
+      "founder_origin": null,
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "2026 Google accelerator cohort; CRE verified data and AI valuations.",
+      "sources": [
+        "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/"
+      ]
+    },
+    {
+      "name": "Tiliter",
+      "country_ops": "AU",
+      "founder_origin": null,
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "2026 Google accelerator cohort; computer vision.",
+      "sources": [
+        "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/"
+      ]
+    },
+    {
+      "name": "Terria",
+      "country_ops": "AU",
+      "founder_origin": null,
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "2026 Google accelerator cohort; spatial data platform.",
+      "sources": [
+        "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/"
+      ]
+    },
+    {
+      "name": "Bower",
+      "country_ops": "AU",
+      "founder_origin": null,
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "2026 Google accelerator cohort; research OS.",
+      "sources": [
+        "https://blog.google/intl/en-au/company-news/google-for-startups-accelerator-introducing-our-2026-australia-new-zealand-ai-cohort/"
+      ]
+    },
+    {
+      "name": "Annalise.ai",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Lead not verified this session (status/funding unknown).",
+      "sources": []
+    },
+    {
+      "name": "Marqo",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "ai-infra-tooling",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Lead not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Dovetail",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Lead not verified this session; AI-enabled research SaaS.",
+      "sources": []
+    },
+    {
+      "name": "Archistar",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Lead not verified this session; proptech AI.",
+      "sources": []
+    },
+    {
+      "name": "Laava",
+      "country_ops": "AU",
+      "founder_origin": "AU",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Lead not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Ivo",
+      "country_ops": "NZ",
+      "founder_origin": "NZ",
+      "legal_hq": "US (San Francisco; legal HQ likely US-DE, H)",
+      "billing_entity_hint": "US entity likely",
+      "founded": null,
+      "stage": "B",
+      "total_funding_usd_m": 71,
+      "last_round": {
+        "date": "2026-01",
+        "stage": "B",
+        "amount_usd_m": 55,
+        "lead_investors": [
+          "Blackbird"
+        ]
+      },
+      "category": "vertical-legal",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": "customers",
+        "date": "2026-01",
+        "source": "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/"
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "NZ-founded US flip; ARR +500% YoY; customers Uber, Shopify, IBM, Pinterest, Canva. Excluded from NZGCP data (offshore-led). Total ~US$71M (US$16M A + US$55M B).",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/"
+      ]
+    },
+    {
+      "name": "Halter",
+      "country_ops": "NZ",
+      "founder_origin": "NZ",
+      "legal_hq": "NZ (Auckland)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-03",
+        "stage": "E",
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Reported Series E at US$2B valuation Mar-2026 (unverified, single snippet). AI-enabled cattle collars; edge inference; borderline strategic.",
+      "sources": []
+    },
+    {
+      "name": "Soul Machines",
+      "country_ops": "NZ",
+      "founder_origin": "NZ",
+      "legal_hq": "NZ",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": 119.5,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "consumer-chat-companion",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "In receivership since 5 Feb 2026 (KPMG); owes >NZ$19.5M; reportedly acquired by AppDirect (unconfirmed).",
+      "sources": [
+        "https://www.nbr.co.nz/tech/soul-machines-owes-19-5m-in-receivership"
+      ]
+    },
+    {
+      "name": "Ideally",
+      "country_ops": "NZ",
+      "founder_origin": "NZ",
+      "legal_hq": "NZ",
+      "billing_entity_hint": null,
+      "founded": 2023,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-04",
+        "stage": "A",
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "$13.4M Series A (currency not confirmed); AI market research platform.",
+      "sources": [
+        "https://www.adnews.com.au/news/ideally-raises-13-4-million"
+      ]
+    },
+    {
+      "name": "Sterling",
+      "country_ops": "NZ",
+      "founder_origin": "NZ",
+      "legal_hq": "NZ",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-08",
+        "stage": "seed",
+        "amount_usd_m": 2.2,
+        "lead_investors": [
+          "Blackbird"
+        ]
+      },
+      "category": "vertical-fintech",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "NZ$3.8M (~US$2.2M) Blackbird-led; finance automation AI.",
+      "sources": [
+        "https://www.crowdfundinsider.com/2026/08/297583-new-zealand-ai-startup-sterling-raises-nz3-8m-in-blackbird-led-round/"
+      ]
+    },
+    {
+      "name": "Tracksuit",
+      "country_ops": "NZ",
+      "founder_origin": "NZ",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Lead not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Aider",
+      "country_ops": "NZ",
+      "founder_origin": "NZ",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Lead not verified this session.",
+      "sources": []
+    }
+  ],
+  "vcs": [
+    {
+      "name": "Blackbird Ventures",
+      "type": "regional",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU",
+        "NZ"
+      ],
+      "stage_focus": "pre-seed to growth",
+      "ai_portfolio": [
+        "Heidi",
+        "Ivo",
+        "Lorikeet",
+        "Sterling",
+        "Baseten (US)",
+        "Canva"
+      ],
+      "ai_deals_12m": {
+        "value": 4,
+        "label": "ESTIMATE",
+        "source": "https://dealroom.co/news/145227-blackbird-closes-record-1-05b-sixth-fund-grows-cautious-on-ai/"
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "OpenAI (Australian startup program partner; up to US$15K API credits)",
+          "evidence_url": "https://openai.com/global-affairs/openai-for-australia/",
+          "date": "2025-12-04"
+        }
+      ],
+      "notes": "A$1.05B Fund 6 (Aug-2026), record; 'more cautious around AI' apps, favours infra/deep tech; ~25% of portfolio US-HQ. ai_deals_12m counts only deals documented here (Heidi C, Ivo B, Sterling, Baseten) - a floor.",
+      "sources": [
+        "https://dealroom.co/news/145227-blackbird-closes-record-1-05b-sixth-fund-grows-cautious-on-ai/",
+        "https://hlth.com/insights/news/heidi-raises-340m-to-expand-clinical-ai-into-supervised-agentic-workflows",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/",
+        "https://www.crowdfundinsider.com/2026/08/297583-new-zealand-ai-startup-sterling-raises-nz3-8m-in-blackbird-led-round/",
+        "https://www.prnewswire.com/apac/news-releases/lorikeet-raises-35-million-usd-series-a-to-deliver-ai-powered-universal-customer-concierges-able-to-solve-real-challenges-not-just-chatbots-302522834.html",
+        "https://openai.com/global-affairs/openai-for-australia/"
+      ]
+    },
+    {
+      "name": "Square Peg Capital",
+      "type": "regional",
+      "hq": "Melbourne, AU",
+      "regions": [
+        "AU",
+        "IL",
+        "SG"
+      ],
+      "stage_focus": "seed to growth",
+      "ai_portfolio": [
+        "Lorikeet",
+        "Thinking Machines Lab",
+        "Partly (unverified)"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "OpenAI (Australian startup program partner; up to US$15K API credits)",
+          "evidence_url": "https://openai.com/global-affairs/openai-for-australia/",
+          "date": "2025-12-04"
+        }
+      ],
+      "notes": ">A$1B across Fund 6 and Opportunities Fund 3 (Oct-2026).",
+      "sources": [
+        "https://www.forbes.com.au/news/investing/square-peg-raises-over-1-billion-for-new-funds-amid-ai-bonanza/",
+        "https://www.prnewswire.com/apac/news-releases/lorikeet-raises-35-million-usd-series-a-to-deliver-ai-powered-universal-customer-concierges-able-to-solve-real-challenges-not-just-chatbots-302522834.html",
+        "https://openai.com/global-affairs/openai-for-australia/"
+      ]
+    },
+    {
+      "name": "AirTree Ventures",
+      "type": "regional",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU",
+        "NZ"
+      ],
+      "stage_focus": "pre-seed to growth",
+      "ai_portfolio": [
+        "Lorikeet"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "OpenAI (Australian startup program partner; up to US$15K API credits)",
+          "evidence_url": "https://openai.com/global-affairs/openai-for-australia/",
+          "date": "2025-12-04"
+        }
+      ],
+      "notes": "Fund size unverified (A$650-700M per conflicting reports); publishes Delaware flip-up guide.",
+      "sources": [
+        "https://www.prnewswire.com/apac/news-releases/lorikeet-raises-35-million-usd-series-a-to-deliver-ai-powered-universal-customer-concierges-able-to-solve-real-challenges-not-just-chatbots-302522834.html",
+        "https://airtree.vc/open-source-vc/aussie-startups-delaware-flip-up",
+        "https://openai.com/global-affairs/openai-for-australia/"
+      ]
+    },
+    {
+      "name": "Folklore Ventures",
+      "type": "local",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "seed to Series A",
+      "ai_portfolio": [
+        "Hullbot",
+        "Sphere"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Co-publisher of State of Australian Startup Funding.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/"
+      ]
+    },
+    {
+      "name": "Main Sequence",
+      "type": "local",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "deep tech, seed to B",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "CSIRO-originated deep-tech VC; not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Skip Capital",
+      "type": "local",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "early",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Partner quoted on AI-native engineering cultures in [1].",
+      "sources": [
+        "https://2025.australianstartupfunding.com/"
+      ]
+    },
+    {
+      "name": "Rampersand",
+      "type": "local",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "seed to A",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Tidal Ventures",
+      "type": "local",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "seed to A",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Partner: focus on vertical AI applications and AI-enabling infrastructure [1].",
+      "sources": [
+        "https://2025.australianstartupfunding.com/"
+      ]
+    },
+    {
+      "name": "Icehouse Ventures",
+      "type": "local",
+      "hq": "Auckland, NZ",
+      "regions": [
+        "NZ"
+      ],
+      "stage_focus": "pre-seed to A",
+      "ai_portfolio": [
+        "Ivo"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Co-investor in Ivo Series B.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/"
+      ]
+    },
+    {
+      "name": "GD1",
+      "type": "local",
+      "hq": "Auckland, NZ",
+      "regions": [
+        "NZ"
+      ],
+      "stage_focus": "seed to A",
+      "ai_portfolio": [
+        "Ivo"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Co-investor in Ivo Series B.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/"
+      ]
+    },
+    {
+      "name": "OneVentures",
+      "type": "local",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "health, growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Brandon Capital",
+      "type": "local",
+      "hq": "Melbourne, AU",
+      "regions": [
+        "AU",
+        "NZ"
+      ],
+      "stage_focus": "life sciences",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Giant Leap",
+      "type": "local",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "impact, seed to A",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Startmate",
+      "type": "pre-seed-platform",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU",
+        "NZ"
+      ],
+      "stage_focus": "pre-seed",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Antler ANZ",
+      "type": "pre-seed-platform",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU",
+        "NZ"
+      ],
+      "stage_focus": "pre-seed",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Investible",
+      "type": "local",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "pre-seed to seed",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "OIF Ventures (Our Innovation Fund)",
+      "type": "local",
+      "hq": null,
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "seed to A",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Quoted in [1]; HQ not verified (lead listed it as NZ).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/"
+      ]
+    },
+    {
+      "name": "Movac",
+      "type": "local",
+      "hq": "Wellington, NZ",
+      "regions": [
+        "NZ"
+      ],
+      "stage_focus": "A to growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Punakaiki Fund",
+      "type": "local",
+      "hq": "Auckland, NZ",
+      "regions": [
+        "NZ"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Even Capital",
+      "type": "local",
+      "hq": "Melbourne, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "National Reconstruction Fund Corporation",
+      "type": "gov-fof",
+      "hq": "Sydney, AU",
+      "regions": [
+        "AU"
+      ],
+      "stage_focus": "growth/strategic",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "NZ Growth Capital Partners (Elevate)",
+      "type": "gov-fof",
+      "hq": "Auckland, NZ",
+      "regions": [
+        "NZ"
+      ],
+      "stage_focus": "fund-of-funds / co-invest",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Publishes YCF data (excludes offshore-led rounds); Elevate details not verified.",
+      "sources": [
+        "https://b2bnews.co.nz/?p=73884",
+        "https://www.auckland.ac.nz/en/news/2026/05/26/start-ups-need-more-support.html"
+      ]
+    },
+    {
+      "name": "Point72",
+      "type": "global",
+      "hq": "US",
+      "regions": [
+        "GLOBAL"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [
+        "Heidi"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led Heidi A$98M Series B.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/"
+      ]
+    },
+    {
+      "name": "General Catalyst",
+      "type": "global",
+      "hq": "US",
+      "regions": [
+        "GLOBAL"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [
+        "Heidi"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "US$240M Customer Value Fund into Heidi.",
+      "sources": [
+        "https://hlth.com/insights/news/heidi-raises-340m-to-expand-clinical-ai-into-supervised-agentic-workflows"
+      ]
+    },
+    {
+      "name": "QED Investors",
+      "type": "global",
+      "hq": "US",
+      "regions": [
+        "GLOBAL"
+      ],
+      "stage_focus": "A to growth",
+      "ai_portfolio": [
+        "Lorikeet"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led Lorikeet Series A.",
+      "sources": [
+        "https://www.prnewswire.com/apac/news-releases/lorikeet-raises-35-million-usd-series-a-to-deliver-ai-powered-universal-customer-concierges-able-to-solve-real-challenges-not-just-chatbots-302522834.html"
+      ]
+    },
+    {
+      "name": "Bessemer Venture Partners",
+      "type": "global",
+      "hq": "US",
+      "regions": [
+        "GLOBAL"
+      ],
+      "stage_focus": "A to growth",
+      "ai_portfolio": [
+        "Relevance AI"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led Relevance AI Series B.",
+      "sources": [
+        "https://techcrunch.com/2025/05/06/relevance-ai-raises-24m-series-b-to-help-anyone-build-teams-of-ai-agents/"
+      ]
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "type": "global",
+      "hq": "US",
+      "regions": [
+        "GLOBAL"
+      ],
+      "stage_focus": "seed to growth",
+      "ai_portfolio": [
+        "Sphere"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led Sphere Series A.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/"
+      ]
+    },
+    {
+      "name": "Nvidia (with Blackstone)",
+      "type": "cvc",
+      "hq": "US",
+      "regions": [
+        "GLOBAL"
+      ],
+      "stage_focus": "strategic",
+      "ai_portfolio": [
+        "Firmus"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "Nvidia",
+          "evidence_url": "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+          "date": "2026-10-12"
+        }
+      ],
+      "notes": "Backers of Firmus US$2B round.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ]
+    }
+  ],
+  "model_inputs": [
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "AU",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "USD_m",
+      "label": "FACT",
+      "confidence": "medium",
+      "method": "2024Q4: Not retrieved; 2024 annual total A$4.1B [2]. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B). AI = companies with AI in stack (Cut Through definition), includes Firmus GPU infra.",
+      "sources": [
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/"
+      ],
+      "period": "2024Q4"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "AU",
+      "value": 390,
+      "low": 300,
+      "high": 480,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "2025Q1: A$993M total x 62% AI deal share used as capital-share proxy = ~A$615M. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B). AI = companies with AI in stack (Cut Through definition), includes Firmus GPU infra.",
+      "sources": [
+        "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/"
+      ],
+      "period": "2025Q1"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "AU",
+      "value": 410,
+      "low": 300,
+      "high": 520,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q2: Q2-25 total ~A$1.06B (Q2-26 A$1.7B was +60% YoY) x ~60% AI share (2025 annual 61%) = ~A$640M. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B). AI = companies with AI in stack (Cut Through definition), includes Firmus GPU infra.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2025Q2"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "AU",
+      "value": 450,
+      "low": 350,
+      "high": 560,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q3: Firmus A$330M + ~55% of ex-Firmus A$670M = ~A$700M. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B). AI = companies with AI in stack (Cut Through definition), includes Firmus GPU infra.",
+      "sources": [
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2025Q3"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "AU",
+      "value": 745,
+      "low": 550,
+      "high": 900,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q4: Residual: 2025 AI-in-stack A$3.1B minus Q1-Q3 estimates (~A$1.94B) = ~A$1.16B incl. Firmus A$500M. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B). AI = companies with AI in stack (Cut Through definition), includes Firmus GPU infra.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/"
+      ],
+      "period": "2025Q4"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "AU",
+      "value": 770,
+      "low": 620,
+      "high": 900,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "2026Q1: ~A$1.8B total (H1 A$3.5B minus Q2 A$1.7B) x 64% AI capital share = ~A$1.15B. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B). AI = companies with AI in stack (Cut Through definition), includes Firmus GPU infra.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/"
+      ],
+      "period": "2026Q1"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "AU",
+      "value": 855,
+      "low": 750,
+      "high": 950,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "2026Q2: A$1.7B x ~75% AI capital share = ~A$1.275B (incl. Firmus A$725M). FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B). AI = companies with AI in stack (Cut Through definition), includes Firmus GPU infra.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/"
+      ],
+      "period": "2026Q2"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "AU",
+      "value": 2370,
+      "low": 1800,
+      "high": 2700,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2026Q3: Firmus US$2.0B + AI share (~35-45%) of ex-Firmus A$1.3B (excl. AdvanCell biotech A$452M). Dealroom AI YTD US$3.4B implies the low end. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B). AI = companies with AI in stack (Cut Through definition), includes Firmus GPU infra.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://dealroom.co/deep-dives/australia/"
+      ],
+      "period": "2026Q3"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter_ex_firmus",
+      "region": "AU",
+      "value": 390,
+      "low": 300,
+      "high": 480,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q1: same as ai_funding_usd_m_by_quarter minus Firmus rounds (A$330M Q3-25, A$500M Q4-25, A$725M Q2-26, US$2B Q3-26). Firmus is a GPU neocloud (competitor), not a consumption prospect. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ],
+      "period": "2025Q1"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter_ex_firmus",
+      "region": "AU",
+      "value": 410,
+      "low": 300,
+      "high": 520,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q2: same as ai_funding_usd_m_by_quarter minus Firmus rounds (A$330M Q3-25, A$500M Q4-25, A$725M Q2-26, US$2B Q3-26). Firmus is a GPU neocloud (competitor), not a consumption prospect. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ],
+      "period": "2025Q2"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter_ex_firmus",
+      "region": "AU",
+      "value": 240,
+      "low": 170,
+      "high": 320,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q3: same as ai_funding_usd_m_by_quarter minus Firmus rounds (A$330M Q3-25, A$500M Q4-25, A$725M Q2-26, US$2B Q3-26). Firmus is a GPU neocloud (competitor), not a consumption prospect. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ],
+      "period": "2025Q3"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter_ex_firmus",
+      "region": "AU",
+      "value": 425,
+      "low": 300,
+      "high": 550,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q4: same as ai_funding_usd_m_by_quarter minus Firmus rounds (A$330M Q3-25, A$500M Q4-25, A$725M Q2-26, US$2B Q3-26). Firmus is a GPU neocloud (competitor), not a consumption prospect. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ],
+      "period": "2025Q4"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter_ex_firmus",
+      "region": "AU",
+      "value": 770,
+      "low": 620,
+      "high": 900,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2026Q1: same as ai_funding_usd_m_by_quarter minus Firmus rounds (A$330M Q3-25, A$500M Q4-25, A$725M Q2-26, US$2B Q3-26). Firmus is a GPU neocloud (competitor), not a consumption prospect. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ],
+      "period": "2026Q1"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter_ex_firmus",
+      "region": "AU",
+      "value": 370,
+      "low": 300,
+      "high": 450,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2026Q2: same as ai_funding_usd_m_by_quarter minus Firmus rounds (A$330M Q3-25, A$500M Q4-25, A$725M Q2-26, US$2B Q3-26). Firmus is a GPU neocloud (competitor), not a consumption prospect. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ],
+      "period": "2026Q2"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter_ex_firmus",
+      "region": "AU",
+      "value": 370,
+      "low": 250,
+      "high": 450,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2026Q3: same as ai_funding_usd_m_by_quarter minus Firmus rounds (A$330M Q3-25, A$500M Q4-25, A$725M Q2-26, US$2B Q3-26). Firmus is a GPU neocloud (competitor), not a consumption prospect. FX: AUD/USD 0.64 (2025), 0.67 (H1-2026), 0.70 (Q3-2026, implied by Firmus US$2B=A$2.85B).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ],
+      "period": "2026Q3"
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "AU",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "deals",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2024Q4: Not retrieved. Venture deals only, excl. accelerator rounds.",
+      "sources": [
+        "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/",
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2024Q4"
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "AU",
+      "value": 62,
+      "low": 55,
+      "high": 70,
+      "unit": "deals",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "2025Q1: 100 deals x 62% referencing AI [3]. Venture deals only, excl. accelerator rounds.",
+      "sources": [
+        "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/",
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2025Q1"
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "AU",
+      "value": 50,
+      "low": 40,
+      "high": 60,
+      "unit": "deals",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q2: Residual of 2025 AI-in-stack deals (214) after Q1 and Q3 estimates, split evenly with Q4. Venture deals only, excl. accelerator rounds.",
+      "sources": [
+        "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/",
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2025Q2"
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "AU",
+      "value": 51,
+      "low": 40,
+      "high": 60,
+      "unit": "deals",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q3: 85 venture deals x ~60% AI share. Venture deals only, excl. accelerator rounds.",
+      "sources": [
+        "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/",
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2025Q3"
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "AU",
+      "value": 51,
+      "low": 40,
+      "high": 60,
+      "unit": "deals",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2025Q4: Residual (see Q2). Venture deals only, excl. accelerator rounds.",
+      "sources": [
+        "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/",
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2025Q4"
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "AU",
+      "value": 52,
+      "low": 45,
+      "high": 58,
+      "unit": "deals",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "2026Q1: ~81 venture deals (Q2 64 was -21% QoQ) x 64% AI deal share. Venture deals only, excl. accelerator rounds.",
+      "sources": [
+        "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/",
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2026Q1"
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "AU",
+      "value": 43,
+      "low": 40,
+      "high": 46,
+      "unit": "deals",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "2026Q2: 64 venture deals x ~2/3 AI. Venture deals only, excl. accelerator rounds.",
+      "sources": [
+        "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/",
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2026Q2"
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "AU",
+      "value": 50,
+      "low": 40,
+      "high": 58,
+      "unit": "deals",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "2026Q3: 78 venture deals x ~65% (assumed similar to H1-2026). Venture deals only, excl. accelerator rounds.",
+      "sources": [
+        "https://www.capitalbrief.com/briefing/q1-funding-rebounds-as-ai-leads-and-sovereign-risk-weighs-on-investors-minds-03a37365-bdf7-4f19-98c2-357e0bfc8454/",
+        "https://www.forbes.com.au/news/investing/australian-start-up-funding-rebounds-to-over-1-billion-across-q3/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/",
+        "https://2025.australianstartupfunding.com/"
+      ],
+      "period": "2026Q3"
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "NZ",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "USD_m",
+      "label": "FACT",
+      "confidence": "low",
+      "method": "2025H2: AI = 9% of H2-2025 NZ funding [7]; H2 total not retrieved, so value null. NZ quarterly AI capital not published. NZGCP excludes offshore-led rounds (e.g. Ivo US$55M Series B).",
+      "sources": [
+        "https://b2bnews.co.nz/?p=73884",
+        "https://www.auckland.ac.nz/en/news/2026/05/26/start-ups-need-more-support.html"
+      ],
+      "period": "2025H2"
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "NZ",
+      "value": 7,
+      "low": 7,
+      "high": 7,
+      "unit": "deals",
+      "label": "FACT",
+      "confidence": "medium",
+      "method": "2025H2 (half-year, not quarter): seven AI-related deals in NZGCP data; excludes offshore-led rounds.",
+      "sources": [
+        "https://b2bnews.co.nz/?p=73884"
+      ],
+      "period": "2025H2"
+    },
+    {
+      "param": "total_vc_usd_m_2025",
+      "region": "AU",
+      "value": 3264,
+      "low": 3200,
+      "high": 3460,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "high",
+      "method": "A$5.1B (press) to A$5.4B (report) x 0.64.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.startupdaily.net/topic/venture-capital/ai-hides-a-drop-in-startup-investments-in-2025-as-funding-rose-to-5-1-billion/"
+      ]
+    },
+    {
+      "param": "total_vc_usd_m_2025",
+      "region": "NZ",
+      "value": 437,
+      "low": 437,
+      "high": 437,
+      "unit": "USD_m",
+      "label": "ESTIMATE",
+      "confidence": "high",
+      "method": "NZ$754M x NZD/USD 0.58.",
+      "sources": [
+        "https://b2bnews.co.nz/?p=73884"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_seed",
+      "region": "AU",
+      "value": 180,
+      "low": 140,
+      "high": 230,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "AI-tagged deals Q4-24..Q3-26 ~410 (2025: 214 FACT; 2026 Q1-Q3 ~145 E; Q4-24 ~50 A) / 1.15 repeat-raise factor = ~355 distinct companies; stage mix ASSUMED from 2025 medians and Q2-26 (31 of 64 rounds < A$5M): seed incl. pre-seed ~50%, A ~25%, B ~13%, C+ ~7%, unknown ~5% (excl. accelerator).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_A",
+      "region": "AU",
+      "value": 90,
+      "low": 65,
+      "high": 115,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "AI-tagged deals Q4-24..Q3-26 ~410 (2025: 214 FACT; 2026 Q1-Q3 ~145 E; Q4-24 ~50 A) / 1.15 repeat-raise factor = ~355 distinct companies; stage mix ASSUMED from 2025 medians and Q2-26 (31 of 64 rounds < A$5M): seed incl. pre-seed ~50%, A ~25%, B ~13%, C+ ~7%, unknown ~5% (excl. accelerator).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_B",
+      "region": "AU",
+      "value": 45,
+      "low": 30,
+      "high": 60,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "AI-tagged deals Q4-24..Q3-26 ~410 (2025: 214 FACT; 2026 Q1-Q3 ~145 E; Q4-24 ~50 A) / 1.15 repeat-raise factor = ~355 distinct companies; stage mix ASSUMED from 2025 medians and Q2-26 (31 of 64 rounds < A$5M): seed incl. pre-seed ~50%, A ~25%, B ~13%, C+ ~7%, unknown ~5% (excl. accelerator).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_Cplus",
+      "region": "AU",
+      "value": 25,
+      "low": 15,
+      "high": 35,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "AI-tagged deals Q4-24..Q3-26 ~410 (2025: 214 FACT; 2026 Q1-Q3 ~145 E; Q4-24 ~50 A) / 1.15 repeat-raise factor = ~355 distinct companies; stage mix ASSUMED from 2025 medians and Q2-26 (31 of 64 rounds < A$5M): seed incl. pre-seed ~50%, A ~25%, B ~13%, C+ ~7%, unknown ~5% (excl. accelerator). Includes infra (Firmus) and health (Harrison, Heidi).",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_seed",
+      "region": "NZ",
+      "value": 14,
+      "low": 8,
+      "high": 25,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "NZ: 7 AI deals in H2-2025 (NZGCP) -> ~12-15/yr -> ~25 deals over 24m -> ~20 companies; plus offshore-led NZ-founder rounds (e.g. Ivo). Stage split assumed.",
+      "sources": [
+        "https://b2bnews.co.nz/?p=73884",
+        "https://www.auckland.ac.nz/en/news/2026/05/26/start-ups-need-more-support.html"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_A",
+      "region": "NZ",
+      "value": 4,
+      "low": 2,
+      "high": 8,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "NZ: 7 AI deals in H2-2025 (NZGCP) -> ~12-15/yr -> ~25 deals over 24m -> ~20 companies; plus offshore-led NZ-founder rounds (e.g. Ivo). Stage split assumed.",
+      "sources": [
+        "https://b2bnews.co.nz/?p=73884",
+        "https://www.adnews.com.au/news/ideally-raises-13-4-million"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_B",
+      "region": "NZ",
+      "value": 1,
+      "low": 0,
+      "high": 3,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "NZ: 7 AI deals in H2-2025 (NZGCP) -> ~12-15/yr -> ~25 deals over 24m -> ~20 companies; plus offshore-led NZ-founder rounds (e.g. Ivo). Stage split assumed. Ivo (US-based) counted.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_Cplus",
+      "region": "NZ",
+      "value": 1,
+      "low": 1,
+      "high": 2,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "NZ: 7 AI deals in H2-2025 (NZGCP) -> ~12-15/yr -> ~25 deals over 24m -> ~20 companies; plus offshore-led NZ-founder rounds (e.g. Ivo). Stage split assumed. Halter (reported Series E).",
+      "sources": []
+    },
+    {
+      "param": "ai_native_share",
+      "region": "AU",
+      "value": 0.35,
+      "low": 0.12,
+      "high": 0.55,
+      "unit": "share_of_ai_tagged_deals",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Lower bound: 'AI' sector-label deals (~25) / AI-in-stack deals (214) = 12% (2025). Upper bound: early-stage dominance of AI (81% of seed rounds cite AI in Q2-26) while later-stage AI-tagged deals are mostly AI-enabled pivots. Point estimate 35%.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/"
+      ]
+    },
+    {
+      "param": "ai_native_share",
+      "region": "NZ",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "share_of_ai_tagged_deals",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "No NZ data.",
+      "sources": []
+    },
+    {
+      "param": "ai_startups_arr_gt_1m",
+      "region": "AU",
+      "value": 60,
+      "low": 35,
+      "high": 110,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "AI-native/AI-core companies at Series A+ (~160 AI-tagged A/B/C+ companies x ~80% with >US$1M ARR x ~45% AI-native) plus a few seed-stage; excludes strategic accounts.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_10m",
+      "region": "AU",
+      "value": 15,
+      "low": 8,
+      "high": 30,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Named candidates: Heidi, Harrison.ai, Lorikeet, Relevance AI, Sphere, Dovetail (AI-enabled) plus ~B+ AI-native cohort (~45 B, ~25 C+) x ~25-35%.",
+      "sources": [
+        "https://hlth.com/insights/news/heidi-raises-340m-to-expand-clinical-ai-into-supervised-agentic-workflows",
+        "https://techcrunch.com/2025/02/11/australian-healthtech-startup-harrison-ai-scores-112m-series-c",
+        "https://www.prnewswire.com/apac/news-releases/lorikeet-raises-35-million-usd-series-a-to-deliver-ai-powered-universal-customer-concierges-able-to-solve-real-challenges-not-just-chatbots-302522834.html",
+        "https://techcrunch.com/2025/05/06/relevance-ai-raises-24m-series-b-to-help-anyone-build-teams-of-ai-agents/"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_50m",
+      "region": "AU",
+      "value": 1,
+      "low": 1,
+      "high": 3,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Heidi (~US$50M ARR Mar-2026, Sacra estimate) likely above by Dec-2026; Harrison.ai possible. Leonardo excluded (inside Canva).",
+      "sources": [
+        "https://sacra.com/c/heidi-health/"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_1m",
+      "region": "NZ",
+      "value": 8,
+      "low": 4,
+      "high": 15,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Small base; includes NZ-founded US flips (Ivo).",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/",
+        "https://b2bnews.co.nz/?p=73884"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_10m",
+      "region": "NZ",
+      "value": 2,
+      "low": 1,
+      "high": 3,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Ivo likely; Halter (AI-enabled) possible.",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_50m",
+      "region": "NZ",
+      "value": 0,
+      "low": 0,
+      "high": 1,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "No evidence of any NZ AI-native company above US$50M ARR.",
+      "sources": []
+    },
+    {
+      "param": "us_legal_hq_share_top_ai_startups",
+      "region": "AU",
+      "value": 0.3,
+      "low": 0.2,
+      "high": 0.4,
+      "unit": "share",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Anchors: Blackbird ~25% of portfolio US-HQ [39]; top-15 AU AI names with US HQ/ops HQ: Relevance AI, Sphere (likely) ~2-4 of 15; >70% of Series A attract international capital [1].",
+      "sources": [
+        "https://dealroom.co/news/145227-blackbird-closes-record-1-05b-sixth-fund-grows-cautious-on-ai/",
+        "https://2025.australianstartupfunding.com/",
+        "https://techcrunch.com/2025/05/06/relevance-ai-raises-24m-series-b-to-help-anyone-build-teams-of-ai-agents/"
+      ]
+    },
+    {
+      "param": "us_legal_hq_share_top_ai_startups",
+      "region": "NZ",
+      "value": 0.3,
+      "low": 0.15,
+      "high": 0.5,
+      "unit": "share",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tiny sample: Ivo (SF) among ~5 top NZ AI names; NZ talent historically relocates (H).",
+      "sources": [
+        "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/"
+      ]
+    },
+    {
+      "param": "startup_failure_rate_seed_to_A",
+      "region": "AU",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "No AU/NZ source found; use GLOBAL benchmark. Context: Q2-2026 had record-low 31 sub-A$5M rounds; 46% of investors saw a portfolio company shut down in 2025 [1].",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/"
+      ]
+    },
+    {
+      "param": "startup_failure_rate_seed_to_A",
+      "region": "NZ",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "No source; NZGCP shows 33 proof-of-concept deals in 2025 attracting ~5% of capital [8].",
+      "sources": [
+        "https://www.auckland.ac.nz/en/news/2026/05/26/start-ups-need-more-support.html"
+      ]
+    },
+    {
+      "param": "cloud_share_signal_startups",
+      "region": "AU",
+      "value": 0.15,
+      "low": 0.1,
+      "high": 0.25,
+      "unit": "GCP_share_of_AI_startup_cloud_spend",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "Documented signals only: Google 1 (Leonardo, the largest AU AI inference workload) + Canva Veo; AWS 0 documented in this session but structural advantages (A$20B, in-country Claude via Bedrock, Auckland region); OpenAI VC program; own/neocloud 3 (Maincode, Sovereign Australia AI, Firmus). Point value is an assumption, not a measurement.",
+      "sources": [
+        "https://www.googlecloudpresscorner.com/2025-01-13-Leonardo-AI-Selects-Google-Cloud-to-Scale-AI-Image-Generation-Amid-Booming-User-Growth",
+        "https://www.tomsguide.com/ai/googles-veo-3-video-model-is-now-live-in-canva-heres-how-to-try-it",
+        "https://www.itnews.com.au/news/aws-to-expand-data-centres-in-sydney-and-melbourne-617878",
+        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-cross-region-inference-for-claude-sonnet-4-5-and-haiku-4-5-in-japan-and-australia",
+        "https://openai.com/global-affairs/openai-for-australia/",
+        "https://ia.acs.org.au/article/2025/maincode-debuts-matilda-ai-after-ditching--sovereign--label.html",
+        "https://www.businessnewsaustralia.com/articles/sovereign-australia-ai-copyright-fund-to-train-models.html",
+        "https://www.forbes.com.au/news/entrepreneurs/firmus-absorbed-70-startup-funding-before-ipo/"
+      ]
+    },
+    {
+      "param": "cloud_share_signal_startups",
+      "region": "NZ",
+      "value": 0.1,
+      "low": 0.05,
+      "high": 0.2,
+      "unit": "GCP_share_of_AI_startup_cloud_spend",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "AWS Auckland region live and Bedrock source region; Google NZ region announced 2022 with no confirmed launch.",
+      "sources": [
+        "https://aws.amazon.com/blogs/machine-learning/run-generative-ai-inference-with-amazon-bedrock-in-asia-pacific-new-zealand/",
+        "https://www.googlecloudpresscorner.com/2022-08-09-Google-Cloud-Announces-First-Cloud-Region-in-New-Zealand"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "AU",
+      "value": 0.7,
+      "low": 0.55,
+      "high": 0.85,
+      "unit": "index_US=1",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "AU round sizes (Series A A$15-18.6M = ~US$10-13M) and talent cost 50-70% of US imply lower early-stage spend; scaled AU AI companies sell in USD to US/EU customers (Heidi, Lorikeet) so per-unit WTP converges. US benchmarks to come from GLOBAL agent.",
+      "sources": [
+        "https://2025.australianstartupfunding.com/",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-made-founding-a-startup-easier-than-ever-but-vc-data-shows-funding-is-getting-harder/",
+        "https://hlth.com/insights/news/heidi-raises-340m-to-expand-clinical-ai-into-supervised-agentic-workflows"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "NZ",
+      "value": 0.65,
+      "low": 0.5,
+      "high": 0.8,
+      "unit": "index_US=1",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "As AU, with smaller rounds (NZ$754M/166 deals in 2025) and more offshore relocation.",
+      "sources": [
+        "https://b2bnews.co.nz/?p=73884",
+        "https://www.forbes.com.au/news/entrepreneurs/ai-contract-review-firm-ivo-raises-82m-series-b/"
+      ]
+    },
+    {
+      "param": "strategic_threshold",
+      "region": "AU",
+      "value": 5,
+      "low": 5,
+      "high": 5,
+      "unit": "USD_m_annual_cloud_spend_all_providers",
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "method": "Proposed: move to strategic coverage if ANY of: annual cloud spend >=US$5M; revenue/ARR >=US$100M; publicly listed; HQ outside AU/NZ (route to that region). Above: Canva(+Leonardo), Atlassian, Xero, SafetyCulture, Employment Hero, Culture Amp, Linktree, Rokt, Immutable(verify); Airwallex -> SG. Borderline: Heidi, Harrison.ai, Halter, Ivo. Firmus excluded (competitor/partner).",
+      "sources": [
+        "https://www.businessnewsaustralia.com/articles/airwallex-props-up-australian-startup-data-in-q2-as-deal-count-falls.html",
+        "https://hlth.com/insights/news/heidi-raises-340m-to-expand-clinical-ai-into-supervised-agentic-workflows",
+        "https://sacra.com/c/heidi-health/"
+      ]
+    },
+    {
+      "param": "strategic_threshold_revenue",
+      "region": "AU",
+      "value": 100,
+      "low": 100,
+      "high": 100,
+      "unit": "USD_m_revenue_or_ARR",
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "method": "Companion revenue trigger to strategic_threshold.",
+      "sources": []
+    },
+    {
+      "param": "strategic_threshold",
+      "region": "NZ",
+      "value": 5,
+      "low": 5,
+      "high": 5,
+      "unit": "USD_m_annual_cloud_spend_all_providers",
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "method": "Same rule; above: Xero (listed). Borderline: Halter.",
+      "sources": []
+    }
+  ],
+  "gaps": [
+    "AU Q4-2024 quarterly total/deals not retrieved; AI capital share for Q2-25, Q3-25, Q4-25, Q3-26 not reported (estimated).",
+    "Cut Through quarterly figures are initial; annual report revised 2025 total to A$5.4B vs A$5.1B announced.",
+    "NZ: no quarterly AI capital; NZGCP excludes offshore-led rounds so NZ-founder AI capital is understated (e.g. Ivo).",
+    "Model and cloud choices not publicly documented for Heidi, Harrison.ai, Lorikeet, Relevance AI, Sphere.",
+    "Leads unverified: Annalise.ai, Marqo, Dovetail, Archistar, Laava, Rowan, Dragonfly, Hyperion, Tracksuit, Aider, Lightforge, Crimson; Halter 2026 round unverified.",
+    "VCs unverified: Main Sequence, Rampersand, OneVentures, Brandon, Giant Leap, Startmate, Antler, Investible, Movac, Punakaiki, Even, NRF, NZGCP Elevate; AirTree fund size conflicting.",
+    "Google NZ cloud region launch status unconfirmed (announced Aug-2022).",
+    "gov.au sites unreachable from sandbox: TGA AI review outcome, HCF certification tiers, tranche-1 ADM commencement, My Health Records s77 text not re-verified (labelled ASSUMPTION).",
+    "No source for seed-to-A failure rates or where flipped startups bill cloud; requires Google internal billing data (billing country vs founder origin).",
+    "No AU/NZ developer/AI-engineer counts found.",
+    "Nine FACT entries cite pages whose publication date could not be retrieved (pub_date null, noted as accessed 2026-12-04): Canva/Veo, Canva/Gemini, Maincode, Sovereign Australia AI, Gemini Enterprise locations, Viridian quote, Dealroom AU, Airwallex/BNA, AWS Bedrock NZ.",
+    "Microsoft 2025-26 Australian investment updates not found; CDC and Macquarie AI capacity not researched."
+  ]
+}

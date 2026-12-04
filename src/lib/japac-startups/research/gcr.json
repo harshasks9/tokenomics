@@ -1,0 +1,3115 @@
+{
+  "agent": "gcr",
+  "as_of": "2026-12-04",
+  "facts": [
+    {
+      "id": "GCR-L-001",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "Hong Kong is NOT on the official list of countries/territories where the Gemini API and Google AI Studio are available.",
+      "value": 0,
+      "unit": "available (1/0)",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Available regions for Google AI Studio and Gemini API",
+      "publisher": "Google AI for Developers",
+      "url": "https://ai.google.dev/gemini-api/docs/available-regions",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Undated page; accessed 2026-12-04"
+    },
+    {
+      "id": "GCR-L-002",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "Macau and mainland China are NOT on the Gemini API / AI Studio available-regions list.",
+      "value": 0,
+      "unit": "available (1/0)",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Available regions for Google AI Studio and Gemini API",
+      "publisher": "Google AI for Developers",
+      "url": "https://ai.google.dev/gemini-api/docs/available-regions",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Macau is coded HK here; there is no separate Macau region code; Undated page; accessed 2026-12-04"
+    },
+    {
+      "id": "GCR-L-003",
+      "region": "TW",
+      "topic": "legal",
+      "claim": "Taiwan IS on the Gemini API / AI Studio available-regions list.",
+      "value": 1,
+      "unit": "available (1/0)",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Available regions for Google AI Studio and Gemini API",
+      "publisher": "Google AI for Developers",
+      "url": "https://ai.google.dev/gemini-api/docs/available-regions",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Undated page; accessed 2026-12-04"
+    },
+    {
+      "id": "GCR-L-004",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "The Gemini API regions page tells users outside the listed countries to 'try the Gemini API in Gemini Enterprise Agent Platform' (formerly Vertex AI).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Available regions for Google AI Studio and Gemini API",
+      "publisher": "Google AI for Developers",
+      "url": "https://ai.google.dev/gemini-api/docs/available-regions",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Undated page; accessed 2026-12-04"
+    },
+    {
+      "id": "GCR-L-005",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "The consumer Gemini web app lists Hong Kong and Macau as supported (and 'Mainland China (Workspace only)'). This does not cover the API.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Where you can use the Gemini web app",
+      "publisher": "Google",
+      "url": "https://support.google.com/gemini/answer/13575153",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Accessed 2026-12-04"
+    },
+    {
+      "id": "GCR-L-006",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "Google opened the Gemini consumer app to all Hong Kong users from 16 March 2026.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Google to open Gemini to all users in Hong Kong",
+      "publisher": "Caixin Global",
+      "url": "https://www.caixinglobal.com/2026-03-17/google-to-open-gemini-to-all-users-in-hong-kong-102423987.html",
+      "pub_date": "2026-03-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-007",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "Vertex AI was rebranded Gemini Enterprise Agent Platform on 22 April 2026; all Vertex AI services are now delivered through it.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Introducing Gemini Enterprise Agent Platform",
+      "publisher": "Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform",
+      "pub_date": "2026-04-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-008",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "Agent Platform locations table: asia-east2 (Hong Kong) serves only embedding models (gemini-embedding-001, text-embedding-004/005, multilingual, multimodal). It serves no Gemini generative, Veo, Claude or MaaS model in-region.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Deployments and endpoints (Agent Platform locations)",
+      "publisher": "Google Cloud",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Last updated date on page"
+    },
+    {
+      "id": "GCR-L-009",
+      "region": "TW",
+      "topic": "legal",
+      "claim": "Agent Platform locations table: asia-east1 (Taiwan) serves only embedding models. It serves no Gemini generative, Claude or MaaS model in-region.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Deployments and endpoints (Agent Platform locations)",
+      "publisher": "Google Cloud",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Last updated date on page"
+    },
+    {
+      "id": "GCR-L-010",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "The nearest regional Gemini endpoints are Tokyo (asia-northeast1: Gemini 3.8 Flash, 3.5 Flash, 2.5 Pro/Flash; Claude Haiku/Sonnet/Opus 5.5) and Singapore (Gemini 4 Argon, 3.5 Flash, 2.5 Flash). Current models are on the global endpoint, which gives no control over the processing region.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Deployments and endpoints (Agent Platform locations)",
+      "publisher": "Google Cloud",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Last updated date on page"
+    },
+    {
+      "id": "GCR-L-011",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "Google Cloud Service Specific Terms (modified 2026-11-24) contain no restriction on Gemini by customer location and no mention of China, Hong Kong, Macau or Taiwan.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google Cloud Service Specific Terms",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/terms/service-terms",
+      "pub_date": "2026-11-24",
+      "stale": false,
+      "note": "Last modified date"
+    },
+    {
+      "id": "GCR-L-012",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "The Service Specific Terms require customers to use Anthropic models in compliance with Anthropic's Usage Policy and Supported Regions Policy, and OpenAI models in compliance with OpenAI's supported-countries policy.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google Cloud Service Specific Terms",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/terms/service-terms",
+      "pub_date": "2026-11-24",
+      "stale": false,
+      "note": "Last modified date"
+    },
+    {
+      "id": "GCR-L-013",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "Gemini on Agent Platform (Vertex) appears sellable to HK-located customers. There is no published customer-location restriction, Google has an HK region, and Google's own Gemini API page redirects users in unlisted regions to Agent Platform.",
+      "value": 1,
+      "unit": "available (1/0)",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "source_title": "Available regions for Google AI Studio and Gemini API",
+      "publisher": "Google AI for Developers",
+      "url": "https://ai.google.dev/gemini-api/docs/available-regions",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Inference from [1][4][6]; Google product/legal should confirm in writing; Undated page; accessed 2026-12-04"
+    },
+    {
+      "id": "GCR-L-014",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "Google Cloud ToS (modified 2026-11-18) publish no country list. They prohibit use that breaches Export Control Laws (EAR, OFAC sanctions, ITAR), allow termination for such breaches, and require Google's prior written approval for cryptocurrency mining.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google Cloud Terms of Service",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/terms",
+      "pub_date": "2026-11-18",
+      "stale": false,
+      "note": "Last modified date"
+    },
+    {
+      "id": "GCR-L-015",
+      "region": "CN-GG",
+      "topic": "legal",
+      "claim": "No public Google or Google Cloud policy restricting sales to PRC-owned or PRC-controlled entities outside mainland China was found.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Google Cloud Terms of Service",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/terms",
+      "pub_date": "2026-11-18",
+      "stale": false,
+      "note": "Absence-of-evidence finding after checking the ToS, Service Specific Terms and a targeted web search; Last modified date"
+    },
+    {
+      "id": "GCR-L-016",
+      "region": "CN-GG",
+      "topic": "legal",
+      "claim": "The FT, via Invezz, reported that Google and OpenAI confirmed supplying AI services legally to Singapore-based subsidiaries of Alibaba, Baidu and Tencent.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "OpenAI and Google AI model access for Chinese firms sparks policy debate (citing FT)",
+      "publisher": "Invezz",
+      "url": "https://invezz.com/news/2026/07/10/openai-and-google-ai-model-access-for-chinese-firms-sparks-policy-debate/",
+      "pub_date": "2026-07-10",
+      "stale": false,
+      "note": "Secondary; page returned 403 on fetch, claim taken from search snippet"
+    },
+    {
+      "id": "GCR-L-017",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "Anthropic Supported Regions Policy (effective 2026-11-12): Hong Kong, Macau and China are unsupported, including via cloud platforms and resellers. Excluded uses: persons physically located there; entities incorporated or HQ'd there; entities majority-owned or controlled, directly or indirectly, by persons or entities there.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Supported Regions Policy",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/legal/supported-regions",
+      "pub_date": "2026-11-12",
+      "stale": false,
+      "note": "Effective date"
+    },
+    {
+      "id": "GCR-L-018",
+      "region": "TW",
+      "topic": "legal",
+      "claim": "Anthropic Supported Regions Policy lists Taiwan as supported.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Supported Regions Policy",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/legal/supported-regions",
+      "pub_date": "2026-11-12",
+      "stale": false,
+      "note": "Effective date"
+    },
+    {
+      "id": "GCR-L-019",
+      "region": "CN-GG",
+      "topic": "legal",
+      "claim": "Anthropic's 4 Sep 2025 update prohibits entities more than 50% owned, directly or indirectly, by companies HQ'd in unsupported regions such as China, wherever those entities operate.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Updating restrictions of sales to unsupported regions",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions",
+      "pub_date": "2025-09-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-020",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "OpenAI's supported list for ChatGPT and the API excludes Hong Kong, Macau and China and includes Taiwan. Accessing or offering access outside the list may lead to account blocking.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "ChatGPT and OpenAI API supported countries and territories",
+      "publisher": "OpenAI",
+      "url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Page says updated 3 days before access"
+    },
+    {
+      "id": "GCR-L-021",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "Azure OpenAI: Hong Kong is not a supported deployment region; HK organisations can deploy in nearby regions such as East Asia or Southeast Asia (community answer on Microsoft Q&A).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Providing solution in Hong Kong using OpenAI foundation model",
+      "publisher": "Microsoft Q&A",
+      "url": "https://learn.microsoft.com/en-gb/answers/questions/5813396/providing-solution-in-hong-kong-using-openai-found",
+      "pub_date": "2026-03-09",
+      "stale": false,
+      "note": "Community answer, not official documentation"
+    },
+    {
+      "id": "GCR-L-022",
+      "region": "TW",
+      "topic": "legal",
+      "claim": "Amazon Bedrock launched in the Asia Pacific (Taipei) region in September 2025.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Amazon Bedrock now available in the Asia Pacific (Thailand, Malaysia, and Taipei) Regions",
+      "publisher": "AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/09/amazon-bedrock-thailand-malaysia-taipei-regions/",
+      "pub_date": "2025-09-01",
+      "stale": false,
+      "note": "Day not verified"
+    },
+    {
+      "id": "GCR-L-023",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "No Amazon Bedrock availability was found for the Hong Kong region (ap-east-1). One Bedrock model table marks ap-east-1 as not supported for all inference options.",
+      "value": null,
+      "unit": null,
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "source_title": "Regional availability by models - Amazon Bedrock",
+      "publisher": "AWS",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Accessed; via search snippet"
+    },
+    {
+      "id": "GCR-L-024",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "New EAR §744.24 (IFR, effective 2026-11-19): a licence is required to export, reexport or transfer advanced AI chips (3A090, 4A090, .z items) to a data centre anywhere that provides access to more than 12,000,000 aggregate TPP (one data centre or linked data centres) to or for companies HQ'd in China/D:5 or Macau, or whose ultimate parent is HQ'd there.",
+      "value": 12000000,
+      "unit": "aggregate TPP",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-L-025",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "§744.24 diligence: exporters must obtain the foreign data centre's KYC on direct or indirect ownership or control by D:5/Macau persons. A refusal is a red flag. BIS says the aim is that companies 'cannot circumvent new controls through corporate restructurings or spinoffs'.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-L-026",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "Data centres already supplying significant compute to D:5/Macau-HQ'd companies must obtain a licence within 90 days of 2026-11-19 (about 2027-02-17). The commercial-recommender exemption explicitly excludes generative AI. Comments close 2027-01-19.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-L-027",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "The 2026-11-19 IFR clarifies §744.23(a)(3): 'for an entity' HQ'd in D:5/Macau covers a purchaser and the exclusive or primary (>50% of total compute) remote end user of a data centre.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-L-028",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "The same IFR adds a licence requirement for advanced chips to Indonesia, Malaysia, Singapore, Thailand and Brazil, with an exemption for consignees HQ'd in the US (or with a US ultimate parent) that meet the new §743.10 reporting.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-L-029",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "The 2026-11-19 IFR formally rescinds the AI Diffusion Rule (published 2025-01-15; rescission announced May 2025) and removes the AI model-weights control ECCN 4E091 and its foreign direct product rule.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-L-030",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "Hong Kong has not been a separate destination under the EAR since 2020; it is treated as China, which is in Country Group D:5. HK-HQ'd companies therefore fall within §744.23/744.24.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Removal of Hong Kong as a Separate Destination Under the Export Administration Regulations",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2020/12/23/2020-28101/removal-of-hong-kong-as-a-separate-destination-under-the-export-administration-regulations",
+      "pub_date": "2020-12-23",
+      "stale": true,
+      "note": "Applying this to §744.24 should be confirmed by counsel; Stale but still in force"
+    },
+    {
+      "id": "GCR-L-031",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "12M aggregate TPP is roughly 760 H100-equivalents (about 15.8k TPP each) or about 330 B200-class chips (about 36k TPP each).",
+      "value": 760,
+      "unit": "H100-equivalents",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Method: 12,000,000 / 15,832 TPP per H100; TPP values from public spec sheets, not from the IFR; Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-L-032",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "Open questions for counsel on §744.24: (i) does per-token Gemini or MaaS API use count as 'access' to compute? (ii) are US-located data centres outside scope? (iii) how are Cayman, Singapore or US holdcos with PRC operating control treated under the ultimate-parent test?",
+      "value": null,
+      "unit": null,
+      "label": "HYPOTHESIS",
+      "confidence": "low",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-L-033",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "BIS Affiliates Rule (50% ownership by Entity-Listed parties) IFR was published 2025-09-30.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Expansion of End-User Controls To Cover Affiliates of Certain Listed Entities",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2025/09/30/2025-19001/expansion-of-end-user-controls-to-cover-affiliates-of-certain-listed-entities",
+      "pub_date": "2025-09-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-034",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "The Affiliates Rule was suspended for one year, to end 2026-11-09.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "One Year Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2025/11/12/2025-19846/one-year-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed-entities",
+      "pub_date": "2025-11-12",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-035",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "BIS extended the Affiliates Rule suspension through 2027-01-10 (final rule of 2026-11-09).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed",
+      "pub_date": "2026-11-09",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-036",
+      "region": "CN-GG",
+      "topic": "legal",
+      "claim": "BIS moved licence review for exports of Nvidia H200-class chips to China and Macau from presumption of denial to case-by-case (2026-01-15).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Revision to License Review Policy for Advanced Computing Commodities",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/01/15/2026-00789/revision-to-license-review-policy-for-advanced-computing-commodities",
+      "pub_date": "2026-01-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-037",
+      "region": "CN-GG",
+      "topic": "legal",
+      "claim": "Zhipu (and related entities) was added to the Entity List on 2025-01-16.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Addition of Entities to and Revision of Entry on the Entity List (incl. Zhipu)",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2025/01/16/2025-00704/addition-of-entities-to-and-revision-of-entry-on-the-entity-list",
+      "pub_date": "2025-01-16",
+      "stale": true,
+      "note": "Stale but in force"
+    },
+    {
+      "id": "GCR-L-038",
+      "region": "CN-GG",
+      "topic": "legal",
+      "claim": "The Beijing Academy of Artificial Intelligence (BAAI) was added to the Entity List on 2025-03-28.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Additions to the Entity List (incl. Beijing Academy of Artificial Intelligence)",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2025/03/28/2025-05427/additions-to-the-entity-list",
+      "pub_date": "2025-03-28",
+      "stale": true,
+      "note": "Stale but in force"
+    },
+    {
+      "id": "GCR-L-039",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "Google Model Garden offers Zhipu's GLM 5.2 and DeepSeek V4.1 Flash as MaaS on the global endpoint. Whether any commercial flow with an Entity-Listed party exists needs counsel review.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Deployments and endpoints (Agent Platform locations)",
+      "publisher": "Google Cloud",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "The counsel-review part is a HYPOTHESIS; Last updated date on page"
+    },
+    {
+      "id": "GCR-L-040",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "No final Commerce IaaS KYC rule (EO 13984; proposed January 2024) was found in the Federal Register as of 2026-12-04.",
+      "value": null,
+      "unit": null,
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Based on a Federal Register API search; absence-of-evidence finding; Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-L-041",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "The US Outbound Investment Security Program (31 CFR 850, effective 2025-01-02) names the PRC including Hong Kong and Macau as the country of concern. AI is one of the covered sectors.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Outbound Investment Security Program",
+      "publisher": "US Treasury",
+      "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Accessed 2026-12-04"
+    },
+    {
+      "id": "GCR-L-042",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "OISP AI thresholds: prohibited if a covered foreign person develops AI trained with more than 1e25 operations (1e24 using primarily biological sequence data) or for military or mass-surveillance end uses. Notifiable above 1e23 operations or for certain end uses.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "31 CFR 850.217 and 850.224",
+      "publisher": "eCFR",
+      "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-VIII/part-850",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Point-in-time text as of 2026-12-01"
+    },
+    {
+      "id": "GCR-L-043",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "The COINS Act was enacted on 2025-12-18 in the FY2026 NDAA. Treasury issued an NPRM on 2026-10-22 covering semiconductors, AI ('super intelligence systems'), quantum, HPC, hypersonics and, added by Treasury, biotech.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Treasury Issues Proposed Rule to Implement Comprehensive Outbound Investment National Security Act (sb0667)",
+      "publisher": "US Treasury",
+      "url": "https://home.treasury.gov/news/press-releases/sb0667",
+      "pub_date": "2026-10-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-044",
+      "region": "GLOBAL",
+      "topic": "legal",
+      "claim": "DOJ data-security rule (EO 14117) restricts certain US bulk sensitive-data transactions with countries of concern including China, HK and Macau.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Preventing Access to U.S. Sensitive Personal Data and Government-Related Data by Countries of Concern or Covered Persons",
+      "publisher": "DOJ / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2025/01/08/2024-31486/preventing-access-to-us-sensitive-personal-data-and-government-related-data-by-countries-of-concern",
+      "pub_date": "2025-01-08",
+      "stale": true,
+      "note": "Stale"
+    },
+    {
+      "id": "GCR-L-045",
+      "region": "TW",
+      "topic": "legal",
+      "claim": "Taiwan's Artificial Intelligence Basic Act was announced 2026-01-14 (NSTC competent authority). It is principle-based and has no direct penalties. Art. 17 asks for liability and relief mechanisms for high-risk AI; Art. 18 gives 2 years to align laws.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Artificial Intelligence Basic Act (pcode H0160093)",
+      "publisher": "Taiwan Ministry of Justice Laws & Regulations Database",
+      "url": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=H0160093",
+      "pub_date": "2026-01-14",
+      "stale": false,
+      "note": "Announced date"
+    },
+    {
+      "id": "GCR-L-046",
+      "region": "TW",
+      "topic": "legal",
+      "claim": "Taiwan PDPA amendments were promulgated 2025-11-11. They create an independent Personal Data Protection Commission and mandatory breach reporting. The effective date is set by the Executive Yuan.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Taiwan Passes Major Amendments to the Personal Data Protection Act",
+      "publisher": "Jones Day",
+      "url": "https://www.jonesday.com/en/insights/2025/12/taiwan-passes-major-amendments-to-the-personal-data-protection-act",
+      "pub_date": "2025-12-01",
+      "stale": false,
+      "note": "Secondary (law firm); day approximate"
+    },
+    {
+      "id": "GCR-L-047",
+      "region": "TW",
+      "topic": "legal",
+      "claim": "On 2025-11-16 Taiwan's NSB flagged security risks in five China-made GenAI apps (DeepSeek, Doubao, Yiyan, Tongyi/Qwen, Yuanbao) and urged the public not to download them. A government-wide ban for agencies was reported on 2025-11-20.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "NSB warns of risks in China-made generative AI models",
+      "publisher": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/cross-strait/202511160005",
+      "pub_date": "2025-11-16",
+      "stale": false,
+      "note": "Secondary news"
+    },
+    {
+      "id": "GCR-L-048",
+      "region": "TW",
+      "topic": "legal",
+      "claim": "Taiwan's Executive Yuan banned DeepSeek in government agencies in early 2025.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "DeepSeek banned in government agencies",
+      "publisher": "Taipei Times",
+      "url": "https://taipeitimes.com/News/taiwan/archives/2025/03/13/2003833354",
+      "pub_date": "2025-03-13",
+      "stale": true,
+      "note": "Stale; secondary"
+    },
+    {
+      "id": "GCR-L-049",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "On 2026-05-19 Hong Kong's PCPD completed compliance checks on AI use at 60 organisations, against its 2024 AI Model Framework and its 2025 GenAI employee checklist. This is guidance, not statute.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Compliance checks on 60 organisations regarding use of AI",
+      "publisher": "PCPD",
+      "url": "https://www.pcpd.org.hk/english/news_events/media_statements/press_20260519.html",
+      "pub_date": "2026-05-19",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-050",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "HKMA, SFC, IA and MPFA launched GenA.I. Sandbox++ on 2026-03-05.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Regulators launch GenA.I. Sandbox++",
+      "publisher": "HKMA",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/03/20260305-3",
+      "pub_date": "2026-03-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-051",
+      "region": "HK",
+      "topic": "legal",
+      "claim": "Sandbox++ first cohort (2026-08-27): 36 use cases, 30 financial institutions, 27 technology partners, with an agentic-AI focus.",
+      "value": 36,
+      "unit": "use cases",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "First cohort of GenA.I. Sandbox++",
+      "publisher": "HKMA",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/08/20260827-3/",
+      "pub_date": "2026-08-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-L-052",
+      "region": "CN-GG",
+      "topic": "legal",
+      "claim": "For the L2 layer, treat AI companions, face/video generation with deepfake/NCII risk, digital assets (legal in HK under licensing but higher AML and reputational risk), gambling-adjacent gaming and crypto mining (needs Google approval) as trust-and-safety verticals.",
+      "value": null,
+      "unit": null,
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "source_title": "Google Cloud Service Specific Terms",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/terms/service-terms",
+      "pub_date": "2026-11-24",
+      "stale": false,
+      "note": "Policy choice for the model, not a legal bar; Last modified date"
+    },
+    {
+      "id": "GCR-M-001",
+      "region": "TW",
+      "topic": "funding",
+      "claim": "Taiwan: 601 AI-related deals from 2015 to Q2 2025 worth US$2.12B, about 11% of total startup funding.",
+      "value": 2120,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Findit research library (Taiwan startup and AI investment)",
+      "publisher": "Findit / National Development Council",
+      "url": "https://findit.org.tw/en/Res",
+      "pub_date": "2025-07-01",
+      "stale": false,
+      "note": "Taken from a search summary; the Findit page returned 503 on direct fetch; H1-2025 report; date approximate; page returned 503 on direct fetch"
+    },
+    {
+      "id": "GCR-M-002",
+      "region": "TW",
+      "topic": "funding",
+      "claim": "Taiwan 2024: 75 early-stage AI deals, about US$284M. Total 2024 startup investment US$3.34B.",
+      "value": 284,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Findit research library (Taiwan startup and AI investment)",
+      "publisher": "Findit / National Development Council",
+      "url": "https://findit.org.tw/en/Res",
+      "pub_date": "2025-07-01",
+      "stale": false,
+      "note": "H1-2025 report; date approximate; page returned 503 on direct fetch"
+    },
+    {
+      "id": "GCR-M-003",
+      "region": "HK",
+      "topic": "funding",
+      "claim": "Tracxn counts 257 AI companies in HK, 75 of them funded, with US$3.19B lifetime funding and about US$220M raised in 2026 to October.",
+      "value": 257,
+      "unit": "companies",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Artificial Intelligence in Hong Kong, China",
+      "publisher": "Tracxn",
+      "url": "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ",
+      "pub_date": "2026-10-31",
+      "stale": false,
+      "note": "Tracxn coverage appears incomplete; Oct 2026 data per search snippet"
+    },
+    {
+      "id": "GCR-M-004",
+      "region": "HK",
+      "topic": "funding",
+      "claim": "Zhipu listed in HK on 2026-01-08 (about HK$4.35B raised). MiniMax listed on 2026-01-09 (about HK$4.82B).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Zhipu and MiniMax's IPOs on the Hong Kong Stock Exchange",
+      "publisher": "36Kr",
+      "url": "https://eu.36kr.com/en/p/3631042586395657",
+      "pub_date": "2026-01-10",
+      "stale": false,
+      "note": "Day approximate"
+    },
+    {
+      "id": "GCR-M-005",
+      "region": "HK",
+      "topic": "funding",
+      "claim": "Insilico Medicine listed on HKEX on 2025-12-30, raising about HK$2.28B, Hong Kong's largest biotech IPO of 2025.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Insilico Medicine Announces HK$2.28 Billion IPO",
+      "publisher": "Cooley",
+      "url": "https://www.cooley.com/news/coverage/2025/2025-12-30-insilico-medicine-announces-hk$2-28-billion-ipo",
+      "pub_date": "2025-12-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-006",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "MiniMax 2025 revenue was US$79.0M (+159%), with more than 73% from overseas.",
+      "value": 79.0,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "MiniMax Heads to Shanghai After 400% Hong Kong Surge",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/international/2026/06/01/minimax-heads-to-shanghai-after-400-percent-hong-kong-surge",
+      "pub_date": "2026-06-01",
+      "stale": false,
+      "note": "Secondary"
+    },
+    {
+      "id": "GCR-M-007",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "MiniMax shares fell below the HK$165 IPO price in October 2026.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "MiniMax Breaks IPO Price Nine Months After Listing",
+      "publisher": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/6c60bbbc-0606-4df4-804a-042744506198",
+      "pub_date": "2026-10-22",
+      "stale": false,
+      "note": "Secondary"
+    },
+    {
+      "id": "GCR-M-008",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "Meta announced the acquisition of Manus (Butterfly Effect; HQ moved to Singapore in 2025) in December 2025, reportedly for more than $2B.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Meta just bought Manus",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2025/12/29/meta-just-bought-manus-an-ai-startup-everyone-has-been-talking-about",
+      "pub_date": "2025-12-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-009",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "China ordered Meta to scrap the Manus acquisition on 2026-04-27.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "China blocks Meta's acquisition of AI agent developer Manus",
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/04/27/china-blocks-metas-acquisition-ai-agent-developer-manus/",
+      "pub_date": "2026-04-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-010",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "After the block, Manus founders repurchased shares, Tencent became the largest shareholder, and Manus resumed independent operation on 2026-09-01. Manus ARR was reported at $400M in June 2026.",
+      "value": 400,
+      "unit": "USD m ARR",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Top 15 Rising Chinese AI Stars Going Global",
+      "publisher": "36Kr / TideAI",
+      "url": "https://eu.36kr.com/en/p/3967780055308167",
+      "pub_date": "2026-09-04",
+      "stale": false,
+      "note": "Secondary; company figures mostly self-reported"
+    },
+    {
+      "id": "GCR-M-011",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "Genspark (Silicon Valley; Chinese founders) reached about $250M ARR by mid-2026 and raised a $645M Series B ($2.6B post-money).",
+      "value": 250,
+      "unit": "USD m ARR",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Top 15 Rising Chinese AI Stars Going Global",
+      "publisher": "36Kr / TideAI",
+      "url": "https://eu.36kr.com/en/p/3967780055308167",
+      "pub_date": "2026-09-04",
+      "stale": false,
+      "note": "Secondary; company figures mostly self-reported"
+    },
+    {
+      "id": "GCR-M-012",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "PixVerse ARR was above $40M at end-2025; it raised a $300M Series C in March 2026.",
+      "value": 40,
+      "unit": "USD m ARR",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Top 15 Rising Chinese AI Stars Going Global",
+      "publisher": "36Kr / TideAI",
+      "url": "https://eu.36kr.com/en/p/3967780055308167",
+      "pub_date": "2026-09-04",
+      "stale": false,
+      "note": "Secondary; company figures mostly self-reported"
+    },
+    {
+      "id": "GCR-M-013",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "Meshy ARR is about $60M at 85% gross margin, which implies compute/COGS of 15% or less of revenue.",
+      "value": 60,
+      "unit": "USD m ARR",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Top 15 Rising Chinese AI Stars Going Global",
+      "publisher": "36Kr / TideAI",
+      "url": "https://eu.36kr.com/en/p/3967780055308167",
+      "pub_date": "2026-09-04",
+      "stale": false,
+      "note": "Secondary; company figures mostly self-reported"
+    },
+    {
+      "id": "GCR-M-014",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "Plaud is HQ'd in San Francisco (Delaware) and opened an APAC HQ in Singapore in September 2026, committing at least S$20M.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Plaud opens Asia Pacific headquarters in Singapore",
+      "publisher": "EDB Singapore",
+      "url": "https://www.edb.gov.sg/en/news-and-insights/plaud-opens-asia-pacific-headquarters-in-singapore-doubles-investment-to-sgd20m",
+      "pub_date": "2026-09-01",
+      "stale": false,
+      "note": "Day approximate"
+    },
+    {
+      "id": "GCR-M-015",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "Plaud ARR was reported above $250M (Bloomberg, via the SOTA2 aggregator).",
+      "value": 250,
+      "unit": "USD m ARR",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Top 30 consumer AI companies by revenue (2026)",
+      "publisher": "SOTA2",
+      "url": "https://www.sota2.com/top/ai-b2c",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Accessed; aggregator citing Bloomberg"
+    },
+    {
+      "id": "GCR-M-016",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "HeyGen is estimated at about $200M ARR (third-party ranking).",
+      "value": 200,
+      "unit": "USD m ARR",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "The Global AI Company Revenue Ranking Is Updated",
+      "publisher": "Unique Research",
+      "url": "https://uniqueresearch.substack.com/p/the-global-ai-company-revenue-ranking",
+      "pub_date": "2026-11-01",
+      "stale": false,
+      "note": "Date approximate; third-party estimates"
+    },
+    {
+      "id": "GCR-M-017",
+      "region": "GLOBAL",
+      "topic": "competition",
+      "claim": "In 2026 snapshots, Chinese models accounted for about 51-61% of OpenRouter tokens (April-May 2026).",
+      "value": 0.61,
+      "unit": "share of tokens",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Chinese AI models hit 61% market share on OpenRouter",
+      "publisher": "Dataconomy",
+      "url": "https://dataconomy.com/2026/02/25/chinese-ai-models-hit-61-market-share-on-openrouter/",
+      "pub_date": "2026-02-25",
+      "stale": false,
+      "note": "Secondary"
+    },
+    {
+      "id": "GCR-M-018",
+      "region": "GLOBAL",
+      "topic": "competition",
+      "claim": "On the Vercel AI gateway (June 2026), open-weight models were about 29% of tokens but under 4% of spend. Token share therefore overstates the dollar opportunity.",
+      "value": 0.04,
+      "unit": "share of spend",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Chinese open-weight won token volume, not dollars",
+      "publisher": "Level Up Coding",
+      "url": "https://levelup.gitconnected.com/chinese-open-weight-won-token-volume-not-dollars-token-share-in-2026-20cd0fc073e5",
+      "pub_date": "2026-09-15",
+      "stale": false,
+      "note": "Date approximate; blog"
+    },
+    {
+      "id": "GCR-M-019",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "Alibaba's AI cloud and compute revenue grew about 45% year on year (August 2026 report). Alibaba Cloud had 29 regions and 92 availability zones at end-2025.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Alibaba quarterly results (AI cloud +45% YoY)",
+      "publisher": "Alibaba Group",
+      "url": "https://www.alibabagroup.com/document-2027233133950140416",
+      "pub_date": "2026-08-20",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-020",
+      "region": "CN-GG",
+      "topic": "competition",
+      "claim": "Chinese hyperscalers abroad are D:5-HQ'd and already need licences for advanced US chips anywhere. This limits their overseas GPU capacity and favours US clouds for compute-heavy going-global workloads, now subject to §744.24 for PRC-HQ'd customers.",
+      "value": null,
+      "unit": null,
+      "label": "HYPOTHESIS",
+      "confidence": "medium",
+      "source_title": "Addressing Remote Access to Advanced Semiconductors (IFR), 91 FR 74970",
+      "publisher": "BIS / Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "pub_date": "2026-11-19",
+      "stale": false,
+      "note": "Full text read via https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+    },
+    {
+      "id": "GCR-M-021",
+      "region": "HK",
+      "topic": "competition",
+      "claim": "Hong Kong users and firms without access to Claude or OpenAI rely on Chinese models (DeepSeek, Qwen, Kimi, GLM, MiniMax), which work in HK without restriction.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "The Hong Kong AI Wall (November 2026)",
+      "publisher": "Hong Kong AI Podcast",
+      "url": "https://hongkongaipodcast.com/blog/hk-ai-wall-november-2026",
+      "pub_date": "2026-11-17",
+      "stale": false,
+      "note": "Secondary blog"
+    },
+    {
+      "id": "GCR-M-022",
+      "region": "HK",
+      "topic": "gov-program",
+      "claim": "Cyberport's AI Supercomputing Centre has been deployed since December 2024, delivers 3,000 PFLOPS and averages about 80% utilisation.",
+      "value": 3000,
+      "unit": "PFLOPS",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Supercomputing sparks AI innovation",
+      "publisher": "news.gov.hk (HKSAR Government)",
+      "url": "https://www.news.gov.hk/eng/2026/01/20260102/20260102_152131_799.html",
+      "pub_date": "2026-01-02",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-023",
+      "region": "HK",
+      "topic": "gov-program",
+      "claim": "The HK$3B AI Subsidy Scheme had approved about 30 R&D projects (LLMs, new materials, biomedicine) by Budget 2026.",
+      "value": 30,
+      "unit": "projects",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "2026-27 Budget, section on AI",
+      "publisher": "HKSAR Government",
+      "url": "https://www.budget.gov.hk/2026/eng/budget07.html",
+      "pub_date": "2026-02-25",
+      "stale": false,
+      "note": "Day approximate"
+    },
+    {
+      "id": "GCR-M-024",
+      "region": "TW",
+      "topic": "gov-program",
+      "claim": "Taiwan opened the NCHC sovereign-AI cloud computing centre on 2025-12-12.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Taiwan opens new cloud centre to bolster sovereign AI effort",
+      "publisher": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2025/12/12/taiwan-opens-new-cloud-centre-to-bolster-039sovereign-ai039-effort",
+      "pub_date": "2025-12-12",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-025",
+      "region": "TW",
+      "topic": "gov-program",
+      "claim": "Taiwan's Cabinet plans more than NT$40B (about US$1.26B) next year for 10 major AI projects.",
+      "value": 1260,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Cabinet earmarks NT$40bn+ for 10 major AI projects",
+      "publisher": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/09/01/2003863468",
+      "pub_date": "2026-09-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-026",
+      "region": "TW",
+      "topic": "google-position",
+      "claim": "Google opened its largest AI-infrastructure hardware engineering centre outside the US in Taipei (Shilin) on 2025-11-20. It has hundreds of staff and links to the Changhua data centre (2013).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Taipei engineering hub",
+      "publisher": "Google (blog.google)",
+      "url": "https://blog.google/around-the-globe/google-asia/taipei-engineering-hub/",
+      "pub_date": "2025-11-20",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-027",
+      "region": "TW",
+      "topic": "google-position",
+      "claim": "In September 2026 Google said it would expand its Taiwan office space by 60%.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Google to expand Taiwan office space by 60%",
+      "publisher": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/business/202609020013",
+      "pub_date": "2026-09-02",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-028",
+      "region": "TW",
+      "topic": "google-position",
+      "claim": "Named Google Cloud/Gemini customers in Taiwan: momo (product understanding, search, content), Trend Micro (anti-fraud on Agent Platform; 35% lower inference latency, about 30% lower monthly infra cost) and Wavenet. Startup offer: up to US$350K credits; goal of bringing 100+ startups onto Agent Platform.",
+      "value": 350,
+      "unit": "USD k credits",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google Cloud Day Taipei recap",
+      "publisher": "Google Taiwan Blog",
+      "url": "https://blog.google/intl/zh-tw/products/cloud/google-cloud-day-taipei/",
+      "pub_date": "2026-07-09",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GCR-M-029",
+      "region": "TW",
+      "topic": "google-position",
+      "claim": "iKala (Taipei) says it was Google Cloud Partner of the Year 2025.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "iKala company website",
+      "publisher": "iKala",
+      "url": "https://ikala.ai/",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Accessed 2026-12-04; self-reported"
+    },
+    {
+      "id": "GCR-M-030",
+      "region": "HK",
+      "topic": "program",
+      "claim": "HKIC manages about US$8B (HK$62B) and targets fintech, aerospace and AI.",
+      "value": 8000,
+      "unit": "USD m AUM",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Hong Kong's $8B Wealth Fund Targets Fintech, AI for Strategic Growth",
+      "publisher": "Crowdfund Insider",
+      "url": "https://www.crowdfundinsider.com/2026/02/259175-hong-kongs-8b-wealth-fund-targets-fintech-ai-for-strategic-growth/",
+      "pub_date": "2026-02-01",
+      "stale": false,
+      "note": "Day approximate"
+    },
+    {
+      "id": "GCR-M-031",
+      "region": "HK",
+      "topic": "program",
+      "claim": "HKIC partners with BAAI (on the Entity List since March 2025) on an international AI-talent hub. US persons co-investing need to screen this link.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "HKIC BAAI partnership to boost artificial intelligence development in Hong Kong",
+      "publisher": "The Standard",
+      "url": "https://www.thestandard.com.hk/innovation/article/309964/HKIC-BAAI-partnership-to-boost-artificial-intelligence-development-in-Hong-Kong",
+      "pub_date": "2025-07-01",
+      "stale": false,
+      "note": "The screening implication is a HYPOTHESIS; Date not confirmed"
+    },
+    {
+      "id": "GCR-M-032",
+      "region": "CN-GG",
+      "topic": "cross-border",
+      "claim": "Being incorporated or billing in Singapore or the US does not settle eligibility. Anthropic tests HQ and majority ownership or control. BIS tests HQ or ultimate parent and expects KYC on control.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Supported Regions Policy",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/legal/supported-regions",
+      "pub_date": "2026-11-12",
+      "stale": false,
+      "note": "Also [13]; Effective date"
+    },
+    {
+      "id": "GCR-M-033",
+      "region": "TW",
+      "topic": "competition",
+      "claim": "Appier (Japan-listed, Taiwan-founded) FY2025 revenue was JPY 43.7B (+28% YoY) and operating profit JPY 3.0B. FY2026 revenue guidance is JPY 54B.",
+      "value": 43.7,
+      "unit": "JPY bn",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Appier FY2025 results",
+      "publisher": "TechNews",
+      "url": "https://finance.technews.tw/2026/02/13/appier-q4-2025-earnings/",
+      "pub_date": "2026-02-13",
+      "stale": false,
+      "note": ""
+    }
+  ],
+  "startups": [
+    {
+      "name": "MiniMax (Talkie, Hailuo)",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": "CN (Shanghai HQ; HKEX-listed)",
+      "billing_entity_hint": "Overseas apps operated via non-PRC entities (not verified)",
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 79.0,
+        "date": "2025",
+        "label": "FACT",
+        "source": "https://en.sedaily.com/international/2026/06/01/minimax-heads-to-shanghai-after-400-percent-hong-kong-surge"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "MiniMax in-house models",
+          "evidence_url": "https://en.sedaily.com/international/2026/06/01/minimax-heads-to-shanghai-after-400-percent-hong-kong-surge",
+          "date": "2026-06-01"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "PRC_CONTROL: yes; TS_RISK: yes. PRC-controlled (mainland HQ): excluded from Claude under Anthropic policy; large non-US accelerator footprints need a §744.24 licence. >73% of revenue overseas. Listed 2026-01-09; preparing a STAR Market listing. Talkie (companion) is a T&S vertical.",
+      "sources": [
+        "https://en.sedaily.com/international/2026/06/01/minimax-heads-to-shanghai-after-400-percent-hong-kong-surge",
+        "https://eu.36kr.com/en/p/3631042586395657",
+        "https://finance.biggo.com/news/6c60bbbc-0606-4df4-804a-042744506198"
+      ]
+    },
+    {
+      "name": "Zhipu AI (Z.ai)",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": "CN (Beijing; HKEX-listed)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "GLM 5.2 (offered as MaaS on Google Agent Platform global endpoint)",
+          "evidence_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+          "date": "2026-12-04"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "PRC_CONTROL: yes (Entity List); TS_RISK: no. On the BIS Entity List since 2025-01-16: excluded from all layers. About 60% of 2023-25 revenue from government/SOEs. Counsel should check any commercial flow from GLM MaaS on Vertex.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2025/01/16/2025-00704/addition-of-entities-to-and-revision-of-entry-on-the-entity-list",
+        "https://eu.36kr.com/en/p/3631042586395657",
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations"
+      ]
+    },
+    {
+      "name": "Manus (Butterfly Effect)",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": "SG (moved from China in 2025)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "agent-platform",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 400,
+        "date": "2026-06",
+        "label": "FACT",
+        "source": "https://eu.36kr.com/en/p/3967780055308167"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "PRC_CONTROL: uncertain; TS_RISK: no. Meta acquisition announced Dec 2025 and blocked by China 2026-04-27. Per 36Kr, founders repurchased shares, Tencent is the largest shareholder, and Manus has been independent since 2026-09-01. PRC control is UNCERTAIN; needs KYC. In May 2025 US Treasury reportedly examined its $75M round under OISP.",
+      "sources": [
+        "https://techcrunch.com/2025/12/29/meta-just-bought-manus-an-ai-startup-everyone-has-been-talking-about",
+        "https://siliconangle.com/2026/04/27/china-blocks-metas-acquisition-ai-agent-developer-manus/",
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "name": "Genspark",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": "US (Silicon Valley)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "B",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-06",
+        "stage": "B",
+        "amount_usd_m": 645,
+        "lead_investors": []
+      },
+      "category": "agent-platform",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 250,
+        "date": "2026-06",
+        "label": "FACT",
+        "source": "https://eu.36kr.com/en/p/3967780055308167"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "PRC_CONTROL: no (not shown); TS_RISK: no. Chinese founders (ex-Baidu, per press). Not shown to be PRC-controlled. Seed round led by BlueRun. Uses multiple unnamed models. Contestable core account.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "name": "Plaud",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": "US-DE (San Francisco)",
+      "billing_entity_hint": "US; APAC HQ Singapore (2026-09)",
+      "founded": 2021,
+      "stage": "C",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 250,
+        "date": "2026",
+        "label": "FACT",
+        "source": "https://www.sota2.com/top/ai-b2c"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "PRC_CONTROL: no (not shown); TS_RISK: no. AI note-taking hardware plus subscription. Chinese-founded; Shenzhen office. Ownership not public; not shown to be PRC-controlled. Model providers not confirmed in sources. Stage is an ESTIMATE.",
+      "sources": [
+        "https://www.edb.gov.sg/en/news-and-insights/plaud-opens-asia-pacific-headquarters-in-singapore-doubles-investment-to-sgd20m",
+        "https://www.sota2.com/top/ai-b2c"
+      ]
+    },
+    {
+      "name": "HeyGen",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": "US (Los Angeles)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "C",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 200,
+        "date": "2026",
+        "label": "ESTIMATE",
+        "source": "https://uniqueresearch.substack.com/p/the-global-ai-company-revenue-ranking"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "PRC_CONTROL: no (not shown); TS_RISK: partial (avatar/deepfake-adjacent). Chinese-founded and US-HQ'd. Avatar video carries deepfake risk, so it is T&S-adjacent (consent-based business use). Not shown to be PRC-controlled. Stage is an ESTIMATE.",
+      "sources": [
+        "https://uniqueresearch.substack.com/p/the-global-ai-company-revenue-ranking"
+      ]
+    },
+    {
+      "name": "PixVerse (AIsphere)",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": "CN (Beijing, ESTIMATE)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "C",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-03",
+        "stage": "C",
+        "amount_usd_m": 300,
+        "lead_investors": []
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 40,
+        "date": "2025-12",
+        "label": "FACT",
+        "source": "https://eu.36kr.com/en/p/3967780055308167"
+      },
+      "users": {
+        "value": 100000000,
+        "unit": "customers",
+        "date": "2026",
+        "source": "https://eu.36kr.com/en/p/3967780055308167"
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "PRC_CONTROL: yes (estimate); TS_RISK: yes. Founded by an ex-ByteDance vision lead. PRC-controlled (ESTIMATE, medium). Generative video is a T&S vertical. 'Users' are registered users.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "name": "Meshy",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "B",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-07",
+        "stage": "B",
+        "amount_usd_m": 400,
+        "lead_investors": []
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 60,
+        "date": "2026",
+        "label": "FACT",
+        "source": "https://eu.36kr.com/en/p/3967780055308167"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "PRC_CONTROL: unknown; TS_RISK: no. Text/image-to-3D. 85% gross margin. HQ and control not stated. The Series B amount is reported as 'nearly $400M'.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "name": "VAST (Tripo)",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": "CN (ESTIMATE)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-03",
+        "stage": "A",
+        "amount_usd_m": 50,
+        "lead_investors": [
+          "Alibaba",
+          "Hengxu Capital"
+        ]
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 12,
+        "date": "2026",
+        "label": "FACT",
+        "source": "https://eu.36kr.com/en/p/3967780055308167"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "PRC_CONTROL: likely (estimate); TS_RISK: no. More than 80% of users overseas. Alibaba-led round: likely PRC-controlled (ESTIMATE).",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "name": "Kling (Kuaishou)",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": "CN",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "PRC_CONTROL: yes; TS_RISK: partial. Corporate product of Kuaishou: out of the startup book. PRC-controlled. Not researched in this pass.",
+      "sources": []
+    },
+    {
+      "name": "miHoYo / HoYoverse; Lilith; FunPlus",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "PRC_CONTROL: likely (not re-verified); TS_RISK: partial (gacha). Gaming digital natives: tag DN, out of the startup book. HQ and control not re-verified in this pass. Gacha mechanics are gambling-adjacent and a T&S consideration.",
+      "sources": []
+    },
+    {
+      "name": "Shein; Temu/PDD; TikTok/ByteDance",
+      "country_ops": "CN-GG",
+      "founder_origin": "CN",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "PRC_CONTROL: mixed (not re-verified); TS_RISK: no. Digital natives: out of the startup book. Their recommender workloads may fall under the §744.24 commercial-recommender exemption; generative workloads do not. HQ and control not re-verified.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+      ]
+    },
+    {
+      "name": "SenseTime",
+      "country_ops": "HK",
+      "founder_origin": "CN",
+      "legal_hq": "CN (mainland HQ; HKEX-listed)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "PRC_CONTROL: yes (mainland HQ); TS_RISK: no. Mainland-HQ corporate, not an HK startup. Its US restricted-list status was not re-verified in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Insilico Medicine",
+      "country_ops": "HK",
+      "founder_origin": "other",
+      "legal_hq": "HK-listed (3696.HK)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "PRC_CONTROL: unknown; TS_RISK: no. AI drug discovery. HKEX IPO 2025-12-30, about HK$2.28B. Control not assessed.",
+      "sources": [
+        "https://www.cooley.com/news/coverage/2025/2025-12-30-insilico-medicine-announces-hk$2-28-billion-ipo"
+      ]
+    },
+    {
+      "name": "Appier",
+      "country_ops": "TW",
+      "founder_origin": "TW",
+      "legal_hq": "JP-listed (Tokyo Stock Exchange)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": "FY2025",
+        "label": "FACT",
+        "source": "https://finance.technews.tw/2026/02/13/appier-q4-2025-earnings/"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "PRC_CONTROL: no; TS_RISK: no. Listed in Japan (tag it). FY2025 revenue JPY 43.7B (+28%), operating profit JPY 3B, FY2026 guidance JPY 54B. Cloud provider not documented. Public company / digital native rather than startup book.",
+      "sources": [
+        "https://finance.technews.tw/2026/02/13/appier-q4-2025-earnings/"
+      ]
+    },
+    {
+      "name": "iKala",
+      "country_ops": "TW",
+      "founder_origin": "TW",
+      "legal_hq": "TW",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (partner; Partner of the Year 2025 per company site)",
+          "evidence_url": "https://ikala.ai/",
+          "date": "2026-12-04"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "PRC_CONTROL: no; TS_RISK: no. Google Cloud partner and ISV in TW, HK and SEA. Channel for Gemini adoption.",
+      "sources": [
+        "https://ikala.ai/"
+      ]
+    },
+    {
+      "name": "Gorilla Technology",
+      "country_ops": "TW",
+      "founder_origin": "TW",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "PRC_CONTROL: no (not verified); TS_RISK: no. Nasdaq-listed; Taiwan operating roots. Financials and HQ not verified in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Profet AI",
+      "country_ops": "TW",
+      "founder_origin": "TW",
+      "legal_hq": "TW",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "PRC_CONTROL: no (not verified); TS_RISK: no. Manufacturing AI. Funding not verified in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Taiwan AI Labs",
+      "country_ops": "TW",
+      "founder_origin": "TW",
+      "legal_hq": "TW",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "PRC_CONTROL: no; TS_RISK: no. Research-led organisation (Ethan Tu). Status not verified in this pass.",
+      "sources": []
+    }
+  ],
+  "vcs": [
+    {
+      "name": "Hong Kong Investment Corporation (HKIC)",
+      "type": "gov-fof",
+      "hq": "HK",
+      "regions": [
+        "HK",
+        "CN-GG"
+      ],
+      "stage_focus": "multi-stage; direct and fund investments",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "About US$8B (HK$62B). Focus on fintech, aerospace and AI; moving from LLMs to applications. Partners with BAAI, which is Entity-Listed, so US co-investors need screening. The government says it has invested in nearly 100 AI and pharma startups (unverified).",
+      "sources": [
+        "https://www.crowdfundinsider.com/2026/02/259175-hong-kongs-8b-wealth-fund-targets-fintech-ai-for-strategic-growth/",
+        "https://www.thestandard.com.hk/innovation/article/309964/HKIC-BAAI-partnership-to-boost-artificial-intelligence-development-in-Hong-Kong"
+      ]
+    },
+    {
+      "name": "Cyberport (AI Supercomputing Centre / AI Subsidy Scheme / Macro Fund)",
+      "type": "gov-fof",
+      "hq": "HK",
+      "regions": [
+        "HK"
+      ],
+      "stage_focus": "early; compute subsidies",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Runs the 3,000-PFLOPS AISC and administers the HK$3B AI Subsidy Scheme (about 30 projects approved). Subsidised local compute competes with cloud accelerators. Macro Fund details not verified.",
+      "sources": [
+        "https://www.news.gov.hk/eng/2026/01/20260102/20260102_152131_799.html",
+        "https://www.budget.gov.hk/2026/eng/budget07.html"
+      ]
+    },
+    {
+      "name": "HKSTP Venture Fund",
+      "type": "gov-fof",
+      "hq": "HK",
+      "regions": [
+        "HK"
+      ],
+      "stage_focus": "early",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not profiled from sources in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Horizons Ventures",
+      "type": "regional",
+      "hq": "HK",
+      "regions": [
+        "HK",
+        "GLOBAL"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not profiled from sources in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Gobi Partners",
+      "type": "regional",
+      "hq": null,
+      "regions": [
+        "HK",
+        "CN-GG"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not profiled from sources in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Alibaba Entrepreneurs Fund",
+      "type": "cvc",
+      "hq": "HK",
+      "regions": [
+        "HK"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Alibaba-linked. Portfolio companies may tie to Alibaba Cloud (HYPOTHESIS). Not profiled.",
+      "sources": []
+    },
+    {
+      "name": "AppWorks",
+      "type": "accelerator",
+      "hq": "TW",
+      "regions": [
+        "TW"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not profiled from sources in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Taiwania Capital",
+      "type": "gov-fof",
+      "hq": "TW",
+      "regions": [
+        "TW"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Government-backed. Not profiled from sources in this pass.",
+      "sources": []
+    },
+    {
+      "name": "National Development Fund (Taiwan)",
+      "type": "gov-fof",
+      "hq": "TW",
+      "regions": [
+        "TW"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not profiled from sources in this pass.",
+      "sources": []
+    },
+    {
+      "name": "iSeed Ventures; Darwin Venture",
+      "type": "local",
+      "hq": "TW",
+      "regions": [
+        "TW"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not profiled from sources in this pass.",
+      "sources": []
+    },
+    {
+      "name": "BlueRun Ventures",
+      "type": "regional",
+      "hq": null,
+      "regions": [
+        "CN-GG"
+      ],
+      "stage_focus": "seed-growth",
+      "ai_portfolio": [
+        "Genspark"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led Genspark's US$60M seed. A US-person investor in Chinese-founded companies must screen under OISP/COINS.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "name": "Tencent (strategic)",
+      "type": "cvc",
+      "hq": "CN",
+      "regions": [
+        "CN-GG"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "Manus"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Reported as Manus's largest shareholder after Meta deal blocked. Strategic stakes can move companies into the PRC-controlled bucket.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "name": "Alibaba (strategic)",
+      "type": "cvc",
+      "hq": "CN",
+      "regions": [
+        "CN-GG"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [
+        "VAST (Tripo)"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led VAST Series A (March 2026). Strategic stakes tend to pull compute to Alibaba Cloud (HYPOTHESIS).",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "name": "Hillhouse; HongShan; Qiming",
+      "type": "regional",
+      "hq": "CN",
+      "regions": [
+        "CN-GG"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": null,
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not profiled in this pass. US LPs and US-person GPs face OISP (AI >1e23 notifiable, >1e25 prohibited) and the COINS Act for PRC/HK/Macau AI investments.",
+      "sources": [
+        "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
+        "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-VIII/part-850"
+      ]
+    }
+  ],
+  "model_inputs": [
+    {
+      "param": "gemini_available_hk",
+      "region": "HK",
+      "value": 0,
+      "low": 0,
+      "high": 0,
+      "unit": "1/0 (Gemini API & AI Studio)",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "HK absent from the official available-regions list.",
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs/available-regions"
+      ]
+    },
+    {
+      "param": "vertex_gemini_available_hk",
+      "region": "HK",
+      "value": 1,
+      "low": 0,
+      "high": 1,
+      "unit": "1/0 (Gemini on Agent Platform/Vertex for HK customers)",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "No customer-location restriction in the SST or ToS; HK region exists; the Gemini API page redirects unlisted regions to Agent Platform. Generative models are not served in asia-east2, so processing runs via global/Tokyo/Singapore endpoints. Google should confirm in writing.",
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs/available-regions",
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/locations",
+        "https://cloud.google.com/terms/service-terms",
+        "https://cloud.google.com/terms"
+      ]
+    },
+    {
+      "param": "gemini_available_tw",
+      "region": "TW",
+      "value": 1,
+      "low": 1,
+      "high": 1,
+      "unit": "1/0",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "Taiwan is on the Gemini API list; Agent Platform has no restriction.",
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs/available-regions",
+        "https://cloud.google.com/terms/service-terms"
+      ]
+    },
+    {
+      "param": "claude_vertex_available",
+      "region": "HK",
+      "value": 0,
+      "low": 0,
+      "high": 0,
+      "unit": "1/0",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "Anthropic Supported Regions Policy, incorporated in the Google SST.",
+      "sources": [
+        "https://cloud.google.com/terms/service-terms",
+        "https://www.anthropic.com/legal/supported-regions"
+      ]
+    },
+    {
+      "param": "claude_vertex_available",
+      "region": "TW",
+      "value": 1,
+      "low": 1,
+      "high": 1,
+      "unit": "1/0",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "Taiwan is supported.",
+      "sources": [
+        "https://www.anthropic.com/legal/supported-regions"
+      ]
+    },
+    {
+      "param": "claude_vertex_available_prc_controlled",
+      "region": "CN-GG",
+      "value": 0,
+      "low": 0,
+      "high": 0,
+      "unit": "1/0",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "Majority-owned or controlled by persons in unsupported regions is excluded, including via cloud platforms.",
+      "sources": [
+        "https://www.anthropic.com/legal/supported-regions",
+        "https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions"
+      ]
+    },
+    {
+      "param": "export_licence_threshold_aggregate_tpp",
+      "region": "GLOBAL",
+      "value": 12000000,
+      "low": null,
+      "high": null,
+      "unit": "aggregate TPP",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "§744.24(a)(1); applies to data centres anywhere supplying companies HQ'd (or with ultimate parent HQ'd) in D:5 (incl. HK) or Macau.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://www.federalregister.gov/documents/2020/12/23/2020-28101/removal-of-hong-kong-as-a-separate-destination-under-the-export-administration-regulations"
+      ]
+    },
+    {
+      "param": "export_licence_threshold_h100_equiv",
+      "region": "GLOBAL",
+      "value": 760,
+      "low": 700,
+      "high": 800,
+      "unit": "H100-equivalents",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "12,000,000 / about 15,832 TPP per H100.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+      ]
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "HK",
+      "value": 70,
+      "low": 30,
+      "high": 150,
+      "unit": "USD m per quarter (average, venture AI excluding IPOs; 8-quarter series unavailable)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tracxn about US$220M of HK AI funding Jan-Oct 2026 (about 3.3 quarters, so about US$65M per quarter), rounded up for incomplete coverage. Quarterly series not available from free sources.",
+      "sources": [
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "TW",
+      "value": 71,
+      "low": 50,
+      "high": 120,
+      "unit": "USD m per quarter (average, early-stage AI)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Findit 2024 AI early-stage US$284M / 4. Findit reports momentum rising through H1 2025. Quarterly series not available.",
+      "sources": [
+        "https://findit.org.tw/en/Res"
+      ]
+    },
+    {
+      "param": "going_global_cos_count_by_tier.T1_gt10m",
+      "region": "CN-GG",
+      "value": 12,
+      "low": 8,
+      "high": 15,
+      "unit": "companies with >US$10M/yr AI consumption",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Named ARR ≥US$40M: Manus 400, Genspark 250, Plaud 250, HeyGen 200, MiniMax about 117, Meshy 60, PixVerse 40, times 10-35% compute share of revenue. Unnamed tail added.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://en.sedaily.com/international/2026/06/01/minimax-heads-to-shanghai-after-400-percent-hong-kong-surge",
+        "https://www.sota2.com/top/ai-b2c",
+        "https://uniqueresearch.substack.com/p/the-global-ai-company-revenue-ranking"
+      ]
+    },
+    {
+      "param": "going_global_cos_count_by_tier.T2_1to10m",
+      "region": "CN-GG",
+      "value": 35,
+      "low": 25,
+      "high": 50,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "36Kr list (ARR US$1-60M), extrapolated about 3x for unlisted peers.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "param": "going_global_cos_count_by_tier.T3_0.1to1m",
+      "region": "CN-GG",
+      "value": 110,
+      "low": 80,
+      "high": 150,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Pyramid ratio of about 3x per tier.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "param": "going_global_cos_count_by_tier.T4_lt0.1m",
+      "region": "CN-GG",
+      "value": 450,
+      "low": 300,
+      "high": 600,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Pyramid ratio of about 4x.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    },
+    {
+      "param": "ai_startup_count_by_tier.T1_gt10m",
+      "region": "HK",
+      "value": 1,
+      "low": 0,
+      "high": 2,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Few HK-HQ'd AI-natives at that scale; mainland-HQ HK-listed firms counted as CN-GG or corporates.",
+      "sources": [
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "ai_startup_count_by_tier.T2_1to10m",
+      "region": "HK",
+      "value": 5,
+      "low": 3,
+      "high": 8,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tracxn 75 funded AI companies.",
+      "sources": [
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "ai_startup_count_by_tier.T3T4",
+      "region": "HK",
+      "value": 230,
+      "low": 170,
+      "high": 295,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tracxn 257 AI companies.",
+      "sources": [
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "ai_startup_count_by_tier.T1_gt10m",
+      "region": "TW",
+      "value": 1,
+      "low": 0,
+      "high": 2,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Appier (Japan-listed) is the only clear candidate.",
+      "sources": [
+        "https://finance.technews.tw/2026/02/13/appier-q4-2025-earnings/"
+      ]
+    },
+    {
+      "param": "ai_startup_count_by_tier.T2_1to10m",
+      "region": "TW",
+      "value": 6,
+      "low": 3,
+      "high": 10,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Findit deal flow (75 early-stage AI deals in 2024).",
+      "sources": [
+        "https://findit.org.tw/en/Res"
+      ]
+    },
+    {
+      "param": "ai_startup_count_by_tier.T3T4",
+      "region": "TW",
+      "value": 285,
+      "low": 200,
+      "high": 370,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "601 AI deals 2015 to H1 2025, de-duplicated and net of failures.",
+      "sources": [
+        "https://findit.org.tw/en/Res"
+      ]
+    },
+    {
+      "param": "prc_controlled_share_going_global",
+      "region": "CN-GG",
+      "value": 0.6,
+      "low": 0.45,
+      "high": 0.75,
+      "unit": "share of companies (mainland HQ or majority/controlled by PRC persons)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Of the 10 named CN-GG startups: about 5-6 mainland-HQ'd or Chinese-strategic-led; 3 US-HQ'd; 1 uncertain (Manus).",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://techcrunch.com/2025/12/29/meta-just-bought-manus-an-ai-startup-everyone-has-been-talking-about",
+        "https://siliconangle.com/2026/04/27/china-blocks-metas-acquisition-ai-agent-developer-manus/",
+        "https://www.edb.gov.sg/en/news-and-insights/plaud-opens-asia-pacific-headquarters-in-singapore-doubles-investment-to-sgd20m"
+      ]
+    },
+    {
+      "param": "prc_controlled_share_going_global_spend",
+      "region": "CN-GG",
+      "value": 0.45,
+      "low": 0.3,
+      "high": 0.65,
+      "unit": "share of AI spend",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "The largest spenders (Genspark, Plaud, HeyGen) are US-HQ'd; MiniMax and PixVerse are PRC; Manus uncertain.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://en.sedaily.com/international/2026/06/01/minimax-heads-to-shanghai-after-400-percent-hong-kong-surge",
+        "https://www.edb.gov.sg/en/news-and-insights/plaud-opens-asia-pacific-headquarters-in-singapore-doubles-investment-to-sgd20m"
+      ]
+    },
+    {
+      "param": "open_weight_preference_share",
+      "region": "CN-GG",
+      "value": 0.6,
+      "low": 0.4,
+      "high": 0.8,
+      "unit": "share of companies using Chinese open-weight models as primary or secondary",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "OpenRouter shows Chinese models at 51-61% of tokens in 2026 snapshots. Dollar share is much lower (open-weight under 4% of spend on Vercel).",
+      "sources": [
+        "https://dataconomy.com/2026/02/25/chinese-ai-models-hit-61-market-share-on-openrouter/",
+        "https://levelup.gitconnected.com/chinese-open-weight-won-token-volume-not-dollars-token-share-in-2026-20cd0fc073e5"
+      ]
+    },
+    {
+      "param": "open_weight_preference_share",
+      "region": "HK",
+      "value": 0.5,
+      "low": 0.3,
+      "high": 0.7,
+      "unit": "share of companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Claude and OpenAI unavailable in HK, so Chinese models are the default.",
+      "sources": [
+        "https://www.anthropic.com/legal/supported-regions",
+        "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+        "https://hongkongaipodcast.com/blog/hk-ai-wall-november-2026"
+      ]
+    },
+    {
+      "param": "open_weight_preference_share",
+      "region": "TW",
+      "value": 0.2,
+      "low": 0.1,
+      "high": 0.35,
+      "unit": "share of companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "TW government restrictions on PRC AI; all US models available.",
+      "sources": [
+        "https://focustaiwan.tw/cross-strait/202511160005",
+        "https://taipeitimes.com/News/taiwan/archives/2025/03/13/2003833354"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "HK",
+      "value": 0.7,
+      "low": 0.5,
+      "high": 0.9,
+      "unit": "index (US=1.0)",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "Judgement; no direct evidence. Smaller ACVs and subsidised local compute (AISC).",
+      "sources": [
+        "https://www.news.gov.hk/eng/2026/01/20260102/20260102_152131_799.html"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "TW",
+      "value": 0.6,
+      "low": 0.4,
+      "high": 0.8,
+      "unit": "index (US=1.0)",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "Judgement; credit-led adoption (US$350K credits) and SMB-heavy base.",
+      "sources": [
+        "https://blog.google/intl/zh-tw/products/cloud/google-cloud-day-taipei/"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "CN-GG",
+      "value": 0.55,
+      "low": 0.4,
+      "high": 0.8,
+      "unit": "index (US=1.0)",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "Price-sensitive and multi-model; tokens shift to cheap open-weight models. End-user prices are global, but procurement benchmarks against Chinese model APIs.",
+      "sources": [
+        "https://levelup.gitconnected.com/chinese-open-weight-won-token-volume-not-dollars-token-share-in-2026-20cd0fc073e5"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.raw",
+      "region": "HK",
+      "value": 55,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L0",
+      "region": "HK",
+      "value": 48,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L1",
+      "region": "HK",
+      "value": 29,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L2",
+      "region": "HK",
+      "value": 23,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L3",
+      "region": "HK",
+      "value": 0,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.raw",
+      "region": "TW",
+      "value": 61,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L0",
+      "region": "TW",
+      "value": 61,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L1",
+      "region": "TW",
+      "value": 59,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L2",
+      "region": "TW",
+      "value": 55,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L3",
+      "region": "TW",
+      "value": 55,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.raw",
+      "region": "CN-GG",
+      "value": 506,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L0",
+      "region": "CN-GG",
+      "value": 463,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L1",
+      "region": "CN-GG",
+      "value": 278,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L2",
+      "region": "CN-GG",
+      "value": 222,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L3",
+      "region": "CN-GG",
+      "value": 222,
+      "low": null,
+      "high": null,
+      "unit": "USD m/yr, all providers, 2026 run rate",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Tier counts x tier midpoints (T1 CN-GG: top-5 about $50M, rest about $15M; T1 HK/TW $25M; T2 $3M; T3 $0.3M; T4 $0.03M). L0 removes licence-gated accelerator spend (PRC/HK-HQ'd T1 x 30%). L1 removes PRC-controlled (45% CN-GG, 40% HK, 3% TW). L2 removes T&S verticals (20%/20%/7%). L3 removes HK.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "https://eu.36kr.com/en/p/3967780055308167",
+        "https://findit.org.tw/en/Res",
+        "https://tracxn.com/d/artificial-intelligence/ai-startups-in-hong-kong-in-china/__ZQxRmtTM4J0EfR1v2j8sJ1avJzlQ8u1-lIETEc8hPqQ"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L0_total",
+      "region": "GLOBAL",
+      "value": 572,
+      "low": 250,
+      "high": 1200,
+      "unit": "USD m/yr",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Sum of regions.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+      ]
+    },
+    {
+      "param": "gcr_ai_consumption_pool_usd_m.L2_total",
+      "region": "GLOBAL",
+      "value": 300,
+      "low": 120,
+      "high": 650,
+      "unit": "USD m/yr",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Sum of regions.",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+      ]
+    },
+    {
+      "param": "growth_multiple_2026_to_fy2029",
+      "region": "GLOBAL",
+      "value": 4,
+      "low": 3,
+      "high": 5,
+      "unit": "x",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "Judgement; AI-native inference spend growth tapering from >2x/yr.",
+      "sources": []
+    },
+    {
+      "param": "compute_share_of_revenue_ai_native",
+      "region": "CN-GG",
+      "value": 0.2,
+      "low": 0.1,
+      "high": 0.35,
+      "unit": "share of revenue",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "Meshy 85% gross margin sets the low end; agent and video apps are higher.",
+      "sources": [
+        "https://eu.36kr.com/en/p/3967780055308167"
+      ]
+    }
+  ],
+  "gaps": [
+    "No written Google statement that Gemini on Agent Platform (Vertex) may be sold to customers located in Hong Kong or Macau. vertex_gemini_available_hk=1 is an inference.",
+    "§744.24 scope (counsel): whether per-token MaaS/Gemini API counts as 'access to compute'; whether US-located data centres are outside scope; how the ultimate-parent test treats offshore holdcos with PRC operating control.",
+    "Gemini API Additional Terms on serving end users located in unsupported regions (e.g. a TW developer serving HK users) were not reviewed.",
+    "Google's internal policy and KYC for PRC-controlled customers is not public. The FT/Invezz report on serving Singapore subsidiaries of Alibaba, Baidu and Tencent could not be fetched (403).",
+    "No 8-quarter AI funding series for HK or TW from free sources. Findit full reports (503) and PitchBook/Crunchbase are needed.",
+    "Cloud and model providers used by going-global companies (MiniMax, PixVerse, Genspark, Plaud, HeyGen, Manus) are largely undocumented publicly.",
+    "Manus ownership and control after September 2026 (Tencent stake size) is unverified.",
+    "HK and TW VC profiles (AppWorks, Taiwania, NDF, Horizons, Gobi, HKSTP, Cyberport Macro Fund) and their AI deal counts were not sourced in this pass.",
+    "Azure OpenAI HK status rests on a community Q&A answer. Bedrock HK status is partial. Alibaba, Tencent and Huawei international AI offerings and shares are not quantified.",
+    "Taiwan PDPA amendment effective date; current SFC AI circular; TAIDE and Foxconn/NVIDIA supercomputer 2026 status; HK AI R&D Institute status.",
+    "Talent data (AI engineers in HK/TW; Chinese AI diaspora in SG/US) not gathered.",
+    "Google's current GCR AI consumption baseline (share of the ~$200M JAPAC startup base) is unknown, so the share assumption is unanchored."
+  ]
+}
