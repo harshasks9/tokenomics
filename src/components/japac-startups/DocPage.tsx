@@ -20,7 +20,7 @@ export default function DocPage({ file, kicker, tocLevel = 2 }: { file: string; 
     <>
       <div className="jsa-top">
         <div className="jsa-wrap jsa-top-inner">
-          <Link href="/japac-startups" prefetch={false}>← Stage A overview</Link>
+          <Link href="/startups" prefetch={false}>← Stage A overview</Link>
           <a href={XLSX_HREF} download>Download the model (.xlsx)</a>
         </div>
       </div>

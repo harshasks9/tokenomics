@@ -45,14 +45,14 @@ const COMPONENTS: [string, string][] = [
 ];
 
 const DOCS = [
-  { href: "/japac-startups/memo", k: "Stage A gate", t: "Feasibility memo", d: "One page: is $2B reachable, on what definition, by when, what must be true, and the five decisions needed." },
-  { href: "/japac-startups/first-principles", k: "Phase 1", t: "First principles and Q1–Q12", d: "How startup AI spend works, and one-line answers to the twelve questions, global then regional." },
-  { href: "/japac-startups/briefs/global", k: "Phase 2", t: "Global brief", d: "Venture money, AI-native economics, token prices, competing startup programmes and accelerator capacity." },
-  { href: "/japac-startups/briefs/india", k: "Phase 2 · Market", t: "India", d: "The largest market in the base case, and the biggest share of founders billing from the US." },
-  { href: "/japac-startups/briefs/korea", k: "Phase 2 · Market", t: "Korea", d: "Counts re-based to the broad definition; sovereign AI and chip builders treated separately." },
-  { href: "/japac-startups/briefs/sea", k: "Phase 2 · Market", t: "Southeast Asia", d: "Singapore, Indonesia, Vietnam, the Philippines, Thailand and Malaysia, each as its own market." },
-  { href: "/japac-startups/briefs/aunz", k: "Phase 2 · Market", t: "Australia and New Zealand", d: "A high spend level per company, a small pool, and data-residency demand." },
-  { href: "/japac-startups/briefs/gcr", k: "Phase 2 · Market", t: "GCR (with/without layer)", d: "Hong Kong, Taiwan and China-founded companies going global, with the legal and product constraints applied layer by layer." },
+  { href: "/startups/memo", k: "Stage A gate", t: "Feasibility memo", d: "One page: is $2B reachable, on what definition, by when, what must be true, and the five decisions needed." },
+  { href: "/startups/first-principles", k: "Phase 1", t: "First principles and Q1–Q12", d: "How startup AI spend works, and one-line answers to the twelve questions, global then regional." },
+  { href: "/startups/briefs/global", k: "Phase 2", t: "Global brief", d: "Venture money, AI-native economics, token prices, competing startup programmes and accelerator capacity." },
+  { href: "/startups/briefs/india", k: "Phase 2 · Market", t: "India", d: "The largest market in the base case, and the biggest share of founders billing from the US." },
+  { href: "/startups/briefs/korea", k: "Phase 2 · Market", t: "Korea", d: "Counts re-based to the broad definition; sovereign AI and chip builders treated separately." },
+  { href: "/startups/briefs/sea", k: "Phase 2 · Market", t: "Southeast Asia", d: "Singapore, Indonesia, Vietnam, the Philippines, Thailand and Malaysia, each as its own market." },
+  { href: "/startups/briefs/aunz", k: "Phase 2 · Market", t: "Australia and New Zealand", d: "A high spend level per company, a small pool, and data-residency demand." },
+  { href: "/startups/briefs/gcr", k: "Phase 2 · Market", t: "GCR (with/without layer)", d: "Hong Kong, Taiwan and China-founded companies going global, with the legal and product constraints applied layer by layer." },
 ];
 
 export default function Page() {
