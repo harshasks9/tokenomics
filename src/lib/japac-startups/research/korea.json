@@ -1,0 +1,3015 @@
+{
+  "agent": "korea",
+  "as_of": "2026-12-04",
+  "facts": [
+    {
+      "id": "KR-001",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "The VC: 2025 investment in unlisted Korean startups/SMEs totalled KRW 6.5724T across 1,155 deals; deal count down >30% YoY; median KRW 4B.",
+      "value": 6.5724,
+      "unit": "KRW trillion",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Average Investment in Korean Startups Surges, Number of Deals Declines (The VC 2025 stats)",
+      "publisher": "The Asia Business Daily",
+      "url": "https://view.asiae.co.kr/en/article/2026010209360325566",
+      "pub_date": "2026-01-02",
+      "stale": false,
+      "note": "The VC later restated 2025 at KRW 6.9358T (see Sedaily 2026-07-03)."
+    },
+    {
+      "id": "KR-002",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "AI share of Korean startup investment amount was 23.6% in 2025 (9.4% in 2022), driven by AI chip rounds (Rebellions, FuriosaAI).",
+      "value": 0.236,
+      "unit": "share of amount",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Average Investment in Korean Startups Surges, Number of Deals Declines (The VC 2025 stats)",
+      "publisher": "The Asia Business Daily",
+      "url": "https://view.asiae.co.kr/en/article/2026010209360325566",
+      "pub_date": "2026-01-02",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-003",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "H1 2026: 540 deals, KRW 7.8005T (incl. Dunamu KRW 2.216T share acquisition); Q2 2026 282 deals / KRW 5.6271T; Q1 2026 derived 258 deals / ~KRW 2.17T.",
+      "value": 7.8005,
+      "unit": "KRW trillion",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Korea Startup Funding Skews to Mega Deals and AI (The VC Q2 2026)",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai",
+      "pub_date": "2026-07-03",
+      "stale": false,
+      "note": "AI-translated article; Q1 figures derived by subtraction."
+    },
+    {
+      "id": "KR-004",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "H1 2026 AI & robotics investment KRW 2.685T (+485% YoY), ~34% of total; AI & robotics = 91.5% of seed-round investment amount.",
+      "value": 2.685,
+      "unit": "KRW trillion",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Korea Startup Funding Skews to Mega Deals and AI (The VC Q2 2026)",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai",
+      "pub_date": "2026-07-03",
+      "stale": false,
+      "note": "Includes robotics; not AI-only."
+    },
+    {
+      "id": "KR-005",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "H1 2026 seed-to-Series A: 368 deals (-16.9% YoY), avg KRW 7.22B; overall median round KRW 7B; deals >=KRW 10B = 141, 93% of amount.",
+      "value": 368,
+      "unit": "deals",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Korea Startup Funding Skews to Mega Deals and AI (The VC Q2 2026)",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai",
+      "pub_date": "2026-07-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-006",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "October 2026: KRW 1.02T across 86 deals; top-5 deals 66%; FuriosaAI KRW 260B; AI & robotics 53% of October investment (37% ex-FuriosaAI). Jan-Oct 2026 cumulative KRW 11.7T (+91% YoY), 1,008 deals (-28% YoY).",
+      "value": 1.02,
+      "unit": "KRW trillion",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Korea's AI startup funding boom benefits select few (The VC Oct 2026; SPRi)",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261118/koreas-ai-startup-funding-boom-benefits-select-few",
+      "pub_date": "2026-11-18",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-007",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "SPRi: top-3 companies took 55.8% of Korean AI startup funding in H1 2026 vs 29.6% in 2025; AI service/app developers' share fell from 54.3% to 21%; AI chips + model developers rose from 25.6% to 60.2%.",
+      "value": 0.558,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Korea's AI startup funding boom benefits select few (The VC Oct 2026; SPRi)",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261118/koreas-ai-startup-funding-boom-benefits-select-few",
+      "pub_date": "2026-11-18",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-008",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "KCCI analysis of OECD data: Korea attracted USD 1.57B of AI venture funding through Q3 2025 (~1% of global), ranked 9th.",
+      "value": 1570,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Korea Attracts Just $1.57 Billion in AI Venture Funding (KCCI/OECD)",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/finance/2025/12/17/korea-attracts-just-157-billion-in-ai-venture-funding-173rd",
+      "pub_date": "2025-12-17",
+      "stale": false,
+      "note": "Not fetched directly; headline/snippet only. Different scope from The VC."
+    },
+    {
+      "id": "KR-009",
+      "region": "KR",
+      "topic": "gov-program",
+      "claim": "Sovereign AI foundation model 1st evaluation (2026-01-15): LG AI Research, SK Telecom, Upstage advanced; Naver Cloud eliminated for failing independence criterion (frozen external encoder); NC AI eliminated on score. LG top score 90.2.",
+      "value": 3,
+      "unit": "teams advanced",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Sovereign AI foundation model 1st evaluation: Naver Cloud and NC AI eliminated",
+      "publisher": "Newsis",
+      "url": "https://www.newsis.com/view/NISX20260115_0003478743",
+      "pub_date": "2026-01-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-010",
+      "region": "KR",
+      "topic": "gov-program",
+      "claim": "Sovereign AI 2nd evaluation (2026-08-18): Motif Technologies eliminated; Upstage, SKT, LG advance. Weights: benchmark 40, expert 35, user 25. Final 3rd evaluation by end-2026 to pick 1-2 teams.",
+      "value": 3,
+      "unit": "teams remaining",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Sovereign AI foundation model 2nd evaluation: Motif Technologies eliminated",
+      "publisher": "YTN",
+      "url": "https://www.ytn.co.kr/_ln/0105_202608181113010376",
+      "pub_date": "2026-08-18",
+      "stale": false,
+      "note": "No 3rd-round result found as of 2026-12-04."
+    },
+    {
+      "id": "KR-011",
+      "region": "KR",
+      "topic": "gov-program",
+      "claim": "NVIDIA 260k GPU allocation: Samsung 50k, SK 50k, Hyundai 50k, Naver Cloud 60k, government 50k (35k direct + 15k via National AI Computing Center). ~21k B200-equivalent of government direct share secured; rest by early 2027. Reaffirmed after Jensen Huang resigned as NVIDIA CEO (Nov 2026).",
+      "value": 50000,
+      "unit": "GPUs (government allocation)",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Gov't says Nvidia's Korea pledges remain intact despite Jensen Huang's exit",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261115/govt-says-nvidias-korea-pledges-remain-intact-despite-jensen-huangs-exit",
+      "pub_date": "2026-11-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-012",
+      "region": "KR",
+      "topic": "competition",
+      "claim": "NVIDIA paid KRW 1.34T via Naver capital increase (2026-11-06) for a 4.13% stake.",
+      "value": 1.34,
+      "unit": "KRW trillion",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Gov't says Nvidia's Korea pledges remain intact despite Jensen Huang's exit",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261115/govt-says-nvidias-korea-pledges-remain-intact-despite-jensen-huangs-exit",
+      "pub_date": "2026-11-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-013",
+      "region": "KR",
+      "topic": "gov-program",
+      "claim": "MSIT 'advanced GPU utilisation support' 2026-1 call: ~2,000+ B200 GPUs (from 2025 supplementary budget) for SMEs/startups; 2-16 B200 servers per project; self-pay ~KRW 6.4M per 8-GPU server-month (youth firms 50% off) vs ~KRW 150M market cost for 90 days.",
+      "value": 2000,
+      "unit": "B200 GPUs",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "AI startups welcome government GPU support programme (B200 leasing)",
+      "publisher": "Digital Daily",
+      "url": "https://www.ddaily.co.kr/page/view/2026031717505948541",
+      "pub_date": "2026-03-18",
+      "stale": false,
+      "note": "Implied subsidy ~87% vs market."
+    },
+    {
+      "id": "KR-014",
+      "region": "KR",
+      "topic": "gov-program",
+      "claim": "National AI Computing Center: Samsung SDS consortium (Naver Cloud, Samsung C&T, Kakao, Samsung Electronics, Clush, KT, Jeonnam) preferred bidder 2026-03-10, confirmed 2026-05-11; Haenam site; 15,000 GPUs by 2028; SPC equity KRW 400B + up to KRW 2T loans approved via National Growth Fund.",
+      "value": 15000,
+      "unit": "GPUs by 2028",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "AI computing center KRW 2T, AI startups KRW 1T: government AI push",
+      "publisher": "Digital Daily",
+      "url": "https://www.ddaily.co.kr/page/view/2026050823382643627",
+      "pub_date": "2026-05-10",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-015",
+      "region": "KR",
+      "topic": "gov-program",
+      "claim": "National Growth Fund direct investments: Rebellions KRW 250B (total KRW 600B package incl. KDB 50B and private 300B, approved 2026-03-26); Upstage KRW 100B (approved 2026-04-30).",
+      "value": 350,
+      "unit": "KRW billion (NGF direct, 2 deals)",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "AI computing center KRW 2T, AI startups KRW 1T: government AI push",
+      "publisher": "Digital Daily",
+      "url": "https://www.ddaily.co.kr/page/view/2026050823382643627",
+      "pub_date": "2026-05-10",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-016",
+      "region": "KR",
+      "topic": "gov-program",
+      "claim": "National Growth Fund to invest KRW 10T in AI and semiconductors in 2026 (fund total KRW 150T; up to KRW 30T for AI over 5 years).",
+      "value": 10,
+      "unit": "KRW trillion (2026 target)",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "National Growth Fund to invest KRW 10T in AI and semiconductors in 2026",
+      "publisher": "Unicorn Factory",
+      "url": "https://www.unicornfactory.co.kr/article/2026031715012868605",
+      "pub_date": "2026-03-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-017",
+      "region": "KR",
+      "topic": "gov-program",
+      "claim": "National Growth Fund AI executions passed ~KRW 2T by May 2026.",
+      "value": 2,
+      "unit": "KRW trillion",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "National Growth Fund AI investment passes KRW 2T",
+      "publisher": "Daum (news)",
+      "url": "https://v.daum.net/v/20260512143138476",
+      "pub_date": "2026-05-12",
+      "stale": false,
+      "note": "Headline-level."
+    },
+    {
+      "id": "KR-018",
+      "region": "KR",
+      "topic": "regulation",
+      "claim": "Google Cloud holds CSAP 'Low Level' (Group C) for IaaS/PaaS in Seoul region; 'Generative AI on Vertex AI' is in scope.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Cloud Security Assurance Program (CSAP) Low Level for Group C",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/security/compliance/csap",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-019",
+      "region": "KR",
+      "topic": "regulation",
+      "claim": "AWS holds CSAP Low tier, Group C (Seoul region).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "AWS CSAP compliance page",
+      "publisher": "AWS",
+      "url": "https://aws.amazon.com/compliance/csap/",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-020",
+      "region": "KR",
+      "topic": "regulation",
+      "claim": "Microsoft Azure obtained CSAP Low (Group C) on 2024-11-20 incl. Azure OpenAI; Low tier excludes systems processing personal information.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Korea CSAP offering (Azure)",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-korea-csap",
+      "pub_date": "2026-12-04",
+      "stale": true,
+      "note": "Certification event pre-2025-06; page accessed 2026-12-04."
+    },
+    {
+      "id": "KR-021",
+      "region": "KR",
+      "topic": "regulation",
+      "claim": "April 2026 government decision to discontinue CSAP grading for public-sector purposes; NIS to be sole authority for public-cloud security verification; existing certificates remain valid.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Unification of Public Cloud Security Policy in Korea (CSAP abolition, NIS framework)",
+      "publisher": "Yulchon LLC",
+      "url": "https://yulchonllc.com/legal/2026/202604/TECC/legalupdate-eng-260430/PDF/260430_YC_LU_TECC_Eng.pdf",
+      "pub_date": "2026-04-30",
+      "stale": false,
+      "note": "From search summary of law-firm note; not fetched."
+    },
+    {
+      "id": "KR-022",
+      "region": "KR",
+      "topic": "regulation",
+      "claim": "AI Basic Act and Enforcement Decree in force 2026-01-22: user notification for generative/high-impact AI, labelling of realistic synthetic content, high-impact AI duties; fines up to KRW 30M; >=1-year grace period on fines/fact-finding.",
+      "value": 30,
+      "unit": "KRW million (max fine)",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "South Korea's AI Basic Act: Overview and Key Takeaways",
+      "publisher": "Cooley",
+      "url": "https://www.cooley.com/news/insight/2026/2026-01-27-south-koreas-ai-basic-act-overview-and-key-takeaways",
+      "pub_date": "2026-01-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-023",
+      "region": "KR",
+      "topic": "regulation",
+      "claim": "FSC: SaaS on internal business networks regularised April 2026; generative AI under sandbox with regularisation planned in 2026; on 2026-07-15 FSC said it will fully lift network-separation rules and enact a Digital Finance Safety Act.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "FSC pushes full removal of financial network separation",
+      "publisher": "Digital Daily",
+      "url": "https://www.ddaily.co.kr/page/view/2026071517443276094",
+      "pub_date": "2026-07-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-024",
+      "region": "KR",
+      "topic": "regulation",
+      "claim": "PIPA amendment (law no. 21910) creating an AI-development special provision passed 2026-08-20, promulgated 2026-09-08, effective 2027-03-09; allows original personal data use for AI development subject to PIPC review.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "PIPA amendment: special provision for personal data use in AI development",
+      "publisher": "Lawtimes",
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=226510",
+      "pub_date": "2026-09-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-025",
+      "region": "KR",
+      "topic": "google-position",
+      "claim": "As of 2026-12-04 Google's Vertex/Gemini data-residency table lists only Gemini 2.5 Flash (128k) as supporting ML processing in South Korea (asia-northeast3); Gemini 3.5 Flash is supported in JP, SG, IN, AU, UK etc. but not KR; global endpoints give no residency.",
+      "value": 1,
+      "unit": "Gemini models with Seoul ML processing",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Generative AI on Vertex AI: data residency",
+      "publisher": "Google Cloud",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-026",
+      "region": "KR",
+      "topic": "google-position",
+      "claim": "Google Cloud began in-country Gemini processing in Seoul in July 2025 (Gemini 2.5 Flash for public/financial customers) and launched GDC air-gapped; Wrtn said it adopted Gemini 2.5 for cost-effectiveness; NC AI, LG U+, Kakao Mobility and Nol Universe presented as customers.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google Cloud: Gemini launched in Seoul region; Wrtn adopts Gemini 2.5",
+      "publisher": "eToday",
+      "url": "https://www.etoday.co.kr/news/view/2485780",
+      "pub_date": "2025-07-08",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-027",
+      "region": "KR",
+      "topic": "google-position",
+      "claim": "Google Cloud named Korean enterprise Gemini customers in 2026: Samsung DX division (Gemini Enterprise company-wide), CJ Olive Young, KakaoBank, Daewon Pharmaceutical, Weverse; Hankook & Company adopted Gemini Enterprise (Apr 2026).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google deepens AI partnerships with Korean businesses (Samsung DX Gemini Enterprise)",
+      "publisher": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/google-touts-fullstack-ai-as-it-deepens-partnerships-with-korean-businesses/12773051",
+      "pub_date": "2026-07-14",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-028",
+      "region": "KR",
+      "topic": "google-position",
+      "claim": "Kakao announced a strategic partnership with Google (2026-02-12) on on-device AI, AI services, infrastructure and smart glasses, while keeping OpenAI for B2C.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Kakao record results; strategic AI partnership with Google; ChatGPT for Kakao 8M users",
+      "publisher": "iNews24",
+      "url": "https://www.inews24.com/view/1938954",
+      "pub_date": "2026-02-12",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-029",
+      "region": "KR",
+      "topic": "google-position",
+      "claim": "Google reported to be exploring priority TPU supply to Korea, including TPUs outside GCP data centers.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Google challenges Nvidia GPU dominance, explores priority TPU supply to Korea",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://www.sedaily.com/article/20094163",
+      "pub_date": "2026-09-22",
+      "stale": false,
+      "note": "Exclusive press report; not confirmed by Google."
+    },
+    {
+      "id": "KR-030",
+      "region": "KR",
+      "topic": "competition",
+      "claim": "Anthropic opened Seoul office 2026-06-17; MOU with MSIT; Claude for Startups live in Korea; customers include Naver (Claude Code org-wide), Nexon, LG CNS, Hanwha Solutions (via AWS Bedrock), Samsung SDS (across Samsung Electronics), Wrtn, Law&Company, Channel Corp; Korea in top dozen countries for Claude.ai use.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Seoul office and partnerships with the Korean AI ecosystem",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+      "pub_date": "2026-06-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-031",
+      "region": "KR",
+      "topic": "competition",
+      "claim": "SKT's Anthropic stake booked at KRW 3.51T (Jun 30 2026), up from KRW 1.38T end-2025; SKT joined Anthropic's Series H.",
+      "value": 3.51,
+      "unit": "KRW trillion",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Anthropic eyes November IPO, putting spotlight on SK Telecom",
+      "publisher": "UPI",
+      "url": "https://www.upi.com/Top_News/World-News/2026/10/02/sk-telecom-anthropic-ipo/6271790978006/",
+      "pub_date": "2026-10-02",
+      "stale": false,
+      "note": "Secondary reporting; check SKT filings."
+    },
+    {
+      "id": "KR-032",
+      "region": "KR",
+      "topic": "competition",
+      "claim": "SK Telecom joined Anthropic's Project Glasswing with early access to Claude Mythos.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "SK Telecom officially joins Anthropic's Project Glasswing",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/news/2026/06/04/sk-telecom-officially-joins-anthropics-project-glasswing",
+      "pub_date": "2026-06-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-033",
+      "region": "KR",
+      "topic": "competition",
+      "claim": "SK Group-AWS 15-year AI data centre partnership in Ulsan: 41MW by Nov 2027, 103MW by Feb 2029.",
+      "value": 103,
+      "unit": "MW",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "SK Group and AWS team up to build AI data center in Ulsan",
+      "publisher": "SK Group",
+      "url": "https://eng.sk.com/news/sk-group-and-aws-team-up-to-build-cloud-computing-infrastructure-to-support-ai-innovation",
+      "pub_date": "2025-06-22",
+      "stale": false,
+      "note": "From search summary of SK release."
+    },
+    {
+      "id": "KR-034",
+      "region": "KR",
+      "topic": "competition",
+      "claim": "ChatGPT for Kakao: 13M cumulative sign-ups by Q2 2026; >6 messages/user/day; ~8 min/day.",
+      "value": 13,
+      "unit": "million sign-ups",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Kakao Q2 call: ChatGPT for Kakao passes 13M cumulative sign-ups",
+      "publisher": "Money Today",
+      "url": "https://www.mt.co.kr/tech/2026/08/06/2026080609391789556",
+      "pub_date": "2026-08-06",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-035",
+      "region": "KR",
+      "topic": "pricing",
+      "claim": "OpenAI said Korea has the 2nd-largest number of paid ChatGPT subscribers after the US (no counts disclosed).",
+      "value": 2,
+      "unit": "global rank",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Seoul becomes OpenAI's latest hub amid rising ChatGPT use (Korea #2 paid subscribers)",
+      "publisher": "Korea JoongAng Daily via Daum",
+      "url": "https://v.daum.net/v/20250526140923787",
+      "pub_date": "2025-05-26",
+      "stale": true,
+      "note": "Stale (May 2025)."
+    },
+    {
+      "id": "KR-036",
+      "region": "KR",
+      "topic": "competition",
+      "claim": "AWS/IDC survey of 150 Korean financial institutions: 92% use public cloud; 53% name AWS as primary CSP; 60% use or consider cloud for generative AI.",
+      "value": 0.53,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "92% of Korean financial firms use cloud, 53% choose AWS (AWS/IDC survey)",
+      "publisher": "Digital Daily",
+      "url": "https://www.ddaily.co.kr/page/view/2025071612150178701",
+      "pub_date": "2025-07-16",
+      "stale": false,
+      "note": "Vendor-sponsored survey."
+    },
+    {
+      "id": "KR-037",
+      "region": "KR",
+      "topic": "language",
+      "claim": "KMMLU-Pro (LG AI Research/OneLineAI, Jul 2025): o1 78.09, Claude 3.7 Sonnet (thinking) 77.70, o3 73.60, GPT-4.1 72.99, DeepSeek R1 71.33, EXAONE 4.0 32B (thinking) 67.67; Gemini not evaluated.",
+      "value": null,
+      "unit": "accuracy %",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "From KMMLU-Redux to KMMLU-Pro",
+      "publisher": "arXiv (LG AI Research, OneLineAI)",
+      "url": "https://arxiv.org/html/2507.08924v2",
+      "pub_date": "2025-07-18",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-038",
+      "region": "KR",
+      "topic": "language",
+      "claim": "K-EXAONE 2.0 technical report (Aug 2026): KMMLU-Pro K-EXAONE 2.0 69.1 vs DeepSeek V4 Pro 80.5, Qwen3.5 77.4, GLM-5.1 75.8; CLIcK 84.2 vs 91.6 (DeepSeek V4 Pro).",
+      "value": 69.1,
+      "unit": "KMMLU-Pro accuracy %",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "K-EXAONE 2.0 Technical Report",
+      "publisher": "LG AI Research (arXiv 2608.04505)",
+      "url": "https://www.alphaxiv.org/abs/2608.04505",
+      "pub_date": "2026-08-05",
+      "stale": false,
+      "note": "Vendor report; no Gemini/GPT/Claude columns."
+    },
+    {
+      "id": "KR-039",
+      "region": "KR",
+      "topic": "language",
+      "claim": "BenchLM KMMLU-Pro self-reported rows (Dec 2026): A.X K2 80.5, Solar Pro 4 79.2, Solar Open 2 78.4.",
+      "value": 80.5,
+      "unit": "accuracy %",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "KMMLU-Pro leaderboard (provider self-reports)",
+      "publisher": "BenchLM",
+      "url": "https://benchlm.ai/benchmarks/kmmluPro",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Self-reported, not comparable across protocols."
+    },
+    {
+      "id": "KR-040",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "Wrtn 2025 revenue KRW 47.1B (2024: KRW 3.1B); opex ~KRW 106B incl. platform fees KRW 61.1B and advertising KRW 29.4B; net loss ~KRW 58.1B.",
+      "value": 47.1,
+      "unit": "KRW billion",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Wrtn revenue KRW 3.1B to 47.1B, 15x growth",
+      "publisher": "Hankyung",
+      "url": "https://www.hankyung.com/article/202604149833i",
+      "pub_date": "2026-04-14",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-041",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "Wrtn Series C KRW 100B at >KRW 1T valuation (2026-08-26); cumulative ~KRW 230B; OOC (North America, launched May 2026) hit KRW 10B monthly revenue in 3 months; overseas revenue exceeds domestic; 2026 revenue guided >KRW 200B.",
+      "value": 100,
+      "unit": "KRW billion",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Wrtn raises KRW 100B Series C, valued over KRW 1T",
+      "publisher": "MTN",
+      "url": "https://news.mtn.co.kr/news-detail/2026082606521087869",
+      "pub_date": "2026-08-26",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-042",
+      "region": "KR",
+      "topic": "cross-border",
+      "claim": "Zeta (Scatter Lab) Japan: KRW 1.1B monthly revenue Dec 2025, KRW 75M daily revenue early 2026, Japan DAU >200k; targeting >KRW 20B Japan revenue in 2026.",
+      "value": 1.1,
+      "unit": "KRW billion / month",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Zeta hits KRW 75M daily revenue in Japan",
+      "publisher": "Unicorn Factory",
+      "url": "https://www.unicornfactory.co.kr/article/2026011312565534662",
+      "pub_date": "2026-01-13",
+      "stale": false,
+      "note": "Japan revenue: note only, do not size."
+    },
+    {
+      "id": "KR-043",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "Twelve Labs Series B USD 100M (2026-07-01) co-led by NEA and Naver Ventures, with Amazon, Radical, Korea Investment Partners, Index; total >USD 207M; AWS preferred cloud; multiyear commitment to optimise inference on Trainium; new models launch on AWS first.",
+      "value": 100,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "TwelveLabs raises $100M to bring superintelligence to AI video models",
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/",
+      "pub_date": "2026-07-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-044",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "Upstage Series C first close KRW 180B (Apr 2026) led by Sazze Partners; valuation >KRW 1T; cumulative ~KRW 400B; revenue growing >130% a year.",
+      "value": 180,
+      "unit": "KRW billion",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Upstage Becomes Korea's First Generative AI Unicorn",
+      "publisher": "Startup Recipe",
+      "url": "https://en.startuprecipe.co.kr/archives/26280",
+      "pub_date": "2026-04-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-045",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "Upstage preparing year-end 2026 IPO; IR sessions value it at KRW 3.5-5T; lead underwriters Mirae Asset Securities and KB Securities.",
+      "value": 5,
+      "unit": "KRW trillion (upper)",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Upstage eyes $3.3B valuation as AI startup races toward year-end IPO",
+      "publisher": "Herald Business",
+      "url": "https://mbiz.heraldcorp.com/article/10781271",
+      "pub_date": "2026-06-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-046",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "Rebellions raised KRW 640B (USD 448M) pre-IPO in March 2026 at KRW 3.4T valuation; 2025 revenue KRW 32B; targeting Korean listing H1 2027. FuriosaAI targets IPO late 2028, seeking ~KRW 800B pre-IPO incl. NGF; DEEPX running KRW 300-350B Series D.",
+      "value": 640,
+      "unit": "KRW billion",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Korean NPU makers Rebellions, FuriosaAI, DEEPX build track records",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/path/A2026080514370001285",
+      "pub_date": "2026-08-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-047",
+      "region": "KR",
+      "topic": "funding",
+      "claim": "FuriosaAI reported to raise USD 620M Series D at ~USD 2.9B valuation (Oct 2026).",
+      "value": 620,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "FuriosaAI Quadruples Value to $2.9 Billion in Nvidia Chase",
+      "publisher": "Bloomberg Government",
+      "url": "https://news.bgov.com/private-equity/furiosaai-quadruples-valuation-to-2-9-billion-in-nvidia-chase",
+      "pub_date": "2026-10-01",
+      "stale": false,
+      "note": "Not fetched; conflicts with The VC's KRW 260B October figure."
+    },
+    {
+      "id": "KR-048",
+      "region": "KR",
+      "topic": "cross-border",
+      "claim": "Startup Alliance (Feb 2026): 165 Korean-founded startups headquartered in the US; 85.5% (141) founded in the US, 14.5% (24) flipped.",
+      "value": 165,
+      "unit": "companies",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Korean VCs focus on 'born global' startups (Startup Alliance 2026 map)",
+      "publisher": "The Asia Business Daily",
+      "url": "https://view.asiae.co.kr/en/article/2026073115315599309",
+      "pub_date": "2026-08-02",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-049",
+      "region": "KR",
+      "topic": "other",
+      "claim": "Kakao Ventures 2025: 27 investments, KRW 20.7B; ~90% of new deals as first institutional investor; 2026 plans to widen AI investment.",
+      "value": 27,
+      "unit": "deals",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Kakao Ventures 2025: 27 deals, KRW 20.7B",
+      "publisher": "Wowtale",
+      "url": "https://wowtale.net/2026/01/20/253534/",
+      "pub_date": "2026-01-20",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-050",
+      "region": "KR",
+      "topic": "other",
+      "claim": "SBVA 2025: KRW 126.7B into 17 companies (6 overseas); AUM KRW 2.9T; formed KRW 150B 'Alpha Korea Sovereign AI Fund' (Dec 2025).",
+      "value": 126.7,
+      "unit": "KRW billion",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "SBVA 2025: KRW 126.7B into 17 companies, AUM KRW 2.9T",
+      "publisher": "Wowtale",
+      "url": "https://wowtale.net/2026/01/22/253668/",
+      "pub_date": "2026-01-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-051",
+      "region": "KR",
+      "topic": "other",
+      "claim": "Bass Ventures 2025: KRW 28.1B into 31 startups; 87% first investments.",
+      "value": 31,
+      "unit": "startups",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Bass Ventures 2025: KRW 28.1B into 31 startups",
+      "publisher": "Wowtale",
+      "url": "https://wowtale.net/2026/02/13/254587/",
+      "pub_date": "2026-02-13",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-052",
+      "region": "KR",
+      "topic": "talent",
+      "claim": "Anthropic providing Claude access to up to 60 researchers at the National AI Research Lab (KAIST, Korea Univ., Yonsei, POSTECH); Claude meetups since Sep 2025 drew hundreds of developers.",
+      "value": 60,
+      "unit": "researchers",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Seoul office and partnerships with the Korean AI ecosystem",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+      "pub_date": "2026-06-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-053",
+      "region": "KR",
+      "topic": "pricing",
+      "claim": "IDC/Google Cloud APAC survey: 19% of Korean firms had adopted advanced AI use cases vs 38% in Taiwan.",
+      "value": 0.19,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Google Cloud: Gemini launched in Seoul region; Wrtn adopts Gemini 2.5",
+      "publisher": "eToday",
+      "url": "https://www.etoday.co.kr/news/view/2485780",
+      "pub_date": "2025-07-08",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-054",
+      "region": "KR",
+      "topic": "other",
+      "claim": "OECD: AI firms took 61% (USD 258.7B) of global VC in 2025.",
+      "value": 258.7,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Venture capital investments in artificial intelligence through 2025",
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/publications/venture-capital-investments-in-artificial-intelligence-through-2025_a13752f5-en/full-report.html",
+      "pub_date": "2026-02-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-055",
+      "region": "KR",
+      "topic": "competition",
+      "claim": "Seoul office opening coverage: Anthropic co-hosted a Seoul Builder Summit with Coxwave; Push to Prod Seoul hackathon with Replit and Korea Investment Partners.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Anthropic opens Seoul office to expand ties with Korean AI ecosystem",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20260618/anthropic-opens-seoul-office-to-expand-ties-with-korean-ai-ecosystem",
+      "pub_date": "2026-06-18",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "KR-056",
+      "region": "KR",
+      "topic": "pricing",
+      "claim": "HYPOTHESIS: Wrtn's KRW 61.1B 2025 'platform operating fees' (130% of revenue) mostly reflect model-API and cloud costs, making it the largest documented Korean startup inference buyer.",
+      "value": 61.1,
+      "unit": "KRW billion",
+      "label": "HYPOTHESIS",
+      "confidence": "low",
+      "source_title": "Wrtn revenue KRW 3.1B to 47.1B, 15x growth",
+      "publisher": "Hankyung",
+      "url": "https://www.hankyung.com/article/202604149833i",
+      "pub_date": "2026-04-14",
+      "stale": false,
+      "note": "Line item not itemised in source."
+    }
+  ],
+  "startups": [
+    {
+      "name": "Wrtn Technologies",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity; Japan subsidiary; North America OOC service (billing entity unknown)",
+      "founded": 2021,
+      "stage": "C",
+      "total_funding_usd_m": 164,
+      "last_round": {
+        "date": "2026-08",
+        "stage": "C",
+        "amount_usd_m": 71,
+        "lead_investors": []
+      },
+      "category": "consumer-chat-companion",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 143,
+        "date": "2026 (guidance)",
+        "label": "ESTIMATE",
+        "source": "https://news.mtn.co.kr/news-detail/2026082606521087869"
+      },
+      "users": {
+        "value": 5000000,
+        "unit": "MAU",
+        "date": "2026-04",
+        "source": "https://v.daum.net/v/20260414102924902"
+      },
+      "models_documented": [
+        {
+          "model": "Gemini 2.5",
+          "evidence_url": "https://www.etoday.co.kr/news/view/2485780",
+          "date": "2025-07-08"
+        },
+        {
+          "model": "Claude",
+          "evidence_url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+          "date": "2026-06-17"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "2025 revenue KRW 47.1B (~USD 34M, FACT); 2026 guidance >KRW 200B (~USD 143M at 1,400). Series C KRW 100B (~USD 71M), valuation >KRW 1T; cumulative ~KRW 230B (~USD 164M). OOC N. America KRW 10B/month. Platform fees KRW 61.1B in 2025. IPO underwriter selection Sept 2026. MAU from 2026-04 report (KR+JP, 5M+), source not fetched.",
+      "sources": [
+        "https://www.hankyung.com/article/202604149833i",
+        "https://news.mtn.co.kr/news-detail/2026082606521087869",
+        "https://www.etoday.co.kr/news/view/2485780",
+        "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem"
+      ]
+    },
+    {
+      "name": "Scatter Lab (Zeta)",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity; Japan service revenue (out of scope)",
+      "founded": 2011,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "consumer-chat-companion",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": 200000,
+        "unit": "DAU",
+        "date": "2025-12-31 (Japan only)",
+        "source": "https://www.unicornfactory.co.kr/article/2026011312565534662"
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Japan revenue KRW 1.1B in Dec 2025; KRW 75M/day early 2026 (~KRW 27B/yr run-rate, Japan only, do not size). Japan users exceed Korea. Funding not verified this session.",
+      "sources": [
+        "https://www.unicornfactory.co.kr/article/2026011312565534662"
+      ]
+    },
+    {
+      "name": "Upstage",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity; US office (n/v)",
+      "founded": 2020,
+      "stage": "C",
+      "total_funding_usd_m": 286,
+      "last_round": {
+        "date": "2026-04",
+        "stage": "C",
+        "amount_usd_m": 129,
+        "lead_investors": [
+          "Sazze Partners"
+        ]
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": "2025 audited revenue KRW 24.8B per aggregator (low confidence, not used)"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "Solar (own)",
+          "evidence_url": "https://en.startuprecipe.co.kr/archives/26280",
+          "date": "2026-04-15"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Sovereign foundation model finalist (passed rounds 1-2). NGF direct KRW 100B approved 2026-04-30. IPO targeted end-2026 at KRW 3.5-5T. Amazon reported as investor in Aug 2025 bridge (aggregator, low confidence; not in cloud_documented). Cumulative ~KRW 400B (~USD 286M).",
+      "sources": [
+        "https://en.startuprecipe.co.kr/archives/26280",
+        "https://mbiz.heraldcorp.com/article/10781271",
+        "https://www.ddaily.co.kr/page/view/2026050823382643627"
+      ]
+    },
+    {
+      "name": "Twelve Labs",
+      "country_ops": "KR, US",
+      "founder_origin": "KR",
+      "legal_hq": "US",
+      "billing_entity_hint": "US entity (San Francisco)",
+      "founded": 2021,
+      "stage": "B",
+      "total_funding_usd_m": 207,
+      "last_round": {
+        "date": "2026-07",
+        "stage": "B",
+        "amount_usd_m": 100,
+        "lead_investors": [
+          "NEA",
+          "Naver Ventures"
+        ]
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "Marengo / Pegasus (own)",
+          "evidence_url": "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/",
+          "date": "2026-07-01"
+        }
+      ],
+      "cloud_documented": [
+        {
+          "cloud": "AWS (preferred; Trainium commitment; Bedrock)",
+          "evidence_url": "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/",
+          "date": "2026-07-01"
+        }
+      ],
+      "inference_intensity": "high",
+      "notes": "Founded by five Koreans; offices in Seoul, Pangyo, New York, London. Amazon invested; new models launch on AWS first. No revenue disclosed.",
+      "sources": [
+        "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/",
+        "https://view.asiae.co.kr/en/article/2026073115315599309"
+      ]
+    },
+    {
+      "name": "Channel Corp (Channel Talk)",
+      "country_ops": "KR, JP, US",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity; Japan entity (n/v)",
+      "founded": 2014,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": "Reported USD 27M ARR (prior year) in a Platum article whose date could not be verified"
+      },
+      "users": {
+        "value": 230000,
+        "unit": "customers",
+        "date": "2026-06",
+        "source": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem"
+      },
+      "models_documented": [
+        {
+          "model": "Claude",
+          "evidence_url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+          "date": "2026-06-17"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "AI-enabled CX SaaS; Claude powers Channel Talk AI.",
+      "sources": [
+        "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem"
+      ]
+    },
+    {
+      "name": "Law&Company",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity",
+      "founded": 2012,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-legal",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "Claude",
+          "evidence_url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+          "date": "2026-06-17"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Listed by Anthropic as existing Korean customer.",
+      "sources": [
+        "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem"
+      ]
+    },
+    {
+      "name": "Motif Technologies",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity",
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "Motif 3 (own)",
+          "evidence_url": "https://www.ytn.co.kr/_ln/0105_202608181113010376",
+          "date": "2026-08-18"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Added to sovereign programme after round 1; eliminated 2026-08-18 despite top AAII score (47); filed objection. Unaligned and a potential Google TPU/Model Garden target (HYPOTHESIS).",
+      "sources": [
+        "https://www.ytn.co.kr/_ln/0105_202608181113010376"
+      ]
+    },
+    {
+      "name": "NC AI",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity (NCSoft spin-off)",
+      "founded": 2025,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "VARCO (own)",
+          "evidence_url": "https://www.etoday.co.kr/news/view/2485780",
+          "date": "2025-07-08"
+        }
+      ],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (showcase customer at Google Cloud Day Seoul)",
+          "evidence_url": "https://www.etoday.co.kr/news/view/2485780",
+          "date": "2025-07-08"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "Eliminated from sovereign programme 2026-01-15. Training on TPU reported in search results (not fetched).",
+      "sources": [
+        "https://www.newsis.com/view/NISX20260115_0003478743",
+        "https://www.etoday.co.kr/news/view/2485780"
+      ]
+    },
+    {
+      "name": "Rebellions",
+      "country_ops": "KR, US",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity",
+      "founded": 2020,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-03",
+        "stage": "pre-IPO",
+        "amount_usd_m": 448,
+        "lead_investors": [
+          "Mirae Asset Financial Group",
+          "National Growth Fund"
+        ]
+      },
+      "category": "ai-chips-hardware",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 23,
+        "date": "2025",
+        "label": "FACT",
+        "source": "https://www.koreatimes.co.kr/path/A2026080514370001285"
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Supplier, not consumer. KRW 640B pre-IPO at KRW 3.4T valuation; 2025 revenue KRW 32B (~USD 23M, revenue not ARR). Ran SKT A.X K1 on its servers; KT Cloud offers ATOM. Listing targeted H1 2027. SiliconANGLE: total funding USD 850M.",
+      "sources": [
+        "https://www.koreatimes.co.kr/path/A2026080514370001285",
+        "https://siliconangle.com/2026/03/30/rebellions-inc-lands-400m-funding-lead-south-korean-revolt-nvidia-chips/",
+        "https://www.ddaily.co.kr/page/view/2026050823382643627"
+      ]
+    },
+    {
+      "name": "FuriosaAI",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity",
+      "founded": 2017,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-10",
+        "stage": "D",
+        "amount_usd_m": 620,
+        "lead_investors": []
+      },
+      "category": "ai-chips-hardware",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Supplier. Bloomberg: USD 620M at ~USD 2.9B (low confidence, not fetched); The VC counted KRW 260B in October 2026. IPO late 2028.",
+      "sources": [
+        "https://news.bgov.com/private-equity/furiosaai-quadruples-valuation-to-2-9-billion-in-nvidia-chase",
+        "https://www.koreatimes.co.kr/business/companies/20261118/koreas-ai-startup-funding-boom-benefits-select-few",
+        "https://www.koreatimes.co.kr/path/A2026080514370001285"
+      ]
+    },
+    {
+      "name": "DeepX",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity",
+      "founded": 2018,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-08",
+        "stage": "D",
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "ai-chips-hardware",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Edge NPU supplier. Series D KRW 300-350B in progress; Bloomberg headline ~USD 2.2B valuation.",
+      "sources": [
+        "https://www.koreatimes.co.kr/path/A2026080514370001285"
+      ]
+    },
+    {
+      "name": "Asteromorph",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": 30,
+      "last_round": {
+        "date": "2026-H1",
+        "stage": "seed",
+        "amount_usd_m": 30,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "KRW 42B seed (H1 2026), among largest seed rounds; business not verified.",
+      "sources": [
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai"
+      ]
+    },
+    {
+      "name": "Config Intelligence",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": 29,
+      "last_round": {
+        "date": "2026-H1",
+        "stage": "seed",
+        "amount_usd_m": 29,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "KRW 40B seed (H1 2026); business not verified.",
+      "sources": [
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai"
+      ]
+    },
+    {
+      "name": "Realworld",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": 28,
+      "last_round": {
+        "date": "2026-H1",
+        "stage": "seed",
+        "amount_usd_m": 28,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "KRW 39B seed (H1 2026); reported as robotics/physical AI (not verified).",
+      "sources": [
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai"
+      ]
+    },
+    {
+      "name": "Dream Labs",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": null,
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-10",
+        "stage": null,
+        "amount_usd_m": 86,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "KRW 120B round in October 2026 (The VC); business not verified.",
+      "sources": [
+        "https://www.koreatimes.co.kr/business/companies/20261118/koreas-ai-startup-funding-boom-benefits-select-few"
+      ]
+    },
+    {
+      "name": "Bonai",
+      "country_ops": "US, KR",
+      "founder_origin": "KR",
+      "legal_hq": "US",
+      "billing_entity_hint": "US entity (Jan 2025), Korean entity (Jul 2025)",
+      "founded": 2025,
+      "stage": "seed",
+      "total_funding_usd_m": 12,
+      "last_round": {
+        "date": "2025-12",
+        "stage": "seed",
+        "amount_usd_m": 12,
+        "lead_investors": [
+          "Third Prime"
+        ]
+      },
+      "category": "other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Defence tech; ~KRW 17B seed; Kolon Industries strategic.",
+      "sources": [
+        "https://view.asiae.co.kr/en/article/2026073115315599309"
+      ]
+    },
+    {
+      "name": "Coxwave",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "ai-infra-tooling",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "Claude (event co-host)",
+          "evidence_url": "https://www.koreatimes.co.kr/business/tech-science/20260618/anthropic-opens-seoul-office-to-expand-ties-with-korean-ai-ecosystem",
+          "date": "2026-06-18"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Co-hosted Seoul Builder Summit with Anthropic.",
+      "sources": [
+        "https://www.koreatimes.co.kr/business/tech-science/20260618/anthropic-opens-seoul-office-to-expand-ties-with-korean-ai-ecosystem"
+      ]
+    },
+    {
+      "name": "Nol Universe (Yanolja group)",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": "Korean entity",
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (showcase customer)",
+          "evidence_url": "https://www.etoday.co.kr/news/view/2485780",
+          "date": "2025-07-08"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "Late-stage travel platform; presented at Google Cloud Day Seoul 2025.",
+      "sources": [
+        "https://www.etoday.co.kr/news/view/2485780"
+      ]
+    },
+    {
+      "name": "Lunit",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-health",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. KOSDAQ-listed medical imaging AI; financials not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Vuno",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-health",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. KOSDAQ-listed medical AI; not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Liner",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "agent-platform",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. AI search; US-focused; HQ and ARR not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Mathpresso (Qanda)",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. Edtech; not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Riiid",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. Edtech; not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Allganize",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "JP",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. Search snippet says HQ relocated to Tokyo in 2021 (low confidence); not verified.",
+      "sources": []
+    },
+    {
+      "name": "Sionic AI",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. Enterprise RAG; not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Konan Technology",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. Listed; not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Saltlux",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "public",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. Listed; not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Nota AI",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "ai-infra-tooling",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. Model compression; listing status not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "42dot",
+      "country_ops": "KR",
+      "founder_origin": "KR",
+      "legal_hq": "KR",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. Hyundai Motor Group subsidiary (not an independent startup); not verified.",
+      "sources": []
+    },
+    {
+      "name": "Moloco",
+      "country_ops": "US, KR",
+      "founder_origin": "KR",
+      "legal_hq": "US",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "other",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. US-HQ ML ad-tech, Korean founders; not verified this session.",
+      "sources": []
+    },
+    {
+      "name": "Sendbird",
+      "country_ops": "US, KR",
+      "founder_origin": "KR",
+      "legal_hq": "US",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": null,
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": null,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": null,
+      "notes": "Lead only. US-HQ chat/AI agent API, Korean founders; not verified this session.",
+      "sources": []
+    }
+  ],
+  "vcs": [
+    {
+      "name": "Kakao Ventures",
+      "type": "cvc",
+      "hq": "Seoul",
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": "seed-A",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": "2025 total 27 deals / KRW 20.7B; AI subset not disclosed"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "First institutional investor in ~90% of 2025 new deals; 2026 to widen AI scope (manufacturing, semis, batteries, digital health). Parent Kakao is allied with OpenAI (consumer) and Google (on-device/infra).",
+      "sources": [
+        "https://wowtale.net/2026/01/20/253534/",
+        "https://www.inews24.com/view/1938954"
+      ]
+    },
+    {
+      "name": "SBVA (formerly SoftBank Ventures Asia)",
+      "type": "regional",
+      "hq": "Seoul",
+      "regions": [
+        "KR",
+        "US",
+        "global"
+      ],
+      "stage_focus": "A-C",
+      "ai_portfolio": [
+        "Upstage"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": "2025: 17 companies, KRW 126.7B; AI subset n/d"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "AUM KRW 2.9T; KRW 150B Alpha Korea Sovereign AI Fund (Dec 2025). Upstage's CFO came from SBVA (early investor).",
+      "sources": [
+        "https://wowtale.net/2026/01/22/253668/",
+        "https://mbiz.heraldcorp.com/article/10781271"
+      ]
+    },
+    {
+      "name": "Sazze Partners (Primer Sazze)",
+      "type": "regional",
+      "hq": "Silicon Valley / Seoul",
+      "regions": [
+        "KR",
+        "US"
+      ],
+      "stage_focus": "seed-growth",
+      "ai_portfolio": [
+        "Upstage"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://en.startuprecipe.co.kr/archives/26280"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led Upstage Series C (Apr 2026); follow-on in every Upstage round.",
+      "sources": [
+        "https://en.startuprecipe.co.kr/archives/26280"
+      ]
+    },
+    {
+      "name": "Bass Ventures",
+      "type": "local",
+      "hq": "Seoul",
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": "seed-A",
+      "ai_portfolio": [
+        "Solomon AI (per snippet)"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": "2025: 31 startups / KRW 28.1B; AI subset n/d"
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "Anthropic",
+          "evidence_url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+          "date": "2026-06-17"
+        }
+      ],
+      "notes": "Co-hosted Claude Build Day (100+ founders) with Anthropic.",
+      "sources": [
+        "https://wowtale.net/2026/02/13/254587/",
+        "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem"
+      ]
+    },
+    {
+      "name": "Korea Investment Partners",
+      "type": "local",
+      "hq": "Seoul",
+      "regions": [
+        "KR",
+        "US"
+      ],
+      "stage_focus": "seed-late",
+      "ai_portfolio": [
+        "Twelve Labs"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "Anthropic",
+          "evidence_url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+          "date": "2026-06-17"
+        }
+      ],
+      "notes": "Co-hosting Push to Prod hackathon with Anthropic, Replit and Korea Investment Accelerator.",
+      "sources": [
+        "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/",
+        "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem"
+      ]
+    },
+    {
+      "name": "Naver Ventures",
+      "type": "cvc",
+      "hq": "Seoul",
+      "regions": [
+        "KR",
+        "US"
+      ],
+      "stage_focus": "A-B",
+      "ai_portfolio": [
+        "Twelve Labs"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "Naver Cloud (affiliate)",
+          "evidence_url": "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/",
+          "date": "2026-07-01"
+        }
+      ],
+      "notes": "Co-led Twelve Labs Series B, yet Twelve Labs committed to AWS as preferred cloud.",
+      "sources": [
+        "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/"
+      ]
+    },
+    {
+      "name": "Mirae Asset (Venture Investment / Financial Group)",
+      "type": "local",
+      "hq": "Seoul",
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": "growth-pre-IPO",
+      "ai_portfolio": [
+        "Rebellions",
+        "Upstage"
+      ],
+      "ai_deals_12m": {
+        "value": 2,
+        "label": "FACT",
+        "source": "https://siliconangle.com/2026/03/30/rebellions-inc-lands-400m-funding-lead-south-korean-revolt-nvidia-chips/"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Co-led Rebellions pre-IPO with NGF; participated in Upstage Series C.",
+      "sources": [
+        "https://siliconangle.com/2026/03/30/rebellions-inc-lands-400m-funding-lead-south-korean-revolt-nvidia-chips/",
+        "https://en.startuprecipe.co.kr/archives/26280"
+      ]
+    },
+    {
+      "name": "Korea Development Bank (KDB)",
+      "type": "gov-fof",
+      "hq": "Seoul",
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": "all",
+      "ai_portfolio": [
+        "Wrtn",
+        "Rebellions",
+        "Upstage"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Policy bank; KRW 50B into Rebellions package; Wrtn follow-on; Upstage bridge (aggregator).",
+      "sources": [
+        "https://www.ddaily.co.kr/page/view/2026050823382643627",
+        "https://news.mtn.co.kr/news-detail/2026082606521087869"
+      ]
+    },
+    {
+      "name": "National Growth Fund (Advanced Strategic Industries Fund)",
+      "type": "gov-fof",
+      "hq": "Seoul",
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": "direct + FoF + infra",
+      "ai_portfolio": [
+        "Rebellions",
+        "Upstage",
+        "National AI Computing Center SPC"
+      ],
+      "ai_deals_12m": {
+        "value": 4,
+        "label": "FACT",
+        "source": "AI approvals ~24% of total by May 2026"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "KRW 150T fund; up to KRW 30T AI over 5 years; KRW 10T to AI+semis in 2026; ~KRW 2T AI executed by May 2026. Steers capital to domestic chips/models/compute.",
+      "sources": [
+        "https://www.unicornfactory.co.kr/article/2026031715012868605",
+        "https://www.ddaily.co.kr/page/view/2026050823382643627",
+        "https://v.daum.net/v/20260512143138476"
+      ]
+    },
+    {
+      "name": "Hyundai Motor Group / Kia",
+      "type": "cvc",
+      "hq": "Seoul",
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": "strategic",
+      "ai_portfolio": [
+        "Upstage"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://en.startuprecipe.co.kr/archives/26280"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "New investors in Upstage Series C.",
+      "sources": [
+        "https://en.startuprecipe.co.kr/archives/26280"
+      ]
+    },
+    {
+      "name": "Amazon (strategic)",
+      "type": "cvc",
+      "hq": "Seattle",
+      "regions": [
+        "global"
+      ],
+      "stage_focus": "strategic",
+      "ai_portfolio": [
+        "Twelve Labs",
+        "Upstage (reported)"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/"
+      },
+      "platform_team": null,
+      "cloud_ties": [
+        {
+          "provider": "AWS",
+          "evidence_url": "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/",
+          "date": "2026-07-01"
+        }
+      ],
+      "notes": "Equity tied to preferred-cloud/Trainium commitment at Twelve Labs.",
+      "sources": [
+        "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/"
+      ]
+    },
+    {
+      "name": "Coreline Ventures",
+      "type": "global",
+      "hq": "Silicon Valley / Tokyo",
+      "regions": [
+        "US",
+        "JP",
+        "KR"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [
+        "Wrtn"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://news.mtn.co.kr/news-detail/2026082606521087869"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "New investor in Wrtn Series C.",
+      "sources": [
+        "https://news.mtn.co.kr/news-detail/2026082606521087869"
+      ]
+    },
+    {
+      "name": "Goodwater Capital",
+      "type": "global",
+      "hq": "US",
+      "regions": [
+        "US",
+        "KR"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [
+        "Wrtn"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://news.mtn.co.kr/news-detail/2026082606521087869"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Existing Wrtn investor, followed on in Series C.",
+      "sources": [
+        "https://news.mtn.co.kr/news-detail/2026082606521087869"
+      ]
+    },
+    {
+      "name": "NEA",
+      "type": "global",
+      "hq": "US",
+      "regions": [
+        "global"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [
+        "Twelve Labs"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Co-led Twelve Labs Series B.",
+      "sources": [
+        "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/"
+      ]
+    },
+    {
+      "name": "Altos Ventures",
+      "type": "regional",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "Strong Ventures",
+      "type": "regional",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "KB Investment",
+      "type": "local",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "Hashed",
+      "type": "local",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "Kakao Investment",
+      "type": "cvc",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "Naver D2SF",
+      "type": "cvc",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "Samsung Next",
+      "type": "cvc",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "SK (SK Telecom / SK Inc. investments)",
+      "type": "cvc",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "LG Tech Ventures",
+      "type": "cvc",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "IBK",
+      "type": "gov-fof",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    },
+    {
+      "name": "Korea Fund of Funds / KVIC",
+      "type": "gov-fof",
+      "hq": null,
+      "regions": [
+        "KR"
+      ],
+      "stage_focus": null,
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified this session (search budget).",
+      "sources": []
+    }
+  ],
+  "model_inputs": [
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "KR",
+      "value": {
+        "2024Q4": null,
+        "2025Q1": null,
+        "2025Q2": null,
+        "2025Q3": null,
+        "2025Q4": null,
+        "2025_full_year": 1108,
+        "2025_avg_per_quarter": 277,
+        "2026Q1": null,
+        "2026Q2": null,
+        "2026H1_ai_and_robotics": 1918,
+        "2026Q3": null,
+        "2026_Oct_ai_and_robotics": 386
+      },
+      "low": null,
+      "high": null,
+      "unit": "USD m",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "2025: The VC total KRW 6.5724T x AI share 23.6% = KRW 1.551T / 1,400 = USD 1,108M (if restated total KRW 6.9358T is used: USD 1,169M). H1 2026: The VC AI & robotics KRW 2.685T / 1,400. Oct 2026: 53% x KRW 1.02T / 1,400. Quarterly AI splits not published (null). FX assumption +/-7%.",
+      "sources": [
+        "https://view.asiae.co.kr/en/article/2026010209360325566",
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai",
+        "https://www.koreatimes.co.kr/business/companies/20261118/koreas-ai-startup-funding-boom-benefits-select-few"
+      ]
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "KR",
+      "value": {
+        "all_sector_2025_full_year": 1155,
+        "all_sector_2026Q1": 258,
+        "all_sector_2026Q2": 282,
+        "all_sector_2026_Oct": 86,
+        "ai_2026Q1_est": 90,
+        "ai_2026Q2_est": 99
+      },
+      "low": null,
+      "high": null,
+      "unit": "deals",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "All-sector counts are FACT (The VC). AI-only counts not published; AI deals estimated at 35% (range 30-40%) of all deals, assuming AI's share of deal count is above its 2025 amount share (23.6%) given AI = 91.5% of H1 2026 seed amount. Ranges: Q1 2026 77-103, Q2 2026 85-113.",
+      "sources": [
+        "https://view.asiae.co.kr/en/article/2026010209360325566",
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai",
+        "https://www.koreatimes.co.kr/business/companies/20261118/koreas-ai-startup-funding-boom-benefits-select-few"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_seed",
+      "region": "KR",
+      "value": 280,
+      "low": 180,
+      "high": 380,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "24m deals (Dec 2024-Nov 2026) ~2,250 (1,155 in 2025 + ~1,100 Jan-Nov 2026 extrapolated from 1,008 Jan-Oct) x AI share of deals 30-40% = 675-940 AI deals; /1.15 deals per company = ~590-820 unique AI companies (point 700). Stage mix assumption: seed 40%, A 28%, B 17%, C+ 15% (H1 2026 seed-to-A = 68% of all deals).",
+      "sources": [
+        "https://view.asiae.co.kr/en/article/2026010209360325566",
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai",
+        "https://www.koreatimes.co.kr/business/companies/20261118/koreas-ai-startup-funding-boom-benefits-select-few"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_A",
+      "region": "KR",
+      "value": 195,
+      "low": 125,
+      "high": 270,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "See ai_startups_funded_24m_seed; 28% of ~700.",
+      "sources": [
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_B",
+      "region": "KR",
+      "value": 120,
+      "low": 75,
+      "high": 165,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "See ai_startups_funded_24m_seed; 17% of ~700.",
+      "sources": [
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_Cplus",
+      "region": "KR",
+      "value": 105,
+      "low": 65,
+      "high": 145,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "See ai_startups_funded_24m_seed; 15% of ~700 (pre-IPO deal count up >30% in 2025).",
+      "sources": [
+        "https://view.asiae.co.kr/en/article/2026010209360325566",
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai"
+      ]
+    },
+    {
+      "param": "ai_native_share",
+      "region": "KR",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "share of funded AI startups",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "No Korean source splits AI-native vs AI-enabled. Proxy only: SPRi shows AI service/app developers fell from 54.3% (2025) to 21% (H1 2026) of AI funding, while chips + model developers rose from 25.6% to 60.2%. Left null.",
+      "sources": [
+        "https://www.koreatimes.co.kr/business/companies/20261118/koreas-ai-startup-funding-boom-benefits-select-few"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_1m",
+      "region": "KR",
+      "value": 150,
+      "low": 80,
+      "high": 250,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "~225 funded AI companies at Series B+ (24m estimate) x ~60% with >USD 1M revenue, plus ~20 Series A companies; cross-checked with documented revenue-disclosing companies. Includes AI-enabled.",
+      "sources": [
+        "https://view.asiae.co.kr/en/article/2026010209360325566",
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_10m",
+      "region": "KR",
+      "value": 20,
+      "low": 12,
+      "high": 30,
+      "unit": "companies",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Documented Korea-HQ examples above USD 10M revenue: Wrtn (USD 34M 2025), Upstage (>130% growth; ~USD 18M 2025 per aggregator), Rebellions (USD 23M revenue, chips), Channel Corp (reported USD 27M ARR), Scatter Lab (Japan run-rate ~USD 19M), listed medical AI (Lunit). Extrapolated x2-4 for undisclosed B2B AI vendors.",
+      "sources": [
+        "https://www.hankyung.com/article/202604149833i",
+        "https://www.koreatimes.co.kr/path/A2026080514370001285",
+        "https://www.unicornfactory.co.kr/article/2026011312565534662"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_50m",
+      "region": "KR",
+      "value": 2,
+      "low": 1,
+      "high": 4,
+      "unit": "companies (Korea-HQ)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Wrtn (2026 guidance >KRW 200B ~USD 143M; OOC alone ~USD 86M annualised) is the only documented Korea-HQ AI startup clearly above USD 50M; possibly 1-2 more (e.g. listed medical AI or Scatter Lab in 2026). Excludes US-HQ Moloco and Sendbird.",
+      "sources": [
+        "https://news.mtn.co.kr/news-detail/2026082606521087869",
+        "https://www.hankyung.com/article/202604149833i"
+      ]
+    },
+    {
+      "param": "us_legal_hq_share_top_ai_startups",
+      "region": "KR",
+      "value": 0.15,
+      "low": 0.1,
+      "high": 0.25,
+      "unit": "share",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Of the 31 companies in this brief's startup list, 4 are US-HQ (Twelve Labs, Moloco, Sendbird, Bonai) = 13%; one is JP-HQ (Allganize, low confidence). Startup Alliance counts 165 Korean-founded US-HQ startups (all sectors; 14.5% flipped). Range widened for unverified HQ status of Liner and others.",
+      "sources": [
+        "https://view.asiae.co.kr/en/article/2026073115315599309",
+        "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/"
+      ]
+    },
+    {
+      "param": "startup_failure_rate_seed_to_A",
+      "region": "KR",
+      "value": null,
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "No Korean seed-to-A graduation or failure data found. The VC shows seed-to-A deal count -16.9% YoY in H1 2026 (supply contraction) but no cohort data. Null.",
+      "sources": [
+        "https://en.sedaily.com/finance/2026/07/03/korea-startup-funding-skews-to-mega-deals-and-ai"
+      ]
+    },
+    {
+      "param": "cloud_share_signal_startups",
+      "region": "KR",
+      "value": {
+        "AWS": 0.55,
+        "Google Cloud": 0.12,
+        "Microsoft Azure": 0.08,
+        "Korean CSPs (Naver/NHN/KT/Kakao)": 0.2,
+        "other": 0.05
+      },
+      "low": null,
+      "high": null,
+      "unit": "share of primary cloud (signal)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Triangulated, not measured: AWS 53% primary CSP in financial-sector survey (vendor-sponsored, 2025); documented startup choices (Twelve Labs AWS-preferred with Trainium; Amazon equity in Upstage; Hanwha via Bedrock); Google documented at Wrtn (model API), NC AI, Nol Universe; government GPU programmes and computing center delivered through local operators. AWS range 45-65%, Google 8-18%.",
+      "sources": [
+        "https://www.ddaily.co.kr/page/view/2025071612150178701",
+        "https://siliconangle.com/2026/07/01/twelvelabs-raises-100m-bring-superintelligence-ai-video-models/",
+        "https://www.etoday.co.kr/news/view/2485780",
+        "https://www.ddaily.co.kr/page/view/2026031717505948541",
+        "https://news.mtn.co.kr/news-detail/2026051116505976891"
+      ]
+    },
+    {
+      "param": "model_share_signal_startups",
+      "region": "KR",
+      "value": {
+        "OpenAI": 0.35,
+        "Anthropic": 0.3,
+        "Google Gemini": 0.15,
+        "Korean/open models (Solar, A.X, EXAONE, Qwen, DeepSeek)": 0.2
+      },
+      "low": null,
+      "high": null,
+      "unit": "share of startup model-API spend (signal)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Judgmental signal: Anthropic names Wrtn, Channel Corp, Law&Company, Naver (Claude Code), LG CNS, Samsung SDS; Korea top-12 Claude.ai country; ChatGPT #2 paid subscribers and 13M ChatGPT-for-Kakao sign-ups imply OpenAI consumer pull; Gemini documented at Wrtn for cost-effectiveness; sovereign programme and NGF push local models. Each share +/-10pp.",
+      "sources": [
+        "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+        "https://www.mt.co.kr/tech/2026/08/06/2026080609391789556",
+        "https://v.daum.net/v/20250526140923787",
+        "https://www.etoday.co.kr/news/view/2485780",
+        "https://www.ddaily.co.kr/page/view/2026050823382643627"
+      ]
+    },
+    {
+      "param": "gov_gpu_count",
+      "region": "KR",
+      "value": {
+        "government_allocation_of_NVIDIA_260k": 50000,
+        "secured_B200_equiv_Nov2026": 21000,
+        "national_ai_computing_center_by_2028": 15000,
+        "startup_leasing_pool_2026_call": 2000
+      },
+      "low": 50000,
+      "high": 50000,
+      "unit": "GPUs (B200-equivalent)",
+      "label": "FACT",
+      "confidence": "high",
+      "method": "Korea Times (MSIT) 2026-11-15: government allocation 50k = 35k direct + 15k via computing center; ~21k B200-eq secured. Startup leasing pool per Digital Daily 2026-03-18.",
+      "sources": [
+        "https://www.koreatimes.co.kr/business/tech-science/20261115/govt-says-nvidias-korea-pledges-remain-intact-despite-jensen-huangs-exit",
+        "https://www.ddaily.co.kr/page/view/2026031717505948541",
+        "https://www.ddaily.co.kr/page/view/2026050823382643627"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "KR",
+      "value": 0.55,
+      "low": 0.4,
+      "high": 0.75,
+      "unit": "index (US = 1.0)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Base: Korea/US GDP per capita ~0.42 (ASSUMPTION, IMF-order magnitude, not sourced this session). Uplift x1.5 for consumer paid adoption (Korea #2 globally in ChatGPT paid subscribers with ~15% of US population; Wrtn 15x revenue growth on paid character content). Discount x0.85 for B2B (19% advanced-AI adoption vs 38% Taiwan; free-tier norm). 0.42 x 1.5 x 0.85 = 0.54.",
+      "sources": [
+        "https://v.daum.net/v/20250526140923787",
+        "https://www.hankyung.com/article/202604149833i",
+        "https://www.etoday.co.kr/news/view/2485780"
+      ]
+    },
+    {
+      "param": "avg_ai_spend_per_startup_by_stage",
+      "region": "KR",
+      "value": {
+        "seed": 0.05,
+        "A": 0.3,
+        "B": 1.5,
+        "Cplus": 8.0
+      },
+      "low": null,
+      "high": null,
+      "unit": "USD m per year (model API + AI compute)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Anchors: one 8xB200 server at market ~KRW 50M/month (~USD 430k/yr, Digital Daily); government lease KRW 6.4M/month cuts this ~87% for eligible SMEs; Wrtn (late-stage consumer) platform fees KRW 61.1B (~USD 44M) in 2025 as upper anchor (HYPOTHESIS that most is AI/cloud). Ranges: seed 0.02-0.15; A 0.1-1; B 0.5-5; C+ 2-45.",
+      "sources": [
+        "https://www.ddaily.co.kr/page/view/2026031717505948541",
+        "https://www.hankyung.com/article/202604149833i"
+      ]
+    }
+  ],
+  "gaps": [
+    "Quarterly AI-only funding and deal counts for Q4-2024 to Q3-2026 (The VC/Startup Alliance quarterly AI splits not accessible); AI-native vs AI-enabled split.",
+    "Sovereign foundation model 3rd-round result (due by end-2026) not found as of 2026-12-04.",
+    "No 2025-26 Korean benchmark score (KMMLU/KMMLU-Pro, HAE-RAE, KoBEST, Ko-MT-Bench, Horangi) found for any Gemini model; Horangi leaderboard not retrieved.",
+    "Gemini 3.x in-country ML processing in Seoul: not listed in Google's residency table; roadmap unknown.",
+    "Google for Startups Korea programmes, credits and named Korean startup customers on Vertex/TPU beyond Wrtn, NC AI and Nol Universe.",
+    "KT-Microsoft 2026 status; Samsung-OpenAI Stargate Korea status; Samsung SDS-Google Cloud partnership (search-snippet only); LG CNS Google Cloud Partner of the Year (snippet only).",
+    "VC AI deal counts for Altos, Strong, KB Investment, Hashed, Kakao Investment, Naver D2SF, Samsung Next, SK, LG Tech Ventures, IBK, KVIC; government AI-specific FoF sizes.",
+    "Startup revenue/ARR and model/cloud choices for Liner, Mathpresso, Riiid, Allganize, Sionic, Konan, Saltlux, Nota, Lunit, Vuno, Moloco, Sendbird (not verified this session).",
+    "Korean startup cloud market share survey (no 2025-26 primary data; KFTC 2021 data stale).",
+    "Medical-data cloud rules and PIPA cross-border transfer changes 2025-26; CSAP-to-NIS (N2SF) transition timetable from a primary source.",
+    "ChatGPT paid subscriber counts for Korea (OpenAI discloses rank only).",
+    "Seed-to-Series A failure/graduation rates for Korean AI cohorts.",
+    "Korean AI talent counts (engineers, ML PhDs) for 2025-26."
+  ]
+}

@@ -1,0 +1,4 @@
+# Google-internal inputs (current book split, coverage, credits, field intel) must never be committed:
+# this repository is public. Put them in model/inputs.local.json; scripts merge it over params.json locally.
+*.local.json
+*.local.xlsx

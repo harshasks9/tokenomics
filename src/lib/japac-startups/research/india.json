@@ -1,0 +1,3636 @@
+{
+ "agent": "india",
+ "as_of": "2026-12-04",
+ "facts": [
+  {
+   "id": "IN-001",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "Indian AI startups raised $438M across 35 deals in Q3 2026 (Jul-Sep), up 265% YoY; deal count up 35% from 26 in Q3 2025. AI was the most-funded sector of the quarter.",
+   "value": 438,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Indian AI Startup Funding Surges 265% YoY In Q3, Will Momentum Continue?",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/features/indian-ai-startup-funding-surges-265-yoy-in-q3-will-momentum-continue/",
+   "pub_date": "2026-10-09",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-002",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "Indian AI startups raised $676M across 57 deals in H1 2026 vs $162M across 30 deals in H1 2025 (Inc42 definition). H1 2026 was >35% above H2 2025 ('over $500M').",
+   "value": 676,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Indian AI Startup Funding Soars Over 4X YoY In H1 2026",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/features/indian-ai-startup-funding-soars-over-4x-yoy-in-h1-2026-but-is-it-enough-to-compete-globally/",
+   "pub_date": "2026-07-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-003",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "Inc42: AI funding for 9M 2026 stood at $1.1B+; overall Indian startup funding was $2.2B across 210 deals in Q3 2026.",
+   "value": 1100,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Indian AI Startup Funding Surges 265% YoY In Q3, Will Momentum Continue?",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/features/indian-ai-startup-funding-surges-265-yoy-in-q3-will-momentum-continue/",
+   "pub_date": "2026-10-09",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-004",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "Tracxn India AI 9M 2026: $1.6B equity funding across 87 rounds (vs $822M / 149 rounds in 9M 2025 and $616M in 9M 2024). Ten largest rounds = $1.5B (90%). Series A+ rounds fell to 24 from 36; first-time-funded companies fell to 24 from 60.",
+   "value": 1600,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "India AI funding nearly doubles to USD 1.6 billion in Jan-Sept 2026: Tracxn (PTI)",
+   "publisher": "People Matters / PTI",
+   "url": "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+   "pub_date": "2026-11-24",
+   "stale": false,
+   "note": "Tracxn's 'India AI' definition includes AI clouds (Neysa, Yotta) and excludes some US-domiciled Indian-founded companies; Inc42 counts Emergent. Series differ by definition."
+  },
+  {
+   "id": "IN-005",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "Largest India AI rounds in 9M 2026 (Tracxn): Neysa $600M Series B (Feb 2026, 37% of total), Sarvam $255M Series B (Jun) + $90.4M (Aug), Yotta $150M (Jul).",
+   "value": 600,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "India AI funding nearly doubles to USD 1.6 billion in Jan-Sept 2026: Tracxn (PTI)",
+   "publisher": "People Matters / PTI",
+   "url": "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+   "pub_date": "2026-11-24",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-006",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "Tracxn 2025 full-year (as reported Dec 2025): AI startups in India raised ~$643M across ~100 deals, +4.1% YoY; US AI funding was $121B across 765 rounds.",
+   "value": 643,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "India startup funding hits $11B in 2025 as investors grow more selective",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2025/12/27/india-startup-funding-hits-11b-in-2025-as-investors-grow-more-selective",
+   "pub_date": "2025-12-27",
+   "stale": false,
+   "note": "Conflicts with Tracxn's later restated 9M 2025 figure ($822M / 149 rounds): backfill/definition changes. Use ranges."
+  },
+  {
+   "id": "IN-007",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "India hosts 1,700+ AI-native companies that have raised ~$5.5B equity cumulatively (Tracxn 'India and the Sovereign AI Shift').",
+   "value": 1700,
+   "unit": "companies",
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "Sovereign AI Push Gains Pace as India's AI-Native Startup Funding Reaches USD 5.5 Bn (Tracxn)",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/sovereign-ai-push-gains-pace-with-usd-55-bn-invested-in/502972",
+   "pub_date": "2026-02-25",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-008",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "Of 189 operator-founded Indian tech startups established 2023-2025, 51 (27%) are AI companies; average seed round for non-operator Indian tech startups $1.4M, Series A $8.4M (2023-25).",
+   "value": 0.27,
+   "unit": "share",
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "One fourth startups in India is now an AI company: Tracxn/RTP Global report",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/technology/one-fourth-startups-in-india-is-now-an-ai-company-tracxn-report-2026",
+   "pub_date": "2026-07-22",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-009",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "India tech funding 9M 2026 (Tracxn): $10.3B, +7% YoY; AI's $1.6B is ~15.5% of total.",
+   "value": 10300,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "India Tech Funding Rises 7% To $10.3 Billion In Jan-Sep 2026 (Tracxn)",
+   "publisher": "Outlook Business",
+   "url": "https://www.outlookbusiness.com/news/india-tech-funding-rises-7-to-103-billion-in-jan-sep-2026",
+   "pub_date": "2026-09-24",
+   "stale": false,
+   "note": "AI share is ESTIMATE = 1.6/10.3."
+  },
+  {
+   "id": "IN-010",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "63% of 85+ institutional investors surveyed by Inc42 see some froth in Indian AI valuations; 39% expect vertical AI to capture most value over 5 years vs 14% for Indian-language/sovereign models.",
+   "value": 0.63,
+   "unit": "share",
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "Indian AI Startup Funding Surges 265% YoY In Q3, Will Momentum Continue?",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/features/indian-ai-startup-funding-surges-265-yoy-in-q3-will-momentum-continue/",
+   "pub_date": "2026-10-09",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-011",
+   "region": "IN",
+   "topic": "funding",
+   "claim": "Peak XV (Surge 12, Sep 2026): 'The bar to raise a Series A has gone up pretty significantly'; Surge per-company cap raised to $5M; >$50M invested across 18 companies.",
+   "value": 50,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Peak XV ups Surge seed investment ceiling to $5M, unveils 18-startup cohort",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/09/28/peak-xv-goes-bigger-at-seed-with-new-surge-cohort-as-series-a-bar-rises/",
+   "pub_date": "2026-09-28",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-012",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "Emergent: $130M Series C at $1.5B post (Jul 2026), total funding $230M; ARR $120M (+70% in 4 months); 200k+ paying customers; North America ~1/3 and Europe ~1/3 of revenue, India 8-9%.",
+   "value": 120,
+   "unit": "USD M ARR",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Indian AI coding startup Emergent becomes a unicorn just over a year after launch",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/",
+   "pub_date": "2026-07-15",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-013",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "Anthropic: Emergent reached $25M ARR and 2M users in under five months, 'built entirely with Claude'; Rocket, Enterpret, Razorpay and CRED cited as Claude users.",
+   "value": 25,
+   "unit": "USD M ARR",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Anthropic opens Bengaluru office and announces new partnerships across India",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+   "pub_date": "2026-02-16",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-014",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "Google showcased Emergent, Policybazaar, redBus, Adya, VideoSDK, Sivi, Superjoin and Knit at I/O Connect India as using Google's AI stack; Invideo uses Gemini Omni; PocketFM uses Google Cloud inference.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "A Full-Stack Engine for India's Startups",
+   "publisher": "Google (blog)",
+   "url": "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/",
+   "pub_date": "2026-07-14",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-015",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "Sarvam: $234M at $1.5B valuation (Jun 2026; HCLTech $150M lead strategic; Bessemer, Khosla, Peak XV); 2M conversational interactions/day, ~10M API calls/day, 500k audio hours transcribed/month.",
+   "value": 234,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Sarvam becomes India's newest AI unicorn with $234 million funding round led by HCLTech",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/",
+   "pub_date": "2026-06-15",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-016",
+   "region": "IN",
+   "topic": "language",
+   "claim": "Sarvam 30B and 105B were trained from scratch entirely in India on IndiaAI-provided compute; Sarvam reports 105B wins ~90% of pairwise Indic comparisons (Gemini 3 as judge; Claude Opus 4 used to generate English reference answers).",
+   "value": 0.9,
+   "unit": "win rate",
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "Sarvam 30B and Sarvam 105B",
+   "publisher": "Sarvam AI (blog)",
+   "url": "https://www.sarvam.ai/blogs/sarvam-30b-105b",
+   "pub_date": "2026-03-06",
+   "stale": false,
+   "note": "Self-reported vendor eval; comparison set is open models of similar class."
+  },
+  {
+   "id": "IN-017",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "Rocket.new: $15M seed (Sep 2025; Salesforce Ventures lead, Accel, Together Fund); 400k users, 10k+ paid subscribers, $4.5M ARR at the time.",
+   "value": 4.5,
+   "unit": "USD M ARR",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Rocket.new, one of India's first vibe-coding startups, snags $15M from Accel, Salesforce Ventures",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/",
+   "pub_date": "2025-09-22",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-018",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "Gnani.ai: $10M first tranche of Series B (Mar 2026; Aavishkaar lead, Info Edge Ventures); processes 30M+ voice AI calls/day for 200+ enterprise customers.",
+   "value": 30,
+   "unit": "M calls/day",
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "Gnani.ai raises $10 million in funding from Aavishkaar Capital",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/technology/story/gnaniai-raises-10-million-in-funding-from-aavishkaar-capital-to-scale-global-voice-ai-push-523218-2026-03-31",
+   "pub_date": "2026-03-31",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-019",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "Lyzr: $8M Series A (Oct 2025, Rocketship.vc); claimed ARR $1.5M; ~90% of clients US-based.",
+   "value": 1.5,
+   "unit": "USD M ARR",
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "Lyzr Secures $8 Mn To Help Enterprises Build Custom AI Agents",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/lyzr-secures-8-mn-to-help-enterprises-build-custom-ai-agents/",
+   "pub_date": "2025-10-29",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-020",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "Composio: $25M Series A led by Lightspeed (Jul 2025), Elevation and Together Fund participated; total $29M.",
+   "value": 25,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Composio Raises USD 25 Mn from Lightspeed",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/?p=83788",
+   "pub_date": "2025-07-23",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-021",
+   "region": "IN",
+   "topic": "gov-program",
+   "claim": "IndiaAI compute: 38,000+ high-end GPUs onboarded at ~Rs 65/hour; 20,000 additional GPUs announced at the AI Impact Summit (to 58,000+). Mission outlay Rs 10,300+ crore.",
+   "value": 38000,
+   "unit": "GPUs",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "India's AI Moment: 20,000 additional GPUs power India's next phase of AI leadership",
+   "publisher": "PIB, Government of India",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217795001.pdf",
+   "pub_date": "2026-02-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-022",
+   "region": "IN",
+   "topic": "gov-program",
+   "claim": "Empanelled IndiaAI compute providers (portal, Nov 2026): CMS Computers, Cyfuture, E2E Networks, Ishan Infotech, Jio Platforms, Locuz, NTT/Neysa, NxtGen, Orient Technologies, Sify, Tata Communications, Vensysco, Yotta. No hyperscaler is directly empanelled.",
+   "value": 13,
+   "unit": "providers",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "IndiaAI Compute Portal (home, empanelled CSPs, FAQ)",
+   "publisher": "IndiaAI / MeitY",
+   "url": "https://compute.indiaai.gov.in/",
+   "pub_date": "2026-11-14",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-023",
+   "region": "IN",
+   "topic": "gov-program",
+   "claim": "IndiaAI portal on-demand rates (13 Mar 2026): H100 SXM 8x Rs 1,224/hr (Rs 153/GPU-hr), H200 1x Rs 140/hr, B200 1x Rs 323/hr, L40S 1x Rs 67.5/hr, MI300X 1x Rs 168/hr. Requests <5,000 GPU-hours auto-approved; subsidy requested on top.",
+   "value": 153,
+   "unit": "INR per H100 GPU-hour",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Ready Reckoner for Compute Users (on-demand prices as of 13 Mar 2026)",
+   "publisher": "IndiaAI / MeitY",
+   "url": "https://compute.indiaai.gov.in/files/Ready-Reckoner.pdf",
+   "pub_date": "2026-03-13",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-024",
+   "region": "IN",
+   "topic": "gov-program",
+   "claim": "Google TPUs are in the IndiaAI pool via empanelled provider Ishan Infotech (50 TPUs offered Aug 2025; pool TPU capacity 1,050 per PSA white paper Dec 2025). Zenteiq Aitech was approved (5 Feb 2026) for 2,080 Google TPUs worth Rs 162.86 crore through Ishan Infotech till Mar 2027.",
+   "value": 2080,
+   "unit": "TPUs",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "IndiaAI Mission: 9 model builders get Rs 1,058 cr of govt's compute subsidy, researchers only Rs 10 cr",
+   "publisher": "ThePrint",
+   "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+   "pub_date": "2026-10-20",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-025",
+   "region": "IN",
+   "topic": "gov-program",
+   "claim": "Of Rs 1,275 crore of compute subsidy committed (304 approvals, Oct 2026), 16 approvals to foundation-model builders take 83%; government/PSUs 12.5%; researchers/students 0.8%. Sarvam's subsidy equals its full Rs 246.72 crore bill; Gnani (Rs 177.27 cr) and Soket (Rs 163.04 cr) next.",
+   "value": 1275,
+   "unit": "INR crore",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "IndiaAI Mission: 9 model builders get Rs 1,058 cr of govt's compute subsidy, researchers only Rs 10 cr",
+   "publisher": "ThePrint",
+   "url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+   "pub_date": "2026-10-20",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-026",
+   "region": "IN",
+   "topic": "gov-program",
+   "claim": "IndiaAI foundation-model selectees: phase 1 (2025) Sarvam, Soket AI, Gnani.ai, Gan.AI; phase 2 (Sep 2025) Tech Mahindra, Fractal, Avataar, Zenteiq, Genloop, NeuroDX (Intellihealth), Shodh AI, BharatGen (IIT Bombay).",
+   "value": 12,
+   "unit": "selectees",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "IndiaAI Mission: Fractal, Tech Mahindra Among 8 New Players Picked To Build LLMs",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/indiaai-mission-fractal-tech-mahindra-among-8-new-players-picked-to-build-llms",
+   "pub_date": "2025-09-18",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-027",
+   "region": "IN",
+   "topic": "google-position",
+   "claim": "Google: ~$15B over 2026-2030 for a gigawatt-scale AI hub in Visakhapatnam with TPUs and Gemini access, built with AdaniConneX and Nxtra (Airtel); ground broken Apr 2026.",
+   "value": 15000,
+   "unit": "USD M",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Google AI Hub - Scaling India's AI Infrastructure and Community Impact",
+   "publisher": "Google (blog)",
+   "url": "https://blog.google/intl/en-in/google-ai-hub-scaling-indias-ai-infrastructure-and-community-impact/",
+   "pub_date": "2026-04-28",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-028",
+   "region": "IN",
+   "topic": "google-position",
+   "claim": "OpenAI for India (Feb 2026): Stargate partnership with Tata; OpenAI first customer of TCS HyperVault (100 MW, scalable to 1 GW); India >100M weekly ChatGPT users; offices in Mumbai and Bengaluru planned.",
+   "value": 100,
+   "unit": "M weekly users",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Introducing OpenAI for India",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/index/openai-for-india/",
+   "pub_date": "2026-02-18",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-029",
+   "region": "IN",
+   "topic": "regulation",
+   "claim": "DPDP Rules 2025 notified 13-14 Nov 2025: Board provisions in force immediately; consent-manager registration (Rule 4) after 12 months (~Nov 2026); core fiduciary obligations after 18 months (~13 May 2027).",
+   "value": 18,
+   "unit": "months",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Digital Personal Data Protection Rules 2025: key highlights",
+   "publisher": "SCC Online",
+   "url": "https://www.scconline.com/blog/post/2025/12/26/digital-personal-data-protection-rules-2025-key-highlights/",
+   "pub_date": "2025-12-26",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-030",
+   "region": "IN",
+   "topic": "regulation",
+   "claim": "RBI FREE-AI committee report (13 Aug 2025): 7 'sutras', 26 recommendations across six pillars incl. board-approved AI policy, AI inventory, audit and incident reporting.",
+   "value": 26,
+   "unit": "recommendations",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Framework for Responsible and Ethical Enablement of AI (FREE-AI) committee report",
+   "publisher": "Reserve Bank of India",
+   "url": "https://website.rbi.org.in/documents/d/rbi/rbi-free-ai-committee-report_13082025",
+   "pub_date": "2025-08-13",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-031",
+   "region": "IN",
+   "topic": "regulation",
+   "claim": "RBI payment data localisation: all payment system data stored only in India; processing abroad allowed if data is deleted abroad and returned within one business day/24 hours.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Storage of Payment System Data (circular) and FAQ",
+   "publisher": "Reserve Bank of India",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11244",
+   "pub_date": "2018-04-06",
+   "stale": true,
+   "note": "2018 circular and RBI FAQ remain in force; stale by date but current."
+  },
+  {
+   "id": "IN-032",
+   "region": "IN",
+   "topic": "regulation",
+   "claim": "IT (Intermediary) Amendment Rules 2026 notified 10 Feb 2026, in force 20 Feb 2026: 'synthetically generated information' (audio/visual) must be prominently labelled; intermediaries enabling SGI must take user declarations and verify them; text-only output excluded.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Govt tightens rules on AI-generated content, mandates labels and faster takedowns",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/technology/story/govt-tightens-rules-on-ai-generated-content-mandates-labels-and-faster-takedowns-515505-2026-02-10",
+   "pub_date": "2026-02-10",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-033",
+   "region": "IN",
+   "topic": "regulation",
+   "claim": "MeitY India AI Governance Guidelines released 5 Nov 2025: principle-based, no standalone AI law; sector regulators retain enforcement.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "MeitY unveils India AI Governance Guidelines",
+   "publisher": "PIB, Government of India",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2186639",
+   "pub_date": "2025-11-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-034",
+   "region": "IN",
+   "topic": "regulation",
+   "claim": "SEBI issued an AI/ML consultation paper (Jun 2025); as of Nov 2026 the SEBI chair said final guidelines (human oversight, kill switches, data controls) are coming; not yet issued as a circular.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "SEBI proposes AI/ML guidelines for market participants",
+   "publisher": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/sebi-proposes-ai-ml-guidelines-for-market-participants-125062001137_1.html",
+   "pub_date": "2025-06-20",
+   "stale": false,
+   "note": "Nov 2026 status from YourStory headline [38] (page not readable to this agent)."
+  },
+  {
+   "id": "IN-035",
+   "region": "IN",
+   "topic": "google-position",
+   "claim": "Vertex AI India (asia-south1) ML-processing data residency covers only Gemini 3.5 Flash, Gemini 3.5 Flash-Lite, Gemini 2.5 Flash (128k) and text-embedding-005 (4 of 36 listed models). Gemini 4 family, Gemini 3.8 Flash, Chirp 3 speech and all Claude models on Vertex have no India residency.",
+   "value": 4,
+   "unit": "models",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Vertex AI generative AI: data residency",
+   "publisher": "Google Cloud documentation",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency",
+   "pub_date": "2026-12-04",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-036",
+   "region": "IN",
+   "topic": "google-position",
+   "claim": "Vertex AI Mumbai regional endpoint serves Gemini 3.8 Live, 3.5 Flash, 3.5 Flash-Lite, 2.5 Flash and embeddings; no Claude, Mistral, Llama, DeepSeek or gpt-oss MaaS models and no Chirp speech models in Mumbai; Delhi (asia-south2) not listed for generative AI.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Vertex AI generative AI: locations",
+   "publisher": "Google Cloud documentation",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+   "pub_date": "2026-12-04",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-037",
+   "region": "IN",
+   "topic": "google-position",
+   "claim": "OpenAI launched API inference residency in India for GPT-6 Luna (Responses and Chat Completions), processing and storage in India, limited to organisations with Zero Data Retention.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "OpenAI Brings API Inference Residency To India",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/?p=580012",
+   "pub_date": "2026-11-12",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-038",
+   "region": "IN",
+   "topic": "google-position",
+   "claim": "Google for Startups Accelerator India 2026: 20 AI-first startups from ~2,500 applications (Seed to Series A); 277 Indian startups through Google accelerators over 10 years.",
+   "value": 20,
+   "unit": "startups",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Announcing the 2026 cohort of Google for Startups Accelerator: India",
+   "publisher": "Google (blog)",
+   "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+   "pub_date": "2026-07-08",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-039",
+   "region": "IN",
+   "topic": "google-position",
+   "claim": "Named Indian startups on Google AI: SpotDraft (Gemini + Chrome on-device; latency -70%, processing cost -80%), VideoSDK (Gemini Live API; infra cost -40% on Google Cloud), Zenteiq (Cloud TPUs + GKE), Phot.ai, AiSteth (Gemini/MedGemma/Gemma), Shunya Labs (Gemma, LaBSE, Project Vaani).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Momentum: Deepening Google's commitment to India's startups",
+   "publisher": "Google (blog)",
+   "url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+   "pub_date": "2026-11-23",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-040",
+   "region": "IN",
+   "topic": "google-position",
+   "claim": "Indic LLM-Arena (AI4Bharat, IIT Madras) is 'supported by Google Cloud'; public leaderboard pending as of launch.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Indic LLM-Arena",
+   "publisher": "AI4Bharat (IIT Madras)",
+   "url": "https://ai4bharat.iitm.ac.in/blog/indic-llm-arena/",
+   "pub_date": "2025-11-10",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-041",
+   "region": "IN",
+   "topic": "program",
+   "claim": "Ask Google Pay: Gemini-powered conversational assistant inside Google Pay India, launched 29 Jul 2026.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Introducing Ask Google Pay, and expanding everyday credit",
+   "publisher": "Google (blog)",
+   "url": "https://blog.google/intl/en-in/products/explore-communicate/introducing-ask-google-pay-and-expanding-everyday-credit/",
+   "pub_date": "2026-07-29",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-042",
+   "region": "IN",
+   "topic": "program",
+   "claim": "Google Play Accelerator India 2026: 20 AI-powered app startups, 3-month equity-free program.",
+   "value": 20,
+   "unit": "startups",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Announcing the 2026 cohort of Google Play Accelerator India",
+   "publisher": "Google (blog)",
+   "url": "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-play-accelerator-india/",
+   "pub_date": "2026-08-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-043",
+   "region": "IN",
+   "topic": "program",
+   "claim": "Google AI Startup School with MeitY Startup Hub/Startup India has trained 35,000+ founders; Antler partnership (Immersion Program); T-Hub GFS Hub in Hyderabad for 100 startups.",
+   "value": 35000,
+   "unit": "founders",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "A Full-Stack Engine for India's Startups",
+   "publisher": "Google (blog)",
+   "url": "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/",
+   "pub_date": "2026-07-14",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-044",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "Anthropic: India is the second-largest market for Claude.ai; India run-rate revenue doubled between Oct 2025 and Feb 2026; Bengaluru office opened Feb 2026.",
+   "value": 2,
+   "unit": "x run-rate growth",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Anthropic opens Bengaluru office and announces new partnerships across India",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+   "pub_date": "2026-02-16",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-045",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "TechCrunch (Jun 2026) reported Anthropic disabled access to its latest models (Fable 5, Mythos 5) for foreign nationals after a US government order.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "Sarvam becomes India's newest AI unicorn with $234 million funding round led by HCLTech",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/",
+   "pub_date": "2026-06-15",
+   "stale": false,
+   "note": "Single-source report inside the Sarvam article; implications for Indian startups are HYPOTHESIS."
+  },
+  {
+   "id": "IN-046",
+   "region": "IN",
+   "topic": "competition",
+   "claim": "AWS Generative AI Accelerator 2025: 40 startups, up to $1M AWS credits each; Indian picks Hyperbots, Smallest AI, Stimuler.",
+   "value": 1,
+   "unit": "USD M credits",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "AWS selects 40 promising AI startups for the 2025 Generative AI Accelerator",
+   "publisher": "Amazon (press release)",
+   "url": "https://press.aboutamazon.com/aws/2025/10/aws-selects-40-promising-ai-startups-from-around-the-world-for-the-2025-generative-ai-accelerator",
+   "pub_date": "2025-10-07",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-047",
+   "region": "IN",
+   "topic": "pricing",
+   "claim": "ChatGPT Go free for 12 months in India from 4 Nov 2025, then Rs 399/month; Jio's 18-month Google AI Pro offer (worth Rs 35,100, ~Rs 1,950/month) launched 30 Oct 2025, closed to new claims 29 Oct 2026; Airtel free Perplexity Pro year from Jul 2025.",
+   "value": 399,
+   "unit": "INR/month",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "ChatGPT Go, Gemini Pro, Perplexity Pro: When India's free AI offers end and what they cost after",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/technology/photo/chatgpt-go-gemini-pro-perplexity-pro-when-indias-free-ai-offers-end-and-what-they-cost-after-570545-2026-12-01",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-048",
+   "region": "IN",
+   "topic": "pricing",
+   "claim": "Sensor Tower (via Reuters, Dec 2025): ChatGPT has 73M daily users in India, about twice its US base.",
+   "value": 73,
+   "unit": "M DAU",
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "With freebies, OpenAI, Google vie for Indian users and training data (Reuters)",
+   "publisher": "Khaleej Times / Reuters",
+   "url": "https://www.khaleejtimes.com/business/tech/with-freebies-openai-google-vie-for-indian-users-and-training-data-2",
+   "pub_date": "2025-12-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-049",
+   "region": "IN",
+   "topic": "cross-border",
+   "claim": "Reverse flipping (redomiciling holding companies to India) gained momentum in 2024-25 ahead of domestic IPOs: Meesho, Flipkart, Razorpay, Zepto executed or announced moves. No AI-native startup reverse flips found in this pass.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "medium",
+   "source_title": "Reverse Flipping in India: Why Startups Are Returning Home",
+   "publisher": "India Briefing (Dezan Shira)",
+   "url": "https://india-briefing.com/news/reverse-flipping-india-2025-startup-guide-39504.html",
+   "pub_date": "2025-08-28",
+   "stale": false,
+   "note": "Absence of AI reverse flips is a search result, not proof."
+  },
+  {
+   "id": "IN-050",
+   "region": "IN",
+   "topic": "cross-border",
+   "claim": "Legal entities of top Indian-founded AI startups (own legal pages): US - Rocket USA Inc, Composio (Delaware law), Lyzr Inc, Smallest Inc (Lewes DE), Infercloud Inc (Pipeshift, DE), Uniphore Technologies Inc, Observe.AI Inc, Bitonic Technology Labs Inc (Yellow.ai), Gupshup Inc, Dodo Payments Inc; India - Axonwise Pvt Ltd (Sarvam), Draftspotting Technologies Pvt Ltd (SpotDraft), Qure.ai Technologies Pvt Ltd, Neysa Networks Pvt Ltd, Zujo Tech Pvt Ltd (VideoSDK).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Company legal pages (privacy/terms) and YC company page — accessed 2026-12-04",
+   "publisher": "Company websites",
+   "url": "see notes per startup",
+   "pub_date": "2026-12-04",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-051",
+   "region": "IN",
+   "topic": "talent",
+   "claim": "GitHub Octoverse 2025: India added 5.2M+ developers in 2025 (>14% of 36M new), largest source of new developers; projected 57.5M developers by 2030, largest community.",
+   "value": 5.2,
+   "unit": "M new developers",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Octoverse: A new developer joins GitHub every second as AI leads TypeScript to #1",
+   "publisher": "GitHub",
+   "url": "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/",
+   "pub_date": "2025-10-28",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "IN-052",
+   "region": "IN",
+   "topic": "other",
+   "claim": "Startup India Fund of Funds 2.0: Rs 10,000 crore corpus approved by Cabinet (Feb 2026), notified Apr 2026, DPIIT guidelines Apr 2026; SIDBI implements via SEBI-registered AIFs with deep-tech/early-stage focus. No AI-specific earmark found.",
+   "value": 10000,
+   "unit": "INR crore",
+   "label": "FACT",
+   "confidence": "high",
+   "source_title": "Centre Approves Startup India FoF 2.0 With An Outlay Of Rs 10,000 Cr",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/centre-approves-startup-india-fof-2-0-with-an-outlay-of-%e2%82%b910000-cr/",
+   "pub_date": "2026-02-13",
+   "stale": false,
+   "note": ""
+  }
+ ],
+ "startups": [
+  {
+   "name": "Emergent",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US (YC S24; San Francisco)",
+   "billing_entity_hint": "US entity (ESTIMATE)",
+   "founded": 2024,
+   "stage": "C",
+   "total_funding_usd_m": 230,
+   "last_round": {
+    "date": "2026-07",
+    "stage": "C",
+    "amount_usd_m": 130,
+    "lead_investors": [
+     "Creaegis"
+    ]
+   },
+   "category": "coding-agent",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": 120,
+    "date": "2026-07",
+    "label": "FACT",
+    "source": "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   },
+   "users": {
+    "value": 200000,
+    "unit": "customers",
+    "date": "2026-07",
+    "source": "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   },
+   "models_documented": [
+    {
+     "model": "Claude (Anthropic) - 'built entirely with Claude'",
+     "evidence_url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+     "date": "2026-02-16"
+    },
+    {
+     "model": "Google AI stack (showcased at I/O Connect India; specific Gemini use not detailed)",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/",
+     "date": "2026-07-14"
+    }
+   ],
+   "cloud_documented": [],
+   "inference_intensity": "high",
+   "notes": "Largest known Indian-founded AI inference spender. India only 8-9% of revenue. Legal entity not on a readable legal page; YC lists location San Francisco (legal_hq = ESTIMATE, medium). Investors incl. Khosla, SoftBank VF2, Lightspeed, YC, Together Fund.",
+   "sources": [
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/",
+    "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+    "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/",
+    "https://www.ycombinator.com/companies/emergent",
+    "https://www.together.fund/"
+   ]
+  },
+  {
+   "name": "Rocket (Rocket.new)",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US (Rocket USA Inc.)",
+   "billing_entity_hint": "Rocket USA Inc.",
+   "founded": null,
+   "stage": "seed",
+   "total_funding_usd_m": 15,
+   "last_round": {
+    "date": "2025-09",
+    "stage": "seed",
+    "amount_usd_m": 15,
+    "lead_investors": [
+     "Salesforce Ventures"
+    ]
+   },
+   "category": "coding-agent",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": 4.5,
+    "date": "2025-09",
+    "label": "FACT",
+    "source": "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/"
+   },
+   "users": {
+    "value": 400000,
+    "unit": "MAU",
+    "date": "2025-09",
+    "source": "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/"
+   },
+   "models_documented": [
+    {
+     "model": "Claude (Anthropic)",
+     "evidence_url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+     "date": "2026-02-16"
+    }
+   ],
+   "cloud_documented": [],
+   "inference_intensity": "high",
+   "notes": "Surat-built; contracts via Rocket USA Inc. (privacy page). Accel and Together Fund in seed. A 2026 Series A is listed on Caplight without amount (unverified). 'users' = total users, not MAU.",
+   "sources": [
+    "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/",
+    "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+    "https://www.rocket.new/privacy"
+   ]
+  },
+  {
+   "name": "Sarvam AI",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN (Axonwise Pvt Ltd)",
+   "billing_entity_hint": null,
+   "founded": 2023,
+   "stage": "B",
+   "total_funding_usd_m": 275,
+   "last_round": {
+    "date": "2026-06",
+    "stage": "B",
+    "amount_usd_m": 234,
+    "lead_investors": [
+     "HCLTech"
+    ]
+   },
+   "category": "model-builder",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": 10,
+    "unit": "M API calls/day (not users)",
+    "date": "2026-06",
+    "source": "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/"
+   },
+   "models_documented": [
+    {
+     "model": "Own Sarvam 30B / 105B (trained from scratch)",
+     "evidence_url": "https://www.sarvam.ai/blogs/sarvam-30b-105b",
+     "date": "2026-03-06"
+    },
+    {
+     "model": "Gemini 3 used as eval judge; Claude Opus 4 for reference answers",
+     "evidence_url": "https://www.sarvam.ai/blogs/sarvam-30b-105b",
+     "date": "2026-03-06"
+    }
+   ],
+   "cloud_documented": [
+    {
+     "cloud": "IndiaAI compute (subsidy = full Rs 246.72 cr bill)",
+     "evidence_url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+     "date": "2026-10-20"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "Total = $41M (2023) + $234M (Jun 2026) per TechCrunch; Tracxn records $255M + $90.4M (Aug 2026), implying ~$386M. Full-stack (models, inference platform, apps).",
+   "sources": [
+    "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/",
+    "https://www.sarvam.ai/blogs/sarvam-30b-105b",
+    "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+    "https://www.sarvam.ai/terms-of-service"
+   ]
+  },
+  {
+   "name": "Neysa",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN (Neysa Networks Pvt Ltd)",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": "B",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": "2026-02",
+    "stage": "B",
+    "amount_usd_m": 600,
+    "lead_investors": []
+   },
+   "category": "ai-infra-tooling",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [
+    {
+     "cloud": "Own GPU cloud; IndiaAI empanelled as NTT/Neysa",
+     "evidence_url": "https://compute.indiaai.gov.in/",
+     "date": "2026-11-14"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "GPU cloud: COMPETITOR to Google for (c) accelerators. Largest Indian AI round of 2026 (37% of Tracxn 9M AI funding). Z47 portfolio. Founded year not verified.",
+   "sources": [
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+    "https://compute.indiaai.gov.in/",
+    "https://z47.com/portfolio",
+    "https://neysa.ai/privacy-policy/"
+   ]
+  },
+  {
+   "name": "Yotta Data Services",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": "2026-07",
+    "stage": null,
+    "amount_usd_m": 150,
+    "lead_investors": []
+   },
+   "category": "ai-infra-tooling",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [
+    {
+     "cloud": "Own GPU cloud; IndiaAI empanelled",
+     "evidence_url": "https://compute.indiaai.gov.in/",
+     "date": "2026-11-14"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "GPU cloud competitor; IndiaAI empanelled. Stage not verified.",
+   "sources": [
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+    "https://compute.indiaai.gov.in/"
+   ]
+  },
+  {
+   "name": "E2E Networks",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": "public",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "ai-infra-tooling",
+   "ai_native": false,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [
+    {
+     "cloud": "Own GPU cloud; IndiaAI empanelled",
+     "evidence_url": "https://compute.indiaai.gov.in/",
+     "date": "2026-11-14"
+    }
+   ],
+   "inference_intensity": "medium",
+   "notes": "Listed Indian GPU cloud; competitor.",
+   "sources": [
+    "https://compute.indiaai.gov.in/"
+   ]
+  },
+  {
+   "name": "Krutrim",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "model-builder",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Z47 portfolio describes it as 'AI cloud and computing infrastructure for Indian enterprises'. Funding/status not verified in this pass.",
+   "sources": [
+    "https://z47.com/portfolio"
+   ]
+  },
+  {
+   "name": "Soket AI Labs",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "model-builder",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Own sovereign model (IndiaAI phase-1)",
+     "evidence_url": "https://inc42.com/buzz/indiaai-mission-fractal-tech-mahindra-among-8-new-players-picked-to-build-llms",
+     "date": "2025-09-18"
+    }
+   ],
+   "cloud_documented": [
+    {
+     "cloud": "IndiaAI compute (Rs 163.04 cr approval)",
+     "evidence_url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+     "date": "2026-10-20"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "Gurugram. Funding not verified.",
+   "sources": [
+    "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+    "https://inc42.com/buzz/indiaai-mission-fractal-tech-mahindra-among-8-new-players-picked-to-build-llms",
+    "https://inc42.com/lists/top-10-funded-ai-startups-in-gurugram-2026"
+   ]
+  },
+  {
+   "name": "Gnani.ai",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": "B",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": "2026-03",
+    "stage": "B",
+    "amount_usd_m": 10,
+    "lead_investors": [
+     "Aavishkaar Capital"
+    ]
+   },
+   "category": "voice-ai",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": 200,
+    "unit": "customers",
+    "date": "2026-03",
+    "source": "https://www.businesstoday.in/technology/story/gnaniai-raises-10-million-in-funding-from-aavishkaar-capital-to-scale-global-voice-ai-push-523218-2026-03-31"
+   },
+   "models_documented": [
+    {
+     "model": "Own voice foundation model (IndiaAI phase-1)",
+     "evidence_url": "https://inc42.com/buzz/indiaai-mission-fractal-tech-mahindra-among-8-new-players-picked-to-build-llms",
+     "date": "2025-09-18"
+    }
+   ],
+   "cloud_documented": [
+    {
+     "cloud": "IndiaAI compute (Rs 177.27 cr approval)",
+     "evidence_url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+     "date": "2026-10-20"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "30M+ voice calls/day. Info Edge Ventures existing investor. Legal entity assumed Indian (IndiaAI awardee) - not documented.",
+   "sources": [
+    "https://www.businesstoday.in/technology/story/gnaniai-raises-10-million-in-funding-from-aavishkaar-capital-to-scale-global-voice-ai-push-523218-2026-03-31",
+    "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+    "https://inc42.com/buzz/indiaai-mission-fractal-tech-mahindra-among-8-new-players-picked-to-build-llms"
+   ]
+  },
+  {
+   "name": "BharatGen (IIT Bombay consortium)",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN (Section 8 foundation)",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "model-builder",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Param2 / own models",
+     "evidence_url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+     "date": "2026-10-20"
+    }
+   ],
+   "cloud_documented": [
+    {
+     "cloud": "IndiaAI compute (Rs 143.52 cr approvals)",
+     "evidence_url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+     "date": "2026-10-20"
+    }
+   ],
+   "inference_intensity": "medium",
+   "notes": "Government/DST-funded, not VC-backed; largest foundation-model allocation (Rs 1,058.52 cr).",
+   "sources": [
+    "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+    "https://inc42.com/buzz/indiaai-mission-fractal-tech-mahindra-among-8-new-players-picked-to-build-llms"
+   ]
+  },
+  {
+   "name": "Zenteiq Aitech Innovations",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN (Pvt Ltd)",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "model-builder",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Own small/edge models",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+     "date": "2026-11-23"
+    }
+   ],
+   "cloud_documented": [
+    {
+     "cloud": "Google Cloud TPUs + GKE",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+     "date": "2026-11-23"
+    },
+    {
+     "cloud": "IndiaAI: 2,080 Google TPUs via Ishan Infotech (Rs 162.86 cr)",
+     "evidence_url": "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+     "date": "2026-10-20"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "IISc spin-out; IndiaAI phase-2 selectee. Proof that IndiaAI subsidy can flow to Google TPUs.",
+   "sources": [
+    "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+    "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/"
+   ]
+  },
+  {
+   "name": "Composio",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US-DE",
+   "billing_entity_hint": "US entity",
+   "founded": 2023,
+   "stage": "A",
+   "total_funding_usd_m": 29,
+   "last_round": {
+    "date": "2025-07",
+    "stage": "A",
+    "amount_usd_m": 25,
+    "lead_investors": [
+     "Lightspeed"
+    ]
+   },
+   "category": "ai-infra-tooling",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "SF + Bengaluru; terms governed by Delaware law. Elevation, Together Fund backers.",
+   "sources": [
+    "https://india.entrepreneur.com/?p=83788",
+    "https://composio.dev/terms",
+    "https://www.together.fund/",
+    "https://www.elevationcapital.com/portfolio ; https://www.3one4capital.com/portfolio ; https://kalaari.com/portfolio/"
+   ]
+  },
+  {
+   "name": "Lyzr",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US (Lyzr, Inc.)",
+   "billing_entity_hint": "Lyzr, Inc.",
+   "founded": null,
+   "stage": "A",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": "2025-10",
+    "stage": "A",
+    "amount_usd_m": 8,
+    "lead_investors": [
+     "Rocketship.vc"
+    ]
+   },
+   "category": "agent-platform",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": 1.5,
+    "date": "2025-10",
+    "label": "FACT",
+    "source": "https://inc42.com/buzz/lyzr-secures-8-mn-to-help-enterprises-build-custom-ai-agents/"
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "~90% US clients; Bengaluru team. ARR is company claim.",
+   "sources": [
+    "https://inc42.com/buzz/lyzr-secures-8-mn-to-help-enterprises-build-custom-ai-agents/",
+    "https://www.lyzr.ai/privacy-policy/"
+   ]
+  },
+  {
+   "name": "Pipeshift",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US-DE (Infercloud, Inc.)",
+   "billing_entity_hint": "Infercloud, Inc.",
+   "founded": null,
+   "stage": "seed",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "ai-infra-tooling",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "high",
+   "notes": "Inference platform / custom MaaS for AI labs; GfS Accelerator India 2026.",
+   "sources": [
+    "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+    "https://www.pipeshift.com/privacy-policy"
+   ]
+  },
+  {
+   "name": "Enterpret",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "enterprise-ai-isv",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Claude (assistant, Claude Code, MCP integration)",
+     "evidence_url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+     "date": "2026-02-16"
+    }
+   ],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Listed by Anthropic among 'India's startups'; legal HQ not verified.",
+   "sources": [
+    "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india"
+   ]
+  },
+  {
+   "name": "Smallest AI",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US-DE (Smallest, Inc.)",
+   "billing_entity_hint": "Smallest, Inc.",
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "voice-ai",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [
+    {
+     "cloud": "AWS (Generative AI Accelerator 2025, up to $1M credits)",
+     "evidence_url": "https://press.aboutamazon.com/aws/2025/10/aws-selects-40-promising-ai-startups-from-around-the-world-for-the-2025-generative-ai-accelerator",
+     "date": "2025-10-07"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "Voice models (TTS/STT); SF office; 3one4 portfolio.",
+   "sources": [
+    "https://press.aboutamazon.com/aws/2025/10/aws-selects-40-promising-ai-startups-from-around-the-world-for-the-2025-generative-ai-accelerator",
+    "https://smallest.ai/privacy-policy",
+    "https://www.elevationcapital.com/portfolio ; https://www.3one4capital.com/portfolio ; https://kalaari.com/portfolio/"
+   ]
+  },
+  {
+   "name": "Shunya Labs",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "voice-ai",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Gemma, LaBSE, Project Vaani data -> own speech/SLM models",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+     "date": "2026-11-23"
+    }
+   ],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "200+ languages/dialects; offline Hindi ASR.",
+   "sources": [
+    "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/"
+   ]
+  },
+  {
+   "name": "GreyLabs AI",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "voice-ai",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Voice AI for financial-services contact centres; Z47 portfolio; raised Rs 85 cr (per Inc42 Oct 2025 mention).",
+   "sources": [
+    "https://z47.com/portfolio",
+    "https://inc42.com/buzz/lyzr-secures-8-mn-to-help-enterprises-build-custom-ai-agents/"
+   ]
+  },
+  {
+   "name": "Murf AI",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "voice-ai",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "AI voice generation/dubbing; Z47 portfolio. Funding not verified.",
+   "sources": [
+    "https://z47.com/portfolio"
+   ]
+  },
+  {
+   "name": "SuperBryn",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": "seed",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "voice-ai",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "low",
+   "notes": "Voice-agent reliability/evals; GfS Accelerator India 2026.",
+   "sources": [
+    "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/"
+   ]
+  },
+  {
+   "name": "Gupshup",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US (Gupshup Inc)",
+   "billing_entity_hint": "Gupshup Inc",
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "enterprise-ai-isv",
+   "ai_native": false,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "high",
+   "notes": "Conversational messaging/CX; US-HQ. Funding/revenue not verified this pass.",
+   "sources": [
+    "https://www.gupshup.io/privacy"
+   ]
+  },
+  {
+   "name": "Yellow.ai",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US (Bitonic Technology Labs Inc)",
+   "billing_entity_hint": "Bitonic Technology Labs Inc",
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "enterprise-ai-isv",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "high",
+   "notes": "Agentic CX; US entity per privacy policy.",
+   "sources": [
+    "https://yellow.ai/privacy-policy/"
+   ]
+  },
+  {
+   "name": "Uniphore",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US (Uniphore Technologies Inc., Palo Alto)",
+   "billing_entity_hint": "Uniphore Technologies Inc.",
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "enterprise-ai-isv",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "high",
+   "notes": "Chennai-origin; US-HQ.",
+   "sources": [
+    "https://www.uniphore.com/privacy-policy/"
+   ]
+  },
+  {
+   "name": "Observe.AI",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US (Observe.AI, Inc., Redwood City)",
+   "billing_entity_hint": "Observe.AI, Inc.",
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "enterprise-ai-isv",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "high",
+   "notes": "Contact-centre AI; US-HQ, large Bengaluru team.",
+   "sources": [
+    "https://www.observe.ai/privacy-policy"
+   ]
+  },
+  {
+   "name": "Haptik",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": "acquired",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "enterprise-ai-isv",
+   "ai_native": false,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Jio Platforms subsidiary (2019 acquisition, stale fact); Kalaari portfolio.",
+   "sources": [
+    "https://www.elevationcapital.com/portfolio ; https://www.3one4capital.com/portfolio ; https://kalaari.com/portfolio/"
+   ]
+  },
+  {
+   "name": "SpotDraft",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN (Draftspotting Technologies Pvt Ltd; US subsidiary)",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "vertical-legal",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Gemini + Chrome on-device AI",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+     "date": "2026-11-23"
+    }
+   ],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Latency -70%, processing cost -80% (Google).",
+   "sources": [
+    "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+    "https://www.spotdraft.com/privacy-policy"
+   ]
+  },
+  {
+   "name": "Qure.ai",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN (Qure.ai Technologies Pvt Ltd)",
+   "billing_entity_hint": null,
+   "founded": 2016,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "vertical-health",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Radiology AI; funding not re-verified this pass.",
+   "sources": [
+    "https://www.qure.ai/contact"
+   ]
+  },
+  {
+   "name": "Adalat AI",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": "seed",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "vertical-legal",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Claude (national WhatsApp case-information helpline)",
+     "evidence_url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+     "date": "2026-02-16"
+    }
+   ],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Also GfS Accelerator India 2026 (Delhi NCR).",
+   "sources": [
+    "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+    "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/"
+   ]
+  },
+  {
+   "name": "OnFinanceAI",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": "seed",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "vertical-fintech",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Compliance/risk/audit agents for financial institutions; GfS Accelerator India 2026.",
+   "sources": [
+    "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/"
+   ]
+  },
+  {
+   "name": "Dodo Payments",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "US (Dodo Payments Inc. parent)",
+   "billing_entity_hint": "Dodo Payments Inc",
+   "founded": null,
+   "stage": "seed",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "vertical-fintech",
+   "ai_native": false,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "low",
+   "notes": "Merchant of Record for AI/SaaS exporters; GfS 2026.",
+   "sources": [
+    "https://blog.google/intl/en-in/announcing-the-2026-cohort-of-google-for-startups-accelerator-india/",
+    "https://dodopayments.com/legal/terms-of-use"
+   ]
+  },
+  {
+   "name": "AiSteth",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "vertical-health",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": 160000,
+    "unit": "patients screened",
+    "date": "2026-11",
+    "source": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/"
+   },
+   "models_documented": [
+    {
+     "model": "Gemini, MedGemma, Gemma",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+     "date": "2026-11-23"
+    }
+   ],
+   "cloud_documented": [],
+   "inference_intensity": "low",
+   "notes": "Cardiac screening.",
+   "sources": [
+    "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/"
+   ]
+  },
+  {
+   "name": "VideoSDK",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN (Zujo Tech Pvt Ltd)",
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "ai-infra-tooling",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Gemini Live API",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+     "date": "2026-11-23"
+    }
+   ],
+   "cloud_documented": [
+    {
+     "cloud": "Google Cloud (infra cost -40%)",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+     "date": "2026-11-23"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "Real-time voice/video agents; SF office.",
+   "sources": [
+    "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+    "https://www.videosdk.live/terms-of-service"
+   ]
+  },
+  {
+   "name": "Phot.ai",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "video-image-gen",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Google image-generation models",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+     "date": "2026-11-23"
+    }
+   ],
+   "cloud_documented": [
+    {
+     "cloud": "Google Cloud",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+     "date": "2026-11-23"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "Gurugram; also in AWS GenAI Accelerator 2024 cohort (stale); multi-cloud history.",
+   "sources": [
+    "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+    "https://inc42.com/lists/top-10-funded-ai-startups-in-gurugram-2026"
+   ]
+  },
+  {
+   "name": "Invideo",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "video-image-gen",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Gemini Omni (AgentOne)",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/",
+     "date": "2026-07-14"
+    }
+   ],
+   "cloud_documented": [],
+   "inference_intensity": "high",
+   "notes": "Video generation.",
+   "sources": [
+    "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/"
+   ]
+  },
+  {
+   "name": "Pocket FM",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "consumer-chat-companion",
+   "ai_native": false,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [
+    {
+     "cloud": "Google Cloud inference",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/",
+     "date": "2026-07-14"
+    }
+   ],
+   "inference_intensity": "high",
+   "notes": "Audio series; AI-enabled storytelling. Category approximate.",
+   "sources": [
+    "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/"
+   ]
+  },
+  {
+   "name": "Hyperbots",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "vertical-fintech",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [
+    {
+     "cloud": "AWS (GenAI Accelerator 2025)",
+     "evidence_url": "https://press.aboutamazon.com/aws/2025/10/aws-selects-40-promising-ai-startups-from-around-the-world-for-the-2025-generative-ai-accelerator",
+     "date": "2025-10-07"
+    }
+   ],
+   "inference_intensity": "medium",
+   "notes": "Finance/accounting agents.",
+   "sources": [
+    "https://press.aboutamazon.com/aws/2025/10/aws-selects-40-promising-ai-startups-from-around-the-world-for-the-2025-generative-ai-accelerator"
+   ]
+  },
+  {
+   "name": "Stimuler",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "vertical-other",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [
+    {
+     "cloud": "AWS (GenAI Accelerator 2025)",
+     "evidence_url": "https://press.aboutamazon.com/aws/2025/10/aws-selects-40-promising-ai-startups-from-around-the-world-for-the-2025-generative-ai-accelerator",
+     "date": "2025-10-07"
+    }
+   ],
+   "inference_intensity": "medium",
+   "notes": "Voice-based language learning.",
+   "sources": [
+    "https://press.aboutamazon.com/aws/2025/10/aws-selects-40-promising-ai-startups-from-around-the-world-for-the-2025-generative-ai-accelerator"
+   ]
+  },
+  {
+   "name": "TrueFan AI",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": "A",
+   "total_funding_usd_m": 11,
+   "last_round": {
+    "date": "2026",
+    "stage": "A",
+    "amount_usd_m": 10,
+    "lead_investors": []
+   },
+   "category": "video-image-gen",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Gurugram; personalised video.",
+   "sources": [
+    "https://inc42.com/lists/top-10-funded-ai-startups-in-gurugram-2026"
+   ]
+  },
+  {
+   "name": "Fractal (Fractal Analytics)",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": "IN",
+   "billing_entity_hint": null,
+   "founded": 2000,
+   "stage": null,
+   "total_funding_usd_m": 860.6,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "enterprise-ai-isv",
+   "ai_native": false,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [
+    {
+     "model": "Own LLMs (IndiaAI phase-2 selectee)",
+     "evidence_url": "https://inc42.com/buzz/indiaai-mission-fractal-tech-mahindra-among-8-new-players-picked-to-build-llms",
+     "date": "2025-09-18"
+    }
+   ],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Not a startup; included as IndiaAI model-builder and large AI services buyer. Funding per Inc42 Mumbai list (2026).",
+   "sources": [
+    "https://inc42.com/buzz/indiaai-mission-fractal-tech-mahindra-among-8-new-players-picked-to-build-llms"
+   ]
+  },
+  {
+   "name": "Atomicwork",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": null,
+   "stage": null,
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "agent-platform",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "Agentic IT service management; Z47 portfolio.",
+   "sources": [
+    "https://z47.com/portfolio"
+   ]
+  },
+  {
+   "name": "Runable",
+   "country_ops": "IN",
+   "founder_origin": "IN",
+   "legal_hq": null,
+   "billing_entity_hint": null,
+   "founded": 2025,
+   "stage": "seed",
+   "total_funding_usd_m": null,
+   "last_round": {
+    "date": null,
+    "stage": null,
+    "amount_usd_m": null,
+    "lead_investors": []
+   },
+   "category": "agent-platform",
+   "ai_native": true,
+   "arr_usd_m": {
+    "value": null,
+    "date": null,
+    "label": null,
+    "source": null
+   },
+   "users": {
+    "value": null,
+    "unit": null,
+    "date": null,
+    "source": null
+   },
+   "models_documented": [],
+   "cloud_documented": [],
+   "inference_intensity": "medium",
+   "notes": "General computer-use agent; Together Fund 2025.",
+   "sources": [
+    "https://www.together.fund/"
+   ]
+  }
+ ],
+ "vcs": [
+  {
+   "name": "Peak XV Partners",
+   "type": "regional",
+   "hq": "Bengaluru / Singapore",
+   "regions": [
+    "IN",
+    "SEA"
+   ],
+   "stage_focus": "seed (Surge) to growth",
+   "ai_portfolio": [
+    "Sarvam AI",
+    "Reinforce Labs (Surge 12)"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": "Surge (seed program; cap raised to $5M per company in Sep 2026)",
+   "cloud_ties": [],
+   "notes": "Surge 12 (Sep 2026): 18 companies, >$50M invested, AI-heavy; >$10B AUM. A Peak XV-OpenAI developer event (May 2026) appeared in search snippets but was not verified.",
+   "sources": [
+    "https://techcrunch.com/2026/09/28/peak-xv-goes-bigger-at-seed-with-new-surge-cohort-as-series-a-bar-rises/",
+    "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/"
+   ]
+  },
+  {
+   "name": "Lightspeed (India)",
+   "type": "global",
+   "hq": "Menlo Park / Bengaluru",
+   "regions": [
+    "IN",
+    "US",
+    "SEA"
+   ],
+   "stage_focus": "seed-growth",
+   "ai_portfolio": [
+    "Emergent",
+    "Composio",
+    "Sarvam AI (2023 seed lead, stale)"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Led Composio Series A (Jul 2025); in Emergent Series C (Jul 2026).",
+   "sources": [
+    "https://india.entrepreneur.com/?p=83788",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "name": "Accel (India)",
+   "type": "global",
+   "hq": "Bengaluru",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "seed-A",
+   "ai_portfolio": [
+    "Rocket.new"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": "Atoms accelerator (not re-verified)",
+   "cloud_ties": [],
+   "notes": "Co-invested in Rocket seed (Sep 2025).",
+   "sources": [
+    "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/"
+   ]
+  },
+  {
+   "name": "Elevation Capital",
+   "type": "local",
+   "hq": "Gurugram / Bengaluru",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "seed-A",
+   "ai_portfolio": [
+    "Composio",
+    "Nanonets",
+    "Sprinto"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Existing backer in Composio Series A.",
+   "sources": [
+    "https://www.elevationcapital.com/portfolio ; https://www.3one4capital.com/portfolio ; https://kalaari.com/portfolio/",
+    "https://india.entrepreneur.com/?p=83788"
+   ]
+  },
+  {
+   "name": "Z47 (formerly Matrix Partners India)",
+   "type": "local",
+   "hq": "Mumbai / Bengaluru",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "seed-growth",
+   "ai_portfolio": [
+    "Krutrim",
+    "Neysa",
+    "Atomicwork",
+    "Murf AI",
+    "GreyLabs AI",
+    "Confido",
+    "Coral",
+    "Dashverse",
+    "Scalekit",
+    "SiftHub",
+    "SuperOps.ai",
+    "Ambak"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": "Publishes 'India AI Edge' report; DeVC seed arm",
+   "cloud_ties": [],
+   "notes": "Backs both Indian GPU clouds (Neysa, Krutrim) - i.e., Google competitors in (c).",
+   "sources": [
+    "https://z47.com/portfolio"
+   ]
+  },
+  {
+   "name": "Stellaris Venture Partners",
+   "type": "local",
+   "hq": "Bengaluru",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "idea-seed-A",
+   "ai_portfolio": [
+    "Arrowhead (voice AI for BFSI)",
+    "Atlas",
+    "Boomerang AI",
+    "CARPL",
+    "Dashverse",
+    "Drizz",
+    "Kim",
+    "Kombai",
+    "Limechat",
+    "Orbitshift",
+    "Pibit.AI",
+    "Pinegap",
+    "RDash",
+    "Signzy",
+    "GoodScore",
+    "GTM Buddy",
+    "Factors.ai"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": "Thesis series incl. 'AI Native Services' and 'Physical AI'",
+   "cloud_ties": [],
+   "notes": "Large AI-native idea/seed portfolio.",
+   "sources": [
+    "https://stellarisvp.com/portfolio/"
+   ]
+  },
+  {
+   "name": "Together Fund",
+   "type": "local",
+   "hq": "Bengaluru / Silicon Valley",
+   "regions": [
+    "IN",
+    "US"
+   ],
+   "stage_focus": "seed-A ($1-10M checks, 8-10 deals/yr)",
+   "ai_portfolio": [
+    "Emergent",
+    "Composio",
+    "Rocket.new",
+    "Runable",
+    "Wispr Flow",
+    "Confido",
+    "Metaforms",
+    "Presentations AI",
+    "Rapid Claims",
+    "Hunar",
+    "Architect Labs",
+    "Capitol AI",
+    "Gibran"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": "Operator-partners (founders of Freshworks/Eka lineage per site - not verified)",
+   "cloud_ties": [],
+   "notes": "AI-native only; explicit US-India corridor focus -> portfolio skews to US-HQ billing.",
+   "sources": [
+    "https://www.together.fund/",
+    "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/"
+   ]
+  },
+  {
+   "name": "Info Edge Ventures",
+   "type": "cvc",
+   "hq": "Noida",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "seed-B",
+   "ai_portfolio": [
+    "Gnani.ai"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Led Gnani Series A (2024, stale); participated in Series B (2026).",
+   "sources": [
+    "https://www.businesstoday.in/technology/story/gnaniai-raises-10-million-in-funding-from-aavishkaar-capital-to-scale-global-voice-ai-push-523218-2026-03-31"
+   ]
+  },
+  {
+   "name": "3one4 Capital",
+   "type": "local",
+   "hq": "Bengaluru",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "seed-A",
+   "ai_portfolio": [
+    "Smallest AI",
+    "Kuku"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "",
+   "sources": [
+    "https://www.elevationcapital.com/portfolio ; https://www.3one4capital.com/portfolio ; https://kalaari.com/portfolio/"
+   ]
+  },
+  {
+   "name": "Kalaari Capital",
+   "type": "local",
+   "hq": "Bengaluru",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "seed-A",
+   "ai_portfolio": [
+    "Haptik (historic)"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "AI deals in last 12 months not verified.",
+   "sources": [
+    "https://www.elevationcapital.com/portfolio ; https://www.3one4capital.com/portfolio ; https://kalaari.com/portfolio/"
+   ]
+  },
+  {
+   "name": "Khosla Ventures",
+   "type": "global",
+   "hq": "Menlo Park",
+   "regions": [
+    "US",
+    "IN"
+   ],
+   "stage_focus": "seed-growth",
+   "ai_portfolio": [
+    "Sarvam AI",
+    "Emergent"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "US fund investing directly into Indian-founded AI.",
+   "sources": [
+    "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "name": "Bessemer Venture Partners",
+   "type": "global",
+   "hq": "US",
+   "regions": [
+    "US",
+    "IN"
+   ],
+   "stage_focus": "growth",
+   "ai_portfolio": [
+    "Sarvam AI"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "In Sarvam Series B.",
+   "sources": [
+    "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/"
+   ]
+  },
+  {
+   "name": "SoftBank Vision Fund 2",
+   "type": "global",
+   "hq": "Tokyo / London",
+   "regions": [
+    "GLOBAL"
+   ],
+   "stage_focus": "growth",
+   "ai_portfolio": [
+    "Emergent"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "",
+   "sources": [
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "name": "Y Combinator (India-founded cohort)",
+   "type": "accelerator",
+   "hq": "San Francisco",
+   "regions": [
+    "US",
+    "IN"
+   ],
+   "stage_focus": "pre-seed",
+   "ai_portfolio": [
+    "Emergent (S24)"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "YC requires/encourages US incorporation -> flips Indian founders to US-DE.",
+   "sources": [
+    "https://www.ycombinator.com/companies/emergent"
+   ]
+  },
+  {
+   "name": "Creaegis",
+   "type": "local",
+   "hq": "Mumbai",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "PE / growth",
+   "ai_portfolio": [
+    "Emergent"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Led Emergent Series C.",
+   "sources": [
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "name": "Aavishkaar Capital",
+   "type": "local",
+   "hq": "Mumbai",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "growth (impact)",
+   "ai_portfolio": [
+    "Gnani.ai"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Led Gnani Series B (2026).",
+   "sources": [
+    "https://www.businesstoday.in/technology/story/gnaniai-raises-10-million-in-funding-from-aavishkaar-capital-to-scale-global-voice-ai-push-523218-2026-03-31"
+   ]
+  },
+  {
+   "name": "Rocketship.vc",
+   "type": "global",
+   "hq": "US",
+   "regions": [
+    "US",
+    "IN"
+   ],
+   "stage_focus": "seed-A",
+   "ai_portfolio": [
+    "Lyzr"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Led Lyzr Series A.",
+   "sources": [
+    "https://inc42.com/buzz/lyzr-secures-8-mn-to-help-enterprises-build-custom-ai-agents/"
+   ]
+  },
+  {
+   "name": "Salesforce Ventures",
+   "type": "cvc",
+   "hq": "San Francisco",
+   "regions": [
+    "GLOBAL"
+   ],
+   "stage_focus": "seed-growth",
+   "ai_portfolio": [
+    "Rocket.new"
+   ],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Led Rocket seed (Sep 2025).",
+   "sources": [
+    "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/"
+   ]
+  },
+  {
+   "name": "HCLTech (strategic)",
+   "type": "cvc",
+   "hq": "Noida",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "strategic",
+   "ai_portfolio": [
+    "Sarvam AI"
+   ],
+   "ai_deals_12m": {
+    "value": 1,
+    "label": "FACT",
+    "source": "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/"
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "$150M into Sarvam (Jun 2026) - IT-services distribution partner for sovereign models.",
+   "sources": [
+    "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/"
+   ]
+  },
+  {
+   "name": "Antler India",
+   "type": "pre-seed-platform",
+   "hq": "Bengaluru",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "pre-seed",
+   "ai_portfolio": [],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [
+    {
+     "provider": "Google (Google for Startups Immersion Program partner)",
+     "evidence_url": "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/",
+     "date": "2026-07-14"
+    }
+   ],
+   "notes": "Only documented hyperscaler-VC tie found in this pass.",
+   "sources": [
+    "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/"
+   ]
+  },
+  {
+   "name": "Startup India Fund of Funds 2.0 (SIDBI)",
+   "type": "gov-fof",
+   "hq": "Mumbai / New Delhi",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "via SEBI-registered AIFs; deep-tech & early-stage",
+   "ai_portfolio": [],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Rs 10,000 cr corpus; approved Feb 2026, guidelines Apr 2026; no AI earmark found.",
+   "sources": [
+    "https://inc42.com/buzz/centre-approves-startup-india-fof-2-0-with-an-outlay-of-%e2%82%b910000-cr/",
+    "https://newsonair.gov.in/dpiit-issues-operational-guidelines-for-rs-10000-crore-startup-india-fund-of-funds-2-0/"
+   ]
+  },
+  {
+   "name": "Blume Ventures",
+   "type": "local",
+   "hq": "Mumbai",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "seed-A",
+   "ai_portfolio": [],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Not verified in this pass (portfolio page not machine-readable).",
+   "sources": []
+  },
+  {
+   "name": "Nexus Venture Partners",
+   "type": "global",
+   "hq": "Bengaluru / Menlo Park",
+   "regions": [
+    "IN",
+    "US"
+   ],
+   "stage_focus": "seed-B",
+   "ai_portfolio": [],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Not verified in this pass.",
+   "sources": []
+  },
+  {
+   "name": "Speciale Invest",
+   "type": "local",
+   "hq": "Chennai",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "pre-seed/seed deep-tech",
+   "ai_portfolio": [],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Not verified in this pass.",
+   "sources": []
+  },
+  {
+   "name": "Prosus",
+   "type": "global",
+   "hq": "Amsterdam",
+   "regions": [
+    "IN",
+    "GLOBAL"
+   ],
+   "stage_focus": "growth",
+   "ai_portfolio": [],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Not verified in this pass.",
+   "sources": []
+  },
+  {
+   "name": "General Catalyst India",
+   "type": "global",
+   "hq": "Bengaluru",
+   "regions": [
+    "IN"
+   ],
+   "stage_focus": "seed-growth",
+   "ai_portfolio": [],
+   "ai_deals_12m": {
+    "value": null,
+    "label": null,
+    "source": null
+   },
+   "platform_team": null,
+   "cloud_ties": [],
+   "notes": "Not verified in this pass.",
+   "sources": []
+  }
+ ],
+ "model_inputs": [
+  {
+   "param": "ai_funding_usd_m_by_quarter",
+   "region": "IN",
+   "value": 450,
+   "low": 370,
+   "high": 535,
+   "unit": "USD M per quarter (2026 average)",
+   "label": "ESTIMATE",
+   "confidence": "medium",
+   "method": "2026 quarterly average: Inc42 9M 2026 $1,114M/3 = $371M (low); Tracxn 9M 2026 $1.6B/3 = $533M (high). Series (Inc42 basis, USD M): Q4-24 null; H1-25 162 (Q1/Q2 split n/a); Q3-25 ~120 (derived: 438/3.65); Q4-25 ~380 (derived: H2-25 'over $500M' minus Q3-25); H1-26 676; Q3-26 438; Q4-26 n/a. Tracxn basis: 9M-24 616; 9M-25 822; 9M-26 1,600; H1-25 AI-native 339 and H1-26 981 (AIM citing Tracxn, not opened) -> Q3-26 ~620 derived. 8-quarter total (Q4-24..Q3-26) ~ $1.8-2.6B.",
+   "sources": [
+    "https://inc42.com/features/indian-ai-startup-funding-surges-265-yoy-in-q3-will-momentum-continue/",
+    "https://inc42.com/features/indian-ai-startup-funding-soars-over-4x-yoy-in-h1-2026-but-is-it-enough-to-compete-globally/",
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+    "https://techcrunch.com/2025/12/27/india-startup-funding-hits-11b-in-2025-as-investors-grow-more-selective"
+   ]
+  },
+  {
+   "param": "ai_deals_count_by_quarter",
+   "region": "IN",
+   "value": 30,
+   "low": 25,
+   "high": 35,
+   "unit": "deals per quarter (2026)",
+   "label": "ESTIMATE",
+   "confidence": "medium",
+   "method": "Inc42: H1-25 30 deals (~15/qtr); Q3-25 26; H1-26 57 (~28.5/qtr); Q3-26 35. Tracxn: 9M-26 87 rounds (29/qtr); 9M-25 149 rounds (~50/qtr, includes more angel/seed). Tracxn FY2025 (as of Dec 2025) ~100 deals.",
+   "sources": [
+    "https://inc42.com/features/indian-ai-startup-funding-surges-265-yoy-in-q3-will-momentum-continue/",
+    "https://inc42.com/features/indian-ai-startup-funding-soars-over-4x-yoy-in-h1-2026-but-is-it-enough-to-compete-globally/",
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+    "https://techcrunch.com/2025/12/27/india-startup-funding-hits-11b-in-2025-as-investors-grow-more-selective"
+   ]
+  },
+  {
+   "param": "ai_startups_funded_24m_seed",
+   "region": "IN",
+   "value": 160,
+   "low": 120,
+   "high": 230,
+   "unit": "companies (Q4-24..Q3-26, pre-seed/seed/angel)",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "Rounds in 24 months ~200 (Inc42) to ~320 (Tracxn incl. backfilled angel rounds); unique companies ~0.8x rounds; Series A+ share 24-28% of rounds (Tracxn 9M-25: 36/149; 9M-26: 24/87) -> seed-stage ~72-76%. Narrow 'AI startup' definitions; AI-enabled startups excluded.",
+   "sources": [
+    "https://inc42.com/features/indian-ai-startup-funding-surges-265-yoy-in-q3-will-momentum-continue/",
+    "https://inc42.com/features/indian-ai-startup-funding-soars-over-4x-yoy-in-h1-2026-but-is-it-enough-to-compete-globally/",
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503"
+   ]
+  },
+  {
+   "param": "ai_startups_funded_24m_A",
+   "region": "IN",
+   "value": 32,
+   "low": 22,
+   "high": 45,
+   "unit": "companies",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "~14% of rounds are Series A (assumed split of Tracxn's Series A+ count 60 rounds over 9M-25+9M-26 plus est. Q4s).",
+   "sources": [
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503"
+   ]
+  },
+  {
+   "param": "ai_startups_funded_24m_B",
+   "region": "IN",
+   "value": 13,
+   "low": 8,
+   "high": 18,
+   "unit": "companies",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "~6% of rounds. Known: Sarvam, Neysa, Emergent (B in Jan 2026), Gnani, others.",
+   "sources": [
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+    "https://techcrunch.com/2026/06/15/sarvam-becomes-indias-newest-ai-unicorn-with-234-million-funding-round-led-by-hcltech/",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/",
+    "https://www.businesstoday.in/technology/story/gnaniai-raises-10-million-in-funding-from-aavishkaar-capital-to-scale-global-voice-ai-push-523218-2026-03-31"
+   ]
+  },
+  {
+   "param": "ai_startups_funded_24m_Cplus",
+   "region": "IN",
+   "value": 8,
+   "low": 5,
+   "high": 12,
+   "unit": "companies",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "~4% of rounds. Known: Emergent (C), Yotta ($150M), plus US-HQ Indian-founded CX/AI companies (not separately verified).",
+   "sources": [
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "param": "ai_native_share",
+   "region": "IN",
+   "value": 0.27,
+   "low": 0.15,
+   "high": 0.3,
+   "unit": "share of new tech startups that are AI companies (2023-25 cohort)",
+   "label": "FACT",
+   "confidence": "medium",
+   "method": "Tracxn/RTP: 51 of 189 operator-founded startups (2023-25) are AI companies (27%). Funding share is lower: AI = 15.5% of India tech funding 9M 2026 (Tracxn 1.6/10.3) and ~20% of Q3-26 startup funding (Inc42 438/2,200). Tracxn counts 1,700+ AI-native companies; no reliable count of AI-enabled companies found.",
+   "sources": [
+    "https://india.entrepreneur.com/technology/one-fourth-startups-in-india-is-now-an-ai-company-tracxn-report-2026",
+    "https://www.outlookbusiness.com/news/india-tech-funding-rises-7-to-103-billion-in-jan-sep-2026",
+    "https://inc42.com/features/indian-ai-startup-funding-surges-265-yoy-in-q3-will-momentum-continue/",
+    "https://india.entrepreneur.com/news-and-trends/sovereign-ai-push-gains-pace-with-usd-55-bn-invested-in/502972"
+   ]
+  },
+  {
+   "param": "ai_startups_arr_gt_1m",
+   "region": "IN",
+   "value": 250,
+   "low": 150,
+   "high": 400,
+   "unit": "Indian-founded AI startups (incl. US-HQ)",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "No census exists. ~1,700 AI-native companies (Tracxn); ~100-150 have raised Series A+ in the last 3 years and Series A now generally requires >=$1M ARR (Peak XV: Series A bar 'gone up'); plus bootstrapped/US-HQ SaaS exporters and voice/CX vendors. Treat as order of magnitude.",
+   "sources": [
+    "https://india.entrepreneur.com/news-and-trends/sovereign-ai-push-gains-pace-with-usd-55-bn-invested-in/502972",
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+    "https://techcrunch.com/2026/09/28/peak-xv-goes-bigger-at-seed-with-new-surge-cohort-as-series-a-bar-rises/"
+   ]
+  },
+  {
+   "param": "ai_startups_arr_gt_10m",
+   "region": "IN",
+   "value": 40,
+   "low": 25,
+   "high": 60,
+   "unit": "companies",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "Approximated by AI companies with Series B+ rounds in 3 years (~20-30) plus older AI-first CX/vertical companies (Gupshup, Yellow.ai, Uniphore, Observe.AI, Haptik, Qure.ai, SpotDraft-type) whose revenue was not verified in this pass.",
+   "sources": [
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503"
+   ]
+  },
+  {
+   "param": "ai_startups_arr_gt_50m",
+   "region": "IN",
+   "value": 5,
+   "low": 3,
+   "high": 8,
+   "unit": "companies",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "Only Emergent ($120M ARR, Jul 2026) is documented. Candidates (unverified): Gupshup, Uniphore, Observe.AI, Yellow.ai - all US-HQ.",
+   "sources": [
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "param": "us_legal_hq_share_top_ai_startups",
+   "region": "IN",
+   "value": 0.58,
+   "low": 0.45,
+   "high": 0.75,
+   "unit": "share of top Indian-founded AI startups with US legal entity",
+   "label": "ESTIMATE",
+   "confidence": "medium",
+   "method": "Sample of 19 top Indian-founded AI companies with entity documented from their own legal pages/YC: US = 11 (Emergent*, Rocket USA Inc, Composio, Lyzr Inc, Smallest Inc, Pipeshift/Infercloud Inc, Uniphore Inc, Observe.AI Inc, Yellow.ai/Bitonic Inc, Gupshup Inc, Dodo Payments Inc); India = 8 (Sarvam/Axonwise, SpotDraft/Draftspotting, Qure.ai, Neysa, VideoSDK/Zujo, Zenteiq, Yotta, E2E). 11/19 = 0.58. Application layer only: 11/14 = 0.79; infra and sovereign model builders: 0/5 US. *Emergent entity = ESTIMATE from YC location.",
+   "sources": [
+    "see notes per startup",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "param": "startup_failure_rate_seed_to_A",
+   "region": "IN",
+   "value": 0.6,
+   "low": 0.5,
+   "high": 0.75,
+   "unit": "share of seed-funded AI startups not raising Series A within ~18-24 months",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "Graduation proxy: Tracxn Series A+ rounds in 9M-26 (24) / first-time-funded AI companies in 9M-25 (60) = 0.40 (upper bound, since A+ includes B/C) -> >=60% do not graduate in that window. Peak XV says the Series A bar has risen. No cohort study found.",
+   "sources": [
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503",
+    "https://techcrunch.com/2026/09/28/peak-xv-goes-bigger-at-seed-with-new-surge-cohort-as-series-a-bar-rises/"
+   ]
+  },
+  {
+   "param": "cloud_share_signal_startups",
+   "region": "IN",
+   "value": null,
+   "low": null,
+   "high": null,
+   "unit": "share",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "No unbiased share data. Documented tallies in this pass (heavily biased toward Google-published case studies): Google Cloud/Gemini API 10 (SpotDraft, VideoSDK, Zenteiq, Phot.ai, AiSteth, Shunya, Invideo, PocketFM, Emergent-showcase, Adalat-GfS); AWS 3 (Hyperbots, Smallest AI, Stimuler via GAIA credits); IndiaAI/Indian GPU clouds 5 (Sarvam, Soket, Gnani, BharatGen, Zenteiq); Azure 0 documented; direct model-API (no cloud named) 3 (Emergent, Rocket, Enterpret on Claude). Recommend a survey or Google internal billing data.",
+   "sources": [
+    "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+    "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/",
+    "https://press.aboutamazon.com/aws/2025/10/aws-selects-40-promising-ai-startups-from-around-the-world-for-the-2025-generative-ai-accelerator",
+    "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
+    "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india"
+   ]
+  },
+  {
+   "param": "model_share_signal_startups",
+   "region": "IN",
+   "value": null,
+   "low": null,
+   "high": null,
+   "unit": "share",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "Documented primary-model tallies: Claude 6 (Emergent, Rocket, Enterpret, Adalat AI, Razorpay, CRED); Gemini/Gemma 7 (SpotDraft, VideoSDK, AiSteth, Shunya, Phot.ai, Invideo, Zenteiq-TPU); OpenAI 8 named India partners but these are digital natives, not AI startups (JioHotstar, Eternal, Pine Labs, Cars24, HCLTech, PhonePe, CRED, MakeMyTrip); own/sovereign 6 (Sarvam, Soket, Gnani, BharatGen, Zenteiq, Krutrim). Spend-weighted, Claude likely leads because of coding agents (Emergent $120M ARR) - HYPOTHESIS.",
+   "sources": [
+    "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+    "https://openai.com/index/openai-for-india/",
+    "https://blog.google/intl/en-in/company-news/momentum-deepening-googles-commitment-to-indias-startups/",
+    "https://blog.google/intl/en-in/company-news/a-full-stack-engine-for-indias-startups/",
+    "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/"
+   ]
+  },
+  {
+   "param": "gov_gpu_subsidised_price_usd_per_hour",
+   "region": "IN",
+   "value": 1.04,
+   "low": 0.74,
+   "high": 1.74,
+   "unit": "USD per H100-class GPU-hour",
+   "label": "ESTIMATE",
+   "confidence": "medium",
+   "method": "Portal on-demand H100 SXM 8x = Rs 1,224/hr = Rs 153/GPU-hr = $1.74 (high, before subsidy). With up to 40% IndiaAI subsidy (2025 draft release; not re-verified) -> Rs 92 = $1.04 (point). Headline PIB average Rs 65/hr = $0.74 (low; blended across cheaper GPUs). Foundation-model awardees get up to 100% (Sarvam's full bill covered). ASSUMPTION: INR 88 per USD (rate on 2026-12-04 not verified).",
+   "sources": [
+    "https://compute.indiaai.gov.in/files/Ready-Reckoner.pdf",
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217795001.pdf",
+    "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/"
+   ]
+  },
+  {
+   "param": "gov_gpu_count",
+   "region": "IN",
+   "value": 38000,
+   "low": 38000,
+   "high": 58000,
+   "unit": "GPUs onboarded (IndiaAI)",
+   "label": "FACT",
+   "confidence": "high",
+   "method": "PIB 17 Feb 2026: 38,000+ onboarded, 20,000 more announced (58,000+). TPU capacity in pool 1,050 (Dec 2025 PSA white paper via ThePrint). Mid-2026 '45,000+' appears only in secondary sources.",
+   "sources": [
+    "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217795001.pdf",
+    "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/"
+   ]
+  },
+  {
+   "param": "wtp_index_vs_us",
+   "region": "IN",
+   "value": 0.2,
+   "low": 0.1,
+   "high": 0.35,
+   "unit": "India/US realised price for comparable consumer AI subscription",
+   "label": "ESTIMATE",
+   "confidence": "medium",
+   "method": "ChatGPT Go Rs 399/month (~$4.5) vs ChatGPT Plus $20 = 0.23; but leading offers were free for 12-18 months (ChatGPT Go, Jio-Google AI Pro, Airtel-Perplexity), so 2026 realised consumer ARPU is near zero -> low bound 0.1. For B2B API spend the per-token price is the same in USD (index ~1.0) and US-HQ exporters bill US/EU customers (Emergent: India 8-9% of revenue). ASSUMPTION: INR 88 per USD (rate on 2026-12-04 not verified).",
+   "sources": [
+    "https://www.businesstoday.in/technology/photo/chatgpt-go-gemini-pro-perplexity-pro-when-indias-free-ai-offers-end-and-what-they-cost-after-570545-2026-12-01",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "param": "avg_ai_spend_per_startup_by_stage",
+   "stage": "seed",
+   "region": "IN",
+   "value": 0.12,
+   "low": 0.05,
+   "high": 0.2,
+   "unit": "USD M per year (AI compute + model API)",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "Avg Indian seed round $1.4M (Tracxn/RTP 2023-25) burned over ~18 months (~$0.9M/yr); ASSUMPTION 10-20% of burn on AI compute/API for AI-native startups.",
+   "sources": [
+    "https://india.entrepreneur.com/technology/one-fourth-startups-in-india-is-now-an-ai-company-tracxn-report-2026",
+    "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "param": "avg_ai_spend_per_startup_by_stage",
+   "stage": "A",
+   "region": "IN",
+   "value": 0.7,
+   "low": 0.4,
+   "high": 1.1,
+   "unit": "USD M per year (AI compute + model API)",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "Avg Series A $8.4M over ~24 months (~$4.2M/yr) x 10-25%.",
+   "sources": [
+    "https://india.entrepreneur.com/technology/one-fourth-startups-in-india-is-now-an-ai-company-tracxn-report-2026",
+    "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "param": "avg_ai_spend_per_startup_by_stage",
+   "stage": "B",
+   "region": "IN",
+   "value": 2.0,
+   "low": 1.2,
+   "high": 3.0,
+   "unit": "USD M per year (AI compute + model API)",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "ASSUMPTION avg AI Series B ~$25M over 24 months x 10-25%.",
+   "sources": [
+    "https://india.entrepreneur.com/technology/one-fourth-startups-in-india-is-now-an-ai-company-tracxn-report-2026",
+    "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "param": "avg_ai_spend_per_startup_by_stage",
+   "stage": "C+/scaled app",
+   "region": "IN",
+   "value": 30,
+   "low": 10,
+   "high": 60,
+   "unit": "USD M per year (AI compute + model API)",
+   "label": "ESTIMATE",
+   "confidence": "low",
+   "method": "Inference-heavy app companies: Rocket reported 50-55% gross margins at seed (secondary, not verified) -> COGS 45-50% of revenue. Applied to Emergent's $120M ARR -> ~$40-60M/yr inference+hosting; others far smaller. Highly skewed.",
+   "sources": [
+    "https://india.entrepreneur.com/technology/one-fourth-startups-in-india-is-now-an-ai-company-tracxn-report-2026",
+    "https://techcrunch.com/2025/09/22/rocket-new-one-of-indias-first-vibe-coding-startups-snags-15m-from-accel-salesforce-ventures/",
+    "https://techcrunch.com/2026/07/15/indian-ai-coding-startup-emergent-becomes-a-unicorn-just-over-a-year-after-launch/"
+   ]
+  },
+  {
+   "param": "ai_funding_top10_concentration",
+   "region": "IN",
+   "value": 0.9,
+   "low": null,
+   "high": null,
+   "unit": "share of 9M-2026 AI funding in top-10 rounds",
+   "label": "FACT",
+   "confidence": "high",
+   "method": "Tracxn India AI 9M 2026.",
+   "sources": [
+    "https://www.peoplematters.in/news/ai-and-emerging-tech/india-ai-funding-nearly-doubles-to-usd-16-billion-in-jan-sept-2026-tracxn-53503"
+   ]
+  },
+  {
+   "param": "ai_native_companies_count",
+   "region": "IN",
+   "value": 1700,
+   "low": null,
+   "high": null,
+   "unit": "companies",
+   "label": "FACT",
+   "confidence": "medium",
+   "method": "Tracxn 'India and the Sovereign AI Shift' (Feb 2026).",
+   "sources": [
+    "https://india.entrepreneur.com/news-and-trends/sovereign-ai-push-gains-pace-with-usd-55-bn-invested-in/502972"
+   ]
+  },
+  {
+   "param": "gemini_models_with_india_residency",
+   "region": "IN",
+   "value": 3,
+   "low": null,
+   "high": null,
+   "unit": "Gemini models with asia-south1 ML-processing residency",
+   "label": "FACT",
+   "confidence": "high",
+   "method": "Vertex AI data-residency table, 2026-12-04: Gemini 3.5 Flash, 3.5 Flash-Lite, 2.5 Flash (128k) (+ text-embedding-005). No Gemini 4, no Claude.",
+   "sources": [
+    "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency"
+   ]
+  }
+ ],
+ "gaps": [
+  "No quarterly split for Q4-2024, Q1/Q2-2025, Q4-2025 or Q1/Q2-2026 AI funding from a primary tracker; Inc42 and Tracxn definitions disagree (Tracxn includes GPU clouds, Inc42 includes US-domiciled Emergent).",
+  "Bain/IVCA India VC Report 2026 and Venture Intelligence/Nasscom AI data not retrieved (paywalls/no search budget).",
+  "No census of ARR distribution for Indian AI startups; ARR>$1M/$10M/$50M counts are order-of-magnitude estimates.",
+  "No stage-by-stage AI deal counts from a primary source; stage split is derived from Tracxn's Series A+ share.",
+  "Cloud and model share signals rely on vendor-published case studies (selection bias toward Google in this pass); no Azure/OpenAI startup case studies were collected; Microsoft India investments and Azure startup programs not verified.",
+  "Revenue/funding for Gupshup, Yellow.ai, Uniphore, Observe.AI, Haptik, Qure.ai, Krutrim, Mihup not re-verified for 2025-26.",
+  "Independent 2026 head-to-head Indic benchmarks of frontier closed models (Gemini 4 vs GPT-6 vs Claude 5.x vs Sarvam 105B) on MILU/IndicGenBench not found; AI4Bharat Indic LLM-Arena leaderboard (Google Cloud-supported) not machine-readable.",
+  "AI engineer headcount (Nasscom) and GitHub Octoverse 2026 India numbers not retrieved; only Octoverse 2025 used.",
+  "SEBI final AI/ML circular status as of Dec 2026 rests on a press headline; sebi.gov.in not checked.",
+  "IndiaAI per-user subsidy percentage for startups (40% figure is from a 2025 draft) not re-verified for 2026; whether Google Cloud is pursuing direct empanelment is unknown.",
+  "Several VC profiles (Blume, Nexus, Speciale, Prosus, General Catalyst, a16z/Sequoia US) have no verified 2025-26 AI deal data; no documented VC-hyperscaler credit partnerships found except Antler-Google.",
+  "Exchange rate assumed at INR 88/USD."
+ ]
+}
