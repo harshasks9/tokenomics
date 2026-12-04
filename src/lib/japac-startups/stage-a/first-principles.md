@@ -15,7 +15,7 @@ A startup's AI bill is roughly: end users × tasks per user × tokens per task �
 
 - **Users and tasks** follow the startup's product success. Across a portfolio that is a power law: a few companies produce most of the dollars [ESTIMATE·M].
 - **Tokens per task** are rising because of reasoning models and agents. OpenRouter's token volume grew 44x in 2026 [FACT·H].
-- **Price per token** falls for a fixed capability. At the frontier it moves both ways: Google's 2026 list prices rose as launch promotions expired [FACT·H]. The model assumes −20% a year (range −10% to −30%) [ESTIMATE·M].
+- **Price per token** falls for a fixed capability. At the frontier it moves both ways: Google's flagship went from Gemini 3.1 Pro Preview at $2/$12 to Gemini 4 Carbon at $4/$20, and Flash input doubles to $1.50 on 1 Jan 2027, while OpenAI and Anthropic cut flagship prices [FACT·H]. The model assumes −20% a year (range −10% to −30%) [ESTIMATE·M].
 - **Price elasticity** was 1.2–1.6 in the second half of 2026, down from about 5.5 in the first half [FACT·H]. At 1.5, ten times the tokens means only about 2.2x the dollars. The book has to be modelled on dollars, not tokens.
 
 So the dollar book is company success × AI intensity × Google's share of wallet. Google directly controls only the last term.
@@ -73,12 +73,12 @@ Google's durable revenue therefore lies in:
   - SEA: SEA-LION, built on Gemma.
   - GCR: legal gating.
 - **Billing leakage.** The largest region-founded spenders often bill in the US: Emergent, Genspark, HeyGen, Plaud and Twelve Labs [FACT·H].
-- **A small funded pool.** About 1,475 seed–A and 385 Series B+ AI startups were funded in the past 24 months. India, Korea, Singapore and Australia hold 82% of the base book [ESTIMATE·L].
+- **A small funded pool.** About 1,315 seed–A and 285 Series B+ AI startups were funded in the past 24 months. India, Korea, Singapore and Australia hold 81% of the base book [ESTIMATE·L].
 
 ### 6. What follows for the model and the strategy
 
-- **Retention matters most.** Accounts Google already has produce $709M of the $1,029M base FY2029 book. Net revenue retention matters more than new logos [ESTIMATE·L, model].
-- **Win the cost-of-goods decision.** New-logo value comes from the roughly 10 customers that reach $10M+ a year. Winning the Series A–B cost-of-goods decision is worth more than winning the seed credit decision.
+- **Retention matters most.** Accounts Google already has produce $709M of the $970M base FY2029 book. Net revenue retention matters more than new logos [ESTIMATE·L, model].
+- **Win the cost-of-goods decision.** New-logo value comes from the roughly 9 customers that reach $10M+ a year. Winning the Series A–B cost-of-goods decision is worth more than winning the seed credit decision.
 - **Measure consumption.** Track dollars per account at months 12 and 24, share of wallet and net revenue retention. Events, credits issued and startups onboarded count only where they are shown to lead to these.
 
 ---
@@ -197,4 +197,4 @@ Each question gets a global answer first, then the regional differences that mat
   | Singapore | 0.90 |
 
   - **India and SEA:** Startups probably route to Flash and open weights sooner, so their effective elasticity is likely higher [HYPOTHESIS·L]. This is the price lever to test before Stage B.
-- **Model consequence:** The price change × elasticity lever moves base FY2029 by −$164M to −$10M. Neither end of its range adds dollars, because cheaper tokens at elasticity 1.0–1.6 barely raise spend.
+- **Model consequence:** The price change × elasticity lever moves base FY2029 by −$156M to −$9M. Neither end of its range adds dollars, because cheaper tokens at elasticity 1.0–1.6 barely raise spend.

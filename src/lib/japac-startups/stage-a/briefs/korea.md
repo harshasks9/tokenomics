@@ -5,7 +5,7 @@ Method: KRW (Korean won) converted at 1,400 per USD, ±7% [ASSUMPTION·M] [1]. T
 
 ## Bottom line
 
-- **Korea is modelled as a large contributor on thin evidence.** The base case grows Korea from a $28M placeholder to $235.6M at exit FY2029 (fiscal year), 23% of the JAPAC (Japan and Asia-Pacific) total [ESTIMATE·L] [2]. Most growth comes from unnamed Series B–D startups, counted at 225 in Korea against 45 in India [FACT·H] [2]. Fix that count first [RECOMMENDATION].
+- **Korea is modelled as a large contributor on thin evidence.** The base case grows Korea from a $28M placeholder to $177.1M at exit FY2029 (fiscal year), 18% of the JAPAC (Japan and Asia-Pacific) total [ESTIMATE·L] [2]. The first draft counted 225 Series B–D AI startups in Korea against 45 in India, because the Korean count included AI-enabled firms. It was re-based at Stage A review to 125, using AI's measured 23.6% share of funding and excluding chip and sovereign-model builders [ESTIMATE·L] [2]. The count is still the least certain Korean input [RECOMMENDATION: verify against a deal-level list].
 - **Funding is rising fast, but not into compute buyers.** Chip and model builders took 60.2% of H1 (first-half) 2026 AI funding, up from 25.6% in 2025 [FACT·M] [3]. The big inference buyers are a few consumer apps, such as Wrtn and Zeta [HYPOTHESIS·M] [1].
 - **Google's blockers are structural.** Seoul in-country processing covers only Gemini 2.5 Flash [FACT·H] [4]. Government GPU (graphics processor) leasing costs about 13% of market price [ESTIMATE·M] [5]. Amazon's equity in Twelve Labs came with an AWS (Amazon Web Services) cloud commitment [FACT·H] [6].
 - **Google has footholds.** Wrtn adopted Gemini 2.5 for cost [FACT·H] [7], and Kakao signed a Google partnership in Feb 2026 [FACT·H] [8]. NC AI and Motif, cut from the sovereign-model programme, are unaligned [HYPOTHESIS·M] [1].
@@ -122,10 +122,10 @@ Korea rows of `params.json`, section "regions" [2]. ★ = key assumption in the 
 | Eligibility for Google AI (`elig`) | 0.90 | ASSUMPTION | L | [1] CSAP gating; Seoul residency limits |
 | Win rate vs JAPAC average (`win_mod`) ★ | 0.60 / 0.70 / 0.80 | ESTIMATE | L | [1] cloud signal AWS 0.55 vs Google 0.12; model signal Gemini 0.15 |
 | Coverage (`reach_mod`) | 0.90 | ESTIMATE | L | [1] no Google VC co-programme found |
-| Seed–Series A startups, 24 months (`pop_seedA_stock`) | 305 / 475 / 650 | ESTIMATE | L | [1] ~2,250 deals × 30–40% AI ÷ 1.15 |
-| New seed–Series A a year (`pop_seedA_new`) | 150 / 240 / 325 | ESTIMATE | L | Half the stock |
-| Series B–D startups, 24 months (`pop_B_stock`) ★ | 140 / 225 / 310 | ESTIMATE | L | [1] same method; B 17% + C+ 15% |
-| New Series B–D a year (`pop_B_new`) | 70 / 110 / 155 | ESTIMATE | L | Half the stock |
+| Seed–Series A startups, 24 months (`pop_seedA_stock`) | 240 / 315 / 400 | ESTIMATE | L | [1] ~2,250 deals × 18% / 23.6% / 30% AI ÷ 1.15 × 68% seed–A (re-based at review) |
+| New seed–Series A a year (`pop_seedA_new`) | 120 / 155 / 200 | ESTIMATE | L | Half the stock |
+| Series B–D startups, 24 months (`pop_B_stock`) ★ | 95 / 125 / 160 | ESTIMATE | L | [1] same base × 32% B/C+, less ~15% chip and sovereign-model builders (re-based at review) |
+| New Series B–D a year (`pop_B_new`) | 48 / 62 / 80 | ESTIMATE | L | Half the stock |
 | Formation growth (`pop_growth`) | 0% / 5% / 10% | ESTIMATE | L | Deal count flat; AI share rising |
 | Spend billed outside JAPAC (`outside_share`) ★ | 15% | ESTIMATE | L | [1] 4 of 31 listed firms US-based |
 | Of that, engineering in Korea (`eng_share`) | 70% | ESTIMATE | L | No method recorded (thin data) |
@@ -137,14 +137,14 @@ Model result for Korea, US$m run rate (annualised exit-month consumption) [ESTIM
 | Attribution | Conservative | Base | Aggressive |
 |---|---|---|---|
 | Start, exit FY2026 (placeholder: 14% × $200M) | 28.0 | 28.0 | 28.0 |
-| Billing country, exit FY2027 / FY2028 | 34.4 / 43.5 | 52.7 / 109.0 | 118.5 / 421.4 |
-| **Billing country (default), exit FY2029** | **56.7** | **235.6** | **1,271.4** |
-| **Founder origin (R3), exit FY2029** | **57.6** | **250.8** | **1,428.7** |
-| Korea share of JAPAC total, FY2029, billing country | 15.7% | 22.9% | 34.9% |
+| Billing country, exit FY2027 / FY2028 | 34.1 / 42.4 | 48.4 / 90.1 | 86.2 / 265.6 |
+| **Billing country (default), exit FY2029** | **54.0** | **177.1** | **753.0** |
+| **Founder origin (R3), exit FY2029** | **54.7** | **186.1** | **837.2** |
+| Korea share of JAPAC total, FY2029, billing country | 15.0% | 18.3% | 24.1% |
 
-**What drives it.** Base FY2029 splits into the existing book $99.3M (grown from the placeholder), unnamed Series B–D new customers $85.1M, workloads won from competitors $34.0M, early-stage new customers $10.5M, named accounts $4.4M and unidentified breakouts $2.4M [ESTIMATE·L] [2]. In the aggressive case the Series B–D line alone is $715.2M [ESTIMATE·L] [2]. That line and the competitor line both scale with the Series B–D count, which is 225 in Korea against 45 in India and 25 in Singapore [FACT·H] [2]. Among named accounts Zeta is largest at $1.9M; Wrtn counts $0 because the model puts it in the existing book [ESTIMATE·L] [2]. Founder origin adds $15.2M in the base case, mostly an unnamed allowance [ESTIMATE·L] [2].
+**What drives it.** Base FY2029 splits into the existing book $99.3M (grown from the placeholder), unnamed Series B–D new customers $47.7M, workloads won from competitors $18.9M, early-stage new customers $6.8M and named accounts $4.4M; unidentified breakouts net to zero once named leads are deducted [ESTIMATE·L] [2]. In the aggressive case the Series B–D line is $369.1M [ESTIMATE·L] [2]. That line and the competitor line both scale with the Series B–D count, which is 125 in Korea against 45 in India and 25 in Singapore [ESTIMATE·L] [2]. Among named accounts Zeta is largest at $1.9M; Wrtn counts $0 because the model puts it in the existing book [ESTIMATE·L] [2]. Founder origin adds $9.0M in the base case, mostly an unnamed allowance [ESTIMATE·L] [2].
 
-**Biggest uncertainty.** The broad "AI-tagged" count applies an assumed 30–40% AI share to all-sector deals and includes AI-enabled firms [ESTIMATE·L] [1]. Funding concentration suggests AI's share of deal count sits below its share of amount, not above [HYPOTHESIS·L] [3]. Second, the win modifier rests on a judgemental, AWS-heavy cloud-share signal, not a survey [ESTIMATE·L] [1].
+**Biggest uncertainty.** The research's count applied an assumed 30–40% AI share to all-sector deals and included AI-enabled firms [ESTIMATE·L] [1]. The model now uses AI's 23.6% share of funding as the base, because funding concentration suggests AI's share of deal count sits at or below its share of amount [HYPOTHESIS·L] [3]. Korea still has more Series B+ AI startups per funding dollar than India; a deal-level list would settle it. Second, the win modifier rests on a judgemental, AWS-heavy cloud-share signal, not a survey [ESTIMATE·L] [1].
 
 ## Thin data and gaps
 
