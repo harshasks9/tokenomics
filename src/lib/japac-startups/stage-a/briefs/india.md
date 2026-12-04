@@ -8,7 +8,7 @@ Scope: India-founded AI startups, including those billing through US entities. J
 
 - **India's model number is mostly today's book, grown from a placeholder.** Run rate at FY2029 exit: $97M / $240M / $684M (conservative / base / aggressive), counted by billing country [m2] [ESTIMATE·L]. About 83% of the base is the existing book, grown from a placeholder $56M, not Google data [m1][m2] [ASSUMPTION·L].
 - **Capital is concentrated.** India AI startups raised $1.6B in 9M 2026 across 87 rounds; the top 10 took 90%. The largest, Neysa's $600M, funds a GPU (graphics processing unit) cloud that rivals Google for accelerator spend [r3] [FACT·H].
-- **Most Indian-founded AI value bills from the US.** 58% of top Indian-founded AI startups have a US legal entity [r54] [ESTIMATE·M]. Emergent, the largest known spender, runs on Claude [r10] [FACT·H] and probably bills from the US [ESTIMATE·M].
+- **Most Indian-founded AI value bills from the US.** 58% of top Indian-founded AI startups have a US legal entity [r54] [ESTIMATE·M]. Emergent, the largest known spender, was "built entirely with Claude" [r10] [FACT·H] and probably bills from the US [ESTIMATE·M].
 - **Google has a residency gap.** Only three Flash-class Gemini models process data in India; OpenAI now offers GPT-6 Luna there [r13][r12] [FACT·H].
 - [RECOMMENDATION] Cover the top ~30 accounts and US-entity founders by name, run the tail self-serve, and make India residency for a frontier Gemini tier the first product request.
 
@@ -47,15 +47,15 @@ These names are leads to qualify, not facts about spend or vendor choice. A clou
 | SpotDraft | Legal AI | Cost −80% (Google's figure) [r24] | Gemini, on-device in Chrome [r24] | Indian company [r54] | On-device use earns no cloud revenue [m1] [ASSUMPTION·M] |
 | Uniphore; Observe.AI; Gupshup; Yellow.ai | Contact-centre AI | Revenue not verified | None documented | US entities [r54] | Likely large inference users; unverified |
 | Composio; Lyzr; Smallest AI | Agent tools; voice | Composio $25M Series A [r50]; Lyzr ~90% US clients [r51] | Smallest: AWS credits [r42] | US entities [r54] | US-corridor pattern |
-| Neysa; Yotta | GPU clouds | $600M; $150M (2026) [r3] | Own clouds; IndiaAI [r15] | Indian companies [r54] | Accelerator rivals |
+| Neysa; Yotta | GPU clouds | $600M; $150M (2026) [r3] | Own clouds; IndiaAI-empanelled [r15] | Indian companies [r54] | Accelerator rivals |
 
-Emergent method: 45–50% cost of revenue (from Rocket's reported margin; secondary, unverified) times its ARR [r9]. Invideo and Pocket FM also use Google [r23].
+Emergent method: 45–50% cost of revenue (from Rocket's reported margin; secondary, unverified) times its ARR [r9]. Invideo and Pocket FM also use Google [r23] [FACT·H].
 
 ## c. VC landscape
 
-- **Corridor venture capital (VC) funds back the US-billed app layer.** Together Fund invests only in AI, targets the US–India corridor and backs Emergent, Composio and Rocket [r44] [FACT·M]. So do Lightspeed, Accel and Y Combinator [r9][r50][r53] [FACT·H], whose US-incorporation norm likely moves billing to the US [HYPOTHESIS·M].
-- **Sovereign models draw US and corporate money.** Peak XV, Khosla, Bessemer and HCLTech ($150M) backed Sarvam [r8] [FACT·H]. Z47 backs Neysa and Krutrim, both compute rivals [r45] [FACT·M].
-- **Seed books.** Peak XV's latest Surge cohort got >$50M across 18 companies [r43] [FACT·H]; Stellaris and Elevation hold AI-native seed portfolios [r46][r47] [FACT·M].
+- **Corridor venture capital (VC) funds back the US-billed app layer.** Together Fund invests only in AI, targets the US–India corridor and backs Emergent, Composio and Rocket [r44] [FACT·M]. So do Lightspeed, Accel and Y Combinator [r9][r50][r53] [FACT·H]. Y Combinator's US-incorporation norm likely moves billing to the US [HYPOTHESIS·M].
+- **Sovereign models draw global and corporate money.** Peak XV, Khosla, Bessemer and HCLTech ($150M) backed Sarvam [r8] [FACT·H]. Z47 backs Neysa and Krutrim, both compute rivals [r45] [FACT·M].
+- **Seed books.** Peak XV's latest Surge cohort put >$50M into 18 companies [r43] [FACT·H].
 - **Cloud ties are thin.** The only documented fund–hyperscaler tie is Antler India in Google's Immersion Program [r23] [FACT·H]. The research found no fund-wide credit deals with AWS, Azure, OpenAI or Anthropic [FACT·L].
 - **Government.** The ₹10,000 crore Startup India Fund of Funds 2.0 has no AI earmark [r48][r49] [FACT·H].
 - [RECOMMENDATION] Offer portfolio-wide programmes to corridor funds and seed books while no rival has a documented tie.
@@ -63,8 +63,8 @@ Emergent method: 45–50% cost of revenue (from Rocket's reported margin; second
 ## d. Government and sovereign AI
 
 - **Scale and price.** IndiaAI has 38,000+ GPUs onboarded and 20,000 more announced [r17] [FACT·H]. An H100 costs ₹153 (~$1.74) per GPU-hour before subsidy, and small requests are approved automatically [r16] [FACT·H]. A 40% subsidy, from an unverified 2025 draft, would bring that to ~$1.04 [ESTIMATE·M].
-- **Allocation.** Foundation-model builders take 83% of the ₹1,275 crore committed; Sarvam's whole ₹246.72 crore bill is covered [r18] [FACT·H]. Other startups get about 4% [ESTIMATE·M]. Awardees include Sarvam, Soket, Gnani and Zenteiq [r19] [FACT·H].
-- **Google's position.** Google Cloud is not one of the 13 empanelled providers [r15] [FACT·H]. One of them, Ishan Infotech, offers Google TPUs, and Zenteiq was approved for 2,080 of them (₹162.86 crore) to Mar 2027 [r18] [FACT·H]. Google is spending ~$15B over 2026–30 on a gigawatt-scale AI hub in Visakhapatnam [r20][r21] [FACT·H]. OpenAI anchors a Tata data-centre build of 100 MW, scalable to 1 GW [r11] [FACT·H].
+- **Allocation.** Foundation-model builders take 83% of the ₹1,275 crore committed; Sarvam's whole ₹246.72 crore bill is covered [r18] [FACT·H]. Other startups get about 4% [ESTIMATE·M].
+- **Google's position.** Google Cloud is not one of the 13 empanelled providers [r15] [FACT·H]. But Ishan Infotech, which is, offers Google TPUs; Zenteiq was approved for 2,080 of them (₹162.86 crore) [r18] [FACT·H]. Google is spending ~$15B over 2026–30 on a gigawatt-scale AI hub in Visakhapatnam [r20][r21] [FACT·H]. OpenAI anchors a Tata data-centre build of 100 MW, scalable to 1 GW [r11] [FACT·H].
 - **Read-across.** The subsidy competes on training compute but creates builders who later need inference [HYPOTHESIS·M]. The Visakhapatnam hub helps startups only if frontier models gain India residency [HYPOTHESIS·M].
 - [RECOMMENDATION] Extend the TPU route to other awardees within the scheme's rules, and court awardees as partners for Model Garden, Google's catalogue of third-party models.
 
@@ -87,10 +87,10 @@ Rows are [FACT·H] unless marked.
 
 ## f. Competitive dynamics
 
-- **Anthropic.** India is Claude.ai's second-largest market; Anthropic's India run-rate doubled from Oct 2025 to Feb 2026. It names Emergent, Rocket, Razorpay and CRED as users and admits an Indic-language gap [r10] [FACT·H]. TechCrunch reports it cut off its newest models for foreign nationals under a US order in Jun 2026 [r8] [FACT·M]. That could push Indian builders toward Gemini or open models [HYPOTHESIS·L].
+- **Anthropic.** India is Claude.ai's second-largest market; Anthropic's India run-rate doubled from Oct 2025 to Feb 2026 [r10] [FACT·H]. It names Emergent, Rocket, Razorpay and CRED as users and admits an Indic-language gap [r10] [FACT·H]. TechCrunch reports it cut off its newest models for foreign nationals under a US order in Jun 2026 [r8] [FACT·M]. That could push Indian builders toward Gemini or open models [HYPOTHESIS·L].
 - **OpenAI.** It has 100M+ weekly users in India and in-India inference [r11][r12] [FACT·H]. Its named Indian partners are digital natives such as PhonePe and Cars24, not AI startups [r11] [ESTIMATE·M].
 - **AWS and Azure.** AWS gave up to $1M in credits each to Hyperbots, Smallest AI and Stimuler in 2025 [r42] [FACT·H]. The research found no Azure startup evidence (gap).
-- **Indian GPU clouds.** Neysa ($600M) and Yotta ($150M) raised two of 2026's largest rounds [r3], and both are IndiaAI-empanelled [r15] [FACT·H].
+- **Indian GPU clouds.** IndiaAI-empanelled Neysa and Yotta raised $600M and $150M in 2026 [r3][r15] [FACT·H].
 - **Open weights.** Indic-tuned Sarvam-M 24B beat Gemma 2 27B, Qwen and Llama on Indian cultural and safety tests [r29] [FACT·M].
 - **Signals.** Documented model choices: Gemini or Gemma 7, Claude 6, own models 6, mostly from Google's own case studies [r23][r24][r10][r18] [ESTIMATE·L]. Weighted by spend, Claude probably leads through coding agents [HYPOTHESIS·L].
 - **Why startups choose.** Coding agents follow the best coding model. Voice builders follow price and Indic quality. Model builders follow the subsidy [HYPOTHESIS·M].
@@ -101,8 +101,8 @@ India added 5.2M+ GitHub developers in 2025, the most of any country, and is pro
 
 ## h. Cross-border: companies billed outside JAPAC
 
-- **By count.** 11 of 19 top Indian-founded AI companies have a US legal entity (58%). The share is 11 of 14 at the application layer and 0 of 5 in infrastructure and sovereign models [r54] [ESTIMATE·M]. Method: each company's legal pages; Emergent inferred from Y Combinator.
-- **By value.** Over 70% of known revenue bills from the US [ESTIMATE·L]. Method: Emergent's $120M dominates, and North America and Europe each give a third of it [r9].
+- **By count.** 11 of 19 top Indian-founded AI companies have a US legal entity (58%): 11 of 14 at the application layer, 0 of 5 in infrastructure and sovereign models [r54] [ESTIMATE·M]. Method: legal pages; Emergent inferred from Y Combinator.
+- **By value.** Over 70% of known revenue bills from the US [ESTIMATE·L]. Method: Emergent's $120M dominates, and North America and Europe each provide about a third of its revenue [r9].
 - **No AI reverse flips.** Consumer and fintech firms such as Meesho and Razorpay are moving holding companies to India before listing [r56] [FACT·M]; no AI startup was found doing so [FACT·L].
 - **Attribution.** By founder origin, India's FY2029 exit rises from $240M to $275M (base) and from $684M to $1,037M (aggressive) [m2] [ESTIMATE·L]. The model reports these dollars as a separate influence line, never added to JAPAC without written agreement from the billing region [m1] [FACT·H].
 - [RECOMMENDATION] Cover US-entity founders from Bengaluru together with North America teams, and agree shared credit in writing first.
@@ -119,15 +119,15 @@ India added 5.2M+ GitHub developers in 2025, the most of any country, and is pro
 
 **2. Is IndiaAI compute a rival or a partner?** Both. It undercuts on training GPUs, yet already carries Google TPUs [r16][r18] [FACT·H]. The application tail gets only about 4% of the subsidy [ESTIMATE·M].
 
-**3. How big is voice demand, and how good is Gemini in Indic languages?** Demand is voice-led: Gnani handles 30M+ calls a day, Sarvam 2M interactions [r52][r8] [FACT·M]. Gemini 2.5 led IndicParam [r28]; Sarvam's ~90% Indic win rate is self-run against similar open models [r30] [FACT·M]. No independent 2026 frontier test exists (gap).
+**3. How big is voice demand, and how good is Gemini in Indic languages?** Demand is voice-led: Gnani handles 30M+ calls a day, Sarvam 2M interactions [r52][r8] [FACT·M]. Gemini 2.5 led IndicParam [r28] [FACT·M]; Sarvam's ~90% Indic win rate is self-run [r30] [FACT·M]. No independent 2026 frontier test exists (gap).
 
 **4. What do DPDP, RBI and SEBI mean for fintech AI?** In-India inference will win regulated deals (section e) [ESTIMATE·M]. OpenAI already offers GPT-6 Luna there; Google offers Flash-class Gemini only [r12][r13] [FACT·H].
 
-**5. How much value bills from the US?** 58% of top companies and over 70% of known revenue (section h). A target counted on Indian billing entities misses most of it [ESTIMATE·M].
+**5. How much value bills from the US?** 58% of top companies [ESTIMATE·M] and over 70% of known revenue [ESTIMATE·L] (section h). A target counted on Indian billing entities misses most of it [ESTIMATE·M].
 
 **6. Can Android, Play and Google Pay drive distribution?** The assets exist: Gemini in Google Pay and a 20-app Play Accelerator [r25][r26] [FACT·H]. Nothing yet routes them to Vertex AI (gap). Bundling Play places with Gemini API credits and UPI (India's instant-payment system) billing is untested [HYPOTHESIS·L].
 
-**7. How price-sensitive is India?** ChatGPT Go was free for a year, then ₹399 a month [r39] [FACT·H]. Consumer willingness to pay is ~0.2× the US (range 0.1–0.35); API buyers pay US-dollar list prices. Google Cloud's payers are exporters and model builders, not consumers [ESTIMATE·M].
+**7. How price-sensitive is India?** ChatGPT Go was free for a year, then ₹399 a month [r39] [FACT·H]. Consumer willingness to pay is ~0.2× the US (range 0.1–0.35) [ESTIMATE·M]; method: ₹399 (~$4.5) against $20. API buyers pay US-dollar list prices, so Google Cloud's payers are exporters and model builders, not consumers [ESTIMATE·M].
 
 ## What the model assumes for India
 
@@ -165,10 +165,8 @@ What drives it [ESTIMATE·L; method: India lines of the same model run]. In the 
 - The 28% book share is a placeholder. Replace it before quoting any India number.
 - Funding trackers conflict and backfill. Neither gives Q1 or Q2 splits; Tracxn's half-year figures come from an unopened secondary article.
 - Counts of startups by ARR band are order-of-magnitude estimates; no census exists.
-- Cloud and model signals lean on Google's case studies. No Azure or OpenAI startup cases were collected.
-- Revenue for the contact-centre companies, and the legal entities of Emergent and Gnani, are unverified.
-- No independent frontier Indic benchmark exists. SEBI's status rests on a headline; the 40% subsidy is unverified.
+- Cloud and model signals lean on Google's case studies; no Azure or OpenAI startup cases were collected. No independent frontier Indic benchmark exists.
+- Unverified: contact-centre revenue, Emergent's and Gnani's legal entities, SEBI's status (one headline), the 40% subsidy and the ₹88/$ rate.
 - The IndiaAI pool held 1,050 TPUs in Dec 2025, fewer than the 2,080 approved for Zenteiq in Feb 2026; the research does not explain this.
-- The ₹88/$ rate is unverified.
 
 
