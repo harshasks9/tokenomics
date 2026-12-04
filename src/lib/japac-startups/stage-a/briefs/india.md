@@ -6,7 +6,7 @@ Scope: India-founded AI startups, including those billing through US entities. J
 
 ## Bottom line
 
-- **India's model number is mostly today's book, grown from a placeholder.** Run rate at FY2029 exit: $97M / $240M / $684M (conservative / base / aggressive), counted by billing country [1] [ESTIMATE·L]. About 83% of the base is the existing book, grown from a placeholder $56M, not Google data [2][1] [ASSUMPTION·L].
+- **India's model number is mostly today's book, grown from a placeholder.** Run rate at FY2029 exit: $96M / $219M / $504M (conservative / base / aggressive), counted by billing country [1] [ESTIMATE·L]. About 91% of the base is the existing book, grown from a placeholder $56M, not Google data [2][1] [ASSUMPTION·L].
 - **Capital is concentrated.** India AI startups raised $1.6B in 9M 2026 across 87 rounds; the top 10 took 90% [3] [FACT·H]. The largest, Neysa's $600M, funds a GPU (graphics processing unit) cloud that rivals Google for accelerator spend [3] [FACT·H].
 - **Most Indian-founded AI value bills from the US.** 58% of top Indian-founded AI startups have a US legal entity [4] [ESTIMATE·M]. Emergent, the largest known spender, was "built entirely with Claude" [5] [FACT·H] and probably bills from the US [ESTIMATE·M].
 - **Google has a residency gap.** Only three Flash-class Gemini models process data in India; OpenAI now offers GPT-6 Luna there [6][7] [FACT·H].
@@ -104,7 +104,7 @@ India added 5.2M+ GitHub developers in 2025, the most of any country, and is pro
 - **By count.** 11 of 19 top Indian-founded AI companies have a US legal entity (58%): 11 of 14 at the application layer, 0 of 5 in infrastructure and sovereign models [4] [ESTIMATE·M]. Method: legal pages; Emergent inferred from Y Combinator.
 - **By value.** Over 70% of known revenue bills from the US [ESTIMATE·L]. Method: Emergent's $120M dominates, and North America and Europe each provide about a third of its revenue [15].
 - **No AI reverse flips.** Consumer and fintech firms such as Meesho and Razorpay are moving holding companies to India before listing [48] [FACT·M]; no AI startup was found doing so [FACT·L].
-- **Attribution.** By founder origin, India's FY2029 exit rises from $240M to $275M (base) and from $684M to $1,037M (aggressive) [1] [ESTIMATE·L]. The model reports these dollars as a separate influence line, never added to JAPAC without written agreement from the billing region [2] [FACT·H].
+- **Attribution.** By founder origin, India's FY2029 exit rises from $219M to $239M (base) and from $504M to $679M (aggressive) [1] [ESTIMATE·L]. The model reports these dollars as a separate influence line, never added to JAPAC without written agreement from the billing region [2] [FACT·H].
 - [RECOMMENDATION] Cover US-entity founders from Bengaluru together with North America teams, and agree shared credit in writing first.
 
 ## i. Google's current position
@@ -155,10 +155,10 @@ India run rate at FY2029 exit, US$M [1] [ESTIMATE·L]:
 
 | Attribution | Cons | Base | Aggr |
 |---|---|---|---|
-| Billing country (default) | 96.7 | 239.9 | 684.3 |
-| Founder origin (R3) | 99.3 | 274.6 | 1,036.5 |
+| Billing country (default) | 95.6 | 219.0 | 503.6 |
+| Founder origin (R3) | 97.7 | 238.5 | 679.0 |
 
-What drives it [ESTIMATE·L; method: India lines of the same model run]. In the base case, $199M of the $240M is the existing book, grown at model-wide rates from the $56M placeholder. New logos add about $41M, mostly scaleups ($21M) and emerging startups ($9M). Named India-billed leads (Sarvam, Gnani, Qure.ai, SpotDraft) add $3.4M; US-billed names count zero, including Emergent ($3.6M expected Google run rate) [2][1]. Founder origin adds $35M (base) to $352M (aggressive), mostly an allowance for unnamed US-billed Indian-founded companies.
+What drives it [ESTIMATE·L; method: India lines of the same model run]. In the base case, $199M of the $219M is the existing book, grown at model-wide rates from the $56M placeholder. New logos add about $20M: scaleups $9.5M, emerging startups $4.1M and workloads won from competitors $3.4M. Only the 45% of founder-counted startups that bill in India count here; the rest sit in the founder-origin line. Named India-billed leads (Sarvam, Gnani, Qure.ai, SpotDraft) add $3.4M; US-billed names count zero, including Emergent ($3.6M expected Google run rate) [2][1]. Founder origin adds $20M (base) to $175M (aggressive), mostly an allowance for unnamed US-billed Indian-founded companies.
 
 ## Thin data and gaps
 

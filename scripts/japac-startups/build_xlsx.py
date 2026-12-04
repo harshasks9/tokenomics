@@ -263,14 +263,14 @@ def calc(wb, Pm, si, nlast):
 
     # ---- C2
     put(ws, f"A{row}", "C2 — Competitive displacement: competitor-hosted AI spend in Series B+ companies migrated per year", H2); row += 1
-    header(ws, row, ["Region", "Layer", "Price level", "Language mult.", "Eligible", "Win modifier", "B+ AI spend pool T0 ($m)",
+    header(ws, row, ["Region", "Layer", "Price level", "Language mult.", "Eligible × billed in JAPAC", "Win modifier", "B+ AI spend pool T0 ($m)",
                      "Migrated Y1", "Migrated Y2", "Migrated Y3", "Growth factor", "Annual failure", "RR Y1", "RR Y2", "RR Y3", "Acq. cost Y1", "Acq. cost Y2", "Acq. cost Y3"]); row += 1
     for R in regs:
         r = R["id"]
         put(ws, f"A{row}", r); put(ws, f"B{row}", R["layer"])
         put(ws, f"C{row}", f"={P('price_level', r)}", fmt="0.00")
         put(ws, f"D{row}", f"={LM(r)}", fmt="0.000")
-        put(ws, f"E{row}", f"={P('elig', r)}", fmt=PCT)
+        put(ws, f"E{row}", f"={P('elig', r)}*(1-{P('outside_share', r)})", fmt=PCT)
         put(ws, f"F{row}", f"={P('win_mod', r)}", fmt="0.00")
         put(ws, f"G{row}", f"={P('pop_B_stock', r)}*{P('spend_T0_k', 'C4')}/1000*C{row}*D{row}", fmt=USD)
         for y, col in enumerate("HIJ", start=1):
@@ -287,7 +287,7 @@ def calc(wb, Pm, si, nlast):
 
     # ---- C4 / C5
     put(ws, f"A{row}", "C4 — High-growth scaleups (Series B–D) and C5 — Emerging (pre-seed to Series A): annual vintages of new logos", H2); row += 1
-    h = ["Region", "Layer", "Cohort", "Stock (companies)", "New per year Y1", "Formation growth", "Decision rate of stock", "Eligible", "Reach",
+    h = ["Region", "Layer", "Cohort", "Stock (companies)", "New per year Y1", "Formation growth", "Decision rate of stock", "Eligible × billed in JAPAC", "Reach",
          "Reach modifier", "Win rate", "Win modifier", "Wins Y1", "Wins Y2", "Wins Y3", "Growth factor", "Spend per producing co. T0 ($m)",
          "Annual failure", "Producing share in win year", "Ramp yr1", "Ramp yr2", "Ramp yr3", "Credit share yr1", "Credit share yr2", "Concession",
          "RR Y1", "RR Y2", "RR Y3", "Customers Y1", "Customers Y2", "Customers Y3", "Acq. cost Y1", "Acq. cost Y2", "Acq. cost Y3"]
@@ -300,7 +300,7 @@ def calc(wb, Pm, si, nlast):
             put(ws, f"E{row}", f"={P(f'pop_{stage}_new', r)}", fmt=NUM)
             put(ws, f"F{row}", f"={P('pop_growth', r)}", fmt=PCT)
             put(ws, f"G{row}", f"={P('decision_rate', k)}", fmt=PCT)
-            put(ws, f"H{row}", f"={P('elig', r)}", fmt=PCT)
+            put(ws, f"H{row}", f"={P('elig', r)}*(1-{P('outside_share', r)})", fmt=PCT)
             put(ws, f"I{row}", f"={P('reach', k)}", fmt=PCT)
             put(ws, f"J{row}", f"={P('reach_mod', r)}", fmt="0.00")
             put(ws, f"K{row}", f"={P('win', k)}", fmt=PCT)
@@ -330,7 +330,7 @@ def calc(wb, Pm, si, nlast):
 
     # ---- C3u
     put(ws, f"A{row}", "C3 (unidentified) — future breakouts (≥$10M AI spend by FY2029) not yet on the named watchlist", H2); row += 1
-    header(ws, row, ["Region", "Layer", "Funded seed–B pool", "Named watchlist P(reach) in region", "Unidentified breakouts", "FY2029 spend each ($m)",
+    header(ws, row, ["Region", "Layer", "Funded seed–B pool billed in JAPAC", "Named JAPAC-billed watchlist P(reach) in region", "Unidentified breakouts", "FY2029 spend each ($m)",
                      "Expected Google-won count × wallet", "RR Y1", "RR Y2", "RR Y3", "Customers Y3", "Acq. cost per year"]); row += 1
     nr = f"Named!$C$2:$C${nlast}"
     nc = f"Named!$D$2:$D${nlast}"
@@ -338,8 +338,8 @@ def calc(wb, Pm, si, nlast):
     for R in regs:
         r = R["id"]
         put(ws, f"A{row}", r); put(ws, f"B{row}", R["layer"])
-        put(ws, f"C{row}", f"={P('pop_seedA_stock', r)}+{P('pop_B_stock', r)}", fmt=NUM)
-        put(ws, f"D{row}", f'=SUMPRODUCT(({nr}="{r}")*((({nc}="C3")+({nc}="C6")+({nc}="C7"))>0)*(Named!$I$2:$I${nlast}>=10)*{npr})', GREEN, fmt="0.00")
+        put(ws, f"C{row}", f"=({P('pop_seedA_stock', r)}+{P('pop_B_stock', r)})*(1-{P('outside_share', r)})", fmt=NUM)
+        put(ws, f"D{row}", f'=SUMPRODUCT(({nr}="{r}")*((({nc}="C3")+({nc}="C6")+({nc}="C7"))>0)*(Named!$I$2:$I${nlast}>=10)*(Named!$X$2:$X${nlast}=1)*{npr})', GREEN, fmt="0.00")
         put(ws, f"E{row}", f"=MAX(0,C{row}*{P('p_breakout', 'C3u')}-D{row})", fmt="0.00")
         put(ws, f"F{row}", f"={P('spend29', 'C3u')}*{P('price_level', r)}*{LM(r)}", fmt=USD)
         put(ws, f"G{row}", f"=E{row}*{P('p_google', 'C3u')}*{P('wallet', 'C3u')}*{P('elig', r)}*{P('win_mod', r)}", fmt="0.000")

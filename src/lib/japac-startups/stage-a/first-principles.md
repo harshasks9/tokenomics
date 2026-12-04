@@ -73,11 +73,11 @@ Google's durable revenue therefore lies in:
   - SEA: SEA-LION, built on Gemma.
   - GCR: legal gating.
 - **Billing leakage.** The largest region-founded spenders often bill in the US: Emergent, Genspark, HeyGen, Plaud and Twelve Labs [FACT·H].
-- **A small funded pool.** About 1,315 seed–A and 285 Series B+ AI startups were funded in the past 24 months. India, Korea, Singapore and Australia hold 81% of the base book [ESTIMATE·L].
+- **A small funded pool.** About 1,315 seed–A and 285 Series B+ AI startups were funded in the past 24 months. India, Korea, Singapore and Australia hold 80% of the base book [ESTIMATE·L].
 
 ### 6. What follows for the model and the strategy
 
-- **Retention matters most.** Accounts Google already has produce $709M of the $970M base FY2029 book. Net revenue retention matters more than new logos [ESTIMATE·L, model].
+- **Retention matters most.** Accounts Google already has produce $709M of the $910M base FY2029 book. Net revenue retention matters more than new logos [ESTIMATE·L, model].
 - **Win the cost-of-goods decision.** New-logo value comes from the roughly 9 customers that reach $10M+ a year. Winning the Series A–B cost-of-goods decision is worth more than winning the seed credit decision.
 - **Measure consumption.** Track dollars per account at months 12 and 24, share of wallet and net revenue retention. Events, credits issued and startups onboarded count only where they are shown to lead to these.
 
@@ -197,4 +197,4 @@ Each question gets a global answer first, then the regional differences that mat
   | Singapore | 0.90 |
 
   - **India and SEA:** Startups probably route to Flash and open weights sooner, so their effective elasticity is likely higher [HYPOTHESIS·L]. This is the price lever to test before Stage B.
-- **Model consequence:** The price change × elasticity lever moves base FY2029 by −$156M to −$9M. Neither end of its range adds dollars, because cheaper tokens at elasticity 1.0–1.6 barely raise spend.
+- **Model consequence:** The price change × elasticity lever moves base FY2029 by −$149M to −$9M. Neither end of its range adds dollars, because cheaper tokens at elasticity 1.0–1.6 barely raise spend.

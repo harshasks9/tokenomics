@@ -166,7 +166,7 @@ REG = {
         "win_mod": (S3(0.6, 0.7, 0.8), "ESTIMATE", "low", "R:korea cloud_share_signal_startups, model_share_signal_startups", "Cloud signal AWS 0.55 vs GCP 0.12; model signal Gemini 0.15 vs OpenAI 0.35, Anthropic 0.30"),
         "reach_mod": (0.9, "ESTIMATE", "low", "R:korea", "No Google VC co-programme; Anthropic opened Seoul (Jun 2026) with VC events"),
         "pop_seedA_stock": (S3(240, 315, 400), "ESTIMATE", "low", "R:korea ai_startups_funded_24m_seed/A (re-based at Stage A review)",
-                            "~2,250 deals x AI share of deals 18% / 23.6% / 30% (base = AI's measured share of 2025 funding; the research's 30–40% included AI-enabled firms, unlike India's AI-native count) / 1.15 deals per company x 68% seed–A"),
+                            "~2,250 deals x AI share of deals 18% / 23.6% / 30% (base = AI's measured share of 2025 funding; the research's 30–40% deal share exceeded it although the top three take 55.8% of AI funding) / 1.15 deals per company x 68% seed–A"),
         "pop_seedA_new": (S3(120, 155, 200), "ESTIMATE", "low", "R:korea", "Half the 24-month stock"),
         "pop_B_stock": (S3(95, 125, 160), "ESTIMATE", "low", "R:korea ai_startups_funded_24m_B/Cplus (re-based at Stage A review)",
                         "Same base x 32% B/C+ (H1-26 stage mix), less ~15% chip and sovereign-model builders, which supply or compete for compute rather than buy it"),

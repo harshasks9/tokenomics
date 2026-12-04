@@ -6,9 +6,9 @@ This is independent analysis from public sources. Google-internal figures are [I
 ## The answer
 
 [ESTIMATE·L] **Not by exit FY2029 on the current definition.**
-- **Base case:** $970M exit run rate. That is 69% CAGR; reaching 10x in three years needs 115%.
-- **Range:** $0.36B to $3.1B.
-- **$2B by FY2029** needs seven of the biggest drivers all at their aggressive values at once.
+- **Base case:** $910M exit run rate. That is 66% CAGR; reaching 10x in three years needs 115%.
+- **Range:** $0.36B to $2.6B.
+- **$2B by FY2029** needs six whole families of assumptions at their aggressive values at once (listed below).
 - **Credible horizon for $2B:** around FY2031 [HYPOTHESIS·L, extrapolated beyond the modelled window].
 
 For context, Google Cloud grew 103% YoY in Q3 2026 [FACT·H].
@@ -17,9 +17,9 @@ US$M, counted by billing-account country. The $200M baseline is the exit FY2026 
 
 | Scenario | RR FY27 | RR FY28 | **RR FY29** | Recognised FY29 | CAGR | FY29 without GCR | FY29 if graduates leave |
 |---|---|---|---|---|---|---|---|
-| Conservative | 241 | 292 | **359** | 324 | 22% | 328 | 226 |
-| Base | 327 | 553 | **970** | 742 | 69% | 878 | 766 |
-| Aggressive | 499 | 1,255 | **3,130** | 2,051 | 150% | 2,808 | 2,922 |
+| Conservative | 240 | 291 | **355** | 322 | 21% | 324 | 222 |
+| Base | 323 | 535 | **910** | 706 | 66% | 821 | 706 |
+| Aggressive | 474 | 1,120 | **2,647** | 1,775 | 137% | 2,351 | 2,440 |
 
 ## Definition
 
@@ -31,44 +31,44 @@ The book has four components:
 
 Credits, commits, Workspace and Gemini Enterprise seats are excluded.
 
-Base FY29 by component: (a) $355M, (b) $126M, (c) $300M, (d) $190M. Blended gross margin is about 48% [ASSUMPTION·L].
+Base FY29 by component: (a) $329M, (b) $113M, (c) $288M, (d) $179M. Blended gross margin is about 48% [ASSUMPTION·L].
 
 ## Why the base case falls short
 
-1. **Existing accounts carry the book.** They produce $709M of $970M. Their usage growth alone swings FY29 by −$241M to +$401M. No new-customer lever moves FY29 by more than $166M.
-2. **The pool is small.** About 1,315 AI startups were funded at seed–Series A, and about 285 at Series B or later, over 24 months. Four markets (IN, KR, SG, AU) hold 81% of the book. The other five SEA markets have about 85 such startups and $82M of book between them.
+1. **Existing accounts carry the book.** They produce $709M of $910M. Their usage growth alone swings FY29 by −$241M to +$401M. No new-customer lever moves FY29 by more than $116M.
+2. **The pool is small.** About 1,315 AI startups were funded at seed–Series A, and about 285 at Series B or later, over 24 months. Four markets (IN, KR, SG, AU) hold 80% of the book. Founder counts include companies that bill from the US; only the JAPAC-billed share is counted here. The other five SEA markets have about 85 such startups and $82M of book between them.
 3. **The biggest region-founded spenders bill in the US.**
    - Examples: Emergent (on Claude), Genspark, HeyGen, Plaud, Twelve Labs (AWS-preferred).
    - Winning every named lead would add at most $130M on a billing basis, or $315M on a founder basis.
 4. **Graduation leaks.** If companies leave the book once they pass about $100M in revenue, FY29 falls by $204M.
-5. **GCR is small and legally gated.** It adds about $90M, or about $60M with every constraint applied.
+5. **GCR is small and legally gated.** It adds about $89M, or about $57M with every constraint applied.
    - No Claude for Hong Kong customers or PRC-controlled companies.
    - Large accelerator deals with PRC or Hong Kong-headquartered firms need a licence from the US Bureau of Industry and Security (BIS) [FACT·H].
 
 ## What must be true for $2B by FY29
 
-All together:
-- Existing-account usage grows 80% a year, with churn of 5% or less.
-- Startup formation runs at the top of its range.
-- Emerging-startup win rate and wallet share reach their aggressive values.
-- Scaleup win rate reaches 30% (base 22%).
-- Scaleups' own AI usage grows 120% a year (base 90%).
-- Google displaces 5% of competitors' scaleup workloads a year (base 2.5%).
+All six together (a greedy search over every assumption family; the best five reach only about $1.91B):
+- **Usage growth** at the top of range in every cohort: existing accounts 80% a year (base 55%), scaleups 120% (base 90%).
+- **Price elasticity** of 1.6 (base 1.3), so cheaper tokens bring proportionally more usage.
+- **Existing-account churn** of 5% a year or less (base 8%).
+- **Spend per new customer** at the top of range: scaleups $3.2M a year (base $2.5M), US-equivalent.
+- **Win rates** at the top of range: 30% for scaleups and emerging startups (base 22%).
+- **Spend level vs the US** at the top of each market's range, for example India 0.55 (base 0.45).
 
 Plus three product conditions the model assumes:
 - **Gemini 4 is processed in-country in India, Korea and Australia.** Today only Flash is [FACT·H].
-- **Accelerator capacity is in region:** about 10k accelerator equivalents in base and 21k in aggressive. Ironwood TPUs are listed in no in-scope region [FACT·M].
+- **Accelerator capacity is in region:** about 9k accelerator equivalents in base and 19k in aggressive. Ironwood TPUs are listed in no in-scope region [FACT·M].
 - **There is a credit answer for partner models.** Google's credits exclude Claude; AWS's credits cover it [FACT·H].
 
 ## Tiers and concentration (base, FY29)
 
-- **Required tiers:** about 9 customers at $10M+, about 170 at $1–10M, and about 700 at $0.1–1M.
+- **Required tiers:** about 9 customers at $10M+, about 160 at $1–10M, and about 670 at $0.1–1M.
 - **The $10M+ tier is the binding constraint.** Public evidence shows only 4–6 JAPAC-billed startups that could spend at that level today: Wrtn, Manus, Heidi, Amity, Sarvam (subsidised) and Invideo.
-- **Concentration:** The top 10 accounts would hold 31% of the book. This depends on [INPUT].
+- **Concentration:** The top 10 accounts would hold 33% of the book. This depends on [INPUT].
 
 ## Attribution
 
-Counted by founder origin instead, base FY29 would be $1.06B and aggressive $3.89B. On that basis, 9–20% of the book is billed outside JAPAC.
+Counted by founder origin instead, base FY29 would be $981M and aggressive $3.16B. On that basis, 7–16% of the book is billed outside JAPAC.
 
 [RECOMMENDATION]
 - Count each dollar once, in the region where the billing account sits.
@@ -81,5 +81,5 @@ Counted by founder origin instead, base FY29 would be $1.06B and aggressive $3.8
 1. **Target date.** Confirm it.
 2. **Attribution rule behind the $200M.** Confirm it.
 3. **Graduates.** Do they stay in the book?
-4. **Target.** Plan to the aggressive case, or re-base to about $1B at FY29 and $2B around FY2031?
+4. **Target.** Plan to the aggressive case, or re-base to about $0.9B at FY29 and $2B around FY2031?
 5. **[INPUT]s.** Supply them, starting with net revenue retention by region and component. That drives about two-thirds of the answer.

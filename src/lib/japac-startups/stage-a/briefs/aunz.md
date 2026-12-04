@@ -7,8 +7,8 @@ As of 2026-12-04 · Independent analysis from public sources · Not Google data 
 - **AU startup capital is concentrated in a few companies.** The top 10 deals took 93% of Q3-2026 capital [FACT·M] [2]. Excluding Firmus, a GPU (graphics processor) cloud provider that competes with Google, AU AI funding was about US$1.5B in Q1–Q3 2026 [ESTIMATE·L] [1].
 - **Data residency is Google's biggest gap, in AU's strongest vertical [HYPOTHESIS·M].** Vertex AI processes only Flash-tier Gemini in Sydney; no Gemini 4 or Claude model [FACT·H] [3]. Bedrock keeps Claude in Australia [FACT·H] [4]. Health leads AU AI [HYPOTHESIS·M] [5].
 - **OpenAI holds the venture capital (VC) channel [HYPOTHESIS·M].** Its startup programme runs with Blackbird, Square Peg and AirTree [FACT·H] [6].
-- **About 30% (20–40%) of top AU AI startups have a US legal headquarters (HQ)** [ESTIMATE·L] [1] and probably bill in North America [HYPOTHESIS·M]. Counting by founder origin lifts the AU base for financial year (FY) 2029 from US$174.8M to US$190.0M [ESTIMATE·L] [7].
-- **Most of the modelled AU book is a placeholder.** About two-thirds of the AU base grows from a placeholder share of today's book [ESTIMATE·L] [7][8]. NZ is thin data and small: US$8.1M base at FY2029 exit [ESTIMATE·L] [7].
+- **About 30% (20–40%) of top AU AI startups have a US legal headquarters (HQ)** [ESTIMATE·L] [1] and probably bill in North America [HYPOTHESIS·M]. Counting by founder origin lifts the AU base for financial year (FY) 2029 from US$157.8M to US$168.6M [ESTIMATE·L] [7].
+- **Most of the modelled AU book is a placeholder.** About 70% of the AU base grows from a placeholder share of today's book [ESTIMATE·L] [7][8]. NZ is thin data and small: US$8.0M base at FY2029 exit [ESTIMATE·L] [7].
 
 ## a. AI startup formation and funding
 
@@ -186,12 +186,12 @@ Run rate at exit FY2029, US$m [ESTIMATE·L] [7]:
 
 | Region and attribution | Cons | Base | Aggr |
 |---|---|---|---|
-| AU, billing country (default) | 58.8 | 174.8 | 652.1 |
-| AU, founder origin (R3) | 59.6 | 190.0 | 806.6 |
-| NZ, billing country (default) | 3.4 | 8.1 | 24.1 |
-| NZ, founder origin (R3) | 3.5 | 8.6 | 29.3 |
+| AU, billing country (default) | 57.6 | 157.8 | 518.4 |
+| AU, founder origin (R3) | 58.2 | 168.6 | 627.1 |
+| NZ, billing country (default) | 3.4 | 8.0 | 21.8 |
+| NZ, founder origin (R3) | 3.5 | 8.4 | 26.3 |
 
-**What drives it [ESTIMATE·L] [7][8].** AU starts from a placeholder US$32.0M (NZ US$2.0M); in the base case about US$113M of AU's US$174.8M is that book growing, new customers add about US$56M (mostly Series B–D scaleups, US$35M) and named leads about US$5M. Founder-origin counting adds US$15M in base and about US$155M in aggressive, almost all from the allowance for unnamed US-billed flips. NZ is about 88% placeholder book, so its result reflects an input, not a finding.
+**What drives it [ESTIMATE·L] [7][8].** AU starts from a placeholder US$32.0M (NZ US$2.0M); in the base case about US$113M of AU's US$157.8M is that book growing, new customers add about US$39M (mostly Series B–D scaleups, US$25M; only the ~70% of founder-counted startups that bill in AU count here) and named leads about US$5M. Founder-origin counting adds US$11M in base and about US$109M in aggressive, almost all from the allowance for unnamed US-billed flips. NZ is about 89% placeholder book, so its result reflects an input, not a finding.
 
 ## Thin data and gaps
 

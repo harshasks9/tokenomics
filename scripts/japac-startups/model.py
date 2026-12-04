@@ -108,6 +108,10 @@ def lines_for(P: dict, s: str, ctrl: dict) -> list[dict]:
         pl = v("price_level", r, s)
         elig = v("elig", r, s)
         wm = v("win_mod", r, s)
+        # Population counts are by founder origin; only the share billed in JAPAC is a direct new-logo opportunity.
+        # The rest is the C7 allowance below (counted under R3/R4 only).
+        inreg = 1 - v("outside_share", r, s)
+        elig_in = elig * inreg
 
         # C1 existing book: retention + expansion of current workloads
         rr0 = v("baseline_rr", "*", s) * v("base_share", r, s)
@@ -117,7 +121,7 @@ def lines_for(P: dict, s: str, ctrl: dict) -> list[dict]:
 
         # C2 competitive displacement: share of competitor-hosted AI spend in Series B+ companies migrated per year
         base_b = v("pop_B_stock", r, s) * v("spend_T0_k", "C4", s) / 1000 * pl * lm
-        disp = [base_b * drift ** (y - 1) * v("disp_rate", "C2", s) * elig * wm for y in YEARS]
+        disp = [base_b * drift ** (y - 1) * v("disp_rate", "C2", s) * elig_in * wm for y in YEARS]
         G2 = (1 + v("usage_growth", "C2", s)) * PF
         f2 = v("fail", "C2", s)
         rr2 = [0.0]
@@ -133,7 +137,7 @@ def lines_for(P: dict, s: str, ctrl: dict) -> list[dict]:
             wins = []
             for y in YEARS:
                 opp = new1 * (1 + gpop) ** (y - 1) + stock * v("decision_rate", k, s)
-                wins.append(opp * elig * v("reach", k, s) * v("reach_mod", r, s) * v("win", k, s) * wm)
+                wins.append(opp * elig_in * v("reach", k, s) * v("reach_mod", r, s) * v("win", k, s) * wm)
             G = (1 + v("usage_growth", k, s)) * PF
             S0 = v("spend_T0_k", k, s) / 1000 * pl * lm * v("wallet", k, s)
             fail = v("fail", k, s)
@@ -158,10 +162,12 @@ def lines_for(P: dict, s: str, ctrl: dict) -> list[dict]:
             acq = [w * (v("cac_k", k, s) + v("credits_k", k, s) * v("credit_cogs", "*", s)) / 1000 for w in wins]
             out.append(line(k, r, layer, rrk, mix_of(v, k, s), cust=cust, wins=wins, acq=acq))
 
-        # C3u unidentified future breakouts (>= $10M AI spend by FY2029), net of the named watchlist in this region
-        pool = v("pop_seedA_stock", r, s) + v("pop_B_stock", r, s)
+        # C3u unidentified future breakouts (>= $10M AI spend by FY2029) billed in JAPAC, net of the named
+        # JAPAC-billed watchlist in this region (existing Google customers included: they are in the pool and in C1)
+        pool = (v("pop_seedA_stock", r, s) + v("pop_B_stock", r, s)) * inreg
         named_p = sum(n["p_reach"][s] for n in P["named"]
-                      if n["region"] == r and n["cohort"] in ("C3", "C7", "C6") and n["pot_spend"]["base"] >= 10)
+                      if n["region"] == r and n["cohort"] in ("C3", "C7", "C6") and n["pot_spend"]["base"] >= 10
+                      and n["flags"].get("billing_in_japac"))
         n_unid = max(0.0, pool * v("p_breakout", "C3u", s) - named_p)
         timing = [v("timing1", "C3u", s), v("timing2", "C3u", s), v("timing3", "C3u", s)]
         spend29 = v("spend29", "C3u", s) * pl * lm

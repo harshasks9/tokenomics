@@ -5,7 +5,7 @@ Method: KRW (Korean won) converted at 1,400 per USD, ±7% [ASSUMPTION·M] [1]. T
 
 ## Bottom line
 
-- **Korea is modelled as a large contributor on thin evidence.** The base case grows Korea from a $28M placeholder to $177.1M at exit FY2029 (fiscal year), 18% of the JAPAC (Japan and Asia-Pacific) total [ESTIMATE·L] [2]. The first draft counted 225 Series B–D AI startups in Korea against 45 in India, because the Korean count included AI-enabled firms. It was re-based at Stage A review to 125, using AI's measured 23.6% share of funding and excluding chip and sovereign-model builders [ESTIMATE·L] [2]. The count is still the least certain Korean input [RECOMMENDATION: verify against a deal-level list].
+- **Korea is modelled as a large contributor on thin evidence.** The base case grows Korea from a $28M placeholder to $166.0M at exit FY2029 (fiscal year), 18% of the JAPAC (Japan and Asia-Pacific) total [ESTIMATE·L] [2]. The first draft counted 225 Series B–D AI startups in Korea against 45 in India (both on a broad "AI in product" definition). It assumed AI's share of deals (30–40%) exceeds its 23.6% share of funding, although the top three companies take 55.8% of AI funding. It was re-based at Stage A review to 125, using the 23.6% funding share and excluding chip and sovereign-model builders [ESTIMATE·L] [2]. The count is still the least certain Korean input [RECOMMENDATION: verify against a deal-level list].
 - **Funding is rising fast, but not into compute buyers.** Chip and model builders took 60.2% of H1 (first-half) 2026 AI funding, up from 25.6% in 2025 [FACT·M] [3]. The big inference buyers are a few consumer apps, such as Wrtn and Zeta [HYPOTHESIS·M] [1].
 - **Google's blockers are structural.** Seoul in-country processing covers only Gemini 2.5 Flash [FACT·H] [4]. Government GPU (graphics processor) leasing costs about 13% of market price [ESTIMATE·M] [5]. Amazon's equity in Twelve Labs came with an AWS (Amazon Web Services) cloud commitment [FACT·H] [6].
 - **Google has footholds.** Wrtn adopted Gemini 2.5 for cost [FACT·H] [7], and Kakao signed a Google partnership in Feb 2026 [FACT·H] [8]. NC AI and Motif, cut from the sovereign-model programme, are unaligned [HYPOTHESIS·M] [1].
@@ -137,12 +137,12 @@ Model result for Korea, US$m run rate (annualised exit-month consumption) [ESTIM
 | Attribution | Conservative | Base | Aggressive |
 |---|---|---|---|
 | Start, exit FY2026 (placeholder: 14% × $200M) | 28.0 | 28.0 | 28.0 |
-| Billing country, exit FY2027 / FY2028 | 34.1 / 42.4 | 48.4 / 90.1 | 86.2 / 265.6 |
-| **Billing country (default), exit FY2029** | **54.0** | **177.1** | **753.0** |
-| **Founder origin (R3), exit FY2029** | **54.7** | **186.1** | **837.2** |
-| Korea share of JAPAC total, FY2029, billing country | 15.0% | 18.3% | 24.1% |
+| Billing country, exit FY2027 / FY2028 | 34.0 / 42.0 | 47.7 / 86.7 | 81.2 / 240.6 |
+| **Billing country (default), exit FY2029** | **53.1** | **166.0** | **667.6** |
+| **Founder origin (R3), exit FY2029** | **53.7** | **173.9** | **739.7** |
+| Korea share of JAPAC total, FY2029, billing country | 15.0% | 18.2% | 25.2% |
 
-**What drives it.** Base FY2029 splits into the existing book $99.3M (grown from the placeholder), unnamed Series B–D new customers $47.7M, workloads won from competitors $18.9M, early-stage new customers $6.8M and named accounts $4.4M; unidentified breakouts net to zero once named leads are deducted [ESTIMATE·L] [2]. In the aggressive case the Series B–D line is $369.1M [ESTIMATE·L] [2]. That line and the competitor line both scale with the Series B–D count, which is 125 in Korea against 45 in India and 25 in Singapore [ESTIMATE·L] [2]. Among named accounts Zeta is largest at $1.9M; Wrtn counts $0 because the model puts it in the existing book [ESTIMATE·L] [2]. Founder origin adds $9.0M in the base case, mostly an unnamed allowance [ESTIMATE·L] [2].
+**What drives it.** Base FY2029 splits into the existing book $99.3M (grown from the placeholder), unnamed Series B–D new customers $40.6M, workloads won from competitors $16.1M, early-stage new customers $5.8M and named accounts $4.4M; unidentified breakouts net to zero once named leads are deducted [ESTIMATE·L] [2]. In the aggressive case the Series B–D line is $313.8M [ESTIMATE·L] [2]. That line and the competitor line both scale with the Series B–D count, which is 125 in Korea against 45 in India and 25 in Singapore [ESTIMATE·L] [2]. Among named accounts Zeta is largest at $1.9M; Wrtn counts $0 because the model puts it in the existing book [ESTIMATE·L] [2]. Founder origin adds $7.9M in the base case, mostly an unnamed allowance [ESTIMATE·L] [2].
 
 **Biggest uncertainty.** The research's count applied an assumed 30–40% AI share to all-sector deals and included AI-enabled firms [ESTIMATE·L] [1]. The model now uses AI's 23.6% share of funding as the base, because funding concentration suggests AI's share of deal count sits at or below its share of amount [HYPOTHESIS·L] [3]. Korea still has more Series B+ AI startups per funding dollar than India; a deal-level list would settle it. Second, the win modifier rests on a judgemental, AWS-heavy cloud-share signal, not a survey [ESTIMATE·L] [1].
 
