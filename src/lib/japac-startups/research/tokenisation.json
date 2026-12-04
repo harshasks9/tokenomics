@@ -1,0 +1,944 @@
+{
+ "title": "Tokenizer efficiency on parallel text",
+ "as_of": "2026-12-04",
+ "label": "FACT (measured) for listed public tokenizers; Gemini equivalence is an ASSUMPTION",
+ "method": "Token counts over the 1,012-sentence FLORES-200 devtest split (identical content in every language; CC BY-SA 4.0, https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz). HF tokenizers / tiktoken, no special tokens. 'premium' = tokens / same tokenizer's English tokens; 'vs_gemini_proxy' = tokens / Gemma-4 tokens for the same language.",
+ "caveats": [
+  "Gemini's production tokenizer is not published. Google stated Gemma 3 uses the same tokenizer as Gemini 2.0 (Gemma 3 Technical Report, Mar 2025 — older than 18 months). Gemma 4 counts are identical to Gemma 3 on this corpus. Equivalence for current Gemini models is an ASSUMPTION until checked with the Gemini countTokens API.",
+  "Claude's tokenizer is not public; not measured. Verify with Anthropic's count_tokens API.",
+  "OpenAI's newest models may use a newer encoding; o200k_base is the latest public encoding in tiktoken.",
+  "Token count is one driver of cost per task; per-token price, output length and quality differ by model."
+ ],
+ "tokenizers": {
+  "gemma4": {
+   "label": "Gemma 4 (google/gemma-4-E4B-it) — Gemini proxy",
+   "vocab": 262144,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27114,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 35537,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 38016,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 32836,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 39830,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 48164,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 37268,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 43646,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 37189,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 31280,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 32971,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 49551,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 30460,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 29243,
+     "chars": 43251
+    }
+   }
+  },
+  "gemma3": {
+   "label": "Gemma 3 (unsloth/gemma-3-27b-it mirror)",
+   "vocab": 262145,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27114,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 35537,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 38016,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 32836,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 39830,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 48164,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 37268,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 43646,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 37189,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 31280,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 32967,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 49551,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 30460,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 29243,
+     "chars": 43251
+    }
+   }
+  },
+  "sealion4": {
+   "label": "Gemma-SEA-LION v4 27B (AI Singapore)",
+   "vocab": 262145,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27114,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 35537,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 38016,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 32836,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 39830,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 48164,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 37268,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 43646,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 37189,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 31280,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 32967,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 49551,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 30460,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 29243,
+     "chars": 43251
+    }
+   }
+  },
+  "sarvam105b": {
+   "label": "Sarvam-105B (sarvamai/sarvam-105b)",
+   "vocab": 262144,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27122,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 35537,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 38016,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 32840,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 39830,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 39400,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 155962,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 363254,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 105567,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 31281,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 32974,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 49555,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 30468,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 29247,
+     "chars": 43251
+    }
+   }
+  },
+  "sarvam1": {
+   "label": "Sarvam-1",
+   "vocab": 68096,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 31422,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 35954,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 33849,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 40283,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 36390,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 36250,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 157266,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 364565,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 137906,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 61595,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 63456,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 71957,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 116561,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 119905,
+     "chars": 43251
+    }
+   }
+  },
+  "exaone4": {
+   "label": "LG EXAONE 4.0",
+   "vocab": 102400,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27800,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 113237,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 123388,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 157241,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 164987,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 164623,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 33937,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 127785,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 78545,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 50000,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 51397,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 59647,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 55329,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 60767,
+     "chars": 43251
+    }
+   }
+  },
+  "qwen3": {
+   "label": "Qwen3",
+   "vocab": 151669,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27621,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 121973,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 127661,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 138814,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 168828,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 193195,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 45020,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 70455,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 39643,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 42604,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 44417,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 56462,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 31652,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 27704,
+     "chars": 43251
+    }
+   }
+  },
+  "deepseekv3": {
+   "label": "DeepSeek-V3",
+   "vocab": 128815,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27041,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 75589,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 81182,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 54532,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 83021,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 101201,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 44426,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 48115,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 57285,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 36469,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 38035,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 54279,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 28734,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 25396,
+     "chars": 43251
+    }
+   }
+  },
+  "llama4": {
+   "label": "Llama 4 Scout (unsloth mirror)",
+   "vocab": 201135,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27048,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 44660,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 51629,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 55550,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 101402,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 76537,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 34237,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 42318,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 35924,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 30667,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 32460,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 48233,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 30879,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 28761,
+     "chars": 43251
+    }
+   }
+  },
+  "llama33": {
+   "label": "Llama 3.3 (unsloth mirror)",
+   "vocab": 128256,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27171,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 68528,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 76202,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 156453,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 207772,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 225284,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 40439,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 59618,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 37809,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 41862,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 43675,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 55342,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 36651,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 34811,
+     "chars": 43251
+    }
+   }
+  },
+  "mistral32": {
+   "label": "Mistral Small 3.2 (unsloth mirror)",
+   "vocab": 131072,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27827,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 76815,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 80881,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 79472,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 94974,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 86810,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 35558,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 80038,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 39803,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 36707,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 37505,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 53620,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 40983,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 39046,
+     "chars": 43251
+    }
+   }
+  },
+  "solar107": {
+   "label": "Upstage SOLAR 10.7B (2023)",
+   "vocab": 32000,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 29997,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 136621,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 140007,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 146968,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 175296,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 215387,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 73541,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 126835,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 87402,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 55266,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 57051,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 63126,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 52695,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 48335,
+     "chars": 43251
+    }
+   }
+  },
+  "gpt_o200k": {
+   "label": "OpenAI o200k_base (GPT-4o/4.1/5-family; gpt-oss)",
+   "vocab": 200019,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 26873,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 42292,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 48965,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 45592,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 53199,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 51863,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 39566,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 52781,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 40030,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 33570,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 34960,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 45545,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 38098,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 33555,
+     "chars": 43251
+    }
+   }
+  },
+  "gpt_cl100k": {
+   "label": "OpenAI cl100k_base (GPT-4/3.5, legacy)",
+   "vocab": 100277,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27182,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 129364,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 137410,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 157626,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 207772,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 225286,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 64338,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 118297,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 66427,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 42162,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 43979,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 56024,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 58198,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 50811,
+     "chars": 43251
+    }
+   }
+  },
+  "kimik2": {
+   "label": "Kimi K2 (moonshotai)",
+   "vocab": 163584,
+   "langs": {
+    "eng_Latn": {
+     "tokens": 27137,
+     "chars": 131966
+    },
+    "hin_Deva": {
+     "tokens": 74352,
+     "chars": 131079
+    },
+    "mar_Deva": {
+     "tokens": 78300,
+     "chars": 133252
+    },
+    "ben_Beng": {
+     "tokens": 80098,
+     "chars": 129042
+    },
+    "tam_Taml": {
+     "tokens": 112824,
+     "chars": 154133
+    },
+    "tel_Telu": {
+     "tokens": 106508,
+     "chars": 132505
+    },
+    "kor_Hang": {
+     "tokens": 53691,
+     "chars": 65965
+    },
+    "tha_Thai": {
+     "tokens": 95973,
+     "chars": 126362
+    },
+    "vie_Latn": {
+     "tokens": 75762,
+     "chars": 138595
+    },
+    "ind_Latn": {
+     "tokens": 42777,
+     "chars": 142406
+    },
+    "zsm_Latn": {
+     "tokens": 43116,
+     "chars": 146218
+    },
+    "tgl_Latn": {
+     "tokens": 55249,
+     "chars": 166517
+    },
+    "zho_Hant": {
+     "tokens": 37434,
+     "chars": 40722
+    },
+    "zho_Hans": {
+     "tokens": 23645,
+     "chars": 43251
+    }
+   }
+  }
+ }
+}

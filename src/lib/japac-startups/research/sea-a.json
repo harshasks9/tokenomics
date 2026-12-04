@@ -1,0 +1,3737 @@
+{
+  "agent": "sea-a",
+  "as_of": "2026-12-04",
+  "facts": [
+    {
+      "id": "SG-001",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "SEA had >680 active AI startups; >$2.3B invested in them over the 12 months to H1-2025, >30% of private funding value",
+      "value": 2300,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "e-Conomy SEA 2025 (Google blog)",
+      "publisher": "Google/Temasek/Bain",
+      "url": "https://blog.google/around-the-globe/google-asia/sea-economy-2025/",
+      "pub_date": "2025-11-11",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-002",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Singapore had 495 AI startups with $1.31B funding (e-Conomy SEA 2025 as reported by SCMP; not fetched directly)",
+      "value": 495,
+      "unit": "startups",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Singapore-based AI start-ups draw most funding in Southeast Asia (as reported via search; page 403)",
+      "publisher": "SCMP",
+      "url": "https://www.scmp.com/week-asia/economics/article/3332375/singapore-based-ai-start-ups-draw-most-funding-southeast-asia-report",
+      "pub_date": "2025-11-11",
+      "stale": false,
+      "note": "Secondary via search snippet; pub_date approximate (Nov-2025); implies SG ~73% of SEA AI startups by count"
+    },
+    {
+      "id": "SG-003",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "AI-core companies captured 80% of SEA private funding deal value of $3.2B in H1-2026, up from 30% in H2-2024",
+      "value": 0.8,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "SE Asia's AI applications capture 80% of $3.2b private funding in H1 26 (e-Conomy SEA 11th ed.)",
+      "publisher": "DealStreetAsia",
+      "url": "https://www.dealstreetasia.com/stories/se-asia-digital-economy-2035-498691",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": "e-Conomy SEA 11th edition via DealStreetAsia"
+    },
+    {
+      "id": "SG-004",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Singapore-HQ companies raised $6.7B across 145 deals = ~92% of SEA disclosed equity funding ($7.25B / 217 deals) in H1-2026",
+      "value": 0.92,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "SEA startup funding jumps to US$7.25B (Kickstart/DealStreetAsia H1-26; via search, page bot-protected)",
+      "publisher": "e27",
+      "url": "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+      "pub_date": "2026-09-24",
+      "stale": false,
+      "note": "Kickstart Ventures x DealStreetAsia; via search snippet"
+    },
+    {
+      "id": "SG-005",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "SEA startups raised $13.8B in 222 equity rounds in 9M-2026 (vs $6.19B / 332 rounds 9M-2025); Singapore $12.4B",
+      "value": 12400,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "EP-205: Southeast Asia's Tech Funding Is Getting Bigger and More Concentrated (Tracxn 9M-26)",
+      "publisher": "Hyphen Partners",
+      "url": "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+      "pub_date": "2026-10-08",
+      "stale": false,
+      "note": "Tracxn"
+    },
+    {
+      "id": "SG-006",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "SEA 9M-2026 stage mix: seed/angel $270M (90 deals); Series A+B $3.0B (80 deals); late stage $10.2B",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "EP-205: Southeast Asia's Tech Funding Is Getting Bigger and More Concentrated (Tracxn 9M-26)",
+      "publisher": "Hyphen Partners",
+      "url": "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+      "pub_date": "2026-10-08",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-007",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Tracxn SEA native-AI funding: $869M/35 rounds (2024), $2.0B/41 (2025), $4.1B/23 (Jan-Jul 2026); ~$1.3B in 2026 excluding Kling AI's $2.8B Series D",
+      "value": 4100,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Southeast Asia AI Startup Funding Hits $4.1bn in 2026 (Tracxn)",
+      "publisher": "Crowdfund Insider",
+      "url": "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/",
+      "pub_date": "2026-08-15",
+      "stale": false,
+      "note": "Narrow 'native AI' definition; Singapore effectively all of it"
+    },
+    {
+      "id": "SG-008",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Tracxn: some companies set up HQ or fundraising entities in Singapore, so Singapore totals partly reflect where capital is raised rather than where AI is built",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Singapore dominates Southeast Asia AI funding as investment surges (Tracxn)",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/id/news/singapore-dominates-southeast-asia-ai-funding-as-investment-surges/",
+      "pub_date": "2026-08-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-009",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Oct-2026 SEA funding $3,682.7M across 13 rounds; Singapore $3,659.7M; Kling AI $2,980M, Manus $500M, Supabase $150M, Ai Lytics $7.4M; ~$703M ex-Kling",
+      "value": 3659.7,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Southeast Asia startup funding surges to $3.68B in October 2026 (Tracxn)",
+      "publisher": "TNGlobal",
+      "url": "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/",
+      "pub_date": "2026-11-04",
+      "stale": false,
+      "note": "Kling may duplicate the Jul-2026 $2.8B record"
+    },
+    {
+      "id": "SG-010",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Nov-2026 SEA startup funding was $27.1M across 9 rounds",
+      "value": 27.1,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Southeast Asia startup funding drops to $27.1M in November 2026",
+      "publisher": "TNGlobal",
+      "url": "https://technode.global/2026/12/04/southeast-asia-startup-funding-drops-to-27-1m-in-november-2026-down-96-from-october/",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Article cites Oct at $656.5M, conflicting with $3.68B; methodology change unexplained"
+    },
+    {
+      "id": "SG-011",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Meta's acquisition of Manus (announced Dec-2025, ~$2-3B) was blocked by China's NDRC on 27-Apr-2026; Meta cut ties 15-Jun-2026; Manus independent from 11-Aug-2026",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Manus (AI agent) (citing WSJ, TechCrunch, Nikkei, Tech in Asia)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Manus_(AI_agent)",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Also TechCrunch 2026-04-27. founder_origin CN (CN-GG overlap with GCR analyst)"
+    },
+    {
+      "id": "SG-012",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Manus revenue run-rate rose from ~$90M (Aug-2025) to $125M (Dec-2025); ~100 employees mainly in Singapore by late 2025",
+      "value": 125,
+      "unit": "USD m run-rate",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Manus (AI agent) (citing WSJ, TechCrunch, Nikkei, Tech in Asia)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Manus_(AI_agent)",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-013",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Agnes AI (Singapore) raised a $10M Series A (closed 13-Feb-2026, led by LOOK FORWARD VCC) and is 'approaching $20M ARR' (company claim)",
+      "value": 20,
+      "unit": "USD m ARR",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Agnes AI expands AI infrastructure platform and confirms Series A",
+      "publisher": "The AI Insider",
+      "url": "https://theaiinsider.tech/2026/04/13/singapores-own-ai-company-agnes-ai-expands-ai-infrastructure-platform-and-confirms-series-a-funding/",
+      "pub_date": "2026-04-13",
+      "stale": false,
+      "note": "Company-reported ARR"
+    },
+    {
+      "id": "SG-014",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Dyna.AI (Singapore, founded 2024) closed an eight-figure Series A led by Lion X Ventures (advised by OCBC Mezzanine Capital)",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Dyna.Ai raises Series A to scale agentic AI",
+      "publisher": "Dyna.AI",
+      "url": "https://dyna.ai/release/dyna-ai-series-a-raises-to-scale-agentic-ai/",
+      "pub_date": "2026-03-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-015",
+      "region": "SG",
+      "topic": "funding",
+      "claim": "Only one SEA-focused fund reached final close in H1-2026 ($8M), vs 36 funds / $5B in 2022 (DealStreetAsia figure cited by Sitara Capital)",
+      "value": 8,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Sitara Capital: $40M first close on $100M debut fund",
+      "publisher": "FundMomentum",
+      "url": "https://fundmomentum.vc/blog/sitara-capital-40m-first-close-100m-debut-fund-2026",
+      "pub_date": "2026-10-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-020",
+      "region": "SG",
+      "topic": "language",
+      "claim": "SEA-HELM Indonesian: #1 Gemini 4 Carbon 83.60; GPT 6 Astra 83.47; Claude Opus 4.8 82.04 (#9); best open model Qwen-SEA-LION-v5-397B 80.43 (#14); Gemma 4 31B 79.07 (#25); Google holds 6 of top 10",
+      "value": 83.6,
+      "unit": "SEA-HELM score",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "SEA-HELM leaderboard (data last updated 24 Nov 2026)",
+      "publisher": "AI Singapore",
+      "url": "https://leaderboard.sea-lion.ai/",
+      "pub_date": "2026-11-24",
+      "stale": false,
+      "note": "CI ~ +/-0.5"
+    },
+    {
+      "id": "SG-021",
+      "region": "SG",
+      "topic": "language",
+      "claim": "SEA-HELM Malay: #1 Gemini 3.1 Pro Preview 81.54; GPT 5.6 Sol 80.96; Opus 4.8 78.97 (#21); best open Qwen-SEA-LION-v5 79.74 (#11); Gemma 4 31B 78.32 (#24); Google holds 6 of top 10",
+      "value": 81.54,
+      "unit": "SEA-HELM score",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "SEA-HELM leaderboard (data last updated 24 Nov 2026)",
+      "publisher": "AI Singapore",
+      "url": "https://leaderboard.sea-lion.ai/",
+      "pub_date": "2026-11-24",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-022",
+      "region": "SG",
+      "topic": "language",
+      "claim": "SEA-LION v5 (Nov-2026) flagship is SFT of Qwen3.5-397B; 27B/9B on Qwen; only E2B edge model on Gemma 4; E4B on NVIDIA Nemotron",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "SEA-LION README and SEA-LION v5 model pages",
+      "publisher": "AI Singapore (GitHub)",
+      "url": "https://github.com/aisingapore/sealion",
+      "pub_date": "2026-11-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-023",
+      "region": "SG",
+      "topic": "language",
+      "claim": "SEA-LION v4 27B (Aug-2025) was built on Gemma 3 27B in collaboration with Google",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Gemmaverse: SEA-LION v4",
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/models/gemma/gemmaverse/sea-lion-v4/",
+      "pub_date": "2025-08-25",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-030",
+      "region": "SG",
+      "topic": "gov-program",
+      "claim": "Budget 2026 (12-Feb-2026): national AI missions in advanced manufacturing, connectivity & logistics, finance, healthcare; National AI Council chaired by PM; Champions of AI; AI spend qualifies under EIS for YA2027-28 capped at S$50K/YA; larger one-north AI park; +S$1B Startup SG Equity; RIE2030 S$37B",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Key enterprise tech takeaways from Singapore Budget 2026",
+      "publisher": "Frontier Enterprise",
+      "url": "https://www.frontier-enterprise.com/key-enterprise-tech-takeaways-from-singapore-budget-2026/",
+      "pub_date": "2026-02-13",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-031",
+      "region": "SG",
+      "topic": "regulation",
+      "claim": "IMDA Model AI Governance Framework for Agentic AI launched 22-Jan-2026 at Davos; four dimensions; guidance ('living document')",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Singapore Launches New Model AI Governance Framework for Agentic AI",
+      "publisher": "MDDI",
+      "url": "https://www.mddi.gov.sg/newsroom/singapore-launches-new-model-ai-governance-framework-for-agentic-ai--/",
+      "pub_date": "2026-01-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-032",
+      "region": "SG",
+      "topic": "regulation",
+      "claim": "IMDA updated the agentic AI framework (v1.5, May/June 2026) adding multi-agent risks and splitting platform-provider vs app-developer responsibilities",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Singapore: IMDA updates Model AI Governance Framework for Agentic AI",
+      "publisher": "Baker McKenzie",
+      "url": "https://www.bakermckenzie.com/en/insight/publications/2026/06/singapore-imda-updates-model-ai-governance-framework-for-agentic-ai",
+      "pub_date": "2026-06-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-033",
+      "region": "SG",
+      "topic": "regulation",
+      "claim": "MAS Guidelines on AI Risk Management issued 7-Oct-2026; effective 7-Oct-2027 (sections 5-6 by 7-Oct-2028); FIs remain accountable for third-party AI; agentic consultation planned 2027",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "MAS sets out supervisory expectations on responsible AI adoption by financial institutions",
+      "publisher": "MAS",
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-sets-out-supervisory-expectations-on-responsible-ai-adoption-by-financial-institutions",
+      "pub_date": "2026-10-07",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-040",
+      "region": "SG",
+      "topic": "google-position",
+      "claim": "Google Cloud regions in SEA: Singapore (asia-southeast1, A2/A3/A4 GPUs), Jakarta (asia-southeast2, G4 GPUs only), Bangkok (asia-southeast3, no GPUs listed); no Malaysia region",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Compute Engine regions and zones",
+      "publisher": "Google Cloud docs",
+      "url": "https://docs.cloud.google.com/compute/docs/regions-zones",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-041",
+      "region": "SG",
+      "topic": "google-position",
+      "claim": "Generative AI on Vertex (Gemini, partner MaaS incl. Claude, Mistral, Grok, open models) lists Singapore as the only SEA region",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Generative AI on Vertex AI locations",
+      "publisher": "Google Cloud docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-042",
+      "region": "SG",
+      "topic": "google-position",
+      "claim": "Cloud TPU public zones list no SEA zone (APAC: Tokyo v6e, Taiwan v2)",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Cloud TPU regions and zones",
+      "publisher": "Google Cloud docs",
+      "url": "https://docs.cloud.google.com/tpu/docs/regions-zones",
+      "pub_date": "2026-12-02",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-043",
+      "region": "SG",
+      "topic": "competition",
+      "claim": "AWS runs 3-AZ regions in Singapore, Jakarta, Malaysia and Thailand",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "AWS Regions",
+      "publisher": "AWS docs",
+      "url": "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-044",
+      "region": "SG",
+      "topic": "competition",
+      "claim": "Anthropic opened its Singapore office (Oct-2026; 5th in APAC) and signed an AI-safety MOU with the Singapore government; OpenAI has had an Asia HQ in Singapore since late 2024; Mistral opened APAC HQ in Singapore in Nov-2026 (reported)",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Anthropic opens Singapore office, signs AI safety pact with government",
+      "publisher": "Computer Weekly",
+      "url": "https://www.computerweekly.com/news/366652182/Anthropic-opens-Singapore-office-signs-AI-safety-pact-with-government",
+      "pub_date": "2026-10-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-045",
+      "region": "SG",
+      "topic": "program",
+      "claim": "Google for Startups Accelerator SEA 2026: 25 Seed-Series B AI startups; up to $350K credits; with EnterpriseSG and Komdigi; of 24 listed, 19 SG, 2 ID, 2 VN, 0 MY; Demo Day 10-11 Nov 2026",
+      "value": 25,
+      "unit": "startups",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google for Startups Accelerator: Southeast Asia (2026 cohort page)",
+      "publisher": "Google",
+      "url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-046",
+      "region": "SG",
+      "topic": "program",
+      "claim": "Google SEA accelerator alumni since 2018: >200 startups, $6.6B raised, >11,300 jobs",
+      "value": 6600,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Google Cloud luncurkan koridor inovasi startup AI dari Asia Tenggara ke Silicon Valley",
+      "publisher": "Google Indonesia blog",
+      "url": "https://blog.google/intl/id-id/company-news/outreach-initiatives/google-cloud-luncurkan-koridor-inovasi-startup-ai-dari-asia-tenggara-ke-silicon-valley/",
+      "pub_date": "2026-06-10",
+      "stale": false,
+      "note": "Google-reported"
+    },
+    {
+      "id": "SG-047",
+      "region": "SG",
+      "topic": "talent",
+      "claim": "70% of Singapore's working population (~3.2M) uses generative AI; Singapore digital economy GMV $31B in 2026",
+      "value": 0.7,
+      "unit": "share",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "SE Asia's AI applications capture 80% of $3.2b private funding in H1 26 (e-Conomy SEA 11th ed.)",
+      "publisher": "DealStreetAsia",
+      "url": "https://www.dealstreetasia.com/stories/se-asia-digital-economy-2035-498691",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-048",
+      "region": "SG",
+      "topic": "pricing",
+      "claim": "SEA AI usage per capita ~10% of US levels; consumers ~60% of SEA AI usage; enterprise workloads 45-60% of AI usage in Singapore and Malaysia",
+      "value": 0.1,
+      "unit": "ratio vs US",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "SE Asia's AI applications capture 80% of $3.2b private funding in H1 26 (e-Conomy SEA 11th ed.)",
+      "publisher": "DealStreetAsia",
+      "url": "https://www.dealstreetasia.com/stories/se-asia-digital-economy-2035-498691",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-049",
+      "region": "SG",
+      "topic": "cross-border",
+      "claim": "Singapore computing base 1.4 GW plus 200 MW green-energy allocation; $20B private capital into AI compute & digital infra in 12 months incl. $11B STT GDC acquisition",
+      "value": 1400,
+      "unit": "MW",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "SE Asia's AI applications capture 80% of $3.2b private funding in H1 26 (e-Conomy SEA 11th ed.)",
+      "publisher": "DealStreetAsia",
+      "url": "https://www.dealstreetasia.com/stories/se-asia-digital-economy-2035-498691",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "SG-050",
+      "region": "SG",
+      "topic": "cross-border",
+      "claim": "ESTIMATE: ~65% (50-80%) of SEA startup AI cloud spend (excluding CN-origin megadeal companies) is billed to Singapore entities",
+      "value": 0.65,
+      "unit": "share",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "source_title": "Singapore dominates Southeast Asia AI funding as investment surges (Tracxn)",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/id/news/singapore-dominates-southeast-asia-ai-funding-as-investment-surges/",
+      "pub_date": "2026-08-17",
+      "stale": false,
+      "note": "Method: SG share of AI startups by count ~73% (SG-002), by funding value ~90-92% (SG-004/005), by deals ~67%; weight to value; discount for local OpCo billing (VAT/WHT, IDR billing, GR 71, OJK) and exclude captive-compute CN companies"
+    },
+    {
+      "id": "ID-001",
+      "region": "ID",
+      "topic": "funding",
+      "claim": "Tracxn native-AI funding: Indonesia $6M vs Singapore $9.3B (227 rounds), Vietnam $19M, Malaysia $8M, Thailand $4M",
+      "value": 6,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Singapore dominates Southeast Asia AI funding as investment surges (Tracxn)",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/id/news/singapore-dominates-southeast-asia-ai-funding-as-investment-surges/",
+      "pub_date": "2026-08-17",
+      "stale": false,
+      "note": "Period ambiguous (likely cumulative to Jul-2026)"
+    },
+    {
+      "id": "ID-002",
+      "region": "ID",
+      "topic": "funding",
+      "claim": "Indonesian startup funding reached $392M by 5-Oct-2026, ~69% from Ajaib's $270M round",
+      "value": 392,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Indonesia Startup Funding 2026: US$392M",
+      "publisher": "Soedja",
+      "url": "https://soedja.com/blog/indonesia-startup-funding-2026",
+      "pub_date": "2026-10-05",
+      "stale": false,
+      "note": "Low-quality aggregator"
+    },
+    {
+      "id": "ID-003",
+      "region": "ID",
+      "topic": "funding",
+      "claim": "Documented Indonesian AI-labelled rounds 2025-26: Elevarm $4.25M pre-A (Mar-25, Intudo); Ringkas $5.1M pre-A (May-25, Flourish/Kadan); FancyTech B+ (Apr-25, GSR/Zhilin, CN); Sxored (Jul-25, East Ventures); SPUN $1.8M seed (Jan-26, Genesia)",
+      "value": 11.15,
+      "unit": "USD m (disclosed sum)",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "TNGlobal search listing 'Indonesia AI funding'",
+      "publisher": "TNGlobal",
+      "url": "https://technode.global/?s=Indonesia+AI+funding",
+      "pub_date": "2026-09-24",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "ID-004",
+      "region": "ID",
+      "topic": "talent",
+      "claim": "Indonesia had 6.34M developers on GitHub in Sept-2026, 7th largest globally",
+      "value": 6.34,
+      "unit": "million developers",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Octoverse: Commits, pushes reach new highs in 2026",
+      "publisher": "GitHub",
+      "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "ID-005",
+      "region": "ID",
+      "topic": "pricing",
+      "claim": "ChatGPT Go launched in Indonesia Sept-2025 at Rp75,000/month (~$4.50), second market after India; Google AI Plus launched at the same Rp75,000 price point",
+      "value": 4.5,
+      "unit": "USD/month",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "After India, OpenAI launches its affordable ChatGPT Go plan in Indonesia",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2025/09/22/after-india-openai-launches-its-affordable-chatgpt-go-plan-in-indonesia/",
+      "pub_date": "2025-09-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "ID-006",
+      "region": "ID",
+      "topic": "gov-program",
+      "claim": "Indosat and NVIDIA announced an 'AI Grid' (Mar-2026) with Lintasarta AI cloud; next-gen Sahabat-AI and a new Indonesian LLM to be built on NVIDIA Nemotron; framed as sovereign AI",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Indosat, Nvidia build AI Grid to power Sahabat-AI",
+      "publisher": "DataCenterNews Asia",
+      "url": "https://datacenternews.asia/story/indosat-nvidia-build-ai-grid-to-power-sahabat-ai",
+      "pub_date": "2026-03-19",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "ID-007",
+      "region": "ID",
+      "topic": "gov-program",
+      "claim": "Telkom, Danantara, PLN and industrial-estate operators signed an MoU for a National AI Data Center Hub (late Oct-2026)",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Telkom, Danantara, PLN Kembangkan Hub Pusat Data AI Berbasis Kawasan Industri",
+      "publisher": "Katadata",
+      "url": "https://katadata.co.id/digital/teknologi/6ae46777acc34/telkom-danantara-pln-kembangkan-hub-pusat-data-ai-berbasis-kawasan-industri",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "ID-008",
+      "region": "ID",
+      "topic": "gov-program",
+      "claim": "Komdigi: Sovereign AI Fund targeted to start 2027-2029 (supercomputers, green DCs, cloud, talent); Danantara could fund GPU infrastructure",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Komdigi Ungkap Peluang Danantara Dukung Pendanaan Data Center AI Lewat Dana Abadi (via search; page 403)",
+      "publisher": "Bisnis.com",
+      "url": "https://teknologi.bisnis.com/read/20260618/101/1981581/komdigi-ungkap-peluang-danantara-dukung-pendanaan-data-center-ai-lewat-dana-abadi",
+      "pub_date": "2026-06-18",
+      "stale": false,
+      "note": "Via search snippet; page 403"
+    },
+    {
+      "id": "ID-009",
+      "region": "ID",
+      "topic": "regulation",
+      "claim": "AI roadmap and AI ethics Perpres drafts completed but not confirmed signed as of Oct-2026; no standalone AI law",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Indonesia AI Regulation Overview (secondary tracker)",
+      "publisher": "regulations.ai",
+      "url": "https://regulations.ai/regulations/indonesia-summary",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Secondary trackers disagree on status"
+    },
+    {
+      "id": "ID-010",
+      "region": "ID",
+      "topic": "regulation",
+      "claim": "GR 33/2026 implementing the PDP Law promulgated 16-Jul-2026; 3x24h breach notification; cross-border transfer details left to DPA implementing rules",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Indonesia enacts implementing regulation for the PDP Law (GR 33/2026)",
+      "publisher": "Roedl & Partner",
+      "url": "https://www.roedl.com/en/insights/major-data-privacy-development-indonesia-enacts-implementing-regulation-for-the-pdp-law-gr33-2026/",
+      "pub_date": "2026-11-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "ID-011",
+      "region": "ID",
+      "topic": "regulation",
+      "claim": "US-Indonesia Agreement on Reciprocal Trade (19-Feb-2026) contains cross-border data transfer commitments to the US",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "low",
+      "source_title": "Indonesia's PDP Law Updates: DPA, U.S. Trade-Related Data Transfers (via search; page 403)",
+      "publisher": "Rajah & Tann Asia",
+      "url": "https://www.rajahtannasia.com/viewpoints/indonesias-pdp-law-updates-dpa-u-s-trade‑related-data-transfers-and-recent-court-rulings/",
+      "pub_date": "2026-03-01",
+      "stale": false,
+      "note": "Via search snippet; details not verified"
+    },
+    {
+      "id": "ID-012",
+      "region": "ID",
+      "topic": "competition",
+      "claim": "Microsoft opened Indonesia Central (Jakarta) in May-2025 with $1.7B planned investment 2024-2028",
+      "value": 1700,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Microsoft opens its first cloud region in Indonesia (Indonesia Central)",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/source/asia/2025/05/27/microsoft-opens-indonesia-central/",
+      "pub_date": "2025-05-27",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "ID-013",
+      "region": "ID",
+      "topic": "regulation",
+      "claim": "ASSUMPTION: GR 71/2019 requires public-scope electronic system operators to localise data; private-scope may host offshore",
+      "value": null,
+      "unit": null,
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "source_title": "Indonesia AI Regulation Overview (secondary tracker)",
+      "publisher": "regulations.ai",
+      "url": "https://regulations.ai/regulations/indonesia-summary",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Not re-verified this pass"
+    },
+    {
+      "id": "ID-014",
+      "region": "ID",
+      "topic": "program",
+      "claim": "Google accelerator with Komdigi names Indonesian alumni Aruna, Analitica (>200K students), DayaTani, Kata.ai, Nexmedis, Noice, Privy, Pahamify",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google Cloud luncurkan koridor inovasi startup AI dari Asia Tenggara ke Silicon Valley",
+      "publisher": "Google Indonesia blog",
+      "url": "https://blog.google/intl/id-id/company-news/outreach-initiatives/google-cloud-luncurkan-koridor-inovasi-startup-ai-dari-asia-tenggara-ke-silicon-valley/",
+      "pub_date": "2026-06-10",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "MY-001",
+      "region": "MY",
+      "topic": "funding",
+      "claim": "Tracxn native-AI funding: Malaysia $8M",
+      "value": 8,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Singapore dominates Southeast Asia AI funding as investment surges (Tracxn)",
+      "publisher": "Eco-Business",
+      "url": "https://www.eco-business.com/id/news/singapore-dominates-southeast-asia-ai-funding-as-investment-surges/",
+      "pub_date": "2026-08-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "MY-002",
+      "region": "MY",
+      "topic": "funding",
+      "claim": "2026 Malaysian AI-labelled rounds: respond.io $62.5M Series B (Jun-26, Camber Partners); GreatAsic $6.9M pre-A (Jun-26, Vertex SEA&I; AI chip design); nanoSkunkWorkX $2M seed (Sep-26, Tin Men; AI chip packaging)",
+      "value": 71.4,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "TNGlobal search listing 'Malaysia AI raises'",
+      "publisher": "TNGlobal",
+      "url": "https://technode.global/?s=Malaysia+AI+raises",
+      "pub_date": "2026-11-18",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "MY-003",
+      "region": "MY",
+      "topic": "gov-program",
+      "claim": "Johor: 1,110 MW live DC IT capacity (3rd in APAC), 8,542 MW pipeline, 0.7% colocation vacancy (Singapore 4.9%, Jakarta 20.5%) in H1-2026",
+      "value": 1110,
+      "unit": "MW",
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Johor leads Asia-Pacific data centre pipeline (Knight Frank)",
+      "publisher": "The Edge Malaysia",
+      "url": "https://theedgemalaysia.com/node/812609",
+      "pub_date": "2026-07-30",
+      "stale": false,
+      "note": "Knight Frank; other sources range 925-1,500 MW"
+    },
+    {
+      "id": "MY-004",
+      "region": "MY",
+      "topic": "regulation",
+      "claim": "NAIO consultation on AI Governance Bill 10-31 Jul-2026: three risk tiers, Central AI Authority, scope covers AI used in Malaysia regardless of hosting location; tabling unconfirmed",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "Malaysia: Public Consultation on the AI Governance Bill",
+      "publisher": "Baker McKenzie",
+      "url": "https://www.bakermckenzie.com/en/insight/publications/2026/07/malaysia-public-consultation-on-the-ai-governance-bill",
+      "pub_date": "2026-07-15",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "MY-005",
+      "region": "MY",
+      "topic": "regulation",
+      "claim": "PDPA amendments phased in 2025; breach notification mandatory from Jun-2025; Cross Border Personal Data Transfer Guidelines (29-Apr-2025) replaced the whitelist with a risk-based approach",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "From legislative reform to practical guidance: Malaysia PDPA amendments and cross-border transfer guidelines",
+      "publisher": "Mayer Brown",
+      "url": "https://www.mayerbrown.com/ja/insights/publications/2025/07/from-legislative-reform-to-practical-guidance-key-amendments-to-malaysias-pdpa-and-the-launch-of-cross-border-transfer-guidelines",
+      "pub_date": "2025-07-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "MY-006",
+      "region": "MY",
+      "topic": "gov-program",
+      "claim": "YTL AI Labs' ILMU platform hosted entirely in Malaysia on YTL AI Cloud ('100% data residency'); ILMU Claw plan powered by models developed with NVIDIA; vendor-claimed Malay MMLU 87.20",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "medium",
+      "source_title": "YTL AI Labs / ILMU homepage",
+      "publisher": "YTL AI Labs",
+      "url": "https://www.ytlailabs.com/",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": "Vendor claims; ILMU not on SEA-HELM leaderboard"
+    },
+    {
+      "id": "MY-007",
+      "region": "MY",
+      "topic": "google-position",
+      "claim": "Google committed $2B (2024) for its first data centre and Google Cloud region in Malaysia",
+      "value": 2000,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Google announces development of 1st data centre and cloud region in Malaysia",
+      "publisher": "FutureCIO",
+      "url": "https://futurecio.tech/google-announces-development-of-1st-data-centre-and-cloud-region-in-malaysia/",
+      "pub_date": "2024-06-04",
+      "stale": true,
+      "note": "Region not listed in Google regions doc as of 2026-12-03"
+    },
+    {
+      "id": "MY-008",
+      "region": "MY",
+      "topic": "competition",
+      "claim": "Microsoft Malaysia West GA 28-May-2025 (Greater KL); $2.2B commitment 2024-2028; second region planned in Johor Bahru",
+      "value": 2200,
+      "unit": "USD m",
+      "label": "FACT",
+      "confidence": "high",
+      "source_title": "Microsoft announces its first cloud region in Malaysia",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/source/asia/features/microsoft-announces-its-first-cloud-region-in-malaysia-empowering-more-malaysian-organizations-to-accelerate-ai-innovation/",
+      "pub_date": "2025-05-28",
+      "stale": true,
+      "note": ""
+    }
+  ],
+  "startups": [
+    {
+      "name": "Manus (Butterfly Effect Pte. Ltd.)",
+      "country_ops": "SG",
+      "founder_origin": "CN",
+      "legal_hq": "SG (Cayman parent reported)",
+      "billing_entity_hint": "Singapore entity operates product outside China",
+      "founded": 2022,
+      "stage": "B",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-10",
+        "stage": "undisclosed (Tracxn-reported)",
+        "amount_usd_m": 500,
+        "lead_investors": []
+      },
+      "category": "agent-platform",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 125,
+        "date": "2025-12",
+        "label": "FACT",
+        "source": "https://en.wikipedia.org/wiki/Manus_(AI_agent)"
+      },
+      "users": {
+        "value": null,
+        "unit": "MAU",
+        "date": null,
+        "source": null
+      },
+      "models_documented": [
+        {
+          "model": "US frontier models (unnamed; 'relied on American AI models')",
+          "evidence_url": "https://en.wikipedia.org/wiki/Manus_(AI_agent)",
+          "date": "2025-12-31"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Tag CN-GG. Meta deal blocked by NDRC 27-Apr-2026; independent since 11-Aug-2026. Benchmark-led ~$75M Series B Apr-2025. 'Millions of users' (TechCrunch). Above $100M run-rate -> strategic-account flag.",
+      "sources": [
+        "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/",
+        "https://techcrunch.com/2025/12/29/meta-just-bought-manus-an-ai-startup-everyone-has-been-talking-about",
+        "https://en.wikipedia.org/wiki/Manus_(AI_agent)"
+      ]
+    },
+    {
+      "name": "Kling AI",
+      "country_ops": "SG",
+      "founder_origin": "CN",
+      "legal_hq": "SG (per Tracxn classification; unverified)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-07",
+        "stage": "D",
+        "amount_usd_m": 2800,
+        "lead_investors": []
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Tag CN-GG. Tracxn records $2.8B Series D (Jul-2026) and $2,980M (Oct-2026); possibly one round double-counted. Relationship to Kuaishou not verified this pass. Compute likely captive (HYPOTHESIS).",
+      "sources": [
+        "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/",
+        "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/"
+      ]
+    },
+    {
+      "name": "MiniMax",
+      "country_ops": "SG",
+      "founder_origin": "CN",
+      "legal_hq": "unverified (Tracxn counts in SEA AI)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": "undisclosed",
+        "amount_usd_m": 1200,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "Tag CN-GG. Tracxn 'AI infrastructure' $1.2B round; Singapore classification unverified.",
+      "sources": [
+        "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/"
+      ]
+    },
+    {
+      "name": "Supabase",
+      "country_ops": "SG",
+      "founder_origin": "NZ",
+      "legal_hq": "unverified (Tracxn lists Singapore)",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "D+",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-10",
+        "stage": "undisclosed",
+        "amount_usd_m": 150,
+        "lead_investors": []
+      },
+      "category": "ai-infra-tooling",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "AI-app backend; Tracxn lists HQ Singapore. Founder origin NZ/UK (A). Cloud not documented in this pass.",
+      "sources": [
+        "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/"
+      ]
+    },
+    {
+      "name": "Agnes AI",
+      "country_ops": "SG",
+      "founder_origin": "SG",
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": 10,
+      "last_round": {
+        "date": "2026-02",
+        "stage": "A",
+        "amount_usd_m": 10,
+        "lead_investors": [
+          "LOOK FORWARD VCC"
+        ]
+      },
+      "category": "consumer-chat-companion",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": 20,
+        "date": "2026-04",
+        "label": "FACT",
+        "source": "https://theaiinsider.tech/2026/04/13/singapores-own-ai-company-agnes-ai-expands-ai-infrastructure-platform-and-confirms-series-a-funding/"
+      },
+      "users": {
+        "value": null,
+        "unit": "MAU",
+        "date": "2026-04",
+        "source": "https://theaiinsider.tech/2026/04/13/singapores-own-ai-company-agnes-ai-expands-ai-infrastructure-platform-and-confirms-series-a-funding/"
+      },
+      "models_documented": [
+        {
+          "model": "Agnes-1.5-Pro / Agnes-1.5-Lite (proprietary)",
+          "evidence_url": "https://theaiinsider.tech/2026/04/13/singapores-own-ai-company-agnes-ai-expands-ai-infrastructure-platform-and-confirms-series-a-funding/",
+          "date": "2026-04-13"
+        }
+      ],
+      "cloud_documented": [],
+      "inference_intensity": "high",
+      "notes": "ARR 'approaching $20M' is company-claimed; 'millions of users', ecosystem 'nearly 10 million users worldwide'.",
+      "sources": [
+        "https://theaiinsider.tech/2026/04/13/singapores-own-ai-company-agnes-ai-expands-ai-infrastructure-platform-and-confirms-series-a-funding/"
+      ]
+    },
+    {
+      "name": "Dyna.AI",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": 2024,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-03",
+        "stage": "A",
+        "amount_usd_m": null,
+        "lead_investors": [
+          "Lion X Ventures"
+        ]
+      },
+      "category": "vertical-fintech",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": "customers",
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Eight-figure Series A; ADATA and an unnamed Korean FI participated; serves banks in Asia, Americas, Middle East.",
+      "sources": [
+        "https://dyna.ai/release/dyna-ai-series-a-raises-to-scale-agentic-ai/"
+      ]
+    },
+    {
+      "name": "Graas",
+      "country_ops": "SG",
+      "founder_origin": "SG",
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "B",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-08",
+        "stage": "B",
+        "amount_usd_m": 17,
+        "lead_investors": [
+          "LemmaTree"
+        ]
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Retail commerce AI; acquired Trustana. ai_native=false (AI-enabled commerce SaaS) is analyst judgement.",
+      "sources": [
+        "https://technode.global/?s=AI+startup+Singapore+Series"
+      ]
+    },
+    {
+      "name": "Ailytics",
+      "country_ops": "SG",
+      "founder_origin": "SG",
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-10",
+        "stage": "A",
+        "amount_usd_m": 7.4,
+        "lead_investors": [
+          "Tin Men Capital"
+        ]
+      },
+      "category": "vertical-other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Vision AI; SG Growth Capital and Safie participated.",
+      "sources": [
+        "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/",
+        "https://technode.global/?s=Singapore+AI+raises"
+      ]
+    },
+    {
+      "name": "Staera Semiconductor",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "pre-seed",
+      "total_funding_usd_m": 4.6,
+      "last_round": {
+        "date": "2026-11",
+        "stage": "pre-seed",
+        "amount_usd_m": 4.6,
+        "lead_investors": [
+          "Openspace Capital"
+        ]
+      },
+      "category": "ai-chips-hardware",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Optical links for AI chips; formerly New Silicon Corp.",
+      "sources": [
+        "https://technode.global/?s=Singapore+AI+raises"
+      ]
+    },
+    {
+      "name": "Akro",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "pre-seed",
+      "total_funding_usd_m": 0.7,
+      "last_round": {
+        "date": "2026-06",
+        "stage": "pre-seed",
+        "amount_usd_m": 0.7,
+        "lead_investors": [
+          "Amigos Ventures Capital"
+        ]
+      },
+      "category": "other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "",
+      "sources": [
+        "https://www.dealstreetasia.com/stories/se-asia-deals-30-june-487217"
+      ]
+    },
+    {
+      "name": "ChatAndBuild",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "agent-platform",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "Messaging-first proactive AI agents.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "CrediLinq AI",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-fintech",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "AI credit-as-a-service for SMEs on B2B platforms; stage not verified.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "DataMesh",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "Industrial digital twin / physical AI; stage not verified.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "E3A Healthcare",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "Multimodal AI + biosensors for maternal/neonatal monitoring.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Gamercury AI",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "AI-native 3D world engine.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Insavlo",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "Document-heavy enterprise workflow automation.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "NIKA",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "AI location analyst on map + satellite data.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Notewise",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "AI-native workspace / context layer.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Superbench AI",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "agent-platform",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "AI memory engine for B2C service SMEs on WhatsApp.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Synthium",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "ai-infra-tooling",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "Training data for embodied AI from simulated interactions.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Styls AI",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "AI OS for fashion enterprises.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "VertexFlow",
+      "country_ops": "SG",
+      "founder_origin": null,
+      "legal_hq": "SG",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "agent-platform",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "Commerce infrastructure connecting AI agents and merchants.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Majoo",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "B",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": "customers",
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "medium",
+      "notes": "Self-described 'AI-native business growth platform' for MSMEs; analyst tags AI-enabled (POS/SaaS heritage). Stage not verified.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Dash Electric",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [
+        {
+          "cloud": "Google Cloud (GfS Accelerator SEA 2026 cohort; credits up to $350K; production use not confirmed)",
+          "evidence_url": "https://startup.google.com/programs/accelerator/southeast-asia/",
+          "date": "2026-08-18"
+        }
+      ],
+      "inference_intensity": "low",
+      "notes": "AI workforce platform for frontline workers; stage not verified.",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/"
+      ]
+    },
+    {
+      "name": "Kata.ai",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "B",
+      "total_funding_usd_m": 20,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": "customers",
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Conversational AI; >$20M raised per low-quality source; customers reportedly Telkomsel, Unilever, BNI; GfS alumnus.",
+      "sources": [
+        "https://blog.google/intl/id-id/company-news/outreach-initiatives/google-cloud-luncurkan-koridor-inovasi-startup-ai-dari-asia-tenggara-ke-silicon-valley/",
+        "https://beststartup.asia/top-10-southeast-asia-ai-startups-2026/"
+      ]
+    },
+    {
+      "name": "Analitica",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": 200000
+      },
+      "users": {
+        "value": "customers",
+        "unit": "2026-06",
+        "date": "https://blog.google/intl/id-id/company-news/outreach-initiatives/google-cloud-luncurkan-koridor-inovasi-startup-ai-dari-asia-tenggara-ke-silicon-valley/",
+        "source": []
+      },
+      "models_documented": [],
+      "cloud_documented": "low",
+      "inference_intensity": "Adaptive AI tutor; >200,000 students helped (unit = students). GfS alumnus.",
+      "notes": [
+        "https://blog.google/intl/id-id/company-news/outreach-initiatives/google-cloud-luncurkan-koridor-inovasi-startup-ai-dari-asia-tenggara-ke-silicon-valley/"
+      ],
+      "sources": []
+    },
+    {
+      "name": "DayaTani",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-other",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "AI agronomy agent for farmers; GfS alumnus.",
+      "sources": [
+        "https://blog.google/intl/id-id/company-news/outreach-initiatives/google-cloud-luncurkan-koridor-inovasi-startup-ai-dari-asia-tenggara-ke-silicon-valley/"
+      ]
+    },
+    {
+      "name": "Nexmedis",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "vertical-health",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "AI diagnosis recommendation and consultation transcription; GfS alumnus.",
+      "sources": [
+        "https://blog.google/intl/id-id/company-news/outreach-initiatives/google-cloud-luncurkan-koridor-inovasi-startup-ai-dari-asia-tenggara-ke-silicon-valley/"
+      ]
+    },
+    {
+      "name": "Ringkas",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2025-05",
+        "stage": "pre-A",
+        "amount_usd_m": 5.1,
+        "lead_investors": [
+          "Flourish Ventures",
+          "Kadan Capital"
+        ]
+      },
+      "category": "vertical-fintech",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "AI-driven mortgage solutions; lead not explicit (participants listed).",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "SPUN",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": 1.8,
+      "last_round": {
+        "date": "2026-01",
+        "stage": "seed",
+        "amount_usd_m": 1.8,
+        "lead_investors": [
+          "Genesia Ventures"
+        ]
+      },
+      "category": "vertical-other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "AI-enabled visa infrastructure.",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "Sxored",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2025-07",
+        "stage": "undisclosed",
+        "amount_usd_m": null,
+        "lead_investors": [
+          "East Ventures"
+        ]
+      },
+      "category": "vertical-fintech",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "AI-powered credit analysis.",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "Elevarm",
+      "country_ops": "ID",
+      "founder_origin": "ID",
+      "legal_hq": "ID",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2025-03",
+        "stage": "pre-A",
+        "amount_usd_m": 4.25,
+        "lead_investors": [
+          "Intudo"
+        ]
+      },
+      "category": "vertical-other",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Agritech; flagged AI-related in TNGlobal listing.",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "FancyTech",
+      "country_ops": "ID",
+      "founder_origin": "CN",
+      "legal_hq": "unverified",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "B",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2025-04",
+        "stage": "B+",
+        "amount_usd_m": null,
+        "lead_investors": [
+          "GSR Ventures",
+          "Zhilin Capital"
+        ]
+      },
+      "category": "video-image-gen",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "Tag CN-GG. AI content generation; Jakarta dateline for B+ round.",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "respond.io",
+      "country_ops": "MY",
+      "founder_origin": "MY",
+      "legal_hq": "unverified",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "B",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2026-06",
+        "stage": "B",
+        "amount_usd_m": 62.5,
+        "lead_investors": [
+          "Camber Partners"
+        ]
+      },
+      "category": "enterprise-ai-isv",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "medium",
+      "notes": "AI-powered customer conversation platform; 'Malaysia-founded' per TNGlobal; Endeavor Catalyst participated. Likely >$10M ARR (HYPOTHESIS, not public).",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "name": "GreatAsic",
+      "country_ops": "MY",
+      "founder_origin": "MY",
+      "legal_hq": "MY",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": 6.9,
+      "last_round": {
+        "date": "2026-06",
+        "stage": "pre-A",
+        "amount_usd_m": 6.9,
+        "lead_investors": [
+          "Vertex Ventures SEA & India"
+        ]
+      },
+      "category": "ai-chips-hardware",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Custom AI chip design; Ehsan Kapital and Gobi participated.",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "name": "nanoSkunkWorkX",
+      "country_ops": "MY",
+      "founder_origin": "MY",
+      "legal_hq": "MY",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": 2,
+      "last_round": {
+        "date": "2026-09",
+        "stage": "seed",
+        "amount_usd_m": 2,
+        "lead_investors": [
+          "Tin Men Capital"
+        ]
+      },
+      "category": "ai-chips-hardware",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "AI chip packaging materials.",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "name": "Wise AI",
+      "country_ops": "MY",
+      "founder_origin": "MY",
+      "legal_hq": "MY",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "A",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": "2024",
+        "stage": "A",
+        "amount_usd_m": null,
+        "lead_investors": [
+          "MTDC",
+          "VT-SBI",
+          "Sunway iLabs Ventures"
+        ]
+      },
+      "category": "vertical-fintech",
+      "ai_native": false,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "eKYC/digital identity; eight-figure Series A (stale, 2024).",
+      "sources": [
+        "https://www.digitalnewsasia.com/startups/malaysian-startup-wise-ai-raises-8-figure-series-mtdc-vt-sbi-and-sunway-group"
+      ]
+    },
+    {
+      "name": "Mesolitica",
+      "country_ops": "MY",
+      "founder_origin": "MY",
+      "legal_hq": "MY",
+      "billing_entity_hint": null,
+      "founded": null,
+      "stage": "seed",
+      "total_funding_usd_m": null,
+      "last_round": {
+        "date": null,
+        "stage": null,
+        "amount_usd_m": null,
+        "lead_investors": []
+      },
+      "category": "model-builder",
+      "ai_native": true,
+      "arr_usd_m": {
+        "value": null,
+        "date": null,
+        "label": null,
+        "source": null
+      },
+      "users": {
+        "value": null,
+        "unit": null,
+        "date": null,
+        "source": null
+      },
+      "models_documented": [],
+      "cloud_documented": [],
+      "inference_intensity": "low",
+      "notes": "Malay LLM developer; logo listed among ILMU/YTL AI Labs partners (relationship undefined); funding not found.",
+      "sources": [
+        "https://www.ytlailabs.com/"
+      ]
+    }
+  ],
+  "vcs": [
+    {
+      "name": "Vertex Ventures SEA & India",
+      "type": "cvc",
+      "hq": "SG",
+      "regions": [
+        "SG",
+        "ID",
+        "MY",
+        "VN",
+        "TH",
+        "PH",
+        "IN"
+      ],
+      "stage_focus": "seed-B",
+      "ai_portfolio": [
+        "GreatAsic",
+        "FusionAP (co-lead)"
+      ],
+      "ai_deals_12m": {
+        "value": 2,
+        "label": "FACT",
+        "source": "https://technode.global/?s=Malaysia+AI+raises"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Temasek-backed (Vertex Holdings). $1.5B AUM per homepage. Also sole investor in Horizon Group (TH) Series A Nov-2026. No cloud tie found.",
+      "sources": [
+        "https://www.vertexventures.sg/",
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "name": "Openspace Capital (formerly Openspace Ventures)",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "SG",
+        "ID",
+        "TH",
+        "PH",
+        "VN"
+      ],
+      "stage_focus": "seed-growth",
+      "ai_portfolio": [
+        "Staera Semiconductor"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://technode.global/?s=Singapore+AI+raises"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "US$800M committed across 6 funds; OSV IV final close Nov-2024. Homepage names no AI thesis. No cloud tie found.",
+      "sources": [
+        "https://www.openspacecapital.com/"
+      ]
+    },
+    {
+      "name": "East Ventures",
+      "type": "regional",
+      "hq": "ID/SG",
+      "regions": [
+        "ID",
+        "SG",
+        "MY",
+        "VN",
+        "JP"
+      ],
+      "stage_focus": "seed-growth",
+      "ai_portfolio": [
+        "Sxored"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://technode.global/?s=Indonesia+AI+funding"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Published 'AI-first: Decoding Southeast Asia trends' white paper (2025). AI deal count incomplete. No cloud tie on homepage.",
+      "sources": [
+        "https://east.vc/",
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "Antler",
+      "type": "pre-seed-platform",
+      "hq": "SG",
+      "regions": [
+        "SG",
+        "ID",
+        "MY",
+        "VN",
+        "PH",
+        "TH",
+        "GLOBAL"
+      ],
+      "stage_focus": "pre-seed",
+      "ai_portfolio": [
+        "2025 Disrupt AI portfolio (14 startups)"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": "https://technode.global/2025/12/17/antler-backs-14-startups-with-early-commercial-traction/"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "$7.4M into SEA AI startups in H1-2025 (reported); 116 rounds in 2026 per e27 ranking (much outside SEA); showcased 28 Asian autonomous-AI startups Jun-2026.",
+      "sources": [
+        "https://technode.global/2025/12/17/antler-backs-14-startups-with-early-commercial-traction/",
+        "https://e27.co/who-is-still-writing-cheques-the-50-vcs-that-kept-southeast-asias-startups-funded-in-2026-20261123/"
+      ]
+    },
+    {
+      "name": "Tin Men Capital",
+      "type": "local",
+      "hq": "SG",
+      "regions": [
+        "SG",
+        "MY",
+        "SEA"
+      ],
+      "stage_focus": "seed-A",
+      "ai_portfolio": [
+        "Ailytics",
+        "nanoSkunkWorkX",
+        "Graas"
+      ],
+      "ai_deals_12m": {
+        "value": 3,
+        "label": "FACT",
+        "source": "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led Ailytics $7.4M Series A and nanoSkunkWorkX $2M seed; participated in Graas Series B.",
+      "sources": [
+        "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/",
+        "https://technode.global/?s=Malaysia+AI+raises",
+        "https://technode.global/?s=AI+startup+Singapore+Series"
+      ]
+    },
+    {
+      "name": "Kadan Capital",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "SEA"
+      ],
+      "stage_focus": "seed-A",
+      "ai_portfolio": [
+        "Ringkas"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://technode.global/?s=Indonesia+AI+funding"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "AI-native VC launched Sep-2024 (e27 listing via search).",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "Sitara Capital",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "SG",
+        "MY",
+        "AU"
+      ],
+      "stage_focus": "seed-A",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": "https://fundmomentum.vc/blog/sitara-capital-40m-first-close-100m-debut-fund-2026"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "New $100M vertical-AI/enterprise-software fund; $40M first close anchored by Prosus and Malaysia's Jelawang Capital; plans 10-15 investments.",
+      "sources": [
+        "https://fundmomentum.vc/blog/sitara-capital-40m-first-close-100m-debut-fund-2026"
+      ]
+    },
+    {
+      "name": "LemmaTree",
+      "type": "cvc",
+      "hq": "SG",
+      "regions": [
+        "SG",
+        "SEA"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [
+        "Graas"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://technode.global/?s=AI+startup+Singapore+Series"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Investment firm founded by Temasek; led Graas $17M Series B.",
+      "sources": [
+        "https://technode.global/?s=AI+startup+Singapore+Series"
+      ]
+    },
+    {
+      "name": "Lion X Ventures",
+      "type": "cvc",
+      "hq": "SG",
+      "regions": [
+        "SG"
+      ],
+      "stage_focus": "A",
+      "ai_portfolio": [
+        "Dyna.AI"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://dyna.ai/release/dyna-ai-series-a-raises-to-scale-agentic-ai/"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Advised by OCBC Bank's Mezzanine Capital Unit.",
+      "sources": [
+        "https://dyna.ai/release/dyna-ai-series-a-raises-to-scale-agentic-ai/"
+      ]
+    },
+    {
+      "name": "Genesia Ventures",
+      "type": "regional",
+      "hq": "JP",
+      "regions": [
+        "ID",
+        "VN",
+        "JP"
+      ],
+      "stage_focus": "seed",
+      "ai_portfolio": [
+        "SPUN"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://technode.global/?s=Indonesia+AI+funding"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led SPUN seed (Jan-2026).",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "Intudo Ventures",
+      "type": "local",
+      "hq": "ID",
+      "regions": [
+        "ID"
+      ],
+      "stage_focus": "seed-A",
+      "ai_portfolio": [
+        "Elevarm"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": "https://technode.global/?s=Indonesia+AI+funding"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Led Elevarm pre-A (Mar-2025, >12 months ago).",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "Alpha JWC Ventures",
+      "type": "regional",
+      "hq": "ID",
+      "regions": [
+        "ID",
+        "SG"
+      ],
+      "stage_focus": "seed-growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Only visible 2026 activity is non-AI (raised stake in Kopi Kenangan, Sep-2026). AI deals not verified.",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "name": "Golden Gate Ventures",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "SEA"
+      ],
+      "stage_focus": "seed-A",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Participated in 3cat (MY) Series A Sep-2026 (non-AI). AI deals not verified.",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "name": "Wavemaker Partners",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "SEA",
+        "US"
+      ],
+      "stage_focus": "seed-B",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "e27 listicle (via search) says its Growth Opportunities Fund targets AI-driven B2B at Series B; not verified on primary source.",
+      "sources": []
+    },
+    {
+      "name": "Jungle Ventures",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "SEA",
+        "IN"
+      ],
+      "stage_focus": "A-growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified in this pass (portfolio page not machine-readable).",
+      "sources": []
+    },
+    {
+      "name": "Monk's Hill Ventures",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "SEA"
+      ],
+      "stage_focus": "A",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Insignia Ventures Partners",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "SEA"
+      ],
+      "stage_focus": "seed-growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Homepage not machine-readable; not verified.",
+      "sources": []
+    },
+    {
+      "name": "AC Ventures",
+      "type": "regional",
+      "hq": "ID",
+      "regions": [
+        "ID"
+      ],
+      "stage_focus": "seed-B",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Homepage not machine-readable; 'ACV Capital' co-led Stryv (SG, non-AI) but identity with AC Ventures unconfirmed.",
+      "sources": []
+    },
+    {
+      "name": "Granite Asia (formerly GGV Asia)",
+      "type": "regional",
+      "hq": "SG",
+      "regions": [
+        "SEA",
+        "CN",
+        "IN"
+      ],
+      "stage_focus": "A-growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Peak XV (incl. Surge)",
+      "type": "global",
+      "hq": "IN/SG",
+      "regions": [
+        "SEA",
+        "IN"
+      ],
+      "stage_focus": "seed-growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified in this pass.",
+      "sources": []
+    },
+    {
+      "name": "B Capital",
+      "type": "global",
+      "hq": "US/SG",
+      "regions": [
+        "SEA",
+        "US",
+        "IN"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified in this pass.",
+      "sources": []
+    },
+    {
+      "name": "EDBI",
+      "type": "gov-fof",
+      "hq": "SG",
+      "regions": [
+        "SG",
+        "GLOBAL"
+      ],
+      "stage_focus": "growth",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified in this pass.",
+      "sources": []
+    },
+    {
+      "name": "SEEDS Capital / SG Growth Capital (Enterprise Singapore)",
+      "type": "gov-fof",
+      "hq": "SG",
+      "regions": [
+        "SG"
+      ],
+      "stage_focus": "seed-A",
+      "ai_portfolio": [
+        "Ailytics (SG Growth Capital participated)"
+      ],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "FACT",
+        "source": "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "SG Growth Capital participated in Ailytics Series A; its relationship to SEEDS Capital is not verified.",
+      "sources": [
+        "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/"
+      ]
+    },
+    {
+      "name": "Khazanah / Dana Impak / Jelawang Capital",
+      "type": "gov-fof",
+      "hq": "MY",
+      "regions": [
+        "MY"
+      ],
+      "stage_focus": "fund-of-funds",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Jelawang co-anchored Sitara Capital; Khazanah link to Jelawang not verified this pass.",
+      "sources": [
+        "https://fundmomentum.vc/blog/sitara-capital-40m-first-close-100m-debut-fund-2026"
+      ]
+    },
+    {
+      "name": "Cradle Fund",
+      "type": "gov-fof",
+      "hq": "MY",
+      "regions": [
+        "MY"
+      ],
+      "stage_focus": "pre-seed-seed",
+      "ai_portfolio": [],
+      "ai_deals_12m": {
+        "value": null,
+        "label": "ESTIMATE",
+        "source": null
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Not verified in this pass.",
+      "sources": []
+    },
+    {
+      "name": "Gobi Partners",
+      "type": "regional",
+      "hq": "MY/HK",
+      "regions": [
+        "MY",
+        "SEA",
+        "CN"
+      ],
+      "stage_focus": "seed-B",
+      "ai_portfolio": [
+        "GreatAsic (participant)"
+      ],
+      "ai_deals_12m": {
+        "value": 1,
+        "label": "FACT",
+        "source": "https://technode.global/?s=Malaysia+AI+raises"
+      },
+      "platform_team": null,
+      "cloud_ties": [],
+      "notes": "Participated in GreatAsic pre-A and PolicyStreet Series C (non-AI).",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    }
+  ],
+  "model_inputs": [
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "SG",
+      "value": {
+        "2024Q4": 500,
+        "2025Q1": 500,
+        "2025Q2": 500,
+        "2025Q3": 450,
+        "2025Q4": 450,
+        "2026Q1": 1150,
+        "2026Q2": 1150,
+        "2026Q3": null,
+        "2026Q4_to_date": 200,
+        "incl_cn_origin_megadeals": {
+          "2026Q3": ">=2800 (Kling AI Series D, Jul)",
+          "2026Q4_to_date": 3650
+        }
+      },
+      "low": {
+        "2024Q4": 400,
+        "2026Q1": 900,
+        "2026Q4_to_date": 160
+      },
+      "high": {
+        "2024Q4": 600,
+        "2026Q1": 1300,
+        "2026Q4_to_date": 700
+      },
+      "unit": "USD m per quarter, excl. CN-origin megadeals unless stated",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Q4-24..Q2-25: e-Conomy 2025 >$2.3B SEA AI funding over 12m to H1-25 x SG share 0.85-0.92 / 4. H2-25: Tracxn 2025 native-AI $2.0B SEA, H2 assumed half, x0.9 / 2. H1-26: e-Conomy 2026 80% x $3.2B = $2.56B x 0.9 / 2. Q3-26: ex-Kling not separable (Sep-26 SEA total all sectors only $208.6M). Q4-26 (Oct+Nov): Oct SG $3,659.7M incl. Kling $2,980M and Manus $500M (CN-origin) -> ~$180M ex-CN, + Nov SEA $27.1M. Definitions differ across trackers; quarterly split is interpolation.",
+      "sources": [
+        "https://blog.google/around-the-globe/google-asia/sea-economy-2025/",
+        "https://www.dealstreetasia.com/stories/se-asia-digital-economy-2035-498691",
+        "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/",
+        "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/",
+        "https://technode.global/2026/12/04/southeast-asia-startup-funding-drops-to-27-1m-in-november-2026-down-96-from-october/"
+      ]
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "ID",
+      "value": {
+        "2024Q4": null,
+        "2025Q1": 4.25,
+        "2025Q2": 5.1,
+        "2025Q3": null,
+        "2025Q4": null,
+        "2026Q1": 1.8,
+        "2026Q2": null,
+        "2026Q3": null,
+        "2026Q4_to_date": null
+      },
+      "low": 2,
+      "high": 8,
+      "unit": "USD m per quarter (Indonesia-domiciled AI-labelled rounds)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Values are documented disclosed floors from TNGlobal listings (Elevarm, Ringkas, SPUN; Sxored/FancyTech undisclosed). Low/high = estimated typical quarter incl. undisclosed rounds. Tracxn native-AI Indonesia total only $6M. Indonesian-founder startups with SG holdcos are counted in SG.",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding",
+        "https://www.eco-business.com/id/news/singapore-dominates-southeast-asia-ai-funding-as-investment-surges/"
+      ]
+    },
+    {
+      "param": "ai_funding_usd_m_by_quarter",
+      "region": "MY",
+      "value": {
+        "2024Q4": null,
+        "2025Q1": null,
+        "2025Q2": null,
+        "2025Q3": null,
+        "2025Q4": null,
+        "2026Q1": null,
+        "2026Q2": 69.4,
+        "2026Q3": 2.0,
+        "2026Q4_to_date": null
+      },
+      "low": 1,
+      "high": 70,
+      "unit": "USD m per quarter (AI-labelled rounds incl. AI hardware)",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Documented: respond.io $62.5M B + GreatAsic $6.9M (Q2-26); nanoSkunkWorkX $2M (Q3-26). respond.io HQ and AI-native status uncertain; ex-respond.io typical quarter ~$1-10M. Tracxn native-AI Malaysia $8M.",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises",
+        "https://www.eco-business.com/id/news/singapore-dominates-southeast-asia-ai-funding-as-investment-surges/"
+      ]
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "SG",
+      "value": {
+        "2024Q4": 20,
+        "2025Q1": 20,
+        "2025Q2": 20,
+        "2025Q3": 20,
+        "2025Q4": 20,
+        "2026Q1": 22,
+        "2026Q2": 22,
+        "2026Q3": 20,
+        "2026Q4_to_date": 8
+      },
+      "low": 9,
+      "high": 30,
+      "unit": "AI equity rounds per quarter",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Low = Tracxn native-AI only (41 SEA rounds 2025, 23 Jan-Jul 2026; SG ~87% of rounds) ~9/qtr. Central = SEA rounds per quarter (9M-25: 332/3 = ~110; 9M-26: 222/3 = 74) x SG deal share 0.67 x AI count share 0.25-0.45 (rising). Oct-26 SG rounds ~8 of 13.",
+      "sources": [
+        "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/",
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://technode.global/2026/11/04/southeast-asia-startup-funding-surges-to-3-68b-in-october-2026-up-1665-from-september/"
+      ]
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "ID",
+      "value": {
+        "2025Q1": 1,
+        "2025Q2": 2,
+        "2025Q3": 1,
+        "2025Q4": null,
+        "2026Q1": 1,
+        "2026Q2": null,
+        "2026Q3": null
+      },
+      "low": 1,
+      "high": 4,
+      "unit": "AI rounds per quarter",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Documented floor from TNGlobal listings page 1 only; true count likely 1-4 per quarter.",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "param": "ai_deals_count_by_quarter",
+      "region": "MY",
+      "value": {
+        "2026Q2": 2,
+        "2026Q3": 1
+      },
+      "low": 1,
+      "high": 3,
+      "unit": "AI rounds per quarter",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Documented floor from TNGlobal listings page 1 only.",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_seed",
+      "region": "SG",
+      "value": 70,
+      "low": 55,
+      "high": 90,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "SEA rounds over 24m ~775 (Q4-24 ~110 + 2025 ~443 + 9M-26 222, Tracxn) x SG deal share 0.67 x AI count share 0.30-0.45 -> ~155-235 AI rounds; x0.85 unique companies; split by Tracxn 9M-26 stage counts (seed/angel 41%, A 25%, B 11%, late 23% with late haircut for PE/infra).",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_A",
+      "region": "SG",
+      "value": 40,
+      "low": 30,
+      "high": 50,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "SEA rounds over 24m ~775 (Q4-24 ~110 + 2025 ~443 + 9M-26 222, Tracxn) x SG deal share 0.67 x AI count share 0.30-0.45 -> ~155-235 AI rounds; x0.85 unique companies; split by Tracxn 9M-26 stage counts (seed/angel 41%, A 25%, B 11%, late 23% with late haircut for PE/infra).",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_B",
+      "region": "SG",
+      "value": 15,
+      "low": 10,
+      "high": 22,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "SEA rounds over 24m ~775 (Q4-24 ~110 + 2025 ~443 + 9M-26 222, Tracxn) x SG deal share 0.67 x AI count share 0.30-0.45 -> ~155-235 AI rounds; x0.85 unique companies; split by Tracxn 9M-26 stage counts (seed/angel 41%, A 25%, B 11%, late 23% with late haircut for PE/infra).",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_Cplus",
+      "region": "SG",
+      "value": 10,
+      "low": 6,
+      "high": 15,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "SEA rounds over 24m ~775 (Q4-24 ~110 + 2025 ~443 + 9M-26 222, Tracxn) x SG deal share 0.67 x AI count share 0.30-0.45 -> ~155-235 AI rounds; x0.85 unique companies; split by Tracxn 9M-26 stage counts (seed/angel 41%, A 25%, B 11%, late 23% with late haircut for PE/infra).",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_seed",
+      "region": "ID",
+      "value": 8,
+      "low": 4,
+      "high": 15,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bottom-up from documented AI-labelled rounds (TNGlobal listings) scaled x2-3 for undisclosed/unlisted rounds; Indonesian/Malaysian-founder startups domiciled in SG excluded.",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_A",
+      "region": "ID",
+      "value": 3,
+      "low": 1,
+      "high": 6,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bottom-up from documented AI-labelled rounds (TNGlobal listings) scaled x2-3 for undisclosed/unlisted rounds; Indonesian/Malaysian-founder startups domiciled in SG excluded.",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_B",
+      "region": "ID",
+      "value": 1,
+      "low": 0,
+      "high": 2,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bottom-up from documented AI-labelled rounds (TNGlobal listings) scaled x2-3 for undisclosed/unlisted rounds; Indonesian/Malaysian-founder startups domiciled in SG excluded.",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_Cplus",
+      "region": "ID",
+      "value": 0,
+      "low": 0,
+      "high": 1,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bottom-up from documented AI-labelled rounds (TNGlobal listings) scaled x2-3 for undisclosed/unlisted rounds; Indonesian/Malaysian-founder startups domiciled in SG excluded.",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://technode.global/?s=Indonesia+AI+funding"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_seed",
+      "region": "MY",
+      "value": 6,
+      "low": 3,
+      "high": 12,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bottom-up from documented AI-labelled rounds (TNGlobal listings) scaled x2-3 for undisclosed/unlisted rounds; Indonesian/Malaysian-founder startups domiciled in SG excluded.",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_A",
+      "region": "MY",
+      "value": 3,
+      "low": 1,
+      "high": 5,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bottom-up from documented AI-labelled rounds (TNGlobal listings) scaled x2-3 for undisclosed/unlisted rounds; Indonesian/Malaysian-founder startups domiciled in SG excluded.",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_B",
+      "region": "MY",
+      "value": 1,
+      "low": 1,
+      "high": 2,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bottom-up from documented AI-labelled rounds (TNGlobal listings) scaled x2-3 for undisclosed/unlisted rounds; Indonesian/Malaysian-founder startups domiciled in SG excluded.",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "param": "ai_startups_funded_24m_Cplus",
+      "region": "MY",
+      "value": 0,
+      "low": 0,
+      "high": 1,
+      "unit": "count of AI startups funded Q4-24..Q4-26",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Bottom-up from documented AI-labelled rounds (TNGlobal listings) scaled x2-3 for undisclosed/unlisted rounds; Indonesian/Malaysian-founder startups domiciled in SG excluded.",
+      "sources": [
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/",
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "param": "ai_native_share",
+      "region": "SG",
+      "value": 0.65,
+      "low": 0.45,
+      "high": 0.85,
+      "unit": "share of funded AI startups that are AI-native",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Raw sample of 22 documented SG AI startups = 0.86 but biased upward by the AI-first GfS 2026 cohort (12 of the sample); discounted to 0.65. Context FACT: AI-core companies = 80% of SEA private funding value H1-26 (e-Conomy).",
+      "sources": [
+        "https://startup.google.com/programs/accelerator/southeast-asia/",
+        "https://www.dealstreetasia.com/stories/se-asia-digital-economy-2035-498691"
+      ]
+    },
+    {
+      "param": "ai_native_share",
+      "region": "ID",
+      "value": 0.45,
+      "low": 0.25,
+      "high": 0.65,
+      "unit": "share",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Raw sample of 11 documented ID AI-labelled startups = 0.64, biased by GfS alumni selection; discounted to 0.45.",
+      "sources": [
+        "https://technode.global/?s=Indonesia+AI+funding",
+        "https://blog.google/intl/id-id/company-news/outreach-initiatives/google-cloud-luncurkan-koridor-inovasi-startup-ai-dari-asia-tenggara-ke-silicon-valley/"
+      ]
+    },
+    {
+      "param": "ai_native_share",
+      "region": "MY",
+      "value": 0.2,
+      "low": 0.1,
+      "high": 0.4,
+      "unit": "share",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Sample of 5 documented MY startups; Malaysian AI funding skews to AI hardware (not AI-native apps).",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_1m",
+      "region": "SG",
+      "value": 60,
+      "low": 35,
+      "high": 100,
+      "unit": "count",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "ASSUMPTION that ~70-90% of SG AI startups at Series A or later (~55-70 over 24m, see funded_24m) exceed $1M ARR, plus a few revenue-generating pre-A companies. No public dataset.",
+      "sources": [
+        "https://www.crowdfundinsider.com/2026/08/297239-southeast-asia-ai-startup-funding-hits-4-1bn-in-2026/"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_10m",
+      "region": "SG",
+      "value": 10,
+      "low": 6,
+      "high": 20,
+      "unit": "count",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "FACT floor = 2 public (Manus $125M run-rate Dec-25; Agnes AI ~$20M claimed). Estimate ~40% of Series B+ AI startups (~25) plus CN-relocators.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manus_(AI_agent)",
+        "https://theaiinsider.tech/2026/04/13/singapores-own-ai-company-agnes-ai-expands-ai-infrastructure-platform-and-confirms-series-a-funding/"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_1m",
+      "region": "ID",
+      "value": 8,
+      "low": 4,
+      "high": 15,
+      "unit": "count",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "Series A+ AI/AI-enabled SaaS in ID (e.g., Kata.ai, Majoo) — no public ARR; ASSUMPTION-driven.",
+      "sources": [
+        "https://blog.google/intl/id-id/company-news/outreach-initiatives/google-cloud-luncurkan-koridor-inovasi-startup-ai-dari-asia-tenggara-ke-silicon-valley/"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_10m",
+      "region": "ID",
+      "value": 1,
+      "low": 0,
+      "high": 3,
+      "unit": "count",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "No public ARR data; at most a few AI-enabled SaaS players.",
+      "sources": []
+    },
+    {
+      "param": "ai_startups_arr_gt_1m",
+      "region": "MY",
+      "value": 5,
+      "low": 2,
+      "high": 10,
+      "unit": "count",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "respond.io plus a few AI-enabled SaaS; no public ARR data.",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "param": "ai_startups_arr_gt_10m",
+      "region": "MY",
+      "value": 1,
+      "low": 0,
+      "high": 2,
+      "unit": "count",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "HYPOTHESIS: respond.io likely >$10M ARR given $62.5M Series B; not public.",
+      "sources": [
+        "https://technode.global/?s=Malaysia+AI+raises"
+      ]
+    },
+    {
+      "param": "sg_billing_share_of_sea_startup_spend",
+      "region": "SG",
+      "value": 0.65,
+      "low": 0.5,
+      "high": 0.8,
+      "unit": "share of SEA startup AI cloud spend billed to SG entities",
+      "label": "ESTIMATE",
+      "confidence": "low",
+      "method": "(1) SG share of SEA AI startups by count ~73% (495/~680, e-Conomy 2025); (2) SG share of SEA startup funding by value 90-92% (Tracxn 9M-26; Kickstart/DSA H1-26) and by deals ~67%; (3) weight to value since inference spend scales with company size; (4) discount 15-25 pts for local OpCo billing in ID/VN/TH (VAT/WHT on imported services, local-currency billing, GR 71 public-scope, OJK) — HYPOTHESIS; (5) exclude CN-origin megadeal companies with captive compute (Kling, MiniMax). For Indonesia-operating startups alone: 40-60% (HYPOTHESIS).",
+      "sources": [
+        "https://blog.google/around-the-globe/google-asia/sea-economy-2025/",
+        "https://www.scmp.com/week-asia/economics/article/3332375/singapore-based-ai-start-ups-draw-most-funding-southeast-asia-report",
+        "https://www.eco-business.com/id/news/singapore-dominates-southeast-asia-ai-funding-as-investment-surges/",
+        "https://hyphenpartners.substack.com/p/ep-205-southeast-asias-tech-funding",
+        "https://e27.co/sea-startup-funding-jumps-to-us7-25b-but-most-founders-are-still-waiting-20260924/"
+      ]
+    },
+    {
+      "param": "cloud_share_signal_startups",
+      "region": "SG",
+      "value": {
+        "aws": null,
+        "google": null,
+        "azure": null,
+        "alibaba": null,
+        "local_sovereign": null
+      },
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "No public cloud market-share data for SG startups. Signals: AWS 3-AZ regions in SG/ID/MY/TH; Google SG is the only SEA region with A3/A4 GPUs and in-region Gemini/MaaS; no SEA TPU zone; Anthropic (Oct-26), OpenAI (2024), Mistral (Nov-26) offices in SG sell direct; SEA-LION v5 flagship moved to Qwen (Alibaba). HYPOTHESIS: AWS default incumbent; Google wins on Gemini quality + credits (GfS cohort 19 SG startups).",
+      "sources": [
+        "https://docs.cloud.google.com/compute/docs/regions-zones",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+        "https://docs.cloud.google.com/tpu/docs/regions-zones",
+        "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html"
+      ]
+    },
+    {
+      "param": "cloud_share_signal_startups",
+      "region": "ID",
+      "value": {
+        "aws": null,
+        "google": null,
+        "azure": null,
+        "alibaba": null,
+        "local_sovereign": null
+      },
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "No public share data. Signals: Google Jakarta has G4 GPUs only, no in-region Gemini, no TPU; AWS Jakarta 3 AZ; Azure Indonesia Central since May-25; Indosat/Lintasarta sovereign GPU cloud on NVIDIA Nemotron. HYPOTHESIS: residency-bound AI workloads go to Lintasarta/AWS/Azure or route to SG.",
+      "sources": [
+        "https://docs.cloud.google.com/compute/docs/regions-zones",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+        "https://docs.cloud.google.com/tpu/docs/regions-zones",
+        "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html"
+      ]
+    },
+    {
+      "param": "cloud_share_signal_startups",
+      "region": "MY",
+      "value": {
+        "aws": null,
+        "google": null,
+        "azure": null,
+        "alibaba": null,
+        "local_sovereign": null
+      },
+      "low": null,
+      "high": null,
+      "unit": "share",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "No public share data. Signals: AWS Malaysia and Azure Malaysia West live; Google has no Malaysia region (Dec-26); YTL AI Cloud hosts ILMU with NVIDIA. HYPOTHESIS: Google structurally disadvantaged for in-country AI workloads until region launch.",
+      "sources": [
+        "https://docs.cloud.google.com/compute/docs/regions-zones",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+        "https://docs.cloud.google.com/tpu/docs/regions-zones",
+        "https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "ID",
+      "value": 0.22,
+      "low": 0.1,
+      "high": 0.25,
+      "unit": "ratio of local AI WTP to US (US=1.0)",
+      "label": "ESTIMATE",
+      "confidence": "medium",
+      "method": "Consumer price-point method: ChatGPT Go and Google AI Plus at Rp75,000 (~$4.50) vs US Plus $20 = 0.225 (FACT inputs). Low bound = e-Conomy 2026 SEA AI usage per capita ~10% of US. Note ChatGPT Plus is sold at ~parity (Rp349,000 incl. VAT, secondary). B2B API list prices are global (index 1.0 on unit price) — ASSUMPTION; WTP gap shows up as volume, not price.",
+      "sources": [
+        "https://techcrunch.com/2025/09/22/after-india-openai-launches-its-affordable-chatgpt-go-plan-in-indonesia/",
+        "https://techcrunch.com/2025/10/09/openais-affordable-chatgpt-go-plan-expands-to-16-new-countries-in-asia",
+        "https://www.dealstreetasia.com/stories/se-asia-digital-economy-2035-498691"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "MY",
+      "value": 0.25,
+      "low": 0.15,
+      "high": 0.35,
+      "unit": "ratio",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "ChatGPT Go available in MY with local-currency billing (no price verified). Assumed between ID and SG given income levels; enterprise workloads 45-60% of AI usage in SG+MY.",
+      "sources": [
+        "https://techcrunch.com/2025/10/09/openais-affordable-chatgpt-go-plan-expands-to-16-new-countries-in-asia",
+        "https://www.dealstreetasia.com/stories/se-asia-digital-economy-2035-498691"
+      ]
+    },
+    {
+      "param": "wtp_index_vs_us",
+      "region": "SG",
+      "value": 0.9,
+      "low": 0.75,
+      "high": 1.0,
+      "unit": "ratio",
+      "label": "ASSUMPTION",
+      "confidence": "low",
+      "method": "High-income market; 70% of working population uses GenAI; no discounted tier evidence for SG found. Assumed near-parity.",
+      "sources": [
+        "https://www.dealstreetasia.com/stories/se-asia-digital-economy-2035-498691"
+      ]
+    },
+    {
+      "param": "digital_native_threshold",
+      "region": "SG",
+      "value": {
+        "rule": "Strategic/digital-native account (not 'startup') if ANY: listed; majority-owned by a listed or strategic group; trailing revenue or ARR >= US$100M; last private valuation >= US$1.5B and founded before 2020.",
+        "above_threshold": [
+          "Grab (listed)",
+          "Sea/Shopee (listed)",
+          "Lazada (Alibaba-owned)",
+          "Carousell (valuation/revenue; verify)",
+          "Ninja Van (revenue; verify)",
+          "Xendit (valuation; verify)",
+          "Manus (run-rate $125M; CN-GG)",
+          "Kling AI (CN-GG; captive)",
+          "MiniMax (CN-GG; verify)"
+        ]
+      },
+      "low": null,
+      "high": null,
+      "unit": "rule",
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "method": "Proposed defensible line: objective, auditable from filings and funding databases; AI-native companies cross it via the ARR test (e.g., Manus). Company statuses from public knowledge unless cited; marked 'verify' where not re-checked in this pass.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manus_(AI_agent)"
+      ]
+    },
+    {
+      "param": "digital_native_threshold",
+      "region": "ID",
+      "value": {
+        "rule": "Strategic/digital-native account (not 'startup') if ANY: listed; majority-owned by a listed or strategic group; trailing revenue or ARR >= US$100M; last private valuation >= US$1.5B and founded before 2020.",
+        "above_threshold": [
+          "GoTo (listed)",
+          "Bukalapak (listed)",
+          "Blibli (listed)",
+          "Tokopedia (ByteDance/GoTo-controlled)",
+          "Traveloka (revenue; verify)",
+          "Kredivo/FinAccel (verify)",
+          "Akulaku (verify)",
+          "Ajaib (valuation; verify)"
+        ]
+      },
+      "low": null,
+      "high": null,
+      "unit": "rule",
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "method": "Proposed defensible line: objective, auditable from filings and funding databases; AI-native companies cross it via the ARR test (e.g., Manus). Company statuses from public knowledge unless cited; marked 'verify' where not re-checked in this pass.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manus_(AI_agent)"
+      ]
+    },
+    {
+      "param": "digital_native_threshold",
+      "region": "MY",
+      "value": {
+        "rule": "Strategic/digital-native account (not 'startup') if ANY: listed; majority-owned by a listed or strategic group; trailing revenue or ARR >= US$100M; last private valuation >= US$1.5B and founded before 2020.",
+        "above_threshold": [
+          "Carsome (valuation/revenue; verify)",
+          "Grab/Sea/Lazada MY operations (parent accounts)"
+        ]
+      },
+      "low": null,
+      "high": null,
+      "unit": "rule",
+      "label": "ASSUMPTION",
+      "confidence": "medium",
+      "method": "Proposed defensible line: objective, auditable from filings and funding databases; AI-native companies cross it via the ARR test (e.g., Manus). Company statuses from public knowledge unless cited; marked 'verify' where not re-checked in this pass.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manus_(AI_agent)"
+      ]
+    }
+  ],
+  "gaps": [
+    "No quarterly AI funding by country from DealStreetAsia DATA VANTAGE, Cento Ventures or Enterprise Singapore; e27, SCMP, Malay Mail, TechRepublic returned 403/bot checks (not bypassed).",
+    "Cento Ventures SEA tech investment report and Antler SEA report not retrieved; Antler figures are secondary.",
+    "No SG/ID/MY startup in this set publicly documents production use of Gemini/Vertex, AWS Bedrock or Azure OpenAI; models_documented/cloud_documented mostly empty by design.",
+    "17 of 26 VCs: AI deals in last 12m and cloud ties unverified (portfolio pages client-rendered). No VC shows a public cloud/model-vendor partnership.",
+    "Kling AI and MiniMax Singapore domicile and whether Kling's Jul-26 $2.8B and Oct-26 $2.98B are one round; Supabase HQ classification.",
+    "Indonesia: Perpres AI signature status, DPA establishment, OJK AI guidance; GR 71/2019 not re-verified.",
+    "Malaysia: BNM RMiT AI provisions, reported Feb-2026 freeze on non-AI data-centre approvals (secondary only), AWS/Google Malaysia investment amounts not re-verified; Malaysia startup list (5) below 8-15 target.",
+    "Developer counts for Singapore and Malaysia (Octoverse 2026 lists only top-10 countries).",
+    "No price-elasticity studies for AI in SEA; WTP indices are price-point proxies.",
+    "Google Singapore 'AI centre of excellence' and named Google startup customers in SG/ID/MY not found in this pass."
+  ]
+}
