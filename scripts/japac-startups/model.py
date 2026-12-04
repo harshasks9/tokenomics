@@ -251,7 +251,9 @@ def legal_keep(v, l: dict, ctrl: dict, s: str) -> dict:
     for PRC-headquartered companies needs a BIS licence (EAR 744.24) and is not counted until one exists.
     L1 removes PRC-controlled companies; L2 removes trust-and-safety-restricted verticals; L3 removes first-party Gemini (a)
     for Hong Kong (downside if Google legal does not confirm Agent Platform availability). The existing book (C1) is
-    actual revenue, so L0 does not apply to it."""
+    actual revenue, so L0 does not apply to it. Simplifications [COUNSEL]: the (c) cut applies to every PRC-controlled
+    company regardless of the 12M aggregate-TPP licence threshold, and it is keyed to PRC control rather than to where
+    the company or its ultimate parent is headquartered; Hong Kong-headquartered companies keep (c)."""
     one = {c: 1.0 for c in COMP}
     if l["layer"] != "gcr":
         return one
@@ -276,7 +278,8 @@ def legal_keep(v, l: dict, ctrl: dict, s: str) -> dict:
     k = {}
     for c in COMP:
         isb = 1.0 if c == "b" else 0.0
-        base = (1 - prc) * (1 - (1.0 if hk else 0.0) * l0 * isb) + prc * (1 - L1) * (1 - l0 * isb)
+        isc = 1.0 if c == "c" else 0.0  # PRC-controlled share: no (b), and no (c) until a BIS licence exists
+        base = (1 - prc) * (1 - (1.0 if hk else 0.0) * l0 * isb) + prc * (1 - L1) * (1 - l0 * (isb + isc))
         k[c] = base * (1 - ts * L2) * (1 - (l3a if c == "a" else 0.0))
     return k
 

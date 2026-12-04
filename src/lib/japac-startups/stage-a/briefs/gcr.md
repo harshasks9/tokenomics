@@ -8,8 +8,8 @@ Scope: GCR (Greater China region) here means Hong Kong (HK; Macau where noted), 
 
 - **Taiwan is open; Hong Kong and PRC-controlled firms are partly closed.** Taiwan can buy all four components [FACT·H] [1][2][3]. Hong Kong can probably buy Gemini only through Agent Platform (formerly Vertex AI) [ESTIMATE·M] [1][4][5][2] and cannot buy Claude [FACT·H] [3]. PRC-controlled firms abroad cannot buy Claude, and large accelerator footprints need a US export licence [FACT·H] [3][6].
 - **The sellable pool is small:** about $570M a year ($250M–1.2B) of all-provider AI spend at the 2026 run rate, and about $300M ($120–650M) without PRC-controlled firms and trust-and-safety (T&S) verticals [ESTIMATE·L] [7].
-- **GCR adds $31M / $89M / $296M** to the JAPAC exit-FY2029 run rate (conservative / base / aggressive), or $19M / $57M / $198M with all constraints on. It cannot carry the $2B [ESTIMATE·L] [8].
-- **The biggest Chinese-founded spenders bill from the US.** Genspark, Plaud and HeyGen count only under founder-origin attribution, which adds $28M to GCR in the base case [ESTIMATE·L] [8].
+- **GCR adds $31M / $87M / $287M** to the JAPAC exit-FY2029 run rate (conservative / base / aggressive), or $19M / $57M / $198M with all constraints on. It cannot carry the $2B [ESTIMATE·L] [8].
+- **The biggest Chinese-founded spenders bill from the US.** Genspark, Plaud and HeyGen count only under founder-origin attribution, which adds $26M to GCR in the base case [ESTIMATE·L] [8].
 - **Two things unlock the layer:** Google's written confirmation that HK customers may buy Gemini on Agent Platform, and counsel's answers on the new US remote-access rule before its licence deadline (~2027-02-17) [RECOMMENDATION].
 
 ## Part 1 — What Google can sell, to whom (legal, policy, product verification)
@@ -174,24 +174,24 @@ Research method [ESTIMATE·L] [7]: all-provider AI spend at the 2026 run rate. T
 - TW's single T1 slot is Appier [ESTIMATE·L] [7], which is Japan-listed [FACT·H] [41] and out of scope. Dropping it removes about $25M from TW [ESTIMATE·L].
 - The research's FY2029 illustration (pool grows 3–5×, Google takes 20–35%) gives $180–525M at L2 and $340M–1.0B at L0 [ASSUMPTION·L] [7]. It counts GCR spend wherever billed, so it is broader than the model [ESTIMATE·M].
 
-Model result: exit-FY2029 run rate, US$M, billing-country attribution [ESTIMATE·L] [8]. Model layers [61]: L0 is always on (no partner models for HK or PRC-controlled customers; no accelerators for PRC-controlled named accounts). L1 and L2 match the research. L3 drops only first-party Gemini (a) for HK, narrower than the research's L3.
+Model result: exit-FY2029 run rate, US$M, billing-country attribution [ESTIMATE·L] [8]. Model layers [61]: L0 is always on (no partner models for HK or PRC-controlled customers; no accelerators for PRC-controlled companies, named or in the unnamed allowance, regardless of the 12M TPP threshold [COUNSEL]). L1 and L2 match the research. L3 drops only first-party Gemini (a) for HK, narrower than the research's L3.
 
 | | Cons | Base | Aggr |
 |---|---|---|---|
-| HK | 10.3 | 25.2 | 71.3 |
-| TW | 14.0 | 37.5 | 125.9 |
-| CN-GG | 7.0 | 26.2 | 98.8 |
-| **GCR contribution, default (with minus without GCR)** | **31.2** | **89.0** | **296.1** |
-| JAPAC total with GCR | 354.9 | 909.9 | 2,647.2 |
+| HK | 10.3 | 24.9 | 68.3 |
+| TW | 14.0 | 37.4 | 125.6 |
+| CN-GG | 6.6 | 24.5 | 92.8 |
+| **GCR contribution, default (with minus without GCR)** | **30.8** | **86.8** | **286.6** |
+| JAPAC total with GCR | 354.5 | 907.7 | 2,637.7 |
 | JAPAC total without GCR | 323.7 | 820.9 | 2,351.1 |
 | JAPAC total, all constraints (L0–L3) | 342.8 | 877.7 | 2,549.5 |
-| GCR, all constraints (HK / TW / CN-GG) | 19.1 (3.2 / 12.6 / 3.3) | 56.8 (7.5 / 33.9 / 15.4) | 198.4 (18.7 / 114.1 / 65.6) |
-| GCR, founder-origin attribution | 37.8 | 117.0 | 400.5 |
-| Founder-origin delta vs default (of which CN-GG) | +6.5 (+6.5) | +28.1 (+26.2) | +104.5 (+83.7) |
+| GCR, all constraints (HK / TW / CN-GG) | 19.1 (3.2 / 12.6 / 3.3) | 56.8 (7.5 / 33.9 / 15.4) | 198.3 (18.7 / 114.1 / 65.6) |
+| GCR, founder-origin attribution | 36.8 | 112.9 | 386.3 |
+| Founder-origin delta vs default (of which CN-GG) | +6.0 (+5.9) | +26.1 (+24.4) | +99.7 (+79.6) |
 
-Regions may not sum to the contribution row because of rounding. The FY2026 exit values (HK 6.0, TW 8.0, CN-GG 2.0) are placeholder shares of the $200M base, not Google data [ASSUMPTION·L] [8][33]. In the base case, about 64% of GCR's FY2029 figure comes from that placeholder existing book and its growth [ESTIMATE·M, model line detail] [61].
+Regions may not sum to the contribution row because of rounding. The FY2026 exit values (HK 6.0, TW 8.0, CN-GG 2.0) are placeholder shares of the $200M base, not Google data [ASSUMPTION·L] [8][33]. In the base case, about 65% of GCR's FY2029 figure comes from that placeholder existing book and its growth [ESTIMATE·M, model line detail] [61].
 
-GCR alone cannot carry the $2B: in the base case it adds $89M at exit FY2029, about 8% of the $1,179M gap the rest of JAPAC leaves, and only $57M with all constraints on [ESTIMATE·L] [8]. The aggressive case adds $296M, and it clears $2B even without GCR ($2,351M) [ESTIMATE·L] [8]. The reasons are structural: the legally sellable pool is about $570M across all providers today, over half of GCR's upside sits with PRC-controlled firms that cannot buy Claude and need a licence for large compute, and the biggest Chinese-founded spenders bill from the US, so they count only under founder-origin attribution [ESTIMATE·L] [7][8].
+GCR alone cannot carry the $2B: in the base case it adds $87M at exit FY2029, about 7% of the $1,179M gap the rest of JAPAC leaves, and only $57M with all constraints on [ESTIMATE·L] [8]. The aggressive case adds $287M, and it clears $2B even without GCR ($2,351M) [ESTIMATE·L] [8]. The reasons are structural: the legally sellable pool is about $570M across all providers today, over half of GCR's upside sits with PRC-controlled firms that cannot buy Claude and need a licence for large compute, and the biggest Chinese-founded spenders bill from the US, so they count only under founder-origin attribution [ESTIMATE·L] [7][8].
 
 ## Thin data and gaps
 

@@ -77,7 +77,7 @@ Google's durable revenue therefore lies in:
 
 ### 6. What follows for the model and the strategy
 
-- **Retention matters most.** Accounts Google already has produce $709M of the $910M base FY2029 book. Net revenue retention matters more than new logos [ESTIMATE·L, model].
+- **Retention matters most.** Accounts Google already has produce $709M of the $908M base FY2029 book. Net revenue retention matters more than new logos [ESTIMATE·L, model].
 - **Win the cost-of-goods decision.** New-logo value comes from the roughly 9 customers that reach $10M+ a year. Winning the Series A–B cost-of-goods decision is worth more than winning the seed credit decision.
 - **Measure consumption.** Track dollars per account at months 12 and 24, share of wallet and net revenue retention. Events, credits issued and startups onboarded count only where they are shown to lead to these.
 

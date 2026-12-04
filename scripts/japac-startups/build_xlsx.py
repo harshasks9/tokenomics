@@ -438,7 +438,8 @@ def calc(wb, Pm, si, nlast):
         out = []
         for comp in "abcd":
             isb = 1 if comp == "b" else 0
-            base = f"((1-{prc})*(1-{hk}*{l0}*{isb})+{prc}*(1-CTL_L1)*(1-{l0}*{isb}))"
+            isc = 1 if comp == "c" else 0
+            base = f"((1-{prc})*(1-{hk}*{l0}*{isb})+{prc}*(1-CTL_L1)*(1-{l0}*{isb + isc}))"
             out.append(f"{base}*(1-{ts}*CTL_L2)" + (f"*(1-{l3a})" if comp == "a" else ""))
         return out
 
