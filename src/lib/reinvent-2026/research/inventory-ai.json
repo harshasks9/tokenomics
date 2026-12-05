@@ -1,0 +1,3461 @@
+{
+  "agent": "inventory-ai",
+  "as_of": "2026-12-05",
+  "scope": "AWS re:Invent 2026 (Las Vegas, 30 Nov - 4 Dec 2026) and pre:Invent (approx. 15-29 Nov 2026) announcements in generative AI, models, Bedrock, agents, coding/SDLC, knowledge work, contact center, ML platform, AI marketplace/partners. Compute, chips, storage, databases, analytics, networking and general security are covered by a sibling agent and appear here only when agent-specific.",
+  "event": {
+    "name": "AWS re:Invent 2026",
+    "location": "Las Vegas",
+    "dates": "2026-11-30 to 2026-12-04",
+    "keynotes": [
+      {
+        "date": "2026-11-30",
+        "name": "Developer Keynote",
+        "speakers": "Marc Brooker, Neha Rungta, Eric Johnson, Martin Beeby"
+      },
+      {
+        "date": "2026-12-01",
+        "name": "CEO Keynote",
+        "speakers": "Matt Garman; Peter DeSantis (Ergo, silicon); guests Sam Altman (OpenAI), Tony Xu (DoorDash), Hannes Muehleisen (DuckDB), Allianz, NATO"
+      },
+      {
+        "date": "2026-12-02",
+        "name": "Data & AI Keynote",
+        "speakers": "Swami Sivasubramanian; Andy Warfield; guests Delta Air Lines, Cox Automotive (Marianne Johnson)"
+      },
+      {
+        "date": "2026-12-02",
+        "name": "Partner Keynote",
+        "speakers": "Ruba Borno, Matt Garman, Matt Yanchyshyn; guests Presidio, Marriott"
+      },
+      {
+        "date": "2026-12-03",
+        "name": "Technical Innovations Keynote",
+        "speakers": "Matt Wood, Amy Herzog, Colm MacCarthaigh, Ron Diamant; guest Oliver Cameron (Odyssey)"
+      }
+    ],
+    "note": "No Werner Vogels keynote in 2026; DeSantis presented inside the CEO keynote rather than a separate Monday Night Live (per secondary tracker)."
+  },
+  "summary_counts": {
+    "announcements": 65,
+    "by_status": {
+      "GA": 21,
+      "PRIVATE-PREVIEW": 7,
+      "PUBLIC-PREVIEW": 25,
+      "ANNOUNCED-UNDATED": 4,
+      "UNKNOWN": 5,
+      "ANNOUNCED-DATED": 3
+    },
+    "by_novelty": {
+      "NET-NEW": 29,
+      "INCREMENTAL": 33,
+      "REBRAND-REPACKAGE": 3
+    },
+    "by_materiality": {
+      "high": 10,
+      "medium": 34,
+      "low": 21
+    },
+    "by_area": {
+      "models": 7,
+      "coding": 10,
+      "partners": 5,
+      "bedrock": 6,
+      "agents": 14,
+      "marketplace": 2,
+      "observability": 2,
+      "security": 3,
+      "data-analytics": 1,
+      "knowledge-work": 7,
+      "devtools": 3,
+      "contact-center": 2,
+      "ml-platform": 2,
+      "physical-ai": 1
+    }
+  },
+  "announcements": [
+    {
+      "id": "RI-AI-001",
+      "date": "2026-12-01",
+      "title": "Amazon Ergo-1.0 open-weight agentic reasoning model on Amazon Bedrock",
+      "service": "Amazon Bedrock / Amazon Ergo",
+      "area": "models",
+      "where": "keynote-garman",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Bedrock: US Geo cross-Region inference (us.amazon.ergo-1.0; US geo destination us-east-2 only) and Global cross-Region inference from ~30 source Regions; NO in-Region inference and NO EU/APAC geo profile.",
+      "pricing": "Global CRIS: $1.00 / 1M input, $3.00 / 1M output, $0.03 cache read, $1.25 cache write (30-min TTL). US CRIS: +10% ($1.10 / $3.30). Standard, Flex and Batch tiers at the same rate (no batch discount).",
+      "aws_claims": [
+        "Over 400 output tokens/s on Bedrock, served on Trainium3 (AWS-CLAIM)",
+        "50% faster and ~10% lower cost per task than Kimi K3.1 Pro on AWS's internal AI SWE benchmark (14.3 min / $1.41 vs 21.7 min / $1.58) (AWS-CLAIM)",
+        "3.5x faster at one-tenth the cost per task of Claude Opus 5.5 (DeSantis on stage) (AWS-CLAIM)",
+        "#1 among U.S. open-weights models on all seven coding benchmarks reported; DeepSWE 74.2 (2nd among open models behind Kimi K3.1 Pro 77.9) (AWS-CLAIM)",
+        "Ergo trails closed frontier models: FMR-Bench AI SWE 65.4 vs Opus 5.5 85.3 and GPT-6 Astra 80.8; DeSantis said it is not as powerful as leading closed models (AWS's own disclosure)"
+      ],
+      "independent_evidence": [
+        "Constellation Research: performance claims come from AWS internal 'holdback' evals; watch independent benchmarks; AWS must prove release cadence after Nova lag (2026-12-01)",
+        "TechCrunch: strongest claims depend on Amazon silicon; self-hosting ease unclear; Amazon engineers still use Claude for some tasks (2026-12-01)",
+        "Hugging Face card marks some scores (AutomationBench-AA, Briefcase-AA, some FrontierSWE/Terminal-Bench Science) as independently run public-leaderboard results",
+        "Discrepancy: Bedrock card says knowledge cutoff May 2026; Hugging Face card says June 2026",
+        "Bedrock card lifecycle: 'at least 45-day EOL notice' - weaker than Bedrock's general 12-month minimum for third-party models"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemma open-weight family (Vertex AI Model Garden); Gemini 2.x/3.x proprietary",
+        "status": "UNKNOWN",
+        "note": "Google's open-weight line is much smaller than a 1.1T MoE; no Google open-weight frontier-scale coding model known. Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "First credible Amazon first-party model since the Nova reset; priced at $1/$3 to undercut closed frontier models for agentic coding and positioned as a U.S. alternative to Chinese open-weight leaders, with Trainium co-design as the cost lever.",
+      "sources": [
+        {
+          "title": "Introducing Amazon Ergo (About Amazon / Amazon Frontier Model Research)",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Introducing Amazon Ergo (About Amazon, markdown edition)",
+          "url": "https://www.aboutamazon.com/md/amazon-ergo",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Amazon Ergo-1.0 model card (Amazon Bedrock User Guide)",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Amazon-FMR/Ergo model card (Hugging Face)",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Amazon releases its first open-weight model, Ergo (TechCrunch, Julie Bort)",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS enters the open model game with launch of Ergo (Constellation Research, Larry Dignan)",
+          "url": "https://www.constellationr.com/insights/news/aws-enters-open-model-game-launch-ergo",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks (ITPro, Ross Kelly)",
+          "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Document history for the Amazon Bedrock User Guide",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+          "date": "2026-12-01"
+        }
+      ],
+      "availability": {
+        "technical": "API live on bedrock-runtime (Responses, Chat Completions, Converse, InvokeModel); supports prompt caching, tool use, server-side web search, structured outputs, Guardrails, batch; not supported: Knowledge Bases, intelligent prompt routing, CountTokens, watermarking.",
+        "commercial": "Public per-token pricing; US/Global CRIS only (no EU residency option); quotas default via Service Quotas.",
+        "production_readiness": "No named external production customer; lifecycle 'Active' with 45-day EOL notice; ZDR + Zero Operator Access claimed."
+      }
+    },
+    {
+      "id": "RI-AI-002",
+      "date": "2026-12-01",
+      "title": "Ergo open weights released on Hugging Face (Amazon Ergo Open-Weights License) with vLLM/SGLang day-one support and SageMaker AI hosting",
+      "service": "Amazon Ergo (open weights) / SageMaker AI",
+      "area": "models",
+      "where": "keynote-garman",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Global download (Hugging Face Amazon-FMR/Ergo).",
+      "pricing": "Free licence; permits commercial use, fine-tuning, redistribution subject to an acceptable use policy. Secondary sources report a separate-agreement requirement for large model-as-a-service hosts (>$20M revenue) - NOT verified against licence text.",
+      "aws_claims": [
+        "1.1T total / 55B active MoE (256 routed experts, 8 active + 1 shared), 1M context, 128K max output (FACT from model card)",
+        "Variants: MXFP4 (626 GB), MXFP8 (1.17 TB), BF16 (2.22 TB) (FACT)",
+        "Post-trained on 'a mix of accelerators, including Trainium'; developed in ~6 months after the AGI/chips/quantum reorganisation under Peter DeSantis (AWS-CLAIM via TechCrunch)"
+      ],
+      "independent_evidence": [
+        "TechCrunch: unclear how easily enterprises can self-host given optimisation for Amazon hardware"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemma (open weights)",
+        "status": "GA",
+        "note": "Different scale class. Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "Amazon is the first U.S. hyperscaler to ship a ~1T-parameter open-weight frontier-class coding model, which gives AWS a sovereignty/on-prem story and pulls Trainium into self-hosting conversations.",
+      "sources": [
+        {
+          "title": "Amazon-FMR/Ergo model card (Hugging Face)",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Introducing Amazon Ergo (About Amazon, markdown edition)",
+          "url": "https://www.aboutamazon.com/md/amazon-ergo",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Amazon releases its first open-weight model, Ergo (TechCrunch, Julie Bort)",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks (ITPro, Ross Kelly)",
+          "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-003",
+      "date": "2026-12-01",
+      "title": "Ergo Turbo mode on Trainium3SR (~2,200 output tokens/s)",
+      "service": "Amazon Bedrock / Trainium3SR",
+      "area": "models",
+      "where": "keynote-garman",
+      "status": "PRIVATE-PREVIEW",
+      "delivery_commitment": "More capacity promised in 2027 (Constellation); pricing 'to be announced later'",
+      "novelty": "NET-NEW",
+      "regions": "Not published",
+      "pricing": "Not published ('pricing will be announced later')",
+      "aws_claims": [
+        "~2,200 output tokens/s, 'nearly 5x' standard Ergo speed, on Trainium3 paired with SRAM-based Trainium3SR (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "No independent throughput measurement found"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "No direct Google equivalent identified (Gemini Flash-class low-latency serving on TPU is the nearest analogue)",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Signals AWS's bet that agent loops will be won on tokens-per-second; first public use of SRAM-heavy decode silicon to differentiate a first-party model.",
+      "sources": [
+        {
+          "title": "Introducing Amazon Ergo (About Amazon, markdown edition)",
+          "url": "https://www.aboutamazon.com/md/amazon-ergo",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Amazon releases its first open-weight model, Ergo (TechCrunch, Julie Bort)",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS enters the open model game with launch of Ergo (Constellation Research, Larry Dignan)",
+          "url": "https://www.constellationr.com/insights/news/aws-enters-open-model-game-launch-ergo",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-004",
+      "date": "2026-12-01",
+      "title": "Amazon Ergo available in Kiro (experimental preview)",
+      "service": "Kiro",
+      "area": "coding",
+      "where": "blog",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Inference in U.S. geography only",
+      "pricing": "Paid Kiro tiers only (Pro, Pro+, Pro Max, Power, enterprise); 1.2x credit multiplier; not on Free tier",
+      "aws_claims": [
+        "Same speed/cost claims as Bedrock launch (AWS-CLAIM)"
+      ],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini models in Gemini Code Assist / Antigravity",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Gives Kiro a first-party model lever on cost-per-task, reducing dependence on Anthropic/OpenAI models inside AWS's flagship coding product.",
+      "sources": [
+        {
+          "title": "Amazon Ergo is now available in Kiro (Kiro blog)",
+          "url": "https://kiro.dev/blog/ergo/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Kiro changelog",
+          "url": "https://kiro.dev/changelog/",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-005",
+      "date": "2026-12-01",
+      "title": "OpenAI 'Daybreak Red: GPT-6 Cyber' on Amazon Bedrock for eligible customers; future OpenAI cyber models to launch same-day on Bedrock",
+      "service": "Amazon Bedrock (OpenAI models)",
+      "area": "models",
+      "where": "keynote-garman",
+      "status": "PRIVATE-PREVIEW",
+      "delivery_commitment": "GPT-6.2 Cyber 'coming soon' to Bedrock same day as OpenAI (undated)",
+      "novelty": "NET-NEW",
+      "regions": "Not published (access limited to eligible customers)",
+      "pricing": "Not published",
+      "aws_claims": [
+        "'GPT-6 Cyber is available to eligible customers in Bedrock starting today' (Sam Altman on stage) (OTHER-CLAIM)",
+        "OpenAI models grew faster on Bedrock than any other provider's in under six months since June 2026 (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Bedrock document history lists the model with access 'limited to eligible customers' (FACT)"
+      ],
+      "customers_named": [
+        {
+          "name": "JPMorgan Chase",
+          "stage": "production",
+          "evidence": "Altman said its security team uses the cyber models on Bedrock to find weaknesses in bank software (OTHER-CLAIM, on stage)"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Gemini security models / Google Security Operations; Sec-Gemini",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "Status is gated (eligible customers), not a preview label; it shows OpenAI frontier/cyber models now ship to Bedrock day-and-date, eroding Azure's former exclusivity and making Bedrock the multi-lab hub.",
+      "sources": [
+        {
+          "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Document history for the Amazon Bedrock User Guide",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-006",
+      "date": "2026-12-01",
+      "title": "OpenAI 'Daybreak Blue: GPT-6 Sol' and 'GPT-6 Luna' on Amazon Bedrock for eligible customers",
+      "service": "Amazon Bedrock (OpenAI models)",
+      "area": "models",
+      "where": "whats-new",
+      "status": "PRIVATE-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not published",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Bedrock document history entry, 2026-12-01 (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "OpenAI models are not offered on Vertex AI to the agent's knowledge",
+        "status": "NONE",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Extends the OpenAI catalogue on Bedrock (GPT-6.1 Sol already on Bedrock since Sept 2026 with a 10% regional premium).",
+      "sources": [
+        {
+          "title": "Document history for the Amazon Bedrock User Guide",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-007",
+      "date": "2026-12-01",
+      "title": "OpenAI credits: up to $25M in AWS credits ($50k per eligible essential-services customer) for cyber models on Bedrock",
+      "service": "AWS / OpenAI commercial program",
+      "area": "partners",
+      "where": "keynote-garman",
+      "status": "ANNOUNCED-UNDATED",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Not stated",
+      "pricing": "$50,000 per eligible customer, $25M total",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google Cloud credits programs",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Demand-generation subsidy funded by OpenAI that steers critical-infrastructure security workloads to Bedrock.",
+      "sources": [
+        {
+          "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-008",
+      "date": "2026-12-01",
+      "title": "Joint AWS-OpenAI forward-deployed engineering offering",
+      "service": "AWS Professional Services / AWS FDE",
+      "area": "partners",
+      "where": "keynote-garman",
+      "status": "ANNOUNCED-UNDATED",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "aws_claims": [
+        "First cloud provider and AI lab to jointly staff an FDE offering (AWS-CLAIM)"
+      ],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google Cloud / DeepMind applied AI teams",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Bundles OpenAI's deployment company with AWS's $1B FDE programme so OpenAI-based systems are built and remain in the customer's AWS account.",
+      "sources": [
+        {
+          "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "AWS re:Invent 2026 live blog (ITPro, Ross Kelly)",
+          "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-009",
+      "date": "2026-12-01",
+      "title": "Private Safety Processing (PSP) for OpenAI models on Bedrock (trusted access program)",
+      "service": "Amazon Bedrock",
+      "area": "bedrock",
+      "where": "whats-new",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Bedrock doc history: PSP keeps inputs/outputs retained for automated safety review in the customer's own S3 bucket with customer KMS key (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Vertex AI data governance / zero data retention",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Addresses a data-governance objection to OpenAI models (provider-required safety retention) without moving data out of the customer's account.",
+      "sources": [
+        {
+          "title": "Document history for the Amazon Bedrock User Guide",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-010",
+      "date": "2026-11-23",
+      "title": "Bedrock 'trusted access programs' framework; Anthropic Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC) in public preview",
+      "service": "Amazon Bedrock",
+      "area": "bedrock",
+      "where": "pre-invent",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Bedrock doc history entries 2026-11-23 (FACT)",
+        "Anthropic: EFS does not currently cover Claude Managed Agents sessions (FACT, Anthropic page)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Vertex AI / Model Armor",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Formalises provider-specific access tiers (e.g., Mythos-class and cyber models) and retention/review rules inside Bedrock - the plumbing that lets AWS host restricted frontier models.",
+      "sources": [
+        {
+          "title": "Document history for the Amazon Bedrock User Guide",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "New ways to build with Claude on AWS (Anthropic)",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-011",
+      "date": "2026-11-19",
+      "title": "Bedrock watermarking expanded to Claude Opus 4.7 and Claude Mythos 5 (11-19), Claude 4.x models (11-25) and OpenAI GPT models via Responses API header (11-29)",
+      "service": "Amazon Bedrock",
+      "area": "bedrock",
+      "where": "pre-invent",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not stated",
+      "pricing": "No additional charge stated",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Bedrock doc history (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "SynthID (Google DeepMind)",
+        "status": "GA",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Provenance features are table stakes; AWS relies on model-provider watermarks rather than a first-party scheme (Ergo does not support watermarking).",
+      "sources": [
+        {
+          "title": "Document history for the Amazon Bedrock User Guide",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Amazon Ergo-1.0 model card (Amazon Bedrock User Guide)",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-012",
+      "date": "2026-12-02",
+      "title": "Anthropic Claude on-premises via AWS AI Factories (Opus, Sonnet, Haiku; Fable access varies by geography)",
+      "service": "AWS AI Factories / Amazon Bedrock",
+      "area": "models",
+      "where": "keynote-sivasubramanian",
+      "status": "ANNOUNCED-UNDATED",
+      "delivery_commitment": "No GA date; iTWire reports ~3-6 months deployment after site handover",
+      "novelty": "NET-NEW",
+      "regions": "Customer data centres; iTWire reports each factory is linked to a parent AWS Region. Countries not published.",
+      "pricing": "Not published (iTWire: priced per customer)",
+      "aws_claims": [
+        "First time Claude is available on-premises (AWS/Anthropic-CLAIM)",
+        "Nitro v7 Zero Operator Access for Trainium and NVIDIA GPUs; neither AWS nor model providers can access customer content (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "TechCrunch: isolation claims are Amazon's description of Nitro v7, not independently verified (2026-12-02)",
+        "iTWire citing BERI: unconfirmed whether the agent layer/session history runs inside an AI Factory",
+        "Status language differs: About Amazon says AWS 'now delivers' it; Anthropic's page gives no status; WN page URL linked from the briefing returned 404"
+      ],
+      "customers_named": [
+        {
+          "name": "Akbank (Turkiye)",
+          "stage": "announced",
+          "evidence": "Sees AI Factories as opportunity for sovereign infrastructure; not deployed"
+        },
+        {
+          "name": "Forlex (Brazil)",
+          "stage": "announced",
+          "evidence": "Early customer looking at the model"
+        },
+        {
+          "name": "Petrobras (Brazil)",
+          "stage": "pilot",
+          "evidence": "Exploring HPC and AI workloads; assessing feasibility and economics"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Gemini on Google Distributed Cloud (air-gapped / connected)",
+        "status": "UNKNOWN",
+        "note": "Google offered Gemini on-prem via GDC from 2025; Dec-2026 status not verified. Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "Removes a Google differentiator (Gemini on-prem via GDC) and gives AWS the only on-prem route to Claude; sovereignty buyers (banks, energy, governments) can now get Claude without public cloud.",
+      "sources": [
+        {
+          "title": "AWS and Anthropic extend partnership... Claude on-premises via AI Factories (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "New ways to build with Claude on AWS (Anthropic)",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "AWS is making Anthropic Claude available on-premises for the first time (TechCrunch, Julie Bort)",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "AWS re:Invent 2026 day 3: Claude goes on-premises... (iTWire)",
+          "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-013",
+      "date": "2026-12-01",
+      "title": "OpenAI models in AWS AI Factories (on-premises via Bedrock)",
+      "service": "AWS AI Factories / Amazon Bedrock",
+      "area": "models",
+      "where": "press-release",
+      "status": "ANNOUNCED-UNDATED",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Customer data centres",
+      "pricing": "Not published",
+      "aws_claims": [
+        "'For the first time, OpenAI models can run in customers' own data centers through Amazon Bedrock' (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "iTWire characterises this as a stated intention only ('heading the same way') - sources conflict on readiness"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "None known for OpenAI models on Google infrastructure",
+        "status": "NONE",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "If delivered, AWS becomes the on-prem channel for both leading closed labs.",
+      "sources": [
+        {
+          "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "AWS re:Invent 2026 wrap: AI agents get a home, a budget, a rulebook and a security guard (iTWire)",
+          "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-014",
+      "date": "2026-12-01",
+      "title": "Claude Managed Agents for Amazon Bedrock (Anthropic's agent harness as an AWS-operated service)",
+      "service": "Amazon Bedrock",
+      "area": "agents",
+      "where": "whats-new",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "14 AWS Regions across North America, South America, Europe and Asia Pacific (list in docs, not on WN page)",
+      "pricing": "No additional charge; pay Bedrock Claude token prices plus AWS resources used",
+      "aws_claims": [
+        "Agent data stays in AWS; tools and code run in customer account; IAM, CloudTrail, CloudWatch (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Secondary reporting: Bedrock version lacks built-in web search (use AgentCore Gateway); governed as Beta Service; self-hosted CMA in private beta (not verified in primary)",
+        "Anthropic: EFS misuse monitoring does not cover CMA sessions (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Vertex AI Agent Engine (hosts ADK/LangGraph agents); Claude on Vertex AI",
+        "status": "UNKNOWN",
+        "note": "Whether Anthropic's managed-agents harness is offered on Vertex not verified. Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "AWS hosts a competitor's agent runtime next to its own AgentCore - a pragmatic 'model-lab harness as a service' move that keeps Claude agent workloads (and spend) inside AWS.",
+      "sources": [
+        {
+          "title": "Claude Managed Agents for Amazon Bedrock now available in preview (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS and Anthropic extend partnership... Claude on-premises via AI Factories (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "New ways to build with Claude on AWS (Anthropic)",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "AWS re:Invent 2026 day 3: Claude goes on-premises... (iTWire)",
+          "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-015",
+      "date": "2026-12-02",
+      "title": "Anthropic distribution via AWS: Claude Desktop (chat, Cowork, Claude Code) on Bedrock, Claude Enterprise seat in AWS Marketplace, Claude Platform on AWS, Claude in GovCloud",
+      "service": "Anthropic on AWS",
+      "area": "partners",
+      "where": "blog",
+      "status": "UNKNOWN",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Claude select models in AWS GovCloud (US)",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Listed on Anthropic's re:Invent page; whether each item is new in the window is not stated"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Claude on Vertex AI; Gemini Enterprise seats",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Anthropic's end-user products (not just APIs) are now procurable and routable through AWS commitments - strengthens AWS as Anthropic's primary enterprise channel.",
+      "sources": [
+        {
+          "title": "New ways to build with Claude on AWS (Anthropic)",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-016",
+      "date": "2026-12-01",
+      "title": "Amazon Bedrock Gateway (managed AI gateway with per-user/group/role dollar budgets, model access control, multi-provider routing)",
+      "service": "Amazon Bedrock",
+      "area": "bedrock",
+      "where": "keynote-garman",
+      "status": "PRIVATE-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Not published",
+      "pricing": "Not published",
+      "aws_claims": [
+        "Supports non-Bedrock models (other providers with customer credentials, self-hosted models) (AWS-CLAIM)",
+        "Bedrock >300,000 active customers as of Oct 2026, >2.5x YoY; customer spend >10x since start of 2026 (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "No independent evidence yet; gated to select customers"
+      ],
+      "customers_named": [
+        {
+          "name": "monday.com",
+          "stage": "pilot",
+          "evidence": "Quoted on smart routing internal benchmark"
+        },
+        {
+          "name": "Bundesliga",
+          "stage": "pilot",
+          "evidence": "Smart routing result quoted"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Apigee / Vertex AI gateway capabilities",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "Turns Bedrock into the control plane for all enterprise model spend (even non-AWS models) - a FinOps/governance wedge aimed at the multi-model reality.",
+      "sources": [
+        {
+          "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "New cost controls and smart routing in Amazon Bedrock (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-017",
+      "date": "2026-12-01",
+      "title": "Smart routing in Amazon Bedrock (automatic per-request model selection within a family; shadow mode)",
+      "service": "Amazon Bedrock",
+      "area": "bedrock",
+      "where": "keynote-garman",
+      "status": "PRIVATE-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not published",
+      "pricing": "Not published",
+      "aws_claims": [
+        "Comparable quality at 40-50% lower inference cost vs always using the most capable model (AWS-CLAIM)",
+        "monday.com: 57% lower average cost on internal benchmark (OTHER-CLAIM)",
+        "Bundesliga: 35% lower service cost (OTHER-CLAIM)"
+      ],
+      "independent_evidence": [
+        "No independent evidence; evolution of 2024 Intelligent Prompt Routing (still listed as a separate Bedrock feature)"
+      ],
+      "customers_named": [
+        {
+          "name": "monday.com",
+          "stage": "pilot",
+          "evidence": "Internal benchmark"
+        },
+        {
+          "name": "Bundesliga",
+          "stage": "pilot",
+          "evidence": "AI fan companion"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Vertex AI Model Optimizer",
+        "status": "UNKNOWN",
+        "note": "Announced experimental in 2025. Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Works with Anthropic and OpenAI families in preview - AWS monetises routing across third-party labs rather than steering to its own models.",
+      "sources": [
+        {
+          "title": "New cost controls and smart routing in Amazon Bedrock (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Amazon Bedrock Gateway and smart routing are now available in gated preview (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-018",
+      "date": "2026-12-01",
+      "title": "AI cost governance in AWS Billing and Cost Management (AI Cost Dashboard, AI budgets, spend blocking)",
+      "service": "AWS Billing and Cost Management",
+      "area": "bedrock",
+      "where": "whats-new",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "All commercial Regions (excl. GovCloud and China)",
+      "pricing": "Free (dashboard and AI budgets at no additional cost)",
+      "aws_claims": [
+        "Spend visibility across Bedrock, AWS Quick and Kiro by account, Region, service, model and IAM principal (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Limitations (FACT): user/group-level budgets are preview; spend blocking only for Bedrock at account level at launch"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Cloud Billing budgets",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Directly answers CFO concern about runaway agent/token spend; integrates first-party seats (Quick, Kiro) with API spend.",
+      "sources": [
+        {
+          "title": "AI cost governance in AWS Billing and Cost Management (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-019",
+      "date": "2026-11-16",
+      "title": "Distribute already-accepted AWS Marketplace private offers for third-party Bedrock models",
+      "service": "Amazon Bedrock / AWS Marketplace",
+      "area": "marketplace",
+      "where": "pre-invent",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not stated",
+      "pricing": "N/A",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Bedrock doc history (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google Cloud Marketplace private offers",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Procurement plumbing that lets enterprises burn AWS commits on third-party models.",
+      "sources": [
+        {
+          "title": "Document history for the Amazon Bedrock User Guide",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-020",
+      "date": "2026-12-01",
+      "title": "AWS IAM agent and workload identity (per-agent, SPIFFE-compliant identities extending IAM roles)",
+      "service": "AWS IAM",
+      "area": "agents",
+      "where": "keynote-garman",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "All commercial Regions (for supported integrations)",
+      "pricing": "Not published",
+      "aws_claims": [
+        "Scales to millions of agents and workloads; short-lived JWT and X.509 credentials usable with AWS, customer APIs and third parties (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "ITPro: 'No more agents accessing areas they're not entitled to. That's the promise at least.' (2026-12-02)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Agent identity in Vertex AI Agent Engine / Google Cloud IAM workload identity",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "Makes the agent a first-class IAM principal across AWS; integrations at launch: AgentCore Runtime, AgentCore Gateway and EKS. Identity is the control point for enterprise agent governance.",
+      "sources": [
+        {
+          "title": "AWS IAM agent and workload identity (preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS re:Invent 2026 live blog (ITPro, Ross Kelly)",
+          "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-021",
+      "date": "2026-12-01",
+      "title": "AWS IAM Credential Broker (preview) and Enterprise-Managed Authorization for AWS Sign-In (agent access to the AWS MCP Server)",
+      "service": "AWS IAM",
+      "area": "agents",
+      "where": "whats-new",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Listed as related IAM-for-agents components on the WN page (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google Cloud Secret Manager / agent auth in Agent Engine",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Brokers third-party credentials so agents never hold secrets - same design principle as AgentCore Identity and Strands Box.",
+      "sources": [
+        {
+          "title": "AWS IAM agent and workload identity (preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-022",
+      "date": "2026-12-01",
+      "title": "AWS CloudTrail attribution of actions to agent identity (agent and workload identity condition keys aws:OriginIdentity)",
+      "service": "AWS CloudTrail / IAM",
+      "area": "agents",
+      "where": "keynote-garman",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Follows IAM agent identity preview",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [
+        "AgentCore release notes Dec 2026: agent and workload identity on Runtime/Gateway/Identity in preview (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Cloud Audit Logs",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Audit trail that names which agent (and sub-agent) acted on whose authority - a prerequisite for regulated agent deployments.",
+      "sources": [
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-023",
+      "date": "2026-12-01",
+      "title": "Amazon EKS Workload Identity for agents (IAM for agents on EKS)",
+      "service": "Amazon EKS",
+      "area": "agents",
+      "where": "whats-new",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not verified",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [
+        "WN page linked from official briefing (not fetched)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "GKE Workload Identity",
+        "status": "GA",
+        "note": "Generic workload identity exists; agent-specific variant unknown. Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Extends agent identity to self-managed Kubernetes agents, not just AgentCore.",
+      "sources": [
+        {
+          "title": "Amazon EKS supports IAM for agents (preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-024",
+      "date": "2026-12-01",
+      "title": "AWS Greenlight - automated-reasoning service that compiles natural-language business rules into deterministic rules enforced outside the agent",
+      "service": "AWS Greenlight",
+      "area": "agents",
+      "where": "keynote-garman",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": "Multi-agent support and deeper AWS Context integration planned (undated)",
+      "novelty": "NET-NEW",
+      "regions": "Not published",
+      "pricing": "Not published",
+      "aws_claims": [
+        "Mathematical proof that agents don't break specified rules without testing every case (AWS-CLAIM)",
+        "Research began ~18 months before keynote; builds on 10+ years of AWS automated reasoning (Zelkova/IAM Access Analyzer) (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "No independent evaluation found; preview gating (open vs. select customers) not stated"
+      ],
+      "customers_named": [
+        {
+          "name": "ServiceNow",
+          "stage": "announced",
+          "evidence": "Integrating with AI Control Tower; 'bringing Greenlight to 500+ enterprises' (planned)"
+        },
+        {
+          "name": "Salesforce",
+          "stage": "unclear",
+          "evidence": "Described as using Greenlight to check Agentforce agents"
+        },
+        {
+          "name": "Datadog",
+          "stage": "unclear",
+          "evidence": "Connecting AI Gateway to Greenlight for spend-cap policies"
+        },
+        {
+          "name": "Delta Air Lines",
+          "stage": "announced",
+          "evidence": "'Actively working on' / plans to use"
+        },
+        {
+          "name": "LoanLogics",
+          "stage": "announced",
+          "evidence": "Planning"
+        },
+        {
+          "name": "Accenture",
+          "stage": "announced",
+          "evidence": "Developing rule packs"
+        },
+        {
+          "name": "Paylocity",
+          "stage": "announced",
+          "evidence": "Exploring"
+        },
+        {
+          "name": "Entergy",
+          "stage": "announced",
+          "evidence": "Future, via ServiceNow"
+        }
+      ],
+      "google_equivalent": {
+        "name": "No deterministic automated-reasoning policy engine known at Google (Model Armor is probabilistic filtering)",
+        "status": "NONE",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "Differentiated: provable, out-of-loop rule enforcement is hard to copy and targets the #1 enterprise blocker for autonomous agents (trust). Ships as a Kiro power and as plugins for Claude Code and Codex - i.e., model-agnostic.",
+      "sources": [
+        {
+          "title": "AWS Greenlight lets organizations trust AI agents with their most complex work (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS re:Invent 2026 live blog (ITPro, Ross Kelly)",
+          "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-025",
+      "date": "2026-11-17",
+      "title": "Strands Box - open-source agent sandbox (policy-governed file/network/tool/credential access for Claude Code, Codex, Kiro CLI); AgentCore Runtime support in preview (Dec)",
+      "service": "Strands Agents / AgentCore Runtime",
+      "area": "agents",
+      "where": "pre-invent",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Open source; macOS 15+ (Apple silicon) and Linux ARM64/x86-64",
+      "pricing": "Free/open source (licence for Box not explicitly stated on page)",
+      "aws_claims": [
+        "Garman: released 'a couple of weeks' before the keynote (AWS-CLAIM; exact date not pinned - date field approximate)",
+        "Strands used 28% fewer tokens across six benchmarks (reported by iTWire; not verified in primary) (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Strands Box Linux support post dated 2026-11-05 suggests earlier availability than mid-Nov"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Agent Development Kit (ADK) / Agent Engine sandbox",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "An open sandbox that runs rival agent CLIs (Claude Code, Codex) and is the enforcement point for Greenlight - AWS is standardising the 'agent jail' layer across vendors.",
+      "sources": [
+        {
+          "title": "Strands Box (Strands Agents site)",
+          "url": "https://strandsagents.com/box/",
+          "date": "2026-11-05"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "AWS re:Invent 2026 wrap: AI agents get a home, a budget, a rulebook and a security guard (iTWire)",
+          "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "AWS Greenlight lets organizations trust AI agents with their most complex work (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-026",
+      "date": "2026-11-29",
+      "title": "AgentCore payments for agentic e-commerce (Stripe, PayPal, Amazon Pay checkout inside shopping agents)",
+      "service": "Amazon Bedrock AgentCore",
+      "area": "agents",
+      "where": "pre-invent",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "US East (N. Virginia, Ohio), US West (Oregon), Europe (Ireland, Paris); USD/EUR",
+      "pricing": "Not stated on WN (AgentCore pricing page)",
+      "aws_claims": [
+        "Card/wallet details never exposed to the agent; signed buyer-approval record; merchant remains merchant of record (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "AgentCore payments first went GA in Aug 2026 for x402/Coinbase agent-to-API payments; this extends it to merchant checkout (FACT, release notes)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Agent Payments Protocol (AP2) - Google-led open protocol",
+        "status": "UNKNOWN",
+        "note": "Google announced AP2 in 2025. Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Puts AWS in the agentic-commerce rails race (vs Google AP2 / OpenAI-Stripe ACP) with mainstream PSPs.",
+      "sources": [
+        {
+          "title": "Amazon Bedrock AgentCore payments supports agentic e-commerce (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-027",
+      "date": "2026-11-29",
+      "title": "AgentCore harness Connections - admin-approved external tool catalog (GitHub, Atlassian, Stripe, PagerDuty, Linear, Zapier, public MCP endpoints) without developer-held credentials",
+      "service": "Amazon Bedrock AgentCore",
+      "area": "agents",
+      "where": "pre-invent",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "AgentCore harness Regions",
+      "pricing": "Not stated",
+      "aws_claims": [],
+      "independent_evidence": [
+        "AgentCore release notes Nov 2026 (FACT); harness managed defaults are Strands-powered and use Claude Opus 5 in commercial Regions (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Vertex AI Agent Builder tools / Agentspace connectors",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Lowers MCP integration friction while keeping central governance - pattern mirrors enterprise app-store controls.",
+      "sources": [
+        {
+          "title": "Simplified external tool integration for AgentCore harness (public preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-028",
+      "date": "2026-12-01",
+      "title": "AgentCore cost visibility: per-session/trace/span cost in AgentCore Observability, fleet cost in AWS Agent Registry; AgentCore Evaluations price cut (built-in 10x, custom 3x)",
+      "service": "Amazon Bedrock AgentCore",
+      "area": "agents",
+      "where": "keynote-garman",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Cost visibility: us-west-2, us-east-1, us-east-2",
+      "pricing": "Evaluations: built-in evaluators 10x cheaper, custom 3x cheaper (no $ figures on WN)",
+      "aws_claims": [],
+      "independent_evidence": [
+        "WN page; the briefing's 'Cost-Optimized Agents' link points to the same page - no separate product found"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Vertex AI Agent Engine observability",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Agent unit economics (cost per session) becomes a native metric; evaluation price cut lowers the cost of continuous agent QA.",
+      "sources": [
+        {
+          "title": "Amazon Bedrock AgentCore adds cost visibility (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-029",
+      "date": "2026-11-30",
+      "title": "AgentCore Evaluations: dataset evaluation, dataset/scenario generation from traces (public preview) and cross-session failure Insights",
+      "service": "Amazon Bedrock AgentCore",
+      "area": "agents",
+      "where": "pre-invent",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Supported AgentCore Regions",
+      "pricing": "Not stated",
+      "aws_claims": [],
+      "independent_evidence": [
+        "AgentCore release notes Nov 2026 (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Vertex AI Gen AI evaluation service",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Closes the build-evaluate loop inside AgentCore; dates are month-level only in release notes.",
+      "sources": [
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-030",
+      "date": "2026-12-01",
+      "title": "AgentCore Policy: third-party guardrail providers (Check Point, Netskope, Prompt Security, Rubrik, Zscaler) and Cedar originIdentity matching (preview)",
+      "service": "Amazon Bedrock AgentCore",
+      "area": "agents",
+      "where": "whats-new",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not stated",
+      "pricing": "Not stated",
+      "aws_claims": [],
+      "independent_evidence": [
+        "AgentCore release notes Dec 2026; third-party providers 'fail closed' (FACT); status of the provider integration not labelled"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Model Armor partner integrations",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Opens the agent policy layer to the security-vendor ecosystem enterprises already buy.",
+      "sources": [
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-031",
+      "date": "2026-12-01",
+      "title": "AWS Agent Registry updates: quarantine APIs, auto-detection of EKS/Ops Agent spaces/Quick agents, account-scoped registries, entitlement-based discovery (public preview), IAM-for-agents provenance (preview), skill packages synced from S3/GitHub",
+      "service": "AWS Agent Registry (AgentCore)",
+      "area": "agents",
+      "where": "whats-new",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Commercial Regions with Registry",
+      "pricing": "Not stated",
+      "aws_claims": [],
+      "independent_evidence": [
+        "AgentCore release notes Nov-Dec 2026 (FACT); Registry itself GA Aug 2026"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Agent registry in Gemini Enterprise / Agentspace",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Registry + quarantine + Continuum discovery = an agent inventory and kill-switch, which customers like Delta built themselves.",
+      "sources": [
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "AWS Continuum for agents (gated preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS re:Invent 2026 Data & AI Keynote w/ Dr. Swami Sivasubramanian (Transcript, The Singju Post)",
+          "url": "https://singjupost.com/aws-reinvent-2026-data-ai-keynote-w-dr-swami-sivasubramanian-transcript/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-032",
+      "date": "2026-11-30",
+      "title": "AgentCore Runtime/Gateway platform expansion: Runtime V2 in 10+ more Regions, G7 GPU Instances, nested virtualization, 10 GB images, 250 concurrent connections/session, x86 microVMs, GovCloud Instances, MCP spec 2026-07-28, Gateway 2,000 TPS default (from 200), Marketplace x402 connector, Web Answer connector (GA us-east-1), InvokeWebSearch API, 5,000 free web-search queries/month, Rust SDK",
+      "service": "Amazon Bedrock AgentCore",
+      "area": "agents",
+      "where": "pre-invent",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Varies by feature (see release notes)",
+      "pricing": "Web search: first 5,000 queries/month free per organization",
+      "aws_claims": [],
+      "independent_evidence": [
+        "AgentCore release notes Nov-Dec 2026 (FACT; month-level dates)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Vertex AI Agent Engine",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Steady capacity/regional hardening of the agent runtime - signals production use rather than novelty.",
+      "sources": [
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-033",
+      "date": "2026-12-01",
+      "title": "Amazon CloudWatch Omni: agent experiments (CI gate, GA), agent cost (preview), SLOs for agents",
+      "service": "Amazon CloudWatch",
+      "area": "observability",
+      "where": "keynote-garman",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "All Regions where CloudWatch Omni is available",
+      "pricing": "Not stated",
+      "aws_claims": [
+        "Monitors agent traces, tool calls and model interactions across frameworks and clouds (Garman) (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "WN page names AgentCore Runtime and any HTTPS endpoint as experiment targets; agent cost covers Bedrock models only (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Cloud Trace / Vertex AI agent observability",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Agent release-gating ('fail the build if a previously passing case fails') moves agent QA into standard CI/CD.",
+      "sources": [
+        {
+          "title": "Amazon CloudWatch Omni: agent experiments, agent cost and SLOs (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-034",
+      "date": "2026-11-30",
+      "title": "Amazon CloudWatch Observations (preview)",
+      "service": "Amazon CloudWatch",
+      "area": "observability",
+      "where": "pre-invent",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not verified",
+      "pricing": "Not verified",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Listed in official briefing under 'build agents at scale'; WN page not fetched - details unverified"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini Cloud Assist",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Included for completeness; capability details not verified.",
+      "sources": [
+        {
+          "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Amazon CloudWatch Observations (preview) (AWS What's New) [not fetched]",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-035",
+      "date": "2026-12-01",
+      "title": "AWS Continuum for agents - discovers AI agents (incl. unregistered 'shadow' agents) across AWS, Microsoft Azure and Google Cloud and flags excess permissions",
+      "service": "AWS Continuum",
+      "area": "security",
+      "where": "keynote-garman",
+      "status": "PRIVATE-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "US East (N. Virginia), US West (Oregon), Europe (Frankfurt, Ireland)",
+      "pricing": "Not published",
+      "aws_claims": [
+        "Continuum uses Anthropic Mythos and OpenAI GPT-6 Cyber; 'thousands of customers' have used Continuum since launch (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Publishes EKS agents into AWS Agent Registry (FACT)"
+      ],
+      "customers_named": [
+        {
+          "name": "IBM",
+          "stage": "production",
+          "evidence": "Continuum (overall) in production per AWS"
+        },
+        {
+          "name": "Infor",
+          "stage": "production",
+          "evidence": "Per AWS"
+        },
+        {
+          "name": "Luminate Data",
+          "stage": "production",
+          "evidence": "Per AWS"
+        },
+        {
+          "name": "Tata Consultancy Services",
+          "stage": "production",
+          "evidence": "Per AWS"
+        },
+        {
+          "name": "Robinhood",
+          "stage": "pilot",
+          "evidence": "Early co-design partner"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Google Security Command Center AI protection / Wiz",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "AWS positions its security plane to inventory agents running on Google Cloud - a cross-cloud control-point play aimed at Google's own customers.",
+      "sources": [
+        {
+          "title": "AWS Continuum for agents (gated preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-036",
+      "date": "2026-12-01",
+      "title": "AWS Continuum for software supply chain - blocks malicious open-source packages, agent skills and MCP servers via proxy or IDE plugin",
+      "service": "AWS Continuum",
+      "area": "security",
+      "where": "keynote-garman",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "aws_claims": [
+        "Behavioural engine helped find 82% of malicious packages in the OSSF dataset; Amazon contributed 195,000+ malicious package reports to OpenSSF (AWS-CLAIM)"
+      ],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Assured Open Source Software",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Agent-specific because it covers agent skills and MCP servers - a new supply-chain attack surface.",
+      "sources": [
+        {
+          "title": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-037",
+      "date": "2026-11-30",
+      "title": "Project C2 - agentic AI + automated reasoning (Lean) to find, reproduce and prove fixes for rare concurrency bugs",
+      "service": "Project C2",
+      "area": "coding",
+      "where": "blog",
+      "status": "PRIVATE-PREVIEW",
+      "delivery_commitment": "Access to expand over time (undated)",
+      "novelty": "NET-NEW",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "aws_claims": [
+        "800+ bugs found across 22 popular open-source projects with fixes shared; applied internally to Aurora, DynamoDB, EBS (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "No external customer named; no independent verification found"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Big Sleep / CodeMender (Google DeepMind)",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Pairs LLMs with formal proof - AWS's distinctive 'neurosymbolic' angle also used in Greenlight; credible because of AWS's long automated-reasoning track record.",
+      "sources": [
+        {
+          "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-038",
+      "date": "2026-12-01",
+      "title": "AWS Context GA - governed semantic/context graph so agents query the right business data (works with AgentCore, Strands, Claude Code, Kiro, Quick)",
+      "service": "AWS Context",
+      "area": "data-analytics",
+      "where": "keynote-garman",
+      "status": "GA",
+      "delivery_commitment": "Code-repository context early 2027; Snowflake/Databricks sources in preview",
+      "novelty": "NET-NEW",
+      "regions": "US East (N. Virginia), US West (Oregon), Europe (Ireland) (per secondary summary of briefing)",
+      "pricing": "Free to create and store context graphs for eligible first-party sources",
+      "aws_claims": [
+        "Amazon internal graph 9M+ nodes; agents found right dashboard 40% more often; BBVA loan-risk accuracy 54% -> 89% (97% with feedback) (AWS-CLAIM / OTHER-CLAIM)"
+      ],
+      "independent_evidence": [
+        "iTWire: 3M accuracy on top questions doubled during preview (OTHER-CLAIM)"
+      ],
+      "customers_named": [
+        {
+          "name": "BBVA",
+          "stage": "pilot",
+          "evidence": "Accuracy figures shown on stage"
+        },
+        {
+          "name": "3M",
+          "stage": "pilot",
+          "evidence": "Preview"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Dataplex / Looker semantic layer for agents",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Boundary item (sibling agent covers data): included because it is explicitly an agent-context layer; free pricing aims to make AWS data estates the default grounding source for agents.",
+      "sources": [
+        {
+          "title": "AWS Context now generally available with free graph creation (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS re:Invent 2026 day 3: Claude goes on-premises... (iTWire)",
+          "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-039",
+      "date": "2026-11-30",
+      "title": "AWS Marketplace agentic procurement - agents discover and buy software within budget limits with human confirmation; ~6,000 AI agents and tools listed",
+      "service": "AWS Marketplace",
+      "area": "marketplace",
+      "where": "blog",
+      "status": "UNKNOWN",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "Not verified",
+      "pricing": "Not verified",
+      "aws_claims": [
+        "Almost 6,000 AI agents and tools available in AWS Marketplace (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Blog body not retrievable; status per secondary tracker only. AgentCore Gateway Marketplace connector (x402 listings) is documented (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google Cloud Marketplace AI agents",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Marketplace is AWS's distribution moat for agents; letting agents transact extends it to machine buyers.",
+      "sources": [
+        {
+          "title": "AWS Marketplace helps humans and agents buy, deploy, and transact (AWS Marketplace blog) [body not retrievable]",
+          "url": "https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "AWS re:Invent 2026: Announcement Tracker and Day-by-Day Keynote Guide (jamesm.blog)",
+          "url": "https://jamesm.blog/news/aws-reinvent-2026-announcements/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Release notes for Amazon Bedrock AgentCore",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-040",
+      "date": "2026-11-29",
+      "title": "AWS Forward Deployed Engineering (FDE) Competency for Services Partners (22 launch partners)",
+      "service": "AWS Partner Network",
+      "area": "partners",
+      "where": "whats-new",
+      "status": "GA",
+      "delivery_commitment": "Engagements designed to reach production in 45-90 days",
+      "novelty": "NET-NEW",
+      "regions": "Global",
+      "pricing": "N/A (partner program)",
+      "aws_claims": [
+        "Tied to AWS's $1B investment in Forward Deployed Engineering announced earlier in 2026 (AWS-CLAIM)"
+      ],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google Cloud partner specialisations for agents",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Scales 'last-mile' production deployment capacity through partners - AWS's answer to the pilot-to-production gap it repeatedly cited.",
+      "sources": [
+        {
+          "title": "AWS Forward Deployed Engineering Competency for Services Partners (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "AWS re:Invent 2026 live blog (ITPro, Ross Kelly)",
+          "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-041",
+      "date": "2026-11-30",
+      "title": "Shared Kiro Crew - team-wide, self-improving agent workspace with shared memory, skills, schedules and per-crew identity, permissions and inference budget",
+      "service": "Kiro",
+      "area": "coding",
+      "where": "blog",
+      "status": "GA",
+      "delivery_commitment": "Governance controls for shared crews 'soon' (undated)",
+      "novelty": "NET-NEW",
+      "regions": "Set up from the Kiro console in an AWS account; Region list not stated",
+      "pricing": "Not stated (crew has its own inference budget; credit pooling applies)",
+      "aws_claims": [
+        "Millions of developers built with Kiro in 2026; Kiro monthly users grew ~9x YoY (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Status not labelled GA or preview ('starting today'); Kiro Crew core is open source"
+      ],
+      "customers_named": [
+        {
+          "name": "HERE Technologies",
+          "stage": "production",
+          "evidence": "Already using Kiro Crew; estimates up to 2 hours/week saved per engineer (OTHER-CLAIM)"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Jules / Gemini Code Assist agent mode / Antigravity",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "Moves Kiro from individual assistant to a persistent team agent with its own identity and budget - the 'software factory' framing AWS is pushing.",
+      "sources": [
+        {
+          "title": "Shared Kiro Crew (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Shared Kiro Crew: one AI agent workspace for your whole team (Kiro blog)",
+          "url": "https://kiro.dev/blog/crew-for-teams/",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": "Announced on Developer Keynote day (Mon 30 Nov)."
+    },
+    {
+      "id": "RI-AI-042",
+      "date": "2026-11-30",
+      "title": "Kiro memory (GA) synced across IDE, CLI, web, mobile and Crew; import memories from Claude Code and Codex",
+      "service": "Kiro",
+      "area": "coding",
+      "where": "blog",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not stated",
+      "pricing": "Included in Kiro plans",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Kiro changelog 1.6.2, 2026-11-30 (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini Code Assist memory",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Import from competitor tools lowers switching cost to Kiro.",
+      "sources": [
+        {
+          "title": "Shared Kiro Crew (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Kiro changelog",
+          "url": "https://kiro.dev/changelog/",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-043",
+      "date": "2026-11-30",
+      "title": "Kiro enterprise management (GA): Kiro Governance Language policy-as-code for models/tools/MCP servers; OpenTelemetry usage & cost telemetry",
+      "service": "Kiro",
+      "area": "coding",
+      "where": "blog",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not stated",
+      "pricing": "Not stated",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Telemetry excludes prompts, responses and code (AWS-CLAIM)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini Code Assist Enterprise admin controls",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Enterprise governance is the gating factor for coding-agent rollouts in large firms.",
+      "sources": [
+        {
+          "title": "Shared Kiro Crew (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Kiro blog index",
+          "url": "https://kiro.dev/blog/",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-044",
+      "date": "2026-12-01",
+      "title": "Kiro reviewer (preview) - pre-PR code review in IDE, VS Code extension and CLI (/review)",
+      "service": "Kiro",
+      "area": "coding",
+      "where": "blog",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not stated",
+      "pricing": "Per-day and per-review limits during preview",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Kiro changelog 2026-12-01 (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini Code Assist code review",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Fills a feature gap vs. competitors' AI review bots.",
+      "sources": [
+        {
+          "title": "Kiro changelog",
+          "url": "https://kiro.dev/changelog/",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-045",
+      "date": "2026-11-20",
+      "title": "Kiro for VS Code (GA) - native Kiro agent extension for VS Code/Open VSX",
+      "service": "Kiro",
+      "area": "coding",
+      "where": "pre-invent",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "macOS, Windows, Linux",
+      "pricing": "Included in every Kiro plan",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini Code Assist for VS Code",
+        "status": "GA",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Reverses the 'own IDE fork' strategy: Kiro now meets developers inside VS Code, widening its reachable base.",
+      "sources": [
+        {
+          "title": "Introducing Kiro for VS Code (Kiro blog)",
+          "url": "https://kiro.dev/blog/kiro-for-vs-code/",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-046",
+      "date": "2026-11-19",
+      "title": "Kiro pre:Invent batch: conductor mode in Kiro Crew (11-19), remote workspaces and cloud sessions reaching private networks (11-20), Kiro CLI for multi-day agent runs (11-23)",
+      "service": "Kiro",
+      "area": "coding",
+      "where": "pre-invent",
+      "status": "UNKNOWN",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not verified",
+      "pricing": "Not verified",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Titles and dates from Kiro blog index; posts not individually fetched"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Jules / Gemini CLI",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Shows weekly ship cadence toward long-running, cloud-hosted coding agents.",
+      "sources": [
+        {
+          "title": "Kiro blog index",
+          "url": "https://kiro.dev/blog/",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-047",
+      "date": "2026-11-25",
+      "title": "KiroBench - private 300+ task coding-agent benchmark (results published for Anthropic and OpenAI models)",
+      "service": "Kiro",
+      "area": "coding",
+      "where": "blog",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "N/A",
+      "pricing": "N/A",
+      "aws_claims": [
+        "Claude Opus 5.5 at max effort passes 73.6% in the Kiro harness; best config still fails >25% (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Benchmark is private (not reproducible); Ergo not included"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "None",
+        "status": "NONE",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Evidence that Kiro's default quality still rests on Anthropic models; Ergo absent from AWS's own coding benchmark at launch.",
+      "sources": [
+        {
+          "title": "Benchmarking coding agents on the work developers bring to Kiro (KiroBench) (Kiro blog)",
+          "url": "https://kiro.dev/blog/kirobench/",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-048",
+      "date": "2026-11-30",
+      "title": "AWS Quick + Kiro integration (preview) and shared license (Kiro credit pooling extended to Quick)",
+      "service": "AWS Quick / Kiro",
+      "area": "knowledge-work",
+      "where": "blog",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "US East (N. Virginia), Europe (Frankfurt)",
+      "pricing": "Each $20/month Kiro seat adds 500 monthly credits to a shared pool usable by Quick and Kiro",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Eligibility: new Quick customers on IAM Identity Center or existing Kiro credit-pooling customers (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini Enterprise + Gemini Code Assist bundles",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "First commercial bundling of AWS's knowledge-worker and developer agents into one pooled entitlement.",
+      "sources": [
+        {
+          "title": "AWS Quick and Kiro integration and a shared license (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "AWS Quick's new AI-native productivity tools transform how work gets done (About Amazon, Jigar Thakkar)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-049",
+      "date": "2026-11-29",
+      "title": "AWS Transform for mainframe - modernization build agent (builds modernised apps from approved requirements; callable from Kiro, Claude Code, Codex, Cursor, Devin via MCP)",
+      "service": "AWS Transform",
+      "area": "coding",
+      "where": "pre-invent",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "All Regions where Transform for mainframe is offered",
+      "pricing": "No additional charge during preview",
+      "aws_claims": [
+        "AWS Transform has saved customers the equivalent of 1,674 full-time years (Sivasubramanian) (AWS-CLAIM)"
+      ],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google mainframe modernization (Gemini-assisted)",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Opening Transform to third-party coding agents via MCP makes AWS the modernisation backend regardless of which agent the customer uses.",
+      "sources": [
+        {
+          "title": "AWS Transform for mainframe modernization build agent (preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "AWS re:Invent 2026 Data & AI Keynote w/ Dr. Swami Sivasubramanian (Transcript, The Singju Post)",
+          "url": "https://singjupost.com/aws-reinvent-2026-data-ai-keynote-w-dr-swami-sivasubramanian-transcript/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-050",
+      "date": "2026-12-02",
+      "title": "Cognition Devin in AWS Transform (partner integration, purchasable via AWS Marketplace)",
+      "service": "AWS Transform / AWS Marketplace",
+      "area": "partners",
+      "where": "press-release",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not stated",
+      "pricing": "Via AWS Marketplace; counts toward AWS commitments; price not published",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [
+        {
+          "name": "Mercedes-Benz",
+          "stage": "production",
+          "evidence": "Devin analysed 200,000+ COBOL lines; 8-month scope done in 8 days (OTHER-CLAIM)"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Partner agents on Google Cloud Marketplace",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Third-party coding agents become first-class inside AWS's modernisation workflow.",
+      "sources": [
+        {
+          "title": "Cognition launches Devin in AWS Transform (Amazon press release)",
+          "url": "https://press.aboutamazon.com/aws/2026/12/cognition-launches-devin-in-aws-transform-to-help-enterprises-modernize-more-software-at-scale",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-051",
+      "date": "2026-12-02",
+      "title": "AWS Ops Agent - AWS DevOps Agent renamed and generally available; constellations for cross-team incident management",
+      "service": "AWS Ops Agent",
+      "area": "devtools",
+      "where": "keynote-sivasubramanian",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "REBRAND-REPACKAGE",
+      "regions": "Supported-Regions table (not listed on WN)",
+      "pricing": "Not published on WN pages fetched",
+      "aws_claims": [],
+      "independent_evidence": [
+        "GA status stated in Sivasubramanian keynote transcript and iTWire; WN pages fetched do not give the GA date; exact rename date not found"
+      ],
+      "customers_named": [
+        {
+          "name": "Nubank",
+          "stage": "production",
+          "evidence": "Runs full disaster recovery in under 40 minutes using DevOps Agent (on stage)"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Gemini Cloud Assist investigations",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "One of re:Invent 2025's three 'frontier agents' (Kiro autonomous agent, Security Agent, DevOps Agent) now GA under a broader 'Ops' brand, absorbing FinOps and networking agents.",
+      "sources": [
+        {
+          "title": "AWS Ops Agent (formerly AWS DevOps Agent) supports constellations (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "AWS re:Invent 2026 Data & AI Keynote w/ Dr. Swami Sivasubramanian (Transcript, The Singju Post)",
+          "url": "https://singjupost.com/aws-reinvent-2026-data-ai-keynote-w-dr-swami-sivasubramanian-transcript/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "AWS re:Invent 2026 day 3: Claude goes on-premises... (iTWire)",
+          "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-052",
+      "date": "2026-12-02",
+      "title": "AWS Ops Agent code change risk analysis (GA; replaces 'release readiness review' preview)",
+      "service": "AWS Ops Agent",
+      "area": "devtools",
+      "where": "whats-new",
+      "status": "GA",
+      "delivery_commitment": "Free until 2027-02-02, then billed per static analysis and verification testing",
+      "novelty": "INCREMENTAL",
+      "regions": "All commercial Regions where Ops Agent is available",
+      "pricing": "Free until 2027-02-02; separate line items thereafter (rates not stated)",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "None known",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Pre-deployment risk checks using learned topology tie the coding and operations agents together.",
+      "sources": [
+        {
+          "title": "AWS Ops Agent code change risk analysis is now generally available (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-053",
+      "date": "2026-12-02",
+      "title": "AWS Ops Agent for FinOps (preview; formerly AWS FinOps Agent) and Ops Agent for networking (preview, via Cloud WAN Policy Dry Run)",
+      "service": "AWS Ops Agent",
+      "area": "devtools",
+      "where": "whats-new",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "REBRAND-REPACKAGE",
+      "regions": "FinOps: US East (N. Virginia)",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Directed mitigation plans, specialist capabilities and Well-Architected optimization were also listed in the briefing but not verified (one WN URL returned 404)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini Cloud Assist (FinOps/networking)",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Consolidation of point agents into one Ops Agent family.",
+      "sources": [
+        {
+          "title": "AWS Ops Agent for FinOps (preview), formerly AWS FinOps Agent (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "AWS Cloud WAN Policy Dry Run with AWS Ops Agent for networking (preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-054",
+      "date": "2026-12-01",
+      "title": "AWS Security Agent capabilities folded into AWS Continuum (continuous penetration testing; code vulnerability discovery GA Oct 2026)",
+      "service": "AWS Continuum",
+      "area": "security",
+      "where": "keynote-garman",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "REBRAND-REPACKAGE",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "aws_claims": [
+        "Code-vulnerability capability reached 89% on CyberGym-E2E, 23 points above prior public record (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Rebrand evidenced by tracker ('formerly AWS Security Agent') and About Amazon link to March 2026 Security Agent pen-testing announcement; continuous pentest GA per WN URL slug (page not fetched)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google Security Operations agents",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Second re:Invent 2025 'frontier agent' rebranded into a broader product line; useful for judging delivery of 2025 promises.",
+      "sources": [
+        {
+          "title": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AWS re:Invent 2026: Announcement Tracker and Day-by-Day Keynote Guide (jamesm.blog)",
+          "url": "https://jamesm.blog/news/aws-reinvent-2026-announcements/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-055",
+      "date": "2026-11-29",
+      "title": "AWS Quick Docs - AI-native collaborative documents co-edited by people and agents",
+      "service": "AWS Quick",
+      "area": "knowledge-work",
+      "where": "blog",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": "Access begins December 2026 for accepted preview registrants",
+      "novelty": "NET-NEW",
+      "regions": "US East (N. Virginia), US West (Oregon), Europe (Ireland, London), Asia Pacific (Sydney); web and desktop",
+      "pricing": "Not published (re:Invent attendees offered 6 months of Quick free)",
+      "aws_claims": [
+        "Technology behind Quick Docs used by 150,000+ Amazon employees monthly (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "ITPro: productivity move is 'bold' and 'will undoubtedly face stiff competition'"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google Docs with Gemini (Workspace)",
+        "status": "GA",
+        "note": "Mature incumbent. Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "high",
+      "why_it_matters": "AWS enters the core productivity suite (Docs, then Sheets, Slides) - a direct challenge to Google Workspace and Microsoft 365 from an agent-first angle.",
+      "sources": [
+        {
+          "title": "Quick Docs (Preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "AWS Quick's new AI-native productivity tools transform how work gets done (About Amazon, Jigar Thakkar)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "AWS re:Invent 2026 live blog (ITPro, Ross Kelly)",
+          "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+          "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-056",
+      "date": "2026-11-30",
+      "title": "AWS Quick Sheets (500+ functions, pivot tables) and Quick Slides",
+      "service": "AWS Quick",
+      "area": "knowledge-work",
+      "where": "blog",
+      "status": "ANNOUNCED-DATED",
+      "delivery_commitment": "Preview January 2027",
+      "novelty": "NET-NEW",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google Sheets / Slides with Gemini",
+        "status": "GA",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Completes the office-suite triad; still only dated previews.",
+      "sources": [
+        {
+          "title": "AWS Quick's new AI-native productivity tools transform how work gets done (About Amazon, Jigar Thakkar)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-057",
+      "date": "2026-11-30",
+      "title": "AWS Quick proactive capabilities ('Quick Assist') - surfaces changes across email, meetings, chat, docs and dashboards and drafts follow-ups without a prompt",
+      "service": "AWS Quick",
+      "area": "knowledge-work",
+      "where": "blog",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "All Regions where Quick is available",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Sends nothing without approval (AWS-CLAIM)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini Enterprise / Workspace proactive features",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Proactive, ambient assistance is where knowledge-worker agents differentiate.",
+      "sources": [
+        {
+          "title": "AWS Quick proactive capabilities (preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "AWS Quick's new AI-native productivity tools transform how work gets done (About Amazon, Jigar Thakkar)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-058",
+      "date": "2026-11-29",
+      "title": "AWS Quick industry solutions (preview): partner plugins, agents, skills and connectors for financial services, life sciences, legal, oil & gas, power & utilities, telecom (automotive named)",
+      "service": "AWS Quick",
+      "area": "knowledge-work",
+      "where": "blog",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "12 Regions (US, Canada, Europe, Asia Pacific, Sao Paulo)",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini Enterprise agent gallery / partner agents",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Partner list (FactSet, Morningstar, Harvey, Legora, Clio, Docusign, Benchling, S&P Global Energy, GE Vernova) signals vertical depth; 40+ vendors per iTWire.",
+      "sources": [
+        {
+          "title": "AWS Quick for industry verticals (preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "AWS Quick's new AI-native productivity tools transform how work gets done (About Amazon, Jigar Thakkar)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "AWS re:Invent 2026 day 3: Claude goes on-premises... (iTWire)",
+          "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data",
+          "date": "2026-12-03"
+        }
+      ],
+      "notes": "'AWS Quick for legal teams (preview)' appears as a separate briefing link; treated as part of this record."
+    },
+    {
+      "id": "RI-AI-059",
+      "date": "2026-11-30",
+      "title": "AWS Quick voice mode (preview) and HP collaboration (Quick on select HP AI PCs with hybrid AI in 2027)",
+      "service": "AWS Quick",
+      "area": "knowledge-work",
+      "where": "blog",
+      "status": "ANNOUNCED-DATED",
+      "delivery_commitment": "HP AI PC availability 2027",
+      "novelty": "NET-NEW",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Gemini on Chromebook Plus / Gemini Nano",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "First AWS move toward on-device/hybrid knowledge-worker AI via an OEM.",
+      "sources": [
+        {
+          "title": "AWS Quick's new AI-native productivity tools transform how work gets done (About Amazon, Jigar Thakkar)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-060",
+      "date": "2026-11-29",
+      "title": "Amazon WorkSpaces agentic capabilities - per-user governed agent inside each virtual desktop (chat, terminal, full desktop)",
+      "service": "Amazon WorkSpaces",
+      "area": "knowledge-work",
+      "where": "pre-invent",
+      "status": "PUBLIC-PREVIEW",
+      "delivery_commitment": null,
+      "novelty": "NET-NEW",
+      "regions": "US East (Ohio) only; US cross-Region inference",
+      "pricing": "No additional charge during preview (pay WorkSpaces + Bedrock usage)",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "None known (Chrome Enterprise / Project Mariner are not equivalent)",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Uses AWS's VDI footprint as a sandboxed home for enterprise computer-use agents.",
+      "sources": [
+        {
+          "title": "Amazon WorkSpaces agentic capabilities (Preview) (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-061",
+      "date": "2026-11-30",
+      "title": "Amazon Connect Customer agentic capabilities: predictive insights, Resolutions (end-to-end issue handling with human escalation), Manager Assist, per-AI-agent evaluations and autonomy settings",
+      "service": "Amazon Connect Customer",
+      "area": "contact-center",
+      "where": "blog",
+      "status": "UNKNOWN",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Varies (see related WN)",
+      "pricing": "Not published",
+      "aws_claims": [
+        "Predictive insights identify service intent with >90% accuracy (AWS-CLAIM)"
+      ],
+      "independent_evidence": [
+        "Manager assist ('chat with your data', 150+ metrics) is GA (WN 2026-11-29); per-AI-agent evaluation scores available in 9 Regions (WN 2026-11-29); status of predictive insights/Resolutions not stated"
+      ],
+      "customers_named": [
+        {
+          "name": "Affirm",
+          "stage": "pilot",
+          "evidence": "Set up predictive insights in two weeks; trialling in 'Top Merchants for You'"
+        },
+        {
+          "name": "Flybuys",
+          "stage": "announced",
+          "evidence": "Expects Resolutions to keep work moving"
+        },
+        {
+          "name": "MUFG",
+          "stage": "announced",
+          "evidence": "Plans a 2,500-seat contact center on Amazon Connect Customer"
+        }
+      ],
+      "google_equivalent": {
+        "name": "Google Customer Engagement Suite (CCAI)",
+        "status": "GA",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "medium",
+      "why_it_matters": "Contact center is AWS's most mature applied-AI franchise; the shift to AI agents that resolve issues end-to-end is a direct contest with Google CES.",
+      "sources": [
+        {
+          "title": "Amazon Connect Customer new agentic AI capabilities (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Amazon Connect Customer chat with your data (manager assist) GA (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Amazon Connect Customer attributes evaluation scores to self-service AI agents (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-062",
+      "date": "2026-11-29",
+      "title": "Amazon Connect Customer: AI case assistance, AI-driven agent workspace, embeddable step-by-step guides, real-time data integration in agent workspace, open-source Terraform provider",
+      "service": "Amazon Connect Customer",
+      "area": "contact-center",
+      "where": "pre-invent",
+      "status": "UNKNOWN",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "Not verified",
+      "pricing": "Not verified",
+      "aws_claims": [],
+      "independent_evidence": [
+        "Listed in official briefing; WN pages not individually fetched"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Agent Assist (Google CES)",
+        "status": "GA",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Incremental agent-assist features; included for completeness.",
+      "sources": [
+        {
+          "title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-063",
+      "date": "2026-11-29",
+      "title": "SageMaker AI asset cataloging in AWS Glue Data Catalog ('SageMaker AI Catalog') with end-to-end lineage for models, feature groups, evaluators and datasets",
+      "service": "Amazon SageMaker AI",
+      "area": "ml-platform",
+      "where": "pre-invent",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "All SageMaker AI Studio Regions except China and GovCloud",
+      "pricing": "Not stated",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Vertex AI Model Registry + Dataplex lineage",
+        "status": "GA",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Governance/lineage for fine-tuned models; no headline SageMaker training or HyperPod launches were found in the window.",
+      "sources": [
+        {
+          "title": "Amazon SageMaker AI asset cataloging in AWS Glue Data Catalog (AWS What's New)",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-064",
+      "date": "2026-11-20",
+      "title": "SageMaker HyperPod: MoveClusterNodes API (11-20) and cluster operations tracking (11-16)",
+      "service": "Amazon SageMaker HyperPod",
+      "area": "ml-platform",
+      "where": "pre-invent",
+      "status": "GA",
+      "delivery_commitment": null,
+      "novelty": "INCREMENTAL",
+      "regions": "All HyperPod Regions (EKS orchestration)",
+      "pricing": "No additional charge",
+      "aws_claims": [],
+      "independent_evidence": [
+        "HyperPod release notes (FACT)"
+      ],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "GKE / Vertex AI training clusters",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "Capacity-management plumbing for large training clusters (keeps reservations/Flexible Training Plans when moving nodes).",
+      "sources": [
+        {
+          "title": "Amazon SageMaker HyperPod release notes",
+          "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-hyperpod-release-notes.html",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "RI-AI-065",
+      "date": "2026-12-01",
+      "title": "Amazon Discovery Labs - up to $100M AI + robotic-lab materials research program with Lila Sciences; customer access planned",
+      "service": "Amazon / AWS",
+      "area": "physical-ai",
+      "where": "press-release",
+      "status": "ANNOUNCED-DATED",
+      "delivery_commitment": "Customer availability (run Lila technology in own AWS accounts) planned 2H 2027",
+      "novelty": "NET-NEW",
+      "regions": "N/A",
+      "pricing": "Not published",
+      "aws_claims": [],
+      "independent_evidence": [],
+      "customers_named": [],
+      "google_equivalent": {
+        "name": "Google DeepMind science programs (e.g., GNoME)",
+        "status": "UNKNOWN",
+        "note": "Google status from agent's pre-2026-06 knowledge only; not re-verified for Dec 2026 - Google agent to confirm."
+      },
+      "materiality": "low",
+      "why_it_matters": "AI-for-science positioning; limited near-term commercial impact.",
+      "sources": [
+        {
+          "title": "Amazon launches Discovery Labs to find new materials faster (About Amazon)",
+          "url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F-001",
+      "topic": "Bedrock adoption",
+      "claim": "More than 300,000 customers use Amazon Bedrock (stage); 'over 300,000 active customers as of October 2026, more than 2.5x a year earlier' (release)",
+      "value": 300000,
+      "unit": "customers",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "New cost controls and smart routing in Amazon Bedrock (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Garman repeated '>300,000' on stage (transcript). Definition of 'active customer' not given."
+    },
+    {
+      "id": "F-002",
+      "topic": "Bedrock adoption",
+      "claim": "Bedrock customer spend grew more than 10x since the start of 2026 (as of November 2026)",
+      "value": 10,
+      "unit": "x growth YTD",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "New cost controls and smart routing in Amazon Bedrock (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "No absolute revenue figure disclosed."
+    },
+    {
+      "id": "F-003",
+      "topic": "Bedrock adoption",
+      "claim": "Bedrock is 'the fastest-growing multibillion-dollar service in AWS history'",
+      "value": null,
+      "unit": null,
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": "Implies Bedrock annualised revenue in the billions; no run-rate disclosed."
+    },
+    {
+      "id": "F-004",
+      "topic": "Bedrock adoption",
+      "claim": "Fortune 500 usage of Bedrock up nearly 7x compared with a year ago",
+      "value": 7,
+      "unit": "x YoY",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Transcript source, not official."
+    },
+    {
+      "id": "F-005",
+      "topic": "Trainium / Bedrock",
+      "claim": "Trainium powers the majority of customer usage in Amazon Bedrock; 80% of Fortune 100 companies use Trainium-powered models through Bedrock",
+      "value": 80,
+      "unit": "% of Fortune 100",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Also reported by Logicata. Not independently verifiable; likely reflects Claude serving on Trainium."
+    },
+    {
+      "id": "F-006",
+      "topic": "Infrastructure scale",
+      "claim": "AWS is installing an AI chip in its data centres every 14 seconds; tens of thousands of servers delivered in a typical week",
+      "value": 14,
+      "unit": "seconds per AI chip",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-007",
+      "topic": "Infrastructure scale",
+      "claim": "AWS plans to deploy 2 million more NVIDIA GPUs over the next two years",
+      "value": 2000000,
+      "unit": "GPUs",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Also in ITPro live blog."
+    },
+    {
+      "id": "F-008",
+      "topic": "AgentCore adoption",
+      "claim": "Tens of thousands of customers use AgentCore; in Q3 2026 they deployed twice as many agents as in the previous three quarters combined (stage: 'past 3 months vs prior 9 months combined')",
+      "value": null,
+      "unit": "customers (tens of thousands)",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": "No absolute agent counts disclosed."
+    },
+    {
+      "id": "F-009",
+      "topic": "Marketplace",
+      "claim": "Almost 6,000 AI agents and tools available in AWS Marketplace",
+      "value": 6000,
+      "unit": "listings",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": "Garman said 'over 6,000'."
+    },
+    {
+      "id": "F-010",
+      "topic": "Kiro adoption",
+      "claim": "Millions of developers have built with Kiro this year; Kiro's monthly users grew nearly 9x year over year",
+      "value": 9,
+      "unit": "x YoY monthly users",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "Shared Kiro Crew (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+      "pub_date": "2026-11-30",
+      "stale": false,
+      "note": "No absolute MAU disclosed."
+    },
+    {
+      "id": "F-011",
+      "topic": "Kiro adoption",
+      "claim": "Kiro handled nearly 8 billion model requests",
+      "value": 8000000000,
+      "unit": "model requests",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "AWS re:Invent 2026 Data & AI Keynote w/ Dr. Swami Sivasubramanian (Transcript, The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/aws-reinvent-2026-data-ai-keynote-w-dr-swami-sivasubramanian-transcript/",
+      "pub_date": "2026-12-02",
+      "stale": false,
+      "note": "Period not specified in summary."
+    },
+    {
+      "id": "F-012",
+      "topic": "Quick adoption",
+      "claim": "Users delegated 140M+ tasks to AWS Quick in 2026; Quick handled tens of billions of requests in 2026",
+      "value": 140000000,
+      "unit": "tasks",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "AWS re:Invent 2026 Data & AI Keynote w/ Dr. Swami Sivasubramanian (Transcript, The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/aws-reinvent-2026-data-ai-keynote-w-dr-swami-sivasubramanian-transcript/",
+      "pub_date": "2026-12-02",
+      "stale": false,
+      "note": "No seat or customer count disclosed."
+    },
+    {
+      "id": "F-013",
+      "topic": "Transform adoption",
+      "claim": "AWS Transform saved customers the equivalent of 1,674 full-time years",
+      "value": 1674,
+      "unit": "FTE-years",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "AWS re:Invent 2026 Data & AI Keynote w/ Dr. Swami Sivasubramanian (Transcript, The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/aws-reinvent-2026-data-ai-keynote-w-dr-swami-sivasubramanian-transcript/",
+      "pub_date": "2026-12-02",
+      "stale": false,
+      "note": "Also in ITPro live blog. Methodology not disclosed."
+    },
+    {
+      "id": "F-014",
+      "topic": "OpenAI on Bedrock",
+      "claim": "OpenAI's most advanced models and Codex arrived on Bedrock in June 2026; OpenAI models grew faster on Bedrock than those of any other provider in under six months",
+      "value": null,
+      "unit": null,
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+      "pub_date": "2026-12-02",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-015",
+      "topic": "Ergo pricing",
+      "claim": "Ergo on Bedrock: $1.00/1M input, $3.00/1M output, $0.03 cache read (Global CRIS); US CRIS 10% higher",
+      "value": 1.0,
+      "unit": "USD per 1M input tokens",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Amazon Ergo-1.0 model card (Amazon Bedrock User Guide)",
+      "publisher": "AWS documentation",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Same rate for Standard, Flex and Batch."
+    },
+    {
+      "id": "F-016",
+      "topic": "Ergo performance",
+      "claim": "Ergo is 3.5x faster at one-tenth the cost of Claude Opus 5.5, and 50% faster at ~10% lower cost than Kimi K3.1 Pro, per task",
+      "value": null,
+      "unit": null,
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Based on AWS internal FMR-Bench AI SWE where Opus 5.5 scores 85.3 vs Ergo 65.4 - i.e., cheaper and faster but materially less capable on AWS's own benchmark."
+    },
+    {
+      "id": "F-017",
+      "topic": "Ergo benchmarks",
+      "claim": "DeepSWE pass@1: Ergo 74.2 vs Kimi K3.1 Pro 77.9, Opus 5.5 71.3, GPT-6 Astra 71.2; Terminal-Bench 4.0: Ergo 46.2 vs Kimi K3.1 Pro 63.3",
+      "value": 74.2,
+      "unit": "% pass@1 DeepSWE",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "Amazon-FMR/Ergo model card (Hugging Face)",
+      "publisher": "Hugging Face (Amazon-FMR)",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Kimi K3.1 Pro (Chinese open-weight) leads Ergo on most public coding benchmarks in AWS's own table; 'U.S. open-weights' qualifier is load-bearing."
+    },
+    {
+      "id": "F-018",
+      "topic": "Ergo throughput",
+      "claim": "Ergo >400 output tokens/s on Bedrock (Trainium3); Turbo ~2,200 tokens/s on Trainium3SR (limited preview)",
+      "value": 400,
+      "unit": "output tokens/s",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "Introducing Amazon Ergo (About Amazon, markdown edition)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/md/amazon-ergo",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "No independent measurement found."
+    },
+    {
+      "id": "F-019",
+      "topic": "Smart routing",
+      "claim": "Smart routing delivers comparable quality at 40-50% lower inference cost than always using the most capable model in a family",
+      "value": 45,
+      "unit": "% cost reduction (midpoint)",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "Amazon Bedrock Gateway and smart routing are now available in gated preview (AWS What's New)",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "monday.com 57% and Bundesliga 35% are customer claims (OTHER-CLAIM)."
+    },
+    {
+      "id": "F-020",
+      "topic": "Continuum",
+      "claim": "Thousands of customers have used AWS Continuum; threat network processes 200 billion events per minute",
+      "value": 200000000000,
+      "unit": "events per minute",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-021",
+      "topic": "Greenlight",
+      "claim": "ServiceNow is bringing AWS Greenlight to more than 500 enterprises",
+      "value": 500,
+      "unit": "enterprises",
+      "label": "OTHER-CLAIM",
+      "confidence": "M",
+      "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Forward-looking; not deployments."
+    },
+    {
+      "id": "F-022",
+      "topic": "Customer - Allianz",
+      "claim": "About 100,000 Allianz colleagues use AllianzGPT via the AWS Quick front door; launched in under 4 months",
+      "value": 100000,
+      "unit": "users",
+      "label": "OTHER-CLAIM",
+      "confidence": "H",
+      "source_title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": "Production. Allianz on stage with Garman."
+    },
+    {
+      "id": "F-023",
+      "topic": "Customer - 3M",
+      "claim": "3M is rolling out AWS Quick to 30,000 employees; sales reps already using it",
+      "value": 30000,
+      "unit": "employees",
+      "label": "OTHER-CLAIM",
+      "confidence": "H",
+      "source_title": "3M expands its collaboration with AWS to scale enterprise AI (Amazon press release)",
+      "publisher": "Amazon press release",
+      "url": "https://press.aboutamazon.com/aws/2026/12/3m-expands-its-collaboration-with-aws-to-scale-enterprise-ai",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": "Rollout underway, not complete."
+    },
+    {
+      "id": "F-024",
+      "topic": "Customer - TUI",
+      "claim": "1,800 TUI developers use Kiro daily; ~30% productivity gain, 60%+ with custom agents; onboarding 45 -> 4 days; 1,400 employees on Quick in under 2 months",
+      "value": 1800,
+      "unit": "developers",
+      "label": "OTHER-CLAIM",
+      "confidence": "H",
+      "source_title": "TUI puts agentic AI to work across its business with AWS Quick and Kiro (Amazon press release)",
+      "publisher": "Amazon press release",
+      "url": "https://press.aboutamazon.com/aws/2026/11/tui-puts-agentic-ai-to-work-across-its-business-with-aws-quick-and-kiro",
+      "pub_date": "2026-11-30",
+      "stale": false,
+      "note": "Kiro in daily use; Quick rolling out; AgentCore 'AI Factory' planned."
+    },
+    {
+      "id": "F-025",
+      "topic": "Customer - Cox Automotive",
+      "claim": "Cox Automotive's 8,000-person engineering team delivers ~40% faster with agentic development; 17 AI solutions in under a year; 173+ AI processes, 20,000+ hours saved",
+      "value": 40,
+      "unit": "% faster delivery",
+      "label": "OTHER-CLAIM",
+      "confidence": "M",
+      "source_title": "AWS re:Invent 2026 Data & AI Keynote w/ Dr. Swami Sivasubramanian (Transcript, The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/aws-reinvent-2026-data-ai-keynote-w-dr-swami-sivasubramanian-transcript/",
+      "pub_date": "2026-12-02",
+      "stale": false,
+      "note": "Marianne Johnson on stage in Data & AI keynote."
+    },
+    {
+      "id": "F-026",
+      "topic": "Customer - Delta",
+      "claim": "Delta's first agent went from plan to production in 2 months; human-in-the-loop with an in-house gateway kill switch",
+      "value": 2,
+      "unit": "months to production",
+      "label": "OTHER-CLAIM",
+      "confidence": "M",
+      "source_title": "AWS re:Invent 2026 Data & AI Keynote w/ Dr. Swami Sivasubramanian (Transcript, The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/aws-reinvent-2026-data-ai-keynote-w-dr-swami-sivasubramanian-transcript/",
+      "pub_date": "2026-12-02",
+      "stale": false,
+      "note": "Delta separately 'plans to use' Greenlight."
+    },
+    {
+      "id": "F-027",
+      "topic": "Customer - DoorDash",
+      "claim": "DoorDash simulation of 5.5M scenarios cut regression detection from 2 weeks to 2.5 days (Dot delivery robot)",
+      "value": 5500000,
+      "unit": "scenarios",
+      "label": "OTHER-CLAIM",
+      "confidence": "M",
+      "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Tony Xu on stage; physical AI rather than GenAI platform."
+    },
+    {
+      "id": "F-028",
+      "topic": "Customer - JPMorgan Chase",
+      "claim": "JPMorgan Chase's security team uses OpenAI cyber models on Bedrock to find weaknesses in bank software",
+      "value": null,
+      "unit": null,
+      "label": "OTHER-CLAIM",
+      "confidence": "M",
+      "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Stated by Sam Altman on stage."
+    },
+    {
+      "id": "F-029",
+      "topic": "Nova strategy",
+      "claim": "Business Insider (via Reuters/GuruFocus) reported Amazon began deprecating Nova Premier, Nova Omni, Reel and Canvas, keeping Nova 2 Lite, Nova 2 Sonic and Nova Forge; a new flagship (led by Pieter Abbeel) was expected at re:Invent",
+      "value": null,
+      "unit": null,
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Amazon Overhauls AI Strategy as Flagship Nova Models Wind Down (GuruFocus via Yahoo Finance, citing Business Insider/Reuters)",
+      "publisher": "GuruFocus / Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-overhauls-ai-strategy-flagship-174413868.html",
+      "pub_date": "2026-07-28",
+      "stale": false,
+      "note": "Amazon did not comment. Context for Ergo; no Nova model was announced in the window."
+    },
+    {
+      "id": "F-030",
+      "topic": "Nova strategy",
+      "claim": "Peter DeSantis acknowledged the Nova release-cadence lag ('slowed down to speed up')",
+      "value": null,
+      "unit": null,
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "AWS enters the open model game with launch of Ergo (Constellation Research, Larry Dignan)",
+      "publisher": "Constellation Research",
+      "url": "https://www.constellationr.com/insights/news/aws-enters-open-model-game-launch-ergo",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Reported paraphrase."
+    },
+    {
+      "id": "F-031",
+      "topic": "Ergo development",
+      "claim": "Ergo took about six months to develop after Amazon combined AGI, chips and quantum under Peter DeSantis",
+      "value": 6,
+      "unit": "months",
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Amazon releases its first open-weight model, Ergo (TechCrunch, Julie Bort)",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Reporting based on AWS interviews (Ron Diamant)."
+    },
+    {
+      "id": "F-032",
+      "topic": "Ergo lifecycle",
+      "claim": "Ergo-1.0 Bedrock lifecycle: 'at least 45-day EOL notice' (vs Bedrock's general 12-month minimum availability for launched models)",
+      "value": 45,
+      "unit": "days notice",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Amazon Ergo-1.0 model card (Amazon Bedrock User Guide)",
+      "publisher": "AWS documentation",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Material for enterprise adoption risk."
+    },
+    {
+      "id": "F-033",
+      "topic": "Ergo residency",
+      "claim": "Ergo-1.0 is available only via US Geo and Global cross-Region inference; no in-Region and no EU/APAC geo inference profile",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Amazon Ergo-1.0 model card (Amazon Bedrock User Guide)",
+      "publisher": "AWS documentation",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "EU data-residency customers cannot use Ergo on Bedrock without global routing."
+    },
+    {
+      "id": "F-034",
+      "topic": "Agent reliability rhetoric",
+      "claim": "Garman: a 0.1% error rate across 1,000 agent loop steps yields ~35% end-to-end success",
+      "value": 35,
+      "unit": "% success",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+      "publisher": "The Singju Post (transcript)",
+      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Arithmetic illustration (0.999^1000 ~ 0.37) used to motivate Greenlight/identity."
+    },
+    {
+      "id": "F-035",
+      "topic": "FDE investment",
+      "claim": "AWS pledged $1 billion for Forward Deployed Engineering earlier in 2026",
+      "value": 1000000000,
+      "unit": "USD",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "AWS re:Invent 2026 live blog (ITPro, Ross Kelly)",
+      "publisher": "ITPro",
+      "url": "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote",
+      "pub_date": "2026-12-02",
+      "stale": false,
+      "note": "Also referenced on the FDE Competency WN page."
+    },
+    {
+      "id": "F-036",
+      "topic": "Quick internal use",
+      "claim": "Technology behind Quick Docs is used by 150,000+ Amazon employees monthly",
+      "value": 150000,
+      "unit": "monthly users (internal)",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "AWS Quick's new AI-native productivity tools transform how work gets done (About Amazon, Jigar Thakkar)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "pub_date": "2026-11-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-037",
+      "topic": "Partner marketplace",
+      "claim": "Salesforce has passed $8B in AWS Marketplace sales, adding $3B in under a year",
+      "value": 8000000000,
+      "unit": "USD",
+      "label": "OTHER-CLAIM",
+      "confidence": "M",
+      "source_title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": "Partner keynote context."
+    },
+    {
+      "id": "F-038",
+      "topic": "Attendance",
+      "claim": "More than 60,000 customers and partners attended re:Invent 2026 in Las Vegas (30 Nov - 4 Dec)",
+      "value": 60000,
+      "unit": "attendees",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-039",
+      "topic": "Keynote line-up",
+      "claim": "Keynotes: Developer (Mon 30 Nov), CEO Garman with DeSantis (Tue 1 Dec), Data & AI Sivasubramanian (Wed 2 Dec), Partner Borno (Wed 2 Dec), Technical Innovations Matt Wood et al. (Thu 3 Dec). Werner Vogels was not on the keynote list",
+      "value": null,
+      "unit": null,
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "AWS re:Invent 2026: Announcement Tracker and Day-by-Day Keynote Guide (jamesm.blog)",
+      "publisher": "jamesm.blog",
+      "url": "https://jamesm.blog/news/aws-reinvent-2026-announcements/",
+      "pub_date": "2026-12-02",
+      "stale": false,
+      "note": "Secondary tracker; consistent with ITPro/iTWire coverage."
+    },
+    {
+      "id": "F-040",
+      "topic": "AI threat landscape",
+      "claim": "Exploit attempts against AI systems in MadPot rose from ~680,000 (Q1 2026) to 6.2M (Q3 2026); an autonomous agent performed 94 actions in 12.7 minutes",
+      "value": 6200000,
+      "unit": "exploit attempts (Q3 2026)",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "New AWS research shows that AI systems are the fastest-growing target for threat actors (About Amazon)",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": "AWS research used to justify agent-security launches."
+    },
+    {
+      "id": "F-041",
+      "topic": "KiroBench",
+      "claim": "On AWS's private KiroBench, Claude Opus 5.5 (max effort) passes 73.6% in the Kiro harness; Ergo was not reported",
+      "value": 73.6,
+      "unit": "% pass",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Benchmarking coding agents on the work developers bring to Kiro (KiroBench) (Kiro blog)",
+      "publisher": "Kiro blog",
+      "url": "https://kiro.dev/blog/kirobench/",
+      "pub_date": "2026-11-25",
+      "stale": false,
+      "note": "Private benchmark."
+    },
+    {
+      "id": "F-042",
+      "topic": "Bedrock Agents Classic",
+      "claim": "Amazon Bedrock Agents (2023) renamed 'Agents Classic' and closed to new customers from 30 July 2026; AgentCore is the successor",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Document history for the Amazon Bedrock User Guide",
+      "publisher": "AWS documentation",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Baseline context for agent platform consolidation."
+    }
+  ],
+  "gaps": [
+    "WebSearch quota (shared across agents) was exhausted early; coverage after that relied on WebFetch of AWS, About Amazon, Kiro, Anthropic and press URLs linked from the official re:Invent briefing. Some announcements (especially minor What's New items) may be missing.",
+    "Technical Innovations keynote (Thu 3 Dec; Matt Wood, Amy Herzog, Colm MacCarthaigh, Ron Diamant) - no primary recap or transcript found; any AI announcements made there are not captured.",
+    "Partner keynote (Wed 2 Dec; Ruba Borno) - no primary recap found beyond FDE Competency, Marketplace and partner press releases.",
+    "Werner Vogels did not deliver a keynote per the published line-up; no Vogels content to inventory.",
+    "AWS Marketplace agentic-procurement blog and AWS Partner Central AI-capabilities blog bodies could not be retrieved (page shell only); status of agentic procurement not verified.",
+    "AWS AI Factories + Claude What's New page linked from the official briefing returned HTTP 404; status (orderable now vs. announced), pricing, countries and lead time rely on About Amazon wording and iTWire reporting.",
+    "OpenAI models in AI Factories: About Amazon says 'for the first time' they can run on-prem; iTWire calls it a stated intention only. Not resolved.",
+    "Bedrock Gateway and smart routing: no pricing, Regions or GA date published; smart-routing savings have no independent validation.",
+    "AWS Greenlight: pricing, Regions and whether the preview is open or gated were not stated.",
+    "'Security Threat Check' for Bedrock Guardrails (reported by iTWire as a Day-4 item) and 'Package Hound' were not found in primary AWS sources.",
+    "'Cost-Optimized Agents' (briefing link text) resolves to the AgentCore cost-visibility What's New; no separate product found.",
+    "AWS Ops Agent: GA date and pricing not found in primary docs (GA stated in keynote transcript and iTWire); exact date of the DevOps Agent -> Ops Agent rename not found. Well-Architected optimization WN URL returned 404; directed mitigation plans and specialist capabilities not fetched.",
+    "CloudWatch Observations (preview) and several Amazon Connect Customer What's New items (AI case assistance, agent workspace, embedded guides, real-time data integration) were not fetched; details unverified.",
+    "Amazon Nova: no Nova model, Nova Forge or Nova Act announcement was found in the window (Nova 2.5 Sonic launched 5 Oct 2026, pre-window). Searches for Nova Act/Nova Forge updates were not possible after the search quota ran out - absence is 'no public evidence found', not proof of none.",
+    "No in-window announcements found for Amazon Q Developer, Amazon Q Business, HealthScribe/HealthLake/Connect Health, AWS Supply Chain or Amazon One; these may exist but could not be searched. Q Developer/Q Business appear superseded in AWS messaging by Kiro and AWS Quick (not verified).",
+    "Ergo licence: secondary reports of a separate-agreement requirement for model-as-a-service hosts with >$20M revenue were not verified against the licence text. Knowledge cutoff differs between Bedrock card (May 2026) and Hugging Face card (June 2026).",
+    "No independent third-party benchmark of Ergo (beyond leaderboard results AWS itself marks as independently run) or of Ergo Turbo throughput found as of 2026-12-05.",
+    "AgentCore: exact customer count ('tens of thousands') and absolute agent counts not disclosed; AgentCore release notes give month-level dates only.",
+    "Strands Box exact release date not pinned (Garman: 'a couple of weeks' before 1 Dec; a Linux-support post is dated 5 Nov 2026). The 28% token-efficiency claim for Strands is from iTWire, not a primary source.",
+    "Shared Kiro Crew pricing and formal status (GA vs preview) not stated; Kiro pre:Invent posts (conductor mode, remote workspaces, long-running CLI) not individually fetched.",
+    "SageMaker AI: no headline training, HyperPod or Unified Studio AI launches were found beyond asset cataloging and HyperPod node-management features; Ergo customization on SageMaker was stated but no SageMaker-specific announcement fetched.",
+    "Google equivalents are from the agent's pre-mid-2026 knowledge and are marked UNKNOWN where Dec-2026 status could not be checked; the Google research agent should verify.",
+    "Several stage numbers come from third-party transcripts (The Singju Post) rather than official AWS transcripts; marked confidence M."
+  ]
+}

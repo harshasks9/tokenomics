@@ -1,0 +1,4032 @@
+{
+ "agent": "inventory-infra",
+ "as_of": "2026-12-05",
+ "notes": "Scope: re:Invent 2026 (30 Nov-4 Dec 2026, Las Vegas) and pre:Invent (approx. 15 Nov-5 Dec 2026) announcements outside the GenAI/agents/coding/apps layer. 'where' value 'keynote-wood' is used for the 3 Dec Technology & Innovations keynote by Matt Wood (no standalone DeSantis keynote this year; DeSantis appeared in Garman's keynote). Items that straddle the sibling agent's scope (Greenlight, AWS Context, AI cost governance, AI Factories, HyperPod) are included from the infrastructure/data/security angle and flagged in 'notes'.",
+ "announcements": [
+  {
+   "id": "RI-INF-001",
+   "date": "2026-12-01",
+   "title": "Trainium3SR: SRAM-based decode chip paired with Trainium3 (Trn3SR system); Ergo Turbo mode",
+   "service": "AWS Trainium / Amazon EC2 / Amazon Bedrock",
+   "area": "silicon",
+   "where": "keynote-garman",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": "Limited preview at launch; 'more capacity to be added over the next few months' / 'in the new year'; more Bedrock models (incl. partner models) to be optimised for it 'over time'. No GA date.",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published (Ergo Turbo pricing 'to be announced later'; standard Ergo on Trainium3 is $1/M input, $3/M output tokens)",
+   "aws_claims": [
+    "Ergo reaches up to 2,200 output tokens/s on Trainium3+Trainium3SR vs 'over 400' on Trainium3 alone, 'nearly 5x' (AWS-CLAIM; baseline: same model on Trainium3)",
+    "Trainium product page: 'up to 5x faster than Trainium3 at decode' (AWS-CLAIM)",
+    "Agentic tasks that took days can finish in hours (AWS-CLAIM, Technical Innovations keynote, as reported by Cloudelligent)"
+   ],
+   "independent_evidence": [
+    "i10x analysis (2026-12-02): SRAM size, process node, chips per rack, regions, GA date and power figures not disclosed; author estimates decode speed-up saves only ~2-24% of a 14.3-minute Ergo task depending on output length, because context reading and tool execution dominate (INDEPENDENT, author's assumptions)",
+    "i10x notes AWS/Cerebras disaggregated prefill-decode deal (2026-03-13) was not described as ended; status of that partnership is unclear (INDEPENDENT)"
+   ],
+   "customers_named": [
+    {
+     "name": "Amazon (Ergo Turbo on Bedrock)",
+     "stage": "pilot",
+     "evidence": "Only model named as served on Trainium3SR"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Nearest analogue would be TPU-based low-latency serving; no Google SRAM-decode part identified in this research."
+   },
+   "materiality": "high",
+   "why_it_matters": "First AWS silicon specialised for the memory-bandwidth-bound decode phase: signals AWS is building disaggregated inference in-house (after its March 2026 Cerebras deal) and competing on tokens/s, not just $/token.",
+   "sources": [
+    {
+     "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+     "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS Trainium product page",
+     "url": "https://aws.amazon.com/ai/machine-learning/trainium/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "AWS builds for more ambitious agents (AWS News Blog)",
+     "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+     "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Analysis: Amazon Trainium3SR Brings Fast Decode In-House, Months After Cerebras Deal (i10x)",
+     "url": "https://i10x.ai/news/analysis-amazon-trainium3sr-sram-decode-chip-cerebras",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AWS re:Invent 2026 Tech Innovations Keynote (Cloudelligent)",
+     "url": "https://cloudelligent.com/blog/ai-agent-infrastructure-reinvent-2026-keynote",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "notes": "AWS naming is inconsistent: aboutamazon calls Trainium3SR the pairing; the AWS News Blog calls 'Trn3SR system' a server architecture 'powered by AWS Trainium3SR, a new chip'. Trainium product page lists Trainium3SR as 'Coming Soon'."
+  },
+  {
+   "id": "RI-INF-002",
+   "date": "2026-12-01",
+   "title": "Trainium4 roadmap update: 10x MXFP4 compute vs Trainium3, CPTC quantization, UltraServers in production H2 2027",
+   "service": "AWS Trainium",
+   "area": "silicon",
+   "where": "keynote-garman",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "Trainium4 UltraServers expected in production in the second half of 2027",
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "vs Trainium3: 10x MXFP4, 5x MXFP8, 9x BF16 compute; 5x memory bandwidth; 2x memory capacity; 2x NeuronLink bandwidth; 2x power efficiency (AWS-CLAIM; baseline Trainium3; product page and keynote)",
+    "Original Dec-2025 target was >=6x compute and 4x memory bandwidth vs Trainium3; now 'on track' for 10x/5x (AWS-CLAIM)",
+    "Designed to tightly connect >1,000 chips in one scale-up system (AWS-CLAIM, per Neoteo summary of AWS material)",
+    "CPTC (Computed Permutation Trellis Coding): quantizes up to 256 values jointly, hardware dequantization for 1-6-bit types; 98% 'effective precision' at 4 bits vs 78% uniform / 84% non-uniform (MXFP4 74%, NVFP4 75%); 3.5x KV-cache compression with 'practically no' quality impact (AWS-CLAIM, Ron Diamant, 3 Dec keynote)",
+    "AI agents running on Trainium helped design Trainium4; produced a circuit ~30% more energy-efficient in about a week (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "Neoteo: compute multipliers differ by precision (10x MXFP4, 5x MXFP8, 9x BF16) so each ratio must be cited with its format; no absolute FLOPS, HBM GB or bandwidth published (INDEPENDENT)",
+    "i10x: raised targets are ~67% above the original compute goal and 25% above the bandwidth goal (INDEPENDENT arithmetic)"
+   ],
+   "customers_named": [
+    {
+     "name": "OpenAI",
+     "stage": "announced",
+     "evidence": "2 GW Trainium commitment starting 2027 spanning Trainium3 and Trainium4 (restated 2026-12-01)"
+    },
+    {
+     "name": "Anthropic",
+     "stage": "announced",
+     "evidence": "April 2026 deal covers Trainium2/3/4 and future generations"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Compare with TPU roadmap disclosed by Google."
+   },
+   "materiality": "high",
+   "why_it_matters": "Absolute specs are still unpublished, but AWS raised its own targets and named H2 2027 production: the date anchors both OpenAI's and Anthropic's multi-GW commitments and AWS's cost-per-token roadmap.",
+   "sources": [
+    {
+     "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+     "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS Trainium product page",
+     "url": "https://aws.amazon.com/ai/machine-learning/trainium/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+     "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "AWS re:Invent 2026 Tech Innovations Keynote (Cloudelligent)",
+     "url": "https://cloudelligent.com/blog/ai-agent-infrastructure-reinvent-2026-keynote",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Amazon.com Speeds Data Center Builds, Boosts Trainium4 AI Chip Target at AWS re:Invent (MarketBeat via TradingView)",
+     "url": "https://www.tradingview.com/news/marketbeat:3fac0dc2d094b:0-amazon-com-speeds-data-center-builds-boosts-trainium4-ai-chip-target-at-aws-re-invent/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "AWS Trainium4 re:Invent update: what the figures mean (Neoteo)",
+     "url": "https://www.neoteo.com/en/awss-trainium4-figures-vary-by-precision-format",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Analysis: Amazon Trainium3SR Brings Fast Decode In-House, Months After Cerebras Deal (i10x)",
+     "url": "https://i10x.ai/news/analysis-amazon-trainium3sr-sram-decode-chip-cerebras",
+     "date": "2026-12-02"
+    }
+   ],
+   "notes": "Detailed in Matt Wood's Technology & Innovations keynote (3 Dec) with Trainium chief architect Ron Diamant. Status label is for the chip; it was first announced at re:Invent 2025."
+  },
+  {
+   "id": "RI-INF-003",
+   "date": "2026-12-01",
+   "title": "Trainium3 positioning: majority of Bedrock usage, InferenceX tokens-per-dollar claim vs GB300",
+   "service": "AWS Trainium / Amazon EC2 Trn3 UltraServers",
+   "area": "silicon",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated on Trn3 page",
+   "pricing": "not published on Trn3 page",
+   "aws_claims": [
+    "Trn3 UltraServer: up to 144 Trainium3 chips, 362 MXFP8 PFLOPS, 20.7 TB HBM3e, 706 TB/s; per chip 144 GB HBM3e at 4.9 TB/s, 2.52 MXFP8 PFLOPS; NeuronLink-v4 2 TB/s/chip; NeuronSwitch-v1; 3nm (FACT from AWS spec page; performance itself AWS-CLAIM)",
+    "Vs Trn2 UltraServers: up to 4.4x performance, 3.9x memory bandwidth, 4x perf/W, >5x output tokens per MW (AWS-CLAIM)",
+    "On InferenceX, Trainium3 UltraServers deliver 'more than 2 times the tokens per dollar versus GB300' at the same performance/interactivity (AWS-CLAIM, Garman keynote)",
+    "Trainium 'powers the majority of customer usage in Amazon Bedrock'; ~80% of Fortune 100 use Trainium-powered models through Bedrock (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "An InferenceX page (self-described unofficial copy) lists Trainium3 on a GLM 5.2 'AgentX' result but shows no GB300 comparison; the >2x tokens/$ claim could not be independently reproduced (gap)"
+   ],
+   "customers_named": [
+    {
+     "name": "RunwayML (Praxis-1 world action model)",
+     "stage": "production",
+     "evidence": "AWS states model runs on Trainium3; 104 ms robot wait time (AWS-CLAIM)"
+    },
+    {
+     "name": "Odyssey (Odyssey-3 world model)",
+     "stage": "production",
+     "evidence": "Trained on Trainium3, >85% MFU in compute-heavy sections, 3.5x price-performance from low precision (AWS-CLAIM); on stage at 3 Dec keynote"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. TPU Ironwood is listed among InferenceX hardware."
+   },
+   "materiality": "high",
+   "why_it_matters": "AWS now claims its own silicon carries most Bedrock traffic and beats GB300 on tokens/$ in a third-party benchmark: the core of its cost-of-inference argument against both NVIDIA-based clouds and TPUs.",
+   "sources": [
+    {
+     "title": "Amazon EC2 Trn3 instance page",
+     "url": "https://aws.amazon.com/ec2/instance-types/trn3/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "AWS Trainium product page",
+     "url": "https://aws.amazon.com/ai/machine-learning/trainium/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+     "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+     "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "InferenceX (page self-describes as unofficial copy)",
+     "url": "https://inferencex.semianalysis.com/",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "notes": "Trn3 UltraServers were launched at re:Invent 2025; this record captures 2026 positioning claims, not a new launch."
+  },
+  {
+   "id": "RI-INF-004",
+   "date": "2026-12-01",
+   "title": "Amazon EC2 P7-VeraRubin UltraServers (GB/NVL72 Vera Rubin) and P7-Rubin instances generally available",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "P7-VeraRubin UltraServers: US East (N. Virginia); P7-Rubin: US West (Oregon); both also offered in AWS AI Factories",
+   "pricing": "Capacity Blocks for ML named as purchase route; on-demand/Savings Plans pricing not published",
+   "aws_claims": [
+    "P7-VeraRubin UltraServer: 72 Rubin GPUs in one NVLink domain (18 instances x 4 GPUs), up to 288 GB HBM4/GPU at 19.2 TB/s, 20.7 TB HBM4 and 1,400 TB/s per UltraServer, 2,520 PFLOPS FP4 dense, NVIDIA Vera CPUs (2 per instance, 176 cores), EFAv5 1,600 Gbps/GPU and 115.2 Tbps per UltraServer, NVLink6 216 TB/s (FACT from AWS spec page)",
+    "P7-Rubin: 8 Rubin GPUs, 252 GB HBM4/GPU at 16 TB/s, 2 TB HBM4 per instance, 270 PFLOPS FP4 dense, Intel Xeon 6, 6.4 Tbps EFA (FACT from AWS spec page)",
+    "UltraServer vs P6e-GB300: up to 2.5x inference, 1.9x pretraining, 2.3x GPU compute, 2.4x memory bandwidth, 2x networking (AWS-CLAIM)",
+    "P7-Rubin vs P6-B300: 2.6x GPU compute (FP4 dense), 2x memory bandwidth (AWS-CLAIM)",
+    "EFA deployments can scale to over a million GPUs (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Check Google Cloud Vera Rubin (A5-class) VM status."
+   },
+   "materiality": "high",
+   "why_it_matters": "Same-day GA of NVIDIA's Vera Rubin generation (in two US regions, Capacity Blocks only) keeps AWS at frontier GPU parity while it pushes Trainium; Vera CPU inclusion is the first NVIDIA Arm CPU host on EC2.",
+   "sources": [
+    {
+     "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Amazon EC2 P7 instance page",
+     "url": "https://aws.amazon.com/ec2/instance-types/p7/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "AWS builds for more ambitious agents (AWS News Blog)",
+     "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+     "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "notes": "AWS News Blog wording ('P7-VeraRubin UltraServers support both training and inference, with P7-Rubin instances now generally available') is less explicit than What's New, which states both are GA. Purchase limited to Capacity Blocks at launch."
+  },
+  {
+   "id": "RI-INF-005",
+   "date": "2026-12-01",
+   "title": "Plan to deploy 2 million additional NVIDIA GPUs in 2027-2028 (restated at keynote)",
+   "service": "AWS global infrastructure",
+   "area": "compute",
+   "where": "keynote-garman",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "2 million additional GPUs (Blackwell Ultra, Rubin, Rubin Ultra) across 2027-2028",
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "AWS has 'the world's largest fleet of NVIDIA GPUs' (AWS-CLAIM, no independent count)",
+    "Builds on a GTC 2026 plan for >1 million NVIDIA GPUs starting 2026 (OTHER-CLAIM, NVIDIA release)"
+   ],
+   "independent_evidence": [
+    "Trade press notes the 'largest fleet' claim is unverified and that the split by GPU generation was not disclosed at the keynote (INDEPENDENT)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "high",
+   "why_it_matters": "Signals AWS will keep buying NVIDIA at scale alongside Trainium; first announced 2026-08-26 with NVIDIA (also covering Vera CPU infrastructure, NVLink Fusion + custom NVHBM for Trainium, 100,000-GPU IL6+ US-government AI factories), so the keynote mention is a restatement, not new news.",
+   "sources": [
+    {
+     "title": "AWS and NVIDIA to Deliver 2 Million Additional GPUs and Next-Generation Infrastructure for Agentic and Physical AI (NVIDIA Newsroom)",
+     "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+     "date": "2026-08-26"
+    },
+    {
+     "title": "AWS and NVIDIA to deploy 2 million more GPUs in 2027-2028, bringing Vera CPUs and custom NVHBM to Trainium (StorageReview)",
+     "url": "https://www.storagereview.com/news/aws-and-nvidia-to-deploy-2-million-more-gpus-in-2027-2028-bringing-vera-cpus-and-custom-nvhbm-to-trainium",
+     "date": "2026-08-27"
+    },
+    {
+     "title": "AWS builds for more ambitious agents (AWS News Blog)",
+     "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+     "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-006",
+   "date": "2026-12-01",
+   "title": "AWS Nitro v7: 1.6 Tbps per card, EFAv5",
+   "service": "AWS Nitro System",
+   "area": "silicon",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Ships first in C9gn (preview, us-east-1); EFAv5 in P7 instances",
+   "pricing": "not published",
+   "aws_claims": [
+    "Up to 1.6 Tbps per card, 4x Nitro v6; up to 50% higher packets-per-second; 10x message rate (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Compare Titanium offload generation."
+   },
+   "materiality": "high",
+   "why_it_matters": "Network offload is the scale-out fabric for both GPU and Trainium clusters; 4x per-card bandwidth underpins EFAv5 (115.2 Tbps per P7 UltraServer) and AWS's claim of million-GPU EFA clusters.",
+   "sources": [
+    {
+     "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+     "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+     "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
+     "date": "2026-12-01"
+    }
+   ],
+   "notes": "Status 'GA' applies to the card as deployed in GA P7 instances; the first Graviton instance using it (C9gn) is preview. No standalone Nitro v7 spec sheet found."
+  },
+  {
+   "id": "RI-INF-007",
+   "date": "2026-12-01",
+   "title": "Amazon EC2 C9gn (Graviton5 + Nitro v7, up to 600 Gbps) preview",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "keynote-garman",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "US East (N. Virginia)",
+   "pricing": "not published",
+   "aws_claims": [
+    "Up to 600 Gbps network bandwidth, highest among network-optimised EC2 instances (AWS-CLAIM)",
+    "Up to 50% higher packet performance and 25% better compute vs Graviton4-based C8gn (AWS-CLAIM)",
+    "Cisco 8000V: up to 25% higher aggregate IPsec throughput vs C8gn (OTHER-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Cisco",
+     "stage": "pilot",
+     "evidence": "Performance quote on C9g page"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Axion-based network-optimised VMs."
+   },
+   "materiality": "medium",
+   "why_it_matters": "AI data orchestration and network appliances feeding GPU clusters; first Graviton instance on Nitro v7.",
+   "sources": [
+    {
+     "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Amazon EC2 C9g instance page",
+     "url": "https://aws.amazon.com/ec2/instance-types/c9g/",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "notes": "Preview page says 'sign up'; treat as gated preview in practice."
+  },
+  {
+   "id": "RI-INF-008",
+   "date": "2026-12-01",
+   "title": "Amazon EC2 X9g and X9gd memory-optimised instances (Graviton5) GA",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "US East (N. Virginia), US West (Oregon)",
+   "pricing": "On-Demand, Savings Plans, Spot (rates not captured)",
+   "aws_claims": [
+    "Up to 3 TiB memory (1:16 vCPU:memory), up to 192 vCPUs, DDR5-8800; up to 25% better compute vs X8g; up to 2x network and 1.8x EBS bandwidth vs X8g; X9gd up to 11.4 TB NVMe (AWS-CLAIM/FACT for specs)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Graviton5 coverage of in-memory and vector-database tiers used by RAG/agent workloads.",
+   "sources": [
+    {
+     "title": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-009",
+   "date": "2026-12-01",
+   "title": "Amazon EC2 X9gdz high-frequency Graviton5 instances (EDA) preview",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "keynote-garman",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "US West (Oregon)",
+   "pricing": "not published",
+   "aws_claims": [
+    "Fastest AWS instances for EDA; up to 32% faster sequential EDA jobs vs 'comparable instances'; up to 96 vCPUs, 1.5 TiB, 11.4 TB NVMe (AWS-CLAIM)",
+    "Originally built for Amazon's own silicon design teams (AWS-CLAIM, keynote per Logicata)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Synopsys, Cadence, Siemens",
+     "stage": "unclear",
+     "evidence": "Named as EDA tool partners"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "First high-frequency Graviton SKU; mainly chip-design workloads (including AWS's own).",
+   "sources": [
+    {
+     "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "notes": "Logicata lists status 'not stated'; What's New says preview with sign-up."
+  },
+  {
+   "id": "RI-INF-010",
+   "date": "2026-12-01",
+   "title": "Amazon EC2 I9g and I9ge storage-optimised instances (Graviton5, 3rd-gen Nitro SSD) GA",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "US East (N. Virginia), US West (Oregon)",
+   "pricing": "not published",
+   "aws_claims": [
+    "I9g up to 45 TB NVMe, up to 100% higher real-time storage performance vs prior gen; I9ge up to 120 TB; both up to 300 Gbps network, 'highest for any storage optimized instance in AWS'; 'best real-time storage price-performance among major cloud providers' (AWS-CLAIM; no named competitor baseline)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Z3 storage-optimised VMs."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Positioned to stage training data to GPU instances at 300 Gbps; competitive claim explicitly targets other clouds.",
+   "sources": [
+    {
+     "title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-011",
+   "date": "2026-11-20",
+   "title": "Amazon EC2 T9g burstable instances (Graviton5) GA; Graviton5 regional expansion (C9g, C9gd, M9g, M9gd incl. Seoul, Sydney)",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "T9g: multiple US, Canada, South America and other regions; C9g added Sydney, Ireland, Spain, Sao Paulo; M9g added N. California, Canada Central, Sao Paulo, Seoul; M9gd added Seoul (25 Nov)",
+   "pricing": "not published",
+   "aws_claims": [
+    "T9g up to 45% better price-performance and 2.3x compute vs T4g (AWS-CLAIM)",
+    "Graviton5 instances up to 25% better compute vs Graviton4 (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Graviton5 rollout breadth; Seoul and Sydney are the JAPAC footholds so far.",
+   "sources": [
+    {
+     "title": "Introducing Amazon EC2 T9g instances based on Graviton5",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-t9g-instances-ga/",
+     "date": "2026-11-20"
+    },
+    {
+     "title": "Amazon EC2 M9g instances now available in additional regions",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9g-instances-additional-regions/",
+     "date": "2026-11-25"
+    },
+    {
+     "title": "Amazon EC2 C9g instances are now available in additional regions",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-c9g-instances-additional-regions/",
+     "date": "2026-11-25"
+    },
+    {
+     "title": "Amazon EC2 M9gd instances are now available in Asia Pacific (Seoul)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9gd-asiapacific-seoul/",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-012",
+   "date": "2026-11-29",
+   "title": "Amazon EC2 M9i (Intel 'Diamond Rapids') and C9a (6th-gen AMD EPYC) previews",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "pre-invent",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "M9i up to 47% higher compute and up to 67% faster CPU inference vs M8i (AWS-CLAIM)",
+    "C9a up to 20% higher compute and up to 37% faster CPU inference vs C8a (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "x86 refresh; both explicitly marketed for CPU-based AI inference and agent workloads.",
+   "sources": [
+    {
+     "title": "Announcing Amazon EC2 M9i instances (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-013",
+   "date": "2026-11-29",
+   "title": "Amazon EC2 High Memory U8inh (48 TB, 2,064 vCPU) GA",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "US East (N. Virginia), US West (Oregon)",
+   "pricing": "not published",
+   "aws_claims": [
+    "Most memory of any EC2 instance; 20% higher aSAPS than U7inh (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "SAP HANA scale-up; not AI-relevant.",
+   "sources": [
+    {
+     "title": "Announcing Amazon EC2 High Memory U8inh instances",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-014",
+   "date": "2026-12-01",
+   "title": "Amazon EC2 M6 and M5 Pro Mac instances preview",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "whats-new",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "US East (Ohio)",
+   "pricing": "not published",
+   "aws_claims": [
+    "M6 Mac up to 34% better build performance vs M4 Mac (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "none",
+    "status": "NONE",
+    "note": "Google Cloud does not offer macOS hosts (pre-cutoff knowledge; not re-verified)."
+   },
+   "materiality": "low",
+   "why_it_matters": "Marketed for AI coding agents building iOS/macOS apps.",
+   "sources": [
+    {
+     "title": "Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-015",
+   "date": "2026-11-23",
+   "title": "Amazon EC2 G7 metal size (8x RTX PRO 4500 Blackwell) GA",
+   "service": "Amazon EC2",
+   "area": "compute",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "US East (N. Virginia)",
+   "pricing": "On-Demand, Spot, Savings Plans",
+   "aws_claims": [
+    "G7 up to 4.6x AI inference and 2.1x graphics vs G6 (AWS-CLAIM)",
+    "8 GPUs x 32 GB, 192 vCPU, 768 GiB, 700 Gbps EFA (FACT, spec)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. G4 VMs (RTX PRO 6000)."
+   },
+   "materiality": "low",
+   "why_it_matters": "Bare-metal GPU for physical-AI simulation and agent sandboxes.",
+   "sources": [
+    {
+     "title": "Announcing metal size for Amazon EC2 G7 instances",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-g7-metal-size/",
+     "date": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-016",
+   "date": "2026-11-23",
+   "title": "EC2 Capacity Blocks for ML: single search across instance types and Regions",
+   "service": "Amazon EC2 Capacity Blocks for ML",
+   "area": "compute",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "All regions offering Capacity Blocks",
+   "pricing": "not published",
+   "aws_claims": [
+    "Reserve P6-B300, P6-B200, Trn2 etc. for up to 6 months for a future start date (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Calendar-mode / DWS reservations."
+   },
+   "materiality": "medium",
+   "why_it_matters": "GPU procurement friction is a real buying criterion; Capacity Blocks is also the only launch purchase route for P7.",
+   "sources": [
+    {
+     "title": "Amazon EC2 Capacity Blocks for ML now supports search across multiple instance types and AWS Regions",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-capacity-blocks-ml-flex-search/",
+     "date": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-017",
+   "date": "2026-11-18",
+   "title": "AWS Lambda GPU-accelerated Event Functions on Lambda Managed Instances (G-series); 30-minute timeout; scale-to-zero",
+   "service": "AWS Lambda",
+   "area": "compute",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Run AI inference on GPUs without managing drivers; base images with vLLM, SGLang, PyTorch (FACT)",
+    "On-demand Event Function timeout doubled to 30 min; LMI scales to and from zero (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Cloud Run GPUs (GA pre-cutoff)."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Serverless GPU inference closes a gap versus Cloud Run GPUs; event-driven AI inference without cluster management.",
+   "sources": [
+    {
+     "title": "AWS Lambda adds support for GPU instances on Lambda Managed Instances",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-gpu-managed-instances/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances (AWS News Blog)",
+     "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "AWS Lambda now supports a 30-minute timeout for on-demand Event Functions",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-30-minute-ondemand-event-functions/",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "AWS Lambda now supports scale to and from zero for Lambda Managed Instances",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-managed-instances-scale-to-zero/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-018",
+   "date": "2026-11-29",
+   "title": "Amazon EC2 at the edge (customer virtual edge network, M8iden-edge instances) gated preview",
+   "service": "Amazon EC2",
+   "area": "networking",
+   "where": "pre-invent",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Line-rate on internet-mix traffic, millisecond latency to end users; replaces self-managed edge PoPs (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Telco/CDN/security edge workloads; limited direct AI relevance.",
+   "sources": [
+    {
+     "title": "AWS announces gated preview of Amazon EC2 at the edge",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-019",
+   "date": "2026-11-09",
+   "title": "AWS Nitro Sandboxes for EKS pods, ECS tasks and EC2 lightweight VMs (pre-window; cited in keynote)",
+   "service": "AWS Nitro System",
+   "area": "security",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Hardware-isolated VM per pod/task with near-native performance and attestation; for running LLM-generated code (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. GKE Sandbox (gVisor) / Agent Sandbox."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Isolation primitive for agent code execution; Garman presented it with Zero Operator Access as existing differentiators.",
+   "sources": [
+    {
+     "title": "Introducing AWS Nitro Sandboxes on Amazon EKS, ECS and EC2",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/nitro-sandboxes-eks-ecs-ec2/",
+     "date": "2026-11-09"
+    },
+    {
+     "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "notes": "Announced 2026-11-09, just before the pre:Invent window; included for context."
+  },
+  {
+   "id": "RI-INF-020",
+   "date": "2026-12-02",
+   "title": "AWS AI Factories now deliver Anthropic Claude and OpenAI models on-premises via Bedrock",
+   "service": "AWS AI Factories / Amazon Bedrock",
+   "area": "sovereign",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Customer data centres; 'model availability varying by geography'",
+   "pricing": "not published",
+   "aws_claims": [
+    "First time Claude offered on-premises (AWS-CLAIM)",
+    "Nitro provides zero operator access for Trainium and NVIDIA GPUs in the factory, preventing access by AWS operators and model providers (AWS-CLAIM)",
+    "Customer data never used for model training (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Akbank (Turkiye)",
+     "stage": "unclear",
+     "evidence": "'looking to bring Claude on-premises'"
+    },
+    {
+     "name": "Forlex (Brazil)",
+     "stage": "unclear",
+     "evidence": "'looking to use Claude'"
+    },
+    {
+     "name": "Petrobras (Brazil)",
+     "stage": "pilot",
+     "evidence": "'exploring' AWS AI Factories incl. HPC"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Google Distributed Cloud with Gemini on-premises."
+   },
+   "materiality": "high",
+   "why_it_matters": "Directly contests Google Distributed Cloud's on-prem Gemini proposition: AWS can now offer two frontier model families on customer premises on Trainium or NVIDIA. Customers named are all evaluating, none in production.",
+   "sources": [
+    {
+     "title": "AWS AI Factories now bring Anthropic and OpenAI models to customers' own data centers",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI",
+     "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
+     "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+     "date": "2026-12-01"
+    }
+   ],
+   "notes": "AI Factories itself launched at re:Invent 2025. 'GA' reflects 'now offer'/'now delivers' wording; no pricing, SLA or region list published. Overlaps sibling (Bedrock)."
+  },
+  {
+   "id": "RI-INF-021",
+   "date": "2026-12-01",
+   "title": "Frontier-lab capacity commitments restated: OpenAI 2 GW Trainium from 2027; Anthropic >1M Trainium2 chips",
+   "service": "AWS Trainium",
+   "area": "silicon",
+   "where": "keynote-garman",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "OpenAI: ~2 GW of Trainium capacity starting 2027 (Trainium3 and Trainium4); Anthropic: up to 5 GW Trainium (April 2026 deal)",
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Claude models run on more than 1 million Trainium2 chips (AWS-CLAIM, 2026-12-01)",
+    "OpenAI committed to 2 GW of Trainium capacity starting in 2027 (AWS-CLAIM restating 2026-02-27 deal)"
+   ],
+   "independent_evidence": [
+    "Forbes (2026-03-01) argued ramping 2 GW of Trainium depends on supply-chain and chip timelines 'far from guaranteed' (INDEPENDENT, via search summary)"
+   ],
+   "customers_named": [
+    {
+     "name": "Anthropic",
+     "stage": "production",
+     "evidence": ">1M Trainium2 chips (AWS-CLAIM); Project Rainier ~500k Trn2 at April 2026"
+    },
+    {
+     "name": "OpenAI",
+     "stage": "announced",
+     "evidence": "2 GW from 2027; no Trainium production evidence found"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Anthropic also uses TPUs."
+   },
+   "materiality": "high",
+   "why_it_matters": "Two of three US frontier labs are contracted Trainium buyers; these commitments, not re:Invent product launches, are the main demand signal for AWS silicon.",
+   "sources": [
+    {
+     "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+     "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "OpenAI and Amazon Announce Strategic Partnership (Business Wire)",
+     "url": "https://www.businesswire.com/news/home/20260227557827/en/OpenAI-and-Amazon-Announce-Strategic-Partnership",
+     "date": "2026-02-27"
+    },
+    {
+     "title": "Amazon announces $5B Anthropic investment, up to $20B more",
+     "url": "https://www.aboutamazon.com/news/company-news/amazon-invests-additional-5-billion-anthropic-ai",
+     "date": "2026-04-20"
+    },
+    {
+     "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
+     "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+     "date": "2026-12-01"
+    }
+   ],
+   "notes": "No new capacity deal was announced at re:Invent 2026; the 2 Dec OpenAI and Anthropic posts expand go-to-market (AI Factories, FDE, GPT-6 Cyber), not compute volumes."
+  },
+  {
+   "id": "RI-INF-022",
+   "date": "2026-11-16",
+   "title": "Blackstone Digital Infrastructure Trust buys 75% of two AWS data-centre JVs (~$5B; 13 powered shells; AWS leases back)",
+   "service": "AWS data centres",
+   "area": "other",
+   "where": "press-release",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "Expected close Q4 2026",
+   "novelty": "NET-NEW",
+   "regions": "Two US campuses (Bloomberg reports northern Indiana and Mississippi; not in the filing)",
+   "pricing": "~$5B for 75%, 7.0% initial cap rate; 12-year initial triple-net leaseback extendable to 32 years",
+   "aws_claims": [],
+   "independent_evidence": [
+    "Reported by Bloomberg, DCD, PYMNTS (INDEPENDENT)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Capital recycling: AWS is monetising newly built shells to fund AI build-out while keeping operational control, a sign of capex pressure.",
+   "sources": [
+    {
+     "title": "Blackstone Digital Infrastructure Trust 8-K Exhibit 99.1 (AWS JV)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778dex991.htm",
+     "date": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-023",
+   "date": "2026-12-03",
+   "title": "Data-centre build acceleration: lease-to-ready ~30 to ~12 months; 750 MW/yr reclaimed; resilient network graphs and 'shuffle box'",
+   "service": "AWS global infrastructure / networking",
+   "area": "networking",
+   "where": "keynote-wood",
+   "status": "UNKNOWN",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Time from lease signing to ready site cut from ~30 to ~12 months; ~half of electrical/mechanical components factory-built (AWS-CLAIM)",
+    "Power planning/utilisation added 750 MW of usable capacity per year in existing data centres; placement change cut server fragmentation 15% (AWS-CLAIM)",
+    "Resilient network graphs with a passive, unpowered 'shuffle box': up to 33% faster throughput, 69% fewer routers, 27% lower cost, 40% lower power in the same footprint (AWS-CLAIM, no baseline stated)",
+    "AWS delivers tens of thousands of servers in a typical week; >50,000 racks manufactured per week; installs an AI chip every ~14 s (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "i10x converts 'one chip every 14 s' to ~2.25M chips/yr (ESTIMATE by third party)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Speed of capacity delivery is now a competitive axis; these are internal engineering disclosures with no independent verification.",
+   "sources": [
+    {
+     "title": "Amazon.com Speeds Data Center Builds, Boosts Trainium4 AI Chip Target at AWS re:Invent (MarketBeat via TradingView)",
+     "url": "https://www.tradingview.com/news/marketbeat:3fac0dc2d094b:0-amazon-com-speeds-data-center-builds-boosts-trainium4-ai-chip-target-at-aws-re-invent/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "AWS re:Invent 2026 Tech Innovations Keynote (Cloudelligent)",
+     "url": "https://cloudelligent.com/blog/ai-agent-infrastructure-reinvent-2026-keynote",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements",
+     "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+     "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Analysis: Amazon Trainium3SR Brings Fast Decode In-House, Months After Cerebras Deal (i10x)",
+     "url": "https://i10x.ai/news/analysis-amazon-trainium3sr-sram-decode-chip-cerebras",
+     "date": "2026-12-02"
+    }
+   ],
+   "notes": "Presented by Colm MacCarthaigh in Matt Wood's keynote. No AWS primary write-up of the shuffle box located (search budget exhausted)."
+  },
+  {
+   "id": "RI-INF-024",
+   "date": "2026-12-04",
+   "title": "US data-centre and power updates (Pennsylvania nuclear/SMR, Texas Comanche Peak, NW Indiana $15B, Mississippi) and $1B 'Built Together' community fund",
+   "service": "AWS data centres",
+   "area": "other",
+   "where": "blog",
+   "status": "ANNOUNCED-UNDATED",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "US (PA, TX, IN, MS, VA)",
+   "pricing": "not published",
+   "aws_claims": [
+    "Pennsylvania: $300M over five years toward PECO/PPL customers' electricity costs; support for Susquehanna nuclear plant and SMR exploration (AWS-CLAIM)",
+    "Somervell County, TX campus powered from adjacent Comanche Peak nuclear plant via dedicated lines (AWS-CLAIM)",
+    "Planned $15B for new NW Indiana campuses; >$1B over five years for data-centre communities (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Nuclear-adjacent siting and community spending address the power and licence-to-operate constraints on AI capacity.",
+   "sources": [
+    {
+     "title": "Amazon data center communities: what's happening near data centers across the US in 2026",
+     "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Amazon.com Speeds Data Center Builds, Boosts Trainium4 AI Chip Target at AWS re:Invent (MarketBeat via TradingView)",
+     "url": "https://www.tradingview.com/news/marketbeat:3fac0dc2d094b:0-amazon-com-speeds-data-center-builds-boosts-trainium4-ai-chip-target-at-aws-re-invent/",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-025",
+   "date": "2026-12-01",
+   "title": "Amazon Discovery Labs ($100M AI + robotic materials research with Lila Sciences)",
+   "service": "Amazon / AWS",
+   "area": "physical-ai",
+   "where": "blog",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "External customer availability planned H2 2027",
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Up to $100M funding; focus incl. data-centre cooling materials, low-carbon fuels, and material flaws that cause quantum-computer errors (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Lila Sciences",
+     "stage": "announced",
+     "evidence": "Partner; uses AWS as primary cloud"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Compare Google DeepMind materials/science programmes."
+   },
+   "materiality": "low",
+   "why_it_matters": "Signals AWS interest in AI-for-science/self-driving labs, but internal-only until H2 2027.",
+   "sources": [
+    {
+     "title": "Amazon launches Discovery Labs to find new materials faster",
+     "url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS re:Invent 2026: AI innovations, AWS news and launches (News Briefing)",
+     "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-026",
+   "date": "2026-11-17",
+   "title": "AWS Interconnect - multicloud GA with Microsoft Azure (joins Google Cloud and OCI)",
+   "service": "AWS Interconnect",
+   "area": "networking",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "'First purpose-built product of its kind'; Azure adopted the open specification (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Cross-Cloud Interconnect / Cross-Cloud Network",
+    "status": "UNKNOWN",
+    "note": "Google co-launched the AWS-Google interconnect in 2025 (pre-cutoff knowledge); AWS text says Google Cloud is already supported. Status to verify."
+   },
+   "materiality": "medium",
+   "why_it_matters": "With Azure GA, AWS now fronts private links to all three rivals; multicloud plumbing makes it easier for AWS-centric customers to consume Google AI services, and vice versa.",
+   "sources": [
+    {
+     "title": "AWS announces general availability of AWS Interconnect - multicloud connectivity with Microsoft Azure",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-announces-AWS-interconnect-multicloud-azure-ga/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-027",
+   "date": "2026-11-30",
+   "title": "AWS Interconnect - last mile GA with AT&T (30 Nov) and Megaport (4 Dec)",
+   "service": "AWS Interconnect",
+   "area": "networking",
+   "where": "whats-new",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "AT&T: N. Virginia metro (San Jose by end-Dec 2026); Megaport: 1,200+ data centres in 31 countries",
+   "pricing": "not published",
+   "aws_claims": [
+    "99.99% availability SLA to the Direct Connect port; MACsec by default; 1-100 Gbps on demand (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Hybrid connectivity for on-prem/AI Factory customers.",
+   "sources": [
+    {
+     "title": "AWS Interconnect - last mile is now generally available with AT&T",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "AWS Interconnect - last mile is now generally available with Megaport",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-028",
+   "date": "2026-11-17",
+   "title": "99.999% availability SLA for cross-Region traffic (VPC peering, Transit Gateway, Cloud WAN) via Multipath Resilience",
+   "service": "Amazon VPC / Transit Gateway / Cloud WAN",
+   "area": "networking",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Five-nines cross-Region SLA (FACT, SLA)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Resilience feature; marginal for AI.",
+   "sources": [
+    {
+     "title": "Amazon VPC, AWS Transit Gateway, and AWS Cloud WAN now offer a 99.999% availability SLA for cross-Region traffic",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/vpc-tgw-cloudwan-99999-sla/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-029",
+   "date": "2026-11-20",
+   "title": "Network security bundle: Network Firewall automated internet firewall (preview), explicit proxy + NAT, Transit Gateway firewall context, VPC SSE connect, post-quantum TLS (S3, Site-to-Site VPN), CNSA 2.0 ALB policies",
+   "service": "AWS Network Firewall / VPC / S3 / ELB",
+   "area": "networking",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Routine network-security hardening; post-quantum TLS breadth is a compliance talking point.",
+   "sources": [
+    {
+     "title": "AWS Network Firewall introduces automated Internet firewall (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-automated-internet/",
+     "date": "2026-11-20"
+    },
+    {
+     "title": "AWS Site-to-Site VPN now supports post-quantum key exchanges",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/site-to-site-vpn-post-quantum/",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Amazon S3 adds post-quantum TLS key exchange support to additional S3 endpoints",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-post-quantum-tls-key-exchange-support/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Amazon VPC SSE connect helps secure network access",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/",
+     "date": "2026-11-29"
+    }
+   ],
+   "notes": "Status mixed: automated internet firewall is public preview; others GA."
+  },
+  {
+   "id": "RI-INF-030",
+   "date": "2026-11-30",
+   "title": "Amazon EBS Adaptive Volumes (gp3a, io2a): pay for data stored, not provisioned size",
+   "service": "Amazon EBS",
+   "area": "storage",
+   "where": "whats-new",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Most AWS Regions",
+   "pricing": "Same per-GB rates as gp3/io2, up to 28% lower per-GB price above 500 GB stored; performance billed separately (gp3a has no baseline IOPS/throughput)",
+   "aws_claims": [
+    "'Only cloud block storage that charges for the data stored' (AWS-CLAIM)",
+    "gp3a up to 50% lower storage cost vs gp3 for volumes >250 GB; io2a up to 25% lower vs io2 (AWS-CLAIM)",
+    "EBS handles >303 trillion I/O operations and 1.46 billion new volumes per day (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Hyperdisk storage pools (thin provisioning)."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Structural price cut for block storage and a migration lure (thin-provisioned VMware estates); Google competes via Hyperdisk pools.",
+   "sources": [
+    {
+     "title": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "AWS re:Invent 2026 Tech Innovations Keynote (Cloudelligent)",
+     "url": "https://cloudelligent.com/blog/ai-agent-infrastructure-reinvent-2026-keynote",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Amazon.com Speeds Data Center Builds, Boosts Trainium4 AI Chip Target at AWS re:Invent (MarketBeat via TradingView)",
+     "url": "https://www.tradingview.com/news/marketbeat:3fac0dc2d094b:0-amazon-com-speeds-data-center-builds-boosts-trainium4-ai-chip-target-at-aws-re-invent/",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": "Posted 30 Nov; discussed by Colm MacCarthaigh in Matt Wood's 3 Dec keynote."
+  },
+  {
+   "id": "RI-INF-031",
+   "date": "2026-11-30",
+   "title": "Amazon EBS multi-AZ volumes (synchronous replication across two AZs) and TRIM for all volume types",
+   "service": "Amazon EBS",
+   "area": "storage",
+   "where": "whats-new",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Majority of AWS Regions",
+   "pricing": "not published",
+   "aws_claims": [
+    "RPO zero; io2 multi-AZ 99.99999999% durability, gp3 99.9999% (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Regional Persistent Disk / Hyperdisk Balanced HA",
+    "status": "GA",
+    "note": "Google has offered synchronously replicated regional block storage for years (pre-cutoff knowledge)."
+   },
+   "materiality": "low",
+   "why_it_matters": "Closes a long-standing gap versus Google regional PD; not AI-specific.",
+   "sources": [
+    {
+     "title": "Amazon EBS now supports multi-Availability Zone volumes",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Amazon EBS adds TRIM support for all volume types",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-032",
+   "date": "2026-11-16",
+   "title": "Amazon S3 Vectors hybrid search (vector + BM25 full-text, RRF fusion); filterable metadata raised to 40 KB/vector",
+   "service": "Amazon S3 Vectors",
+   "area": "storage",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "All S3 Vectors regions",
+   "pricing": "No additional cost for 40 KB metadata; hybrid uses existing S3 Vectors pricing",
+   "aws_claims": [
+    "S3 Vectors reduces cost of storing and querying vectors by up to 90% vs alternatives; sub-second latency infrequent, ~100 ms frequent queries (AWS-CLAIM)",
+    "Billion-vector scale (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Vertex AI Vector Search / AlloyDB / BigQuery vector search."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Low-cost object-storage-native retrieval for RAG and agent memory; hybrid search removes a reason to add a separate search engine.",
+   "sources": [
+    {
+     "title": "Amazon S3 Vectors now supports hybrid search combining vector and full text",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/s3-vectors-hybrid-search/",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "Amazon S3 Vectors raises the filterable metadata limit to 40 KB per vector",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-vectors-raises-filterable-metadata-40kb-per-vector/",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-033",
+   "date": "2026-11-29",
+   "title": "Amazon S3 Tables PutRows direct streaming ingestion into Iceberg",
+   "service": "Amazon S3 Tables",
+   "area": "storage",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Up to 80% lower cost vs self-managed streaming ingestion for near-real-time freshness; rows queryable in ~1 minute (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. BigQuery Storage Write API / BigLake Iceberg."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Makes S3 Tables a streaming sink without Kinesis/Flink, strengthening the Iceberg lakehouse as the data substrate for agents.",
+   "sources": [
+    {
+     "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-034",
+   "date": "2026-11-20",
+   "title": "Amazon S3 doubles per-prefix read request rate to 11,000 GET/HEAD per second",
+   "service": "Amazon S3",
+   "area": "storage",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "All AWS Regions",
+   "pricing": "No additional charge",
+   "aws_claims": [
+    "At least 11,000 GET/HEAD per second per partitioned prefix, up from 5,500 (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Directly benefits ML training data loading and checkpoint reads; automatic for all customers.",
+   "sources": [
+    {
+     "title": "Amazon S3 increases the read request rate for general purpose buckets by up to 2x",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-increases-read-request-rate/",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-035",
+   "date": "2026-11-29",
+   "title": "Amazon S3 Files and Amazon EFS mountable by agents outside a VPC (AgentCore Runtime, Lambda MicroVMs)",
+   "service": "Amazon S3 Files / Amazon EFS",
+   "area": "storage",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "All regions where available",
+   "pricing": "No additional charge",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Shared file storage for agent sandboxes without network plumbing; AWS designing storage for agent runtimes.",
+   "sources": [
+    {
+     "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-036",
+   "date": "2026-11-29",
+   "title": "S3 Intelligent-Tiering as bucket default storage class; S3 Metadata live-inventory fee removed; GetPart API for in-progress multipart uploads; Storage Lens S3 Tables metrics",
+   "service": "Amazon S3",
+   "area": "storage",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "All AWS Regions",
+   "pricing": "Intelligent-Tiering default at no extra charge; S3 Metadata live inventory fee for >1B-object buckets removed from 2026-12-01",
+   "aws_claims": [
+    "Customers have saved >$10B with Intelligent-Tiering vs S3 Standard (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Autoclass."
+   },
+   "materiality": "low",
+   "why_it_matters": "Cost hygiene and pipeline latency (GetPart) features; S3 Metadata pitched as queryable inventory for agents finding training data.",
+   "sources": [
+    {
+     "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-037",
+   "date": "2026-11-20",
+   "title": "Amazon FSx for NetApp ONTAP third-generation file systems; S3 Access Points server-side copy to/from FSx",
+   "service": "Amazon FSx",
+   "area": "storage",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Gen3: US East (N. Virginia, Ohio), US West (Oregon)",
+   "pricing": "not published",
+   "aws_claims": [
+    "Up to 216 GB/s and 8.6M SSD IOPS per file system; up to 3x throughput and 3.6x IOPS vs previous generation (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. NetApp Volumes."
+   },
+   "materiality": "low",
+   "why_it_matters": "Enterprise file performance (EDA, media); limited AI relevance.",
+   "sources": [
+    {
+     "title": "Amazon FSx for NetApp ONTAP launches a new generation of file systems",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-fsx-for-netapp-ontap-third-generation/",
+     "date": "2026-11-20"
+    },
+    {
+     "title": "Copy data server-side between Amazon S3 buckets and Amazon FSx with S3 Access Points",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/s3-access-points-server-side-copy-fsx/",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-038",
+   "date": "2026-11-29",
+   "title": "AWS Backup protects on-premises and self-managed workloads (built with Cohesity); logically air-gapped vaults for RDS; DynamoDB incremental backups",
+   "service": "AWS Backup",
+   "area": "storage",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Cohesity",
+     "stage": "announced",
+     "evidence": "Technology partner for backup appliance"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Backup and DR Service."
+   },
+   "materiality": "low",
+   "why_it_matters": "Hybrid data-protection reach; not AI-specific.",
+   "sources": [
+    {
+     "title": "AWS Backup now protects on-premises and self-managed workloads",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-039",
+   "date": "2026-11-18",
+   "title": "Amazon ElastiCache for Valkey distributed KV caching for self-hosted LLM inference (RDMA over EFA)",
+   "service": "Amazon ElastiCache",
+   "area": "database",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "13 AWS Regions (US, Europe, Asia Pacific)",
+   "pricing": "Runs on cache.i8ge.48xlarge nodes (node pricing applies); KVTrace estimator free",
+   "aws_claims": [
+    "Reduces self-hosted LLM inference cost by up to 40% and time-to-first-token by up to 80% (AWS-CLAIM, baseline: GPU-local caches only)",
+    "Works with vLLM, SGLang, TensorRT-LLM via LMCache connector (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Compare GKE Inference Gateway / tiered KV-cache offerings."
+   },
+   "materiality": "high",
+   "why_it_matters": "Managed shared KV-cache tier is a genuine inference-economics feature for customers self-hosting open-weight models on GPUs, an area where cloud providers compete on $/token.",
+   "sources": [
+    {
+     "title": "Amazon ElastiCache now supports distributed KV caching for self-hosted LLM inference",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/announcing-distributed-kv-caching-for-self-hosted-llms-with-amazon-elasticache/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-040",
+   "date": "2026-11-29",
+   "title": "Amazon OpenSearch Service trillion-scale vector search with cost-optimised vector storage (OpenSearch 3.9, OI2)",
+   "service": "Amazon OpenSearch Service",
+   "area": "database",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "12 regions incl. Mumbai, Singapore, Sydney, Tokyo",
+   "pricing": "not published",
+   "aws_claims": [
+    "Trillion vectors in a single domain; p90 hot-tier latency <25 ms; recall >90%; >40x lower cost per vector than default settings (AWS-CLAIM)",
+    "GPU-accelerated index builds (FACT); NVIDIA cuVS indexing up to 9x faster at ~1/4 cost (OTHER-CLAIM, Aug 2026)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Vertex AI Vector Search."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Agent workloads generate vectors faster than RAG did; AWS is pricing for hundreds of billions of vectors.",
+   "sources": [
+    {
+     "title": "Amazon OpenSearch Service now supports trillion-scale vector search",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AWS and NVIDIA to Deliver 2 Million Additional GPUs and Next-Generation Infrastructure for Agentic and Physical AI (NVIDIA Newsroom)",
+     "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+     "date": "2026-08-26"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-041",
+   "date": "2026-11-18",
+   "title": "Amazon OpenSearch Memory GA (serverless persistent agent memory)",
+   "service": "Amazon OpenSearch Service",
+   "area": "database",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt), Asia Pacific (Tokyo)",
+   "pricing": "Published on OpenSearch pricing page (not captured)",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Vertex AI Agent Engine Memory Bank."
+   },
+   "materiality": "medium",
+   "why_it_matters": "A second AWS agent-memory product alongside AgentCore Memory; shows database teams racing to own agent state.",
+   "sources": [
+    {
+     "title": "Amazon OpenSearch Memory is now generally available",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-memory-generally-available/",
+     "date": "2026-11-18"
+    }
+   ],
+   "notes": "Overlap with AgentCore Memory (sibling scope) not explained by AWS."
+  },
+  {
+   "id": "RI-INF-042",
+   "date": "2026-11-20",
+   "title": "Amazon DynamoDB vector search: range/IN/logical inline filters; DynamoDB caching via ElastiCache Serverless for Valkey (DAX alternative)",
+   "service": "Amazon DynamoDB / ElastiCache",
+   "area": "database",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "All regions with DynamoDB vector search; caching in all commercial and GovCloud regions",
+   "pricing": "DynamoDB caching at no additional cost beyond ElastiCache Serverless and DynamoDB usage",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Firestore / Spanner vector search."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Vector search inside the operational key-value store removes a separate vector DB for many agent/RAG apps.",
+   "sources": [
+    {
+     "title": "Amazon DynamoDB vector search now supports new inline filter operators",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/dynamodb-vector-filters/",
+     "date": "2026-11-20"
+    },
+    {
+     "title": "Amazon DynamoDB caching is now available with Amazon ElastiCache Serverless for Valkey",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/dynamodb-caching-elasticache/",
+     "date": "2026-11-17"
+    }
+   ],
+   "notes": "DynamoDB vector search itself pre-dates the window (launch date not captured)."
+  },
+  {
+   "id": "RI-INF-043",
+   "date": "2026-11-27",
+   "title": "Amazon Neptune Graph Sessions (per-agent graphs that scale to zero); Neptune Serverless up to 30% faster",
+   "service": "Amazon Neptune",
+   "area": "database",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Scale to zero after 15 minutes idle, resume in seconds; 4 or 8 s-NCU starting sizes (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Spanner Graph."
+   },
+   "materiality": "low",
+   "why_it_matters": "GraphRAG/per-agent graph economics.",
+   "sources": [
+    {
+     "title": "Amazon Neptune introduces Neptune Graph Sessions",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Amazon Neptune Serverless now delivers up to 30% better performance",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-neptune-serverless-r8g-generally-available",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-044",
+   "date": "2026-11-19",
+   "title": "Amazon Aurora DSQL: intercontinental multi-Region clusters, up to 50% higher write throughput, PL/pgSQL, audit logging, statement statistics",
+   "service": "Amazon Aurora DSQL",
+   "area": "database",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "All DSQL regions (multi-Region where supported)",
+   "pricing": "No additional cost for throughput upgrade",
+   "aws_claims": [
+    "Up to 50% higher write throughput; up to 200% more inserts/s on time-keyed tables in AWS tests (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Cloud Spanner",
+    "status": "GA",
+    "note": "Spanner has offered global strongly consistent multi-region configurations for years (pre-cutoff knowledge)."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Removes DSQL's same-continent restriction, its most visible gap versus Spanner for global strongly-consistent workloads.",
+   "sources": [
+    {
+     "title": "Amazon Aurora DSQL now supports multi-Region peering across continents",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-dsql-intercontinental-multi-region-clusters/",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Amazon Aurora DSQL now delivers up to 50% higher write throughput",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-dsql-higher-write-throughput/",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Amazon Aurora DSQL now supports PL/pgSQL functions and procedures",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-dsql-plpgsql-support/",
+     "date": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-045",
+   "date": "2026-12-02",
+   "title": "Amazon Aurora PostgreSQL database branching (preview) for developers and AI coding agents",
+   "service": "Amazon Aurora",
+   "area": "database",
+   "where": "whats-new",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "US East (Ohio), Europe (Frankfurt), Asia Pacific (Mumbai)",
+   "pricing": "No charge for branching; pay Aurora Serverless compute and changed data",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. AlloyDB / Cloud SQL clones."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Copy-on-write branches per agent/pull request mirror Neon/Supabase patterns; targets agent-driven schema change velocity.",
+   "sources": [
+    {
+     "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+     "date": "2026-12-02"
+    }
+   ],
+   "notes": "Posted 2 Dec (Data & AI keynote day); keynote attribution not verified."
+  },
+  {
+   "id": "RI-INF-046",
+   "date": "2026-12-02",
+   "title": "Amazon Aurora MySQL database cluster groups (preview): managed sharding with serverless routing layer",
+   "service": "Amazon Aurora",
+   "area": "database",
+   "where": "whats-new",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Preview incl. US East (N. Virginia, Ohio), US West (Oregon), Asia Pacific (Mumbai, Tokyo, Malaysia, Thailand) and others",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Horizontal scale-out for MySQL without application sharding logic.",
+   "sources": [
+    {
+     "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-047",
+   "date": "2026-12-02",
+   "title": "Amazon Aurora data groups for multi-tenancy (preview, PostgreSQL 19 beta)",
+   "service": "Amazon Aurora",
+   "area": "database",
+   "where": "whats-new",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "RDS Database Preview Environment, US East (Ohio)",
+   "pricing": "not published",
+   "aws_claims": [
+    "Move a tenant between clusters 'within seconds regardless of data size'; per-tenant KMS key and restore (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "SaaS multi-tenancy; early (beta engine).",
+   "sources": [
+    {
+     "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-048",
+   "date": "2026-12-02",
+   "title": "Aurora PostgreSQL integration with Amazon S3 Tables (zero-ETL to Iceberg, preview)",
+   "service": "Amazon Aurora / S3 Tables",
+   "area": "data-analytics",
+   "where": "whats-new",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "All commercial regions where both services are available",
+   "pricing": "not published",
+   "aws_claims": [
+    "Replicates inserts/updates/deletes and schema changes within minutes (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Datastream to BigQuery / BigLake."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Operational data lands in open Iceberg tables for agents and analytics without pipelines.",
+   "sources": [
+    {
+     "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+     "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-049",
+   "date": "2026-11-18",
+   "title": "ExtendDB 1.0: open-source DynamoDB-API-compatible adapter (PostgreSQL, SQLite, Cassandra, MongoDB back ends)",
+   "service": "Amazon DynamoDB (open source)",
+   "area": "database",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Runs anywhere (on-prem, other clouds, edge)",
+   "pricing": "Apache 2.0, free",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Unusual portability move: AWS lets DynamoDB applications run outside AWS, lowering lock-in objections (and easing hybrid/sovereign deployments).",
+   "sources": [
+    {
+     "title": "AWS announces ExtendDB 1.0",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-extenddb-1-0/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-050",
+   "date": "2026-11-18",
+   "title": "Relational engine updates: Aurora Serverless MySQL to 384 ACUs, RDS for MySQL 9.7, PostgreSQL 19 in preview environment, RDS fast storage init, R9g (Graviton5) DB instances (12 Nov)",
+   "service": "Amazon RDS / Aurora",
+   "area": "database",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Routine engine and scale updates.",
+   "sources": [
+    {
+     "title": "Amazon Aurora serverless for MySQL now supports up to 384 ACUs",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-serverless-mysql-supports-384-acu/",
+     "date": "2026-11-23"
+    },
+    {
+     "title": "Amazon RDS for MySQL now supports MySQL major version 9.7",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-mysql-974-available/",
+     "date": "2026-11-18"
+    }
+   ],
+   "notes": "PostgreSQL 19 is preview-environment only."
+  },
+  {
+   "id": "RI-INF-051",
+   "date": "2026-12-01",
+   "title": "Amazon Athena powered by DuckDB (preview); DuckDB to become the common SQL dialect/engine across AWS analytics",
+   "service": "Amazon Athena (and EMR, Redshift roadmap)",
+   "area": "data-analytics",
+   "where": "keynote-garman",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "DuckDB support coming to Amazon EMR and Amazon Redshift and more services 'through 2027' / 'over the next year'",
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Up to 2x faster and up to 50% lower cost on large datasets vs Athena engine v3 (AWS-CLAIM; keynote cites TPC-DS and queries >=100 GB)",
+    "Single query distributed across many nodes; tens of TB in seconds (AWS-CLAIM)",
+    "New 'DuckDB Scales' open-source capability splits a query across a fleet (AWS-CLAIM via keynote summary)"
+   ],
+   "independent_evidence": [
+    "DuckDB co-creator Hannes Muehleisen appeared on stage at the CEO keynote (FACT, transcript)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. BigQuery (serverless SQL)."
+   },
+   "materiality": "high",
+   "why_it_matters": "Strategic shift from Trino/Presto lineage to DuckDB as AWS's analytics lingua franca, aligning with developer and agent tooling that already uses DuckDB locally; directly targets BigQuery-style serverless SQL economics.",
+   "sources": [
+    {
+     "title": "Amazon Athena powered by DuckDB, now available in preview",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS goes all in on DuckDB to power analytics for the agentic era",
+     "url": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman (The Singju Post)",
+     "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-052",
+   "date": "2026-12-01",
+   "title": "Amazon Redshift Serverless express configuration (SQL in ~2 seconds, no setup) and open-source Redshift extension for DuckDB",
+   "service": "Amazon Redshift",
+   "area": "data-analytics",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "All commercial regions with Redshift Serverless",
+   "pricing": "Same as Redshift Serverless; nothing while idle",
+   "aws_claims": [
+    "Start running SQL in about 2 seconds with no compute or networking setup (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "BigQuery",
+    "status": "GA",
+    "note": "BigQuery's no-provisioning model is the obvious benchmark (pre-cutoff knowledge)."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Removes Redshift's main usability gap versus BigQuery's zero-setup model and exposes it to agents via the Data API.",
+   "sources": [
+    {
+     "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-053",
+   "date": "2026-12-01",
+   "title": "AWS Context GA: context graph / semantic layer for agents across AWS data and SaaS sources",
+   "service": "AWS Context",
+   "area": "data-analytics",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "US East (N. Virginia), US West (Oregon), Europe (Ireland)",
+   "pricing": "Context-graph creation and storage free across Aurora, RDS, DynamoDB, Athena, Redshift, S3 Tables; other pricing not captured",
+   "aws_claims": [
+    "40% better agent answer accuracy internally (AWS-CLAIM)",
+    "BBVA loan-risk answer accuracy 54% -> 89% (97% in testing with feedback) (OTHER-CLAIM via AWS)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "BBVA",
+     "stage": "pilot",
+     "evidence": "Accuracy figures cited in keynote"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. BigQuery semantic layer / Looker semantic model / Dataplex."
+   },
+   "materiality": "high",
+   "why_it_matters": "AWS's answer to 'semantic layer for agents'; free graph creation is aggressive pricing to anchor agent grounding on AWS data estates. Snowflake/Databricks connectors in preview; code repositories 'early next year'.",
+   "sources": [
+    {
+     "title": "AWS Context is now generally available",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS Context now generally available with free graph creation",
+     "url": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "notes": "May also appear in the sibling inventory (agents); included here as a data-layer product."
+  },
+  {
+   "id": "RI-INF-054",
+   "date": "2026-11-29",
+   "title": "AWS Glue Data Catalog: automatic metadata ingestion + semantic search, Snowflake Horizon and Databricks Unity Catalog federation, built-in OpenLineage lineage",
+   "service": "AWS Glue Data Catalog",
+   "area": "data-analytics",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "All Glue Data Catalog regions (third-party integration)",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Dataplex Universal Catalog."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Catalog becomes the cross-platform metadata/context substrate for agents, including rival data platforms.",
+   "sources": [
+    {
+     "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-055",
+   "date": "2026-11-29",
+   "title": "AWS Glue 6.1 GA and Graviton-based Glue workers (default in 6.1)",
+   "service": "AWS Glue",
+   "area": "data-analytics",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Graviton workers: all commercial, GovCloud and China regions",
+   "pricing": "Graviton workers 10% lower price than x86",
+   "aws_claims": [
+    "Graviton workers up to 30% faster at 10% lower price, 'up to 34% lower costs' (AWS-CLAIM)",
+    "Glue 6.1 jobs up to 35% faster at up to 40% lower cost vs Glue 6.0 on x86 (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Graviton pulled into managed data services to cut ETL cost.",
+   "sources": [
+    {
+     "title": "AWS Glue 6.1 delivers up to 40% lower costs",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AWS Glue now offers AWS Graviton-based workers",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-056",
+   "date": "2026-11-17",
+   "title": "Spark/streaming bundle: EMR 8.2 (LTS), EMR Serverless Flex (up to 60% cheaper), Spark Optimization Agent, Kinesis Data Streams queues, Redshift Iceberg transactions/time travel, system tables in 20 services",
+   "service": "Amazon EMR / Kinesis / Redshift",
+   "area": "data-analytics",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "EMR Serverless Flex reduces cost of non-urgent Spark jobs by up to 60% using spare capacity (AWS-CLAIM)",
+    "Kinesis queues reduce consumer cost by up to 43% vs KCL (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Dataproc Serverless / BigQuery."
+   },
+   "materiality": "low",
+   "why_it_matters": "Steady lakehouse hardening (Iceberg transactions, lineage, spare-capacity pricing).",
+   "sources": [
+    {
+     "title": "Amazon EMR 8.2 is now available",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-8.2/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Amazon EMR Serverless introduces Flex execution",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-serverless/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Amazon Kinesis Data Streams announces queues",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/kinesis-data-streams-queues/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Amazon Redshift now supports multi-statement transactions, conflict resolution, and time travel for Apache Iceberg",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/redshift-time-travel-multi-statement",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "AWS expands system tables to 20 AWS services",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-057",
+   "date": "2026-11-25",
+   "title": "Trusted identity propagation extended to IAM federation and IAM Roles Anywhere across analytics and storage",
+   "service": "AWS IAM / Lake Formation / Redshift / EMR",
+   "area": "security",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "End-user identity carried into data access; prerequisite for agents acting on behalf of users.",
+   "sources": [
+    {
+     "title": "AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+     "date": "2026-11-25"
+    },
+    {
+     "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-058",
+   "date": "2026-12-01",
+   "title": "AWS IAM for agents: agent and workload identity (SPIFFE, preview), incl. EKS Pod Identity support; CloudTrail agent attribution",
+   "service": "AWS IAM / Amazon EKS",
+   "area": "security",
+   "where": "keynote-garman",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "IAM: all commercial regions (per What's New); EKS: all commercial regions except Bahrain and UAE",
+   "pricing": "No additional charge (EKS)",
+   "aws_claims": [
+    "Scales to millions of agents and workloads; short-lived JWT and X.509 credentials that renew automatically (AWS-CLAIM)",
+    "Each agent and sub-agent gets a cryptographically verifiable identity layered on IAM roles (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Workload Identity Federation / agent identity in Vertex AI Agent Engine."
+   },
+   "materiality": "high",
+   "why_it_matters": "Identity is the control point for agent governance; building it into IAM (the most widely deployed cloud authorisation system) is a structural advantage for AWS-hosted agents.",
+   "sources": [
+    {
+     "title": "AWS IAM announces support for agent and workload identity (preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Amazon EKS announces support for agent and workload identity (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-059",
+   "date": "2026-11-29",
+   "title": "Agent credential plumbing: IAM Credential Broker (preview), STS GetScopedCredentials, AWS Sign-In Enterprise-Managed Authorization (ID-JAG) for agents, AWS Credential Daemon (preview)",
+   "service": "AWS IAM / STS / Sign-In",
+   "area": "security",
+   "where": "pre-invent",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "GetScopedCredentials: all commercial, GovCloud, European Sovereign Cloud and China regions",
+   "pricing": "not published",
+   "aws_claims": [
+    "Credential Broker obtains OAuth tokens/API keys for Snowflake, Databricks, Salesforce, Azure and GCP services via Okta/Entra/Auth0 (FACT, capability description)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Agents need least-privilege, delegated credentials to reach non-AWS systems, including Google Cloud; AWS is standardising this inside IAM.",
+   "sources": [
+    {
+     "title": "AWS announces the public preview of AWS IAM Credential Broker",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AWS STS announces GetScopedCredentials",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sts-getscopedcredentials/",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "AWS Sign-In now supports Enterprise-Managed Authorization for AI agents",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-sign-in-ema-idjag/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "AWS announces preview of AWS Credential Daemon",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/",
+     "date": "2026-12-01"
+    }
+   ],
+   "notes": "Mixed status: GetScopedCredentials and Sign-In EMA GA; Credential Broker and Credential Daemon preview."
+  },
+  {
+   "id": "RI-INF-060",
+   "date": "2026-12-01",
+   "title": "AWS Continuum expansions: for agents (gated preview), for threats (gated preview), for software supply chain (preview), continuous pen-testing + threat modelling GA, web app (gated), OpenAI Daybreak integration",
+   "service": "AWS Continuum",
+   "area": "security",
+   "where": "keynote-garman",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Continuum for agents and threats: US East (N. Virginia), US West (Oregon), Europe (Frankfurt, Ireland); pen-testing: 15 regions",
+   "pricing": "Pen-testing pricing on AWS Continuum pricing page (not captured)",
+   "aws_claims": [
+    "Continuum for agents discovers agents across AWS, Azure and Google Cloud incl. unregistered 'shadow' agents, read-only, no sensors (AWS-CLAIM)",
+    "Detection engine found 82% of malicious packages in the OpenSSF dataset (AWS-CLAIM, keynote per Logicata); Amazon contributed >195,000 reports, >80% of OpenSSF Malicious Packages database (AWS-CLAIM)",
+    "Threat network analyses >400 trillion flows/day and >200 billion events/minute (AWS-CLAIM)",
+    "Uses Anthropic Mythos and OpenAI GPT-6 Cyber models (AWS-CLAIM, briefing)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "IBM, Luminate Data, Infor",
+     "stage": "production",
+     "evidence": "Named as using Continuum (AWS blog)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Google Security Operations / Security Command Center / Wiz (if acquisition closed)."
+   },
+   "materiality": "high",
+   "why_it_matters": "Autonomous security operations built on frontier models from Anthropic and OpenAI, with cross-cloud agent discovery that reaches into Google Cloud estates.",
+   "sources": [
+    {
+     "title": "Introducing AWS Continuum for agents (Gated Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Introducing AWS Continuum for threats (Gated Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Introducing AWS Continuum for software supply chain (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS is making a higher standard of security possible (AWS News Blog)",
+     "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "AWS re:Invent 2026: AI innovations, AWS news and launches (News Briefing)",
+     "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": "REBRAND element: 'AWS Continuum for penetration testing, formerly AWS Security Agent'. Continuum itself went GA in October 2026 (pre-window). Mixed statuses across sub-capabilities."
+  },
+  {
+   "id": "RI-INF-061",
+   "date": "2026-12-01",
+   "title": "AWS Greenlight (preview): automated-reasoning policy enforcement outside the agent",
+   "service": "AWS Greenlight",
+   "area": "security",
+   "where": "keynote-garman",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "US East (N. Virginia), US East (Ohio) and others (list truncated in source)",
+   "pricing": "not published",
+   "aws_claims": [
+    "Turns natural-language policies into deterministic rules, finds gaps/conflicts, enforces every action before it runs (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Delta Air Lines",
+     "stage": "pilot",
+     "evidence": "'plans to use'"
+    },
+    {
+     "name": "ServiceNow, Accenture",
+     "stage": "unclear",
+     "evidence": "Early users per keynote summary"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "high",
+   "why_it_matters": "Differentiated use of AWS's decade of automated-reasoning work (IAM/VPC proofs) for agent safety; delivered as a Kiro power and Claude Code/Codex plugin enforcing via AgentCore Gateway and Strands Box.",
+   "sources": [
+    {
+     "title": "AWS Greenlight (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS builds for more ambitious agents (AWS News Blog)",
+     "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote (Logicata)",
+     "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "notes": "Primarily in the sibling (agents) scope; included because it is a security/governance control."
+  },
+  {
+   "id": "RI-INF-062",
+   "date": "2026-12-01",
+   "title": "AWS Assurance GA: AI-powered continuous compliance evidence (15+ frameworks, 4,000+ controls, AgentCore agents in scope)",
+   "service": "AWS Assurance",
+   "area": "security",
+   "where": "keynote-garman",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Scans 600+ AWS resource types; maps to SOC 2, PCI DSS, NIST 800-53, FedRAMP and custom frameworks (FACT, capability)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Compliance Manager / Audit Manager."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Compliance evidence for agents is a buying gate in regulated industries.",
+   "sources": [
+    {
+     "title": "Announcing AWS Assurance",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "AWS is making a higher standard of security possible (AWS News Blog)",
+     "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-063",
+   "date": "2026-11-17",
+   "title": "AWS Security Hub extends unified posture, vulnerability and exposure management to Google Cloud",
+   "service": "AWS Security Hub",
+   "area": "security",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "Independent 30-day free trial for GCP monitoring; pricing otherwise not captured",
+   "aws_claims": [
+    "Discovers GCP VMs, Artifact Registry images, Cloud Run functions and identities; CIS GCP benchmark checks (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Security Command Center (multi-cloud)",
+    "status": "UNKNOWN",
+    "note": "SCC supported AWS assets pre-cutoff; current status to verify."
+   },
+   "materiality": "high",
+   "why_it_matters": "AWS positions its security console as the control plane over Google Cloud estates (Azure already supported); direct competitive overlap with SCC.",
+   "sources": [
+    {
+     "title": "AWS Security Hub extends unified security management to Google Cloud Platform",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-gcp/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "AWS is making a higher standard of security possible (AWS News Blog)",
+     "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-064",
+   "date": "2026-11-23",
+   "title": "AWS WAF automated discovery and protection for LLM, MCP and A2A endpoints (AI Security managed rule group via Bedrock Guardrails); API Gateway API Portal",
+   "service": "AWS WAF / API Gateway",
+   "area": "security",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "Additional WAF fees; Bedrock Guardrails content checks charged separately",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Model Armor."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Network-edge protection for AI endpoints, including shadow MCP servers.",
+   "sources": [
+    {
+     "title": "AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/",
+     "date": "2026-11-23"
+    },
+    {
+     "title": "AWS is making a higher standard of security possible (AWS News Blog)",
+     "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-065",
+   "date": "2026-11-16",
+   "title": "Security/PKI updates: Security Hub runtime-vulnerable-software detection and resource criticality; Inspector reachability; KMS key sharing via RAM; ACM Essentials/Pro plans with free exportable public certs; Private CA service-affiliated mode",
+   "service": "Security Hub / Inspector / KMS / ACM",
+   "area": "security",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Incremental hardening; free exportable public certificates is a pricing move against commercial CAs.",
+   "sources": [
+    {
+     "title": "AWS Security Hub now detects when vulnerable software is running on Amazon EC2 instances",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-detects-vulnerable-software/",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "AWS KMS now supports key sharing with AWS Resource Access Manager",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/kms-key-sharing-resource-access-manager/",
+     "date": "2026-11-16"
+    },
+    {
+     "title": "AWS Certificate Manager announces Essentials and Pro plans",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-066",
+   "date": "2026-12-02",
+   "title": "AWS Ops Agent (renamed from AWS DevOps Agent): constellations, code-change risk analysis GA, directed mitigation, specialist skills, Ops Agent for FinOps (formerly FinOps Agent), networking (preview), Well-Architected",
+   "service": "AWS Ops Agent",
+   "area": "observability",
+   "where": "whats-new",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "FinOps: US East (N. Virginia) preview; others per supported-regions table",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Gemini Cloud Assist."
+   },
+   "materiality": "medium",
+   "why_it_matters": "AWS consolidates its operations agents under one brand; GovCloud FedRAMP Class D (20 Nov) shows it is being productised for regulated buyers.",
+   "sources": [
+    {
+     "title": "AWS Ops Agent adds constellations for cross-team incident response",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AWS Ops Agent code change risk analysis is now generally available",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AWS Ops Agent for FinOps (Preview) now works across your AWS Organization",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "AWS DevOps Agent achieves FedRAMP Class D Certification in AWS GovCloud (US-West)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-devops-agent-fedramp-class-d/",
+     "date": "2026-11-20"
+    }
+   ],
+   "notes": "Mixed statuses (code-change analysis GA; FinOps and networking preview). Posted 2 Dec; keynote attribution not verified."
+  },
+  {
+   "id": "RI-INF-067",
+   "date": "2026-12-01",
+   "title": "Amazon CloudWatch Omni: agent experiments, agent cost (preview), SLOs; Observations (preview); OpenTelemetry profiles (preview); Azure telemetry; PagerDuty",
+   "service": "Amazon CloudWatch",
+   "area": "observability",
+   "where": "keynote-garman",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Profiles: all commercial regions except Tel Aviv, Bahrain, UAE",
+   "pricing": "Profiles free during preview; basic OTel enrichment at no additional cost",
+   "aws_claims": [
+    "Observability across AWS, on-premises and other clouds incl. Azure logs/metrics/traces (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Cloud Observability."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Agent evaluation gating in CI and agent cost attribution move CloudWatch into AgentOps; multicloud ingestion targets Datadog-style cross-cloud monitoring.",
+   "sources": [
+    {
+     "title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Amazon CloudWatch now supports profiles (preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Amazon CloudWatch Omni now supports Microsoft Azure platform logs, metrics and traces",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-microsoft-azure",
+     "date": "2026-11-21"
+    }
+   ],
+   "notes": "CloudWatch Omni itself appears to pre-date the window (launch date not captured). Mixed statuses."
+  },
+  {
+   "id": "RI-INF-068",
+   "date": "2026-11-23",
+   "title": "AWS Systems Manager Automation runbooks for Azure and Google Cloud; Systems Manager Cloud Extensions GA",
+   "service": "AWS Systems Manager",
+   "area": "observability",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Six new runbook actions call Azure and Google Cloud APIs; credentials via Systems Manager Cloud Connector (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Another piece of AWS's multicloud control-plane push that reaches into Google Cloud resources (also installs SSM/Inspector agents on GCP VMs).",
+   "sources": [
+    {
+     "title": "AWS Systems Manager Automation now automates operational tasks in Azure and Google Cloud",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-multicloud-automation/",
+     "date": "2026-11-23"
+    },
+    {
+     "title": "AWS Systems Manager Cloud Extensions is now generally available",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-069",
+   "date": "2026-12-01",
+   "title": "AI cost governance in AWS Billing and Cost Management (AI Cost Dashboard, AI budgets; Bedrock spend blocking)",
+   "service": "AWS Billing and Cost Management",
+   "area": "observability",
+   "where": "whats-new",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "All commercial regions except GovCloud and China",
+   "pricing": "Free",
+   "aws_claims": [
+    "Spend visible 'within minutes' by account, region, service, model and IAM principal (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Cost control is a top barrier to agent scale; at launch blocking only applies to Bedrock at account level (user/group budgets in preview).",
+   "sources": [
+    {
+     "title": "AWS announces AI cost governance in AWS Billing and Cost Management",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+     "date": "2026-12-01"
+    }
+   ],
+   "notes": "Complements Bedrock Gateway (sibling scope)."
+  },
+  {
+   "id": "RI-INF-070",
+   "date": "2026-11-29",
+   "title": "Multicloud Placement Advisor (open-source workload placement tool)",
+   "service": "AWS (awslabs)",
+   "area": "other",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "Apache 2.0",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "AWS publicly frames workload placement across providers as legitimate; consistent with its multicloud tooling push.",
+   "sources": [
+    {
+     "title": "AWS announces the Multicloud Placement Advisor",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-071",
+   "date": "2026-11-17",
+   "title": "SageMaker HyperPod infrastructure updates: NVIDIA Dynamo disaggregated multi-node inference, Global Inference Gateway across clusters/Regions, hung-job detection, training-correctness health checks, NCCL profiling",
+   "service": "Amazon SageMaker HyperPod",
+   "area": "compute",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. GKE / AI Hypercomputer cluster tooling."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Cluster-level reliability and multi-region GPU capacity pooling for inference; prefill/decode disaggregation on GPUs mirrors the Trainium3SR approach.",
+   "sources": [
+    {
+     "title": "Amazon SageMaker HyperPod Inference now supports NVIDIA Dynamo",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-hyperpod-nvidia-dynamo/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Amazon SageMaker HyperPod introduces Global Inference Gateway",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-hyperpod-global-gateway/",
+     "date": "2026-11-20"
+    },
+    {
+     "title": "Amazon SageMaker HyperPod deep health check now validates training correctness",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-hyperpod-training-validation/",
+     "date": "2026-11-23"
+    }
+   ],
+   "notes": "HyperPod is SageMaker-branded (sibling scope); included for its infrastructure content."
+  },
+  {
+   "id": "RI-INF-072",
+   "date": "2026-11-25",
+   "title": "Serverless/container updates: Lambda durable functions orchestrating MicroVMs (dev preview), MicroVMs in 7 more regions, EKS Auto Mode pod rightsizing (preview), EKS Hybrid Nodes price cut, ECR Public premium content, ECR global auth, Elastic Load Balancing for Envoy GA",
+   "service": "AWS Lambda / Amazon EKS / Amazon ECR / ELB",
+   "area": "devtools",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Cloud Run / GKE Autopilot."
+   },
+   "materiality": "low",
+   "why_it_matters": "Sandboxed execution (MicroVMs) for agent-generated code and Kubernetes cost optimisation.",
+   "sources": [
+    {
+     "title": "AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/",
+     "date": "2026-11-25"
+    },
+    {
+     "title": "Amazon EKS Auto Mode now rightsizes Pods (Preview)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/eks-auto-mode-pod-rightsizing-preview/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Find, buy, and pull premium container content on Amazon ECR Public",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "Elastic Load Balancing for Envoy is now generally available",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available",
+     "date": "2026-11-25"
+    }
+   ],
+   "notes": "Mixed statuses."
+  },
+  {
+   "id": "RI-INF-073",
+   "date": "2026-11-30",
+   "title": "AWS Amplify reintroduced (full-stack app platform, free basic plan, flat-rate pricing); AWS Emulator (local AWS API emulation, 11 Nov); CloudFormation +206 resource types; CDK Blocks GA",
+   "service": "AWS Amplify / developer tools",
+   "area": "devtools",
+   "where": "whats-new",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Firebase App Hosting."
+   },
+   "materiality": "low",
+   "why_it_matters": "Developer on-ramp aimed at agent-built apps; primarily in the sibling (apps/coding) scope.",
+   "sources": [
+    {
+     "title": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "AWS Emulator is now available",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-emulator-now-available/",
+     "date": "2026-11-11"
+    },
+    {
+     "title": "AWS CloudFormation makes resource coverage comprehensive with 206 new types",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-coverage-expansion/",
+     "date": "2026-11-24"
+    }
+   ],
+   "notes": "Posted 30 Nov, the day of Marc Brooker's developer keynote; keynote attribution not verified. Werner Vogels was not on the 2026 keynote list."
+  },
+  {
+   "id": "RI-INF-074",
+   "date": "2026-11-23",
+   "title": "AWS European Sovereign Cloud service additions: CloudFront, second-generation Outposts racks, Amazon Managed Service for Prometheus, Amazon Transcribe",
+   "service": "AWS European Sovereign Cloud",
+   "area": "sovereign",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "AWS European Sovereign Cloud (Germany / Brandenburg)",
+   "pricing": "not published",
+   "aws_claims": [
+    "Content delivery, TLS termination, logs and configuration stay within the European Sovereign Cloud boundary; operated only by EU-resident personnel (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Google sovereign cloud offerings (S3NS, T-Systems, Google Cloud Dedicated)."
+   },
+   "materiality": "medium",
+   "why_it_matters": "ESC (launched ~January 2026) is filling service gaps; CloudFront and Outposts are notable because sovereign CDN and on-prem extension were missing. No AI accelerator or Bedrock availability in ESC was found in this window.",
+   "sources": [
+    {
+     "title": "Amazon CloudFront is now available in the AWS European Sovereign Cloud",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudfront-european-sovereign-cloud",
+     "date": "2026-11-23"
+    },
+    {
+     "title": "Second-generation AWS Outposts racks now supported in the AWS European Sovereign Cloud (Germany) Region",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-outposts-thf-european-sovereign/",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Amazon Managed Service for Prometheus now available in the AWS European Sovereign Cloud (Germany) region",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amp-aws-european-sovereign-cloud/",
+     "date": "2026-11-20"
+    },
+    {
+     "title": "Amazon Transcribe now available in AWS European Sovereign Cloud",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-transcribe-germany/",
+     "date": "2026-11-20"
+    },
+    {
+     "title": "AWS European Sovereign Cloud (aws.eu)",
+     "url": "https://aws.eu/",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-075",
+   "date": "2026-11-20",
+   "title": "Edge/hybrid footprint: Local Zone Bogota GA; second-generation Outposts racks in Asia Pacific (Osaka); AWS Transform migration to Outposts",
+   "service": "AWS Local Zones / AWS Outposts",
+   "area": "regions",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Bogota (us-east-1-bog-1a); Osaka (ap-northeast-3) Outposts parent region",
+   "pricing": "not published",
+   "aws_claims": [
+    "Local Zones in more than 30 locations (FACT)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "Japan: Osaka can now anchor gen-2 Outposts (data residency for Japanese on-prem deployments).",
+   "sources": [
+    {
+     "title": "Announcing the general availability of a new AWS Local Zone in Bogota, Colombia",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-local-zone-bogota-colombia/",
+     "date": "2026-11-20"
+    },
+    {
+     "title": "Second-generation AWS Outposts racks now supported in the AWS Asia Pacific (Osaka)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-outposts-racks-osaka/",
+     "date": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-076",
+   "date": "2026-12-05",
+   "title": "No new AWS Region launched or announced in the window (39 Regions, 124 AZs; Saudi Arabia and Chile still pending)",
+   "service": "AWS Global Infrastructure",
+   "area": "regions",
+   "where": "blog",
+   "status": "UNKNOWN",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Pending: Kingdom of Saudi Arabia, Chile (7 more AZs)",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "What's New feed 30 Oct-4 Dec 2026 (600 posts) contains no Region-launch post; press centre listings 2-4 Dec show none (FACT, method: feed review)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Compare Google region launches in JAPAC."
+   },
+   "materiality": "low",
+   "why_it_matters": "Absence is itself informative: re:Invent 2026 carried no geographic expansion news; JAPAC items were limited to service roll-outs (Graviton5 in Seoul/Sydney, OpenSearch/Aurora previews in Tokyo/Mumbai/Malaysia/Thailand, Outposts Osaka, X8i New Zealand).",
+   "sources": [
+    {
+     "title": "AWS Global Infrastructure: Regions and Availability Zones",
+     "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Amazon Press Center: AWS press releases",
+     "url": "https://press.aboutamazon.com/aws",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "notes": "Not an announcement; recorded as a negative finding. Region announcements could have been made outside the sources checked (web search budget was exhausted)."
+  },
+  {
+   "id": "RI-INF-077",
+   "date": "2026-11-29",
+   "title": "AWS Forward Deployed Engineering (FDE) Competency launched with 22 partners (builds on $1B FDE investment)",
+   "service": "AWS Partner Network",
+   "area": "partners",
+   "where": "keynote-partner",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "Engagements designed to reach production in 45-90 days (AWS-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Agent-to-production services capacity is a bottleneck; AWS is credentialing partner FDEs, matching the frontier-lab forward-deployed model (and a joint AWS-OpenAI FDE offer).",
+   "sources": [
+    {
+     "title": "AWS introduces Forward Deployed Engineering Competency for Services Partners",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
+     "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "RI-INF-078",
+   "date": "2026-11-19",
+   "title": "AWS Marketplace for humans and agents: agent mode (assess, buy, deploy), Data as a Service product type GA, Express Checkout for non-AWS buyers, buyer approval workflows; ~6,000 agents and tools listed",
+   "service": "AWS Marketplace",
+   "area": "marketplace",
+   "where": "keynote-partner",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Express Checkout: US and Canada buyers",
+   "pricing": "not published",
+   "aws_claims": [
+    "About 6,000 agents and tools in AWS Marketplace (AWS-CLAIM)",
+    "Salesforce cites over $8B in AWS Marketplace sales (OTHER-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Salesforce",
+     "stage": "production",
+     "evidence": ">$8B Marketplace sales (OTHER-CLAIM)"
+    },
+    {
+     "name": "ClickHouse",
+     "stage": "announced",
+     "evidence": ">$1.5B agreement (per briefing)"
+    },
+    {
+     "name": "CrowdStrike",
+     "stage": "announced",
+     "evidence": "multibillion-dollar commitment (per briefing)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent. Google Cloud Marketplace / AI Agent Marketplace."
+   },
+   "materiality": "medium",
+   "why_it_matters": "Procurement rails for agents and data products; Express Checkout extends Marketplace beyond AWS account holders.",
+   "sources": [
+    {
+     "title": "AWS Marketplace agent mode now helps you assess, buy, and deploy solutions",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace/aws-marketplace-agent-mode-expansion",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Announcing Data as a Service for AWS Marketplace",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-data-as-a-service/",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "AWS Marketplace now offers Express Checkout for buyers without an AWS account",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-express-checkout/",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "AWS re:Invent 2026: AI innovations, AWS news and launches (News Briefing)",
+     "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": "Partner keynote (Ruba Borno, 2 Dec) content not directly captured; APN/Marketplace blog pages returned truncated content."
+  },
+  {
+   "id": "RI-INF-079",
+   "date": "2026-12-03",
+   "title": "IBM and AWS launch APAC Center of Excellence for AI and core-system modernisation",
+   "service": "Partners",
+   "area": "partners",
+   "where": "press-release",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Asia Pacific",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "One of few JAPAC-specific partner announcements in the week.",
+   "sources": [
+    {
+     "title": "IBM and AWS Launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems",
+     "url": "https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems",
+     "date": "2026-12-03"
+    }
+   ],
+   "notes": "Title only; body not fetched."
+  },
+  {
+   "id": "RI-INF-080",
+   "date": "2026-12-03",
+   "title": "Sustainability and community commitments: 65% cut in electricity carbon intensity by 2030 vs 2019; 70+ water-replenishment projects (~11B gallons/yr); efficiency upgrades for 30,000+ homes; >$1B community funding over five years",
+   "service": "Amazon / AWS",
+   "area": "other",
+   "where": "keynote-wood",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "Carbon-intensity target by 2030",
+   "novelty": "NET-NEW",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [
+    "All figures are AWS-CLAIM as reported by Cloudelligent and MarketBeat"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "medium",
+   "why_it_matters": "An intensity target (not absolute) gives AWS headroom to grow AI power use; community spending responds to local opposition to data centres.",
+   "sources": [
+    {
+     "title": "AWS re:Invent 2026 Tech Innovations Keynote (Cloudelligent)",
+     "url": "https://cloudelligent.com/blog/ai-agent-infrastructure-reinvent-2026-keynote",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Amazon.com Speeds Data Center Builds, Boosts Trainium4 AI Chip Target at AWS re:Invent (MarketBeat via TradingView)",
+     "url": "https://www.tradingview.com/news/marketbeat:3fac0dc2d094b:0-amazon-com-speeds-data-center-builds-boosts-trainium4-ai-chip-target-at-aws-re-invent/",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Amazon data center communities: what's happening near data centers across the US in 2026",
+     "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+     "date": "2026-12-04"
+    }
+   ],
+   "notes": "Primary AWS text for the 65% target not located (search budget exhausted)."
+  },
+  {
+   "id": "RI-INF-081",
+   "date": "2026-11-18",
+   "title": "Quantum and IoT: Amazon Braket PAUSED device status; AWS IoT Core quota visibility and IPv6 ranges (no quantum hardware news)",
+   "service": "Amazon Braket / AWS IoT Core",
+   "area": "other",
+   "where": "pre-invent",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not stated",
+   "pricing": "not published",
+   "aws_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not assessed",
+    "status": "UNKNOWN",
+    "note": "Left to the Google research agent."
+   },
+   "materiality": "low",
+   "why_it_matters": "No Ocelot/quantum-chip update was found in the window; Discovery Labs lists quantum-error materials as a research focus.",
+   "sources": [
+    {
+     "title": "Amazon Braket adds PAUSED device status",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/braket-new-device-state/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "AWS IoT Core quotas and usage are now visible in AWS Service Quotas console",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iot-core-quota-usage-monitoring/",
+     "date": "2026-11-25"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "F-INF-001",
+   "topic": "event",
+   "claim": "re:Invent 2026 ran 30 Nov - 4 Dec 2026 in Las Vegas. Keynotes: Marc Brooker (developer, 30 Nov), Matt Garman (CEO, 1 Dec), Swami Sivasubramanian (Data & AI, 2 Dec), Ruba Borno (partner, 2 Dec), Matt Wood (Technology & Innovations, 3 Dec). No Peter DeSantis or Werner Vogels keynote listed; DeSantis presented Trainium3SR/Ergo Turbo inside Garman's keynote.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "AWS re:Invent 2026: dates, keynotes, sessions",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/what-is-aws-reinvent",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-002",
+   "topic": "event",
+   "claim": "Matt Wood is described as AWS Chief AI and Technology Officer; Trainium chief architect Ron Diamant, Colm MacCarthaigh and CISO Amy Herzog presented in his keynote.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "M",
+   "source_title": "AWS re:Invent 2026 Tech Innovations Keynote",
+   "publisher": "Cloudelligent",
+   "url": "https://cloudelligent.com/blog/ai-agent-infrastructure-reinvent-2026-keynote",
+   "pub_date": "2026-12-04",
+   "stale": false,
+   "note": "Title not verified on an AWS page."
+  },
+  {
+   "id": "F-INF-003",
+   "topic": "silicon-scale",
+   "claim": "AWS custom silicon (Trainium, Graviton, Nitro) passed a $25B annual revenue run rate in Q2 2026 and grew at triple-digit percentages YoY in Q3 2026.",
+   "value": 25,
+   "unit": "USD bn run-rate",
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "Amazon unveils Trainium3SR...",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-004",
+   "topic": "silicon-scale",
+   "claim": "AWS installs an AI chip roughly every 14 seconds and manufactures more than 50,000 server racks per week.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "Amazon unveils Trainium3SR...",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-005",
+   "topic": "silicon-scale",
+   "claim": "Estimated ~2.25 million AI chips installed per year from the 'one every 14 s' claim (365*24*3600/14 = 2.25M).",
+   "value": 2.25,
+   "unit": "million chips/yr",
+   "label": "ESTIMATE",
+   "confidence": "M",
+   "source_title": "Analysis: Amazon Trainium3SR...",
+   "publisher": "i10x",
+   "url": "https://i10x.ai/news/analysis-amazon-trainium3sr-sram-decode-chip-cerebras",
+   "pub_date": "2026-12-02",
+   "stale": false,
+   "note": "Assumes the 14 s cadence is continuous across the year."
+  },
+  {
+   "id": "F-INF-006",
+   "topic": "trainium",
+   "claim": "Trainium powers the majority of Amazon Bedrock traffic; nearly 80% of Fortune 100 use Trainium through Bedrock.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "Amazon unveils Trainium3SR...",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-007",
+   "topic": "trainium",
+   "claim": "Anthropic's Claude models run on more than 1 million Trainium2 chips.",
+   "value": 1,
+   "unit": "million Trn2 chips",
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "Amazon unveils Trainium3SR...",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-008",
+   "topic": "trainium",
+   "claim": "Project Rainier had nearly half a million Trainium2 chips (April 2026); Anthropic to secure up to 5 GW of Trainium and commit >$100B to AWS over ten years; Amazon investing $5B now plus up to $20B more.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Amazon announces $5B Anthropic investment, up to $20B more",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/company-news/amazon-invests-additional-5-billion-anthropic-ai",
+   "pub_date": "2026-04-20",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-009",
+   "topic": "trainium",
+   "claim": "OpenAI committed to ~2 GW of Trainium capacity (announced Feb 2026); Amazon now states it starts in 2027.",
+   "value": 2,
+   "unit": "GW",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "OpenAI and Amazon Announce Strategic Partnership",
+   "publisher": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20260227557827/en/OpenAI-and-Amazon-Announce-Strategic-Partnership",
+   "pub_date": "2026-02-27",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-010",
+   "topic": "trainium3",
+   "claim": "Trainium3: 144 GB HBM3e at 4.9 TB/s, 2.52 MXFP8 PFLOPS per chip, 3nm; Trn3 UltraServer up to 144 chips, 362 MXFP8 PFLOPS, 20.7 TB HBM3e, 706 TB/s; NeuronLink-v4 2 TB/s per chip.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Amazon EC2 Trn3 instances",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/ec2/instance-types/trn3/",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": "Trainium product page prints '2.52 MXFP8 TFLOPs', which is inconsistent with 362 PFLOPS/144 chips; PFLOPS is the consistent unit."
+  },
+  {
+   "id": "F-INF-011",
+   "topic": "trainium3",
+   "claim": "Trainium3 UltraServers deliver more than 2x tokens per dollar vs GB300 on InferenceX at the same performance and interactivity.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "L",
+   "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote",
+   "publisher": "The Singju Post",
+   "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": "Not independently reproduced."
+  },
+  {
+   "id": "F-INF-012",
+   "topic": "trainium4",
+   "claim": "Trainium4 vs Trainium3: 10x MXFP4, 5x MXFP8, 9x BF16 compute; 5x memory bandwidth; 2x memory capacity; 2x NeuronLink bandwidth; 2x power efficiency; UltraServers in production H2 2027. No absolute FLOPS/HBM figures published.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "H",
+   "source_title": "AWS Trainium",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/ai/machine-learning/trainium/",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-013",
+   "topic": "trainium4",
+   "claim": "Dec 2025 Trainium4 goals were >=6x compute and 4x memory bandwidth vs Trainium3; raised to 10x and 5x.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "H",
+   "source_title": "Amazon unveils Trainium3SR...",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-014",
+   "topic": "trainium4",
+   "claim": "CPTC quantization: 98% effective precision at 4 bits (vs 78% uniform, 84% non-uniform, MXFP4 74%, NVFP4 75%); 3.5x KV-cache compression.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "AWS re:Invent 2026 Tech Innovations Keynote",
+   "publisher": "Cloudelligent",
+   "url": "https://cloudelligent.com/blog/ai-agent-infrastructure-reinvent-2026-keynote",
+   "pub_date": "2026-12-04",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-015",
+   "topic": "trainium3sr",
+   "claim": "Ergo: >400 output tokens/s on Trainium3; up to 2,200 output tokens/s on Trainium3 + Trainium3SR (limited preview). Ergo priced $1/M input, $3/M output; Turbo price TBA.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "H",
+   "source_title": "AWS builds for more ambitious agents",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-016",
+   "topic": "trainium3sr",
+   "claim": "Trainium3SR SRAM capacity, process node, chips per rack, regions, GA date and power were not disclosed.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "H",
+   "source_title": "Analysis: Amazon Trainium3SR...",
+   "publisher": "i10x",
+   "url": "https://i10x.ai/news/analysis-amazon-trainium3sr-sram-decode-chip-cerebras",
+   "pub_date": "2026-12-02",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-017",
+   "topic": "trainium3sr",
+   "claim": "AWS and Cerebras announced (13 Mar 2026) a disaggregated design with Trainium for prefill and Cerebras CS-3 for decode, offered via Bedrock; no update on that partnership was given at re:Invent.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "M",
+   "source_title": "Analysis: Amazon Trainium3SR...",
+   "publisher": "i10x",
+   "url": "https://i10x.ai/news/analysis-amazon-trainium3sr-sram-decode-chip-cerebras",
+   "pub_date": "2026-12-02",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-018",
+   "topic": "nvidia",
+   "claim": "P7-VeraRubin UltraServer: 72 Rubin GPUs, 20.7 TB HBM4, 1,400 TB/s, 2,520 PFLOPS FP4 dense, 115.2 Tbps EFAv5; P7-Rubin: 8 GPUs, 2 TB HBM4, 270 PFLOPS FP4. GA 1 Dec 2026 in us-east-1 (UltraServers) and us-west-2 (P7-Rubin) via Capacity Blocks.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Amazon EC2 P7 instances",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/ec2/instance-types/p7/",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-019",
+   "topic": "nvidia",
+   "claim": "Same HBM total (20.7 TB) per rack for a Trn3 UltraServer (144 chips) and a P7-VeraRubin UltraServer (72 GPUs); P7 rack memory bandwidth is ~2x (1,400 vs 706 TB/s).",
+   "value": null,
+   "unit": null,
+   "label": "ESTIMATE",
+   "confidence": "M",
+   "source_title": "Amazon EC2 P7 / Trn3 instance pages",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/ec2/instance-types/p7/",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": "Computed from the two AWS spec pages; FLOPS not compared because precisions differ (MXFP8 vs FP4)."
+  },
+  {
+   "id": "F-INF-020",
+   "topic": "nvidia",
+   "claim": "2 million additional NVIDIA GPUs (Blackwell Ultra, Rubin, Rubin Ultra) across 2027-2028 was first announced 26 Aug 2026 with NVIDIA, together with Vera CPU infrastructure, NVLink Fusion + custom NVHBM for Trainium, and 100,000-GPU IL6+ AI factories for the US government.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "AWS and NVIDIA to Deliver 2 Million Additional GPUs...",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai",
+   "pub_date": "2026-08-26",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-021",
+   "topic": "graviton",
+   "claim": "Graviton5: 192 cores, 3nm, 5x L3 cache vs Graviton4, DDR5-8800, PCIe Gen6; M9g/M9gd GA 10 Jun 2026.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "AWS Graviton5",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-graviton-5-cpu-amazon-ec2",
+   "pub_date": "2026-06-10",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-022",
+   "topic": "graviton",
+   "claim": "Graviton used by >180,000 customers incl. >98% of top 1,000 EC2 customers; estimated $4.9B customer savings in last 12 months ($11.8B since 2018); Meta uses tens of millions of Graviton cores for its Muse agent.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "Amazon unveils Trainium3SR...",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-023",
+   "topic": "graviton",
+   "claim": "Graviton5 instance families announced 1 Dec 2026: C9gn (preview, us-east-1), X9g/X9gd (GA, us-east-1/us-west-2), X9gdz (preview, us-west-2), I9g/I9ge (GA, us-east-1/us-west-2); T9g GA 20 Nov.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "AWS What's New (multiple posts)",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-024",
+   "topic": "nitro",
+   "claim": "Nitro v7: up to 1.6 Tbps per card (4x v6), 10x message rate, +50% packets per second; runs EFAv5. Graviton5 instances feature the formally verified Nitro Isolation Engine.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "H",
+   "source_title": "Amazon unveils Trainium3SR...",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+   "pub_date": "2026-12-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-025",
+   "topic": "capacity",
+   "claim": "Blackstone Digital Infrastructure Trust to acquire 75% of two AWS JVs holding 13 newly built powered shells for ~$5B (7.0% cap rate); AWS keeps 25% and leases back 100% triple-net for 12 years (extendable to 32). Close expected Q4 2026.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "BXDC 8-K Exhibit 99.1",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778dex991.htm",
+   "pub_date": "2026-11-16",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-026",
+   "topic": "capacity",
+   "claim": "Lease-to-ready time cut from ~30 to ~12 months; 750 MW/yr of usable capacity reclaimed in existing data centres.",
+   "value": 750,
+   "unit": "MW/yr",
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "Amazon.com Speeds Data Center Builds... (MarketBeat)",
+   "publisher": "TradingView",
+   "url": "https://www.tradingview.com/news/marketbeat:3fac0dc2d094b:0-amazon-com-speeds-data-center-builds-boosts-trainium4-ai-chip-target-at-aws-re-invent/",
+   "pub_date": "2026-12-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-027",
+   "topic": "capacity",
+   "claim": "Gross US data-centre items in window: Pennsylvania $300M electricity-cost support with Susquehanna nuclear/SMR exploration; Texas campus next to Comanche Peak nuclear plant; planned $15B NW Indiana campuses; $1B+ community fund over 5 years.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "Amazon data center communities 2026",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+   "pub_date": "2026-12-04",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-028",
+   "topic": "regions",
+   "claim": "AWS lists 39 geographic Regions and 124 Availability Zones, with Saudi Arabia and Chile announced (7 more AZs). No new Region launch/announcement found 15 Nov - 5 Dec 2026.",
+   "value": 39,
+   "unit": "Regions",
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "AWS Regions and Availability Zones",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-029",
+   "topic": "sovereign",
+   "claim": "AWS European Sovereign Cloud first region is in Brandenburg, Germany; expansion via Local Zones in Belgium, the Netherlands and Portugal. In-window additions: CloudFront, Outposts gen-2, Managed Prometheus, Transcribe.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "AWS European Sovereign Cloud",
+   "publisher": "AWS",
+   "url": "https://aws.eu/",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-030",
+   "topic": "bedrock-scale",
+   "claim": "Over 300,000 customers use Bedrock; Fortune 500 Bedrock usage up ~7x YoY; 'tens of thousands' of AgentCore customers; EC2 offers >1,300 instance types.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "Transcript: AWS re:Invent 2026 CEO Keynote",
+   "publisher": "The Singju Post",
+   "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-031",
+   "topic": "security",
+   "claim": "MadPot: exploit attempts against known AI-software CVEs rose ~800% from ~680k (Q1) to 6.2M (Q3 2026); median time-to-first-exploit on new AI sensors fell from 19.5 h (2024) to 107 min (2026); fastest 87 s.",
+   "value": null,
+   "unit": null,
+   "label": "AWS-CLAIM",
+   "confidence": "M",
+   "source_title": "New AWS research shows that AI systems are the fastest-growing target",
+   "publisher": "Amazon (aboutamazon.com)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+   "pub_date": "2026-12-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-032",
+   "topic": "multicloud",
+   "claim": "In the window AWS extended Security Hub to Google Cloud, Systems Manager Automation to Azure and Google Cloud, Continuum agent discovery to Azure and Google Cloud, CloudWatch Omni to Azure telemetry, IAM Credential Broker to Azure/GCP services, and took Interconnect-multicloud to GA with Azure (Google Cloud and OCI already supported).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "AWS What's New (multiple posts)",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-gcp/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-033",
+   "topic": "method",
+   "claim": "AWS What's New directory API returned 600 posts dated 30 Oct - 4 Dec 2026, ~447 of them dated 16 Nov - 4 Dec; no posts dated 3 Dec were present at retrieval.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "AWS What's New directory API",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/api/dirs/items/search?item.directoryId=whats-new-v2&sort_by=item.additionalFields.postDateTime&sort_order=desc&size=100&item.locale=en_US",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": "Retrieved 2026-12-05; possible publishing lag for 3-4 Dec items."
+  }
+ ],
+ "gaps": [
+  "WebSearch budget (shared across agents) was exhausted midway through research; later checks used direct fetches of known AWS/Amazon URLs and the public What's New feed/API only. Independent press (The Register, Next Platform, ServeTheHome, SiliconANGLE, CNBC, Reuters, GeekWire) could not be searched systematically; DCD pages returned HTTP 403.",
+  "Trainium3SR: no SRAM capacity, process node, chips per server/rack, power, regions, GA date or pricing published; Trainium product page lists it as 'Coming Soon' while AWS says limited preview is live.",
+  "Trainium4: only relative multipliers vs Trainium3 published; absolute FLOPS by precision, HBM capacity/bandwidth, NeuronLink figures and process node not disclosed.",
+  "Trainium3 '>2x tokens per dollar vs GB300 on InferenceX' could not be verified; the InferenceX page reached self-describes as an unofficial copy and showed no Trainium3-vs-GB300 result.",
+  "P7-VeraRubin/P7-Rubin: on-demand and Savings Plans pricing not published; only Capacity Blocks named. Cooling method not stated.",
+  "Nitro v7: no standalone spec sheet; figures come from aboutamazon and keynote transcript only.",
+  "Resilient network graphs / 'shuffle box' and the data-centre build-time (30 to 12 months) and 750 MW/yr claims are sourced from secondary keynote write-ups (MarketBeat, Cloudelligent); no AWS primary document located.",
+  "Status of the March 2026 AWS-Cerebras disaggregated inference partnership after Trainium3SR: no public evidence found either way.",
+  "Anthropic '~1 GW of Trainium2/3 live by end of 2026' appeared only in search-result summaries, not in the April 2026 primary article; not verified.",
+  "Region announcements: no new Region launch or plan found in the What's New feed or press centre listing for the window; a region announcement made only via local press or government channels could have been missed.",
+  "Partner keynote (Ruba Borno, 2 Dec): APN and AWS Marketplace blog posts returned truncated content; partner keynote-specific announcements beyond FDE Competency and Marketplace items not captured.",
+  "AWS European Sovereign Cloud: launch date (~Jan 2026) inferred from URL path only; AI accelerator and Bedrock availability in ESC not confirmed.",
+  "AWS AI Factories: no pricing, SLA, minimum size, or list of countries; no customer named as in production for Claude/OpenAI on-premises.",
+  "Quantum (Ocelot) and sustainability: no AWS primary source located for the 65%-by-2030 carbon-intensity target; no quantum hardware news found.",
+  "What's New API had no posts dated 3 Dec at retrieval (possible lag), so items announced only in Matt Wood's 3 Dec keynote may be under-represented beyond those captured via secondary sources.",
+  "Google equivalents are left to the Google research agent; where named here they come from pre-mid-2026 knowledge and are flagged 'not re-verified'."
+ ]
+}
