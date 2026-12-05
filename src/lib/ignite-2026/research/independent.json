@@ -20,7 +20,7 @@
   {
    "id": "IN-002",
    "topic": "copilot-m365/public-sector-uk",
-   "claim": "UK GDS cross-government M365 Copilot experiment (30 Sep-31 Dec 2024; ~20,000 civil servants across 12 organisations): self-reported average saving of 26 minutes per day.",
+   "claim": "UK GDS cross-government M365 Copilot experiment (30 Sep-31 Dec 2024; ~20,000 civil servants, as reported): self-reported average saving of 26 minutes per day.",
    "value": 26,
    "unit": "minutes/day (self-reported)",
    "label": "INDEPENDENT",
@@ -28,7 +28,7 @@
    "source_title": "Microsoft 365 Copilot experiment: cross-government findings report",
    "publisher": "UK Government Digital Service (GOV.UK)",
    "url": "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report",
-   "pub_date": "2025-06-02",
+   "pub_date": "2025-06",
    "stale": false,
    "note": "Self-reported, no control group; The Register 2025-06-03 https://www.theregister.com/2025/06/03/uk_government_study_ai_time_savings . Fieldwork >18 months old but the point is historical."
   },
@@ -65,11 +65,11 @@
   {
    "id": "IN-005",
    "topic": "copilot-m365/public-sector-au",
-   "claim": "Australian Treasury Copilot trial evaluation (Australian Centre for Evaluation; 218 volunteer participants; published Feb 2025): Copilot could be deployed but with limitations; staff rated it less useful than they had expected before the trial.",
+   "claim": "Australian Treasury 14-week M365 Copilot trial in 2024 (Australian Centre for Evaluation; 218 volunteers; published 2025-02-11): usefulness fell short of expectations; most used it two or three times a week or less; 'Copilot was not appropriate for more complex tasks, mostly due to the limitations of the product itself'; break-even at ~13 minutes saved per week for mid-level staff; meeting summaries helped neurodivergent and part-time staff.",
    "value": 218,
    "unit": "participants",
    "label": "INDEPENDENT",
-   "confidence": "M",
+   "confidence": "H",
    "source_title": "Evaluation of a trial of generative AI (Copilot) in The Treasury",
    "publisher": "Australian Treasury / Australian Centre for Evaluation",
    "url": "https://evaluation.treasury.gov.au/publications/evaluation-generative-artificial-intelligence",
@@ -80,7 +80,7 @@
   {
    "id": "IN-006",
    "topic": "copilot-m365/public-sector-au",
-   "claim": "Australian whole-of-government M365 Copilot trial (DTA; Jan-Jun 2024; ~7,600 staff in 60+ agencies): 77% optimistic at end of trial; about 1 in 3 used Copilot daily; integration gaps with non-Microsoft apps.",
+   "claim": "Australian whole-of-government M365 Copilot trial (DTA; Jan-Jun 2024): 77% optimistic at end of trial; about 1 in 3 used Copilot daily; integration gaps with non-Microsoft apps.",
    "value": 77,
    "unit": "% optimistic",
    "label": "INDEPENDENT",
@@ -90,7 +90,7 @@
    "url": "https://www.digital.gov.au/initiatives/copilot-trial",
    "pub_date": "2024-10-23",
    "stale": true,
-   "note": "Historical baseline; staff count from DTA trial page (not re-read in this pass)."
+   "note": "Historical baseline (stale); figures from DTA summary via search snippet."
   },
   {
    "id": "IN-007",
@@ -120,7 +120,7 @@
    "url": "https://uctoday.com/microsoft-q1-copilot-usage-jumps-seat-count-goes-missing",
    "pub_date": "2026-10-29",
    "stale": false,
-   "note": "Seat numbers are MSFT-CLAIM; the non-disclosure itself is FACT. Against ~450M+ M365 commercial seats, 30M is under 7% penetration (ESTIMATE; CNBC put 15M at ~3% in Jan 2026 per msft-strategy)."
+   "note": "Seat numbers are MSFT-CLAIM; the non-disclosure itself is FACT. ESTIMATE: CNBC put 15M at ~3% of commercial seats in Jan 2026 (per msft-strategy), implying a ~500M base; 30M / ~500M = ~6% paid penetration."
   },
   {
    "id": "IN-009",
@@ -770,7 +770,7 @@
   {
    "id": "IN-052",
    "topic": "ignite-2026/reaction",
-   "claim": "Hacker News: the Ignite model launches drew real attention - 'Seven new models at scalable price-performance' (microsoft.ai) 607 points/379 comments and 'MAI Code 2 and Code 2 Flash' 422/172 - with mixed sentiment: some users found MAI Code 2 'quite good ... on par with Opus or Sol', others called the cost comparisons 'useless', complained there was no pricing page or API key path, and one team said it had cancelled GitHub Copilot after usage-based billing. No Copilot/M365/E7/Agent 365 Ignite story reached 60+ points.",
+   "claim": "Hacker News: the Ignite model launches drew real attention - 'Seven new models at scalable price-performance' (microsoft.ai) 607 points/379 comments and 'MAI Code 2 and Code 2 Flash' 422/172 - with mixed sentiment: some users found MAI Code 2 'quite good ... on par with Opus or Sol', others called the cost comparisons 'useless', complained there was no pricing page or API key path, and one team said it had cancelled GitHub Copilot after usage-based billing. No Copilot/M365/E7/Agent 365/Microsoft IQ Ignite story reached 60+ points (rechecked with ten further product-name queries at a 40-point threshold). For comparison, Google's 'Advancing science and engineering with Antigravity's /teamwork' drew 215 points on 2026-11-14 (HN item 50496811).",
    "value": null,
    "unit": null,
    "label": "INDEPENDENT",
@@ -811,7 +811,128 @@
    "pub_date": "2026-11",
    "stale": false,
    "note": "From search snippet; not fetched."
+  },
+  {
+   "id": "IN-055",
+   "topic": "copilot-m365/enterprise-platform-share",
+   "claim": "Morning Consult enterprise AI survey (fieldwork 21-24 Jul 2026; 3,003 US decision makers incl. 500 at 5,000+ employee firms; MoE +/-4 pts per enterprise segment): approved or in use at 5,000+ firms - Microsoft Copilot 73%, Google Gemini 47%, ChatGPT/ChatGPT Enterprise 44%, Claude 20%; at 1,000-4,999 firms Copilot 82%, Gemini 74%, ChatGPT 72%; across all businesses Gemini 55%, ChatGPT 48%, Copilot 45%. Only 27% of 5,000+ firms have a single primary platform; 36% expect to replace a primary platform in 12 months.",
+   "value": 73,
+   "unit": "% of 5,000+ employee firms with Copilot approved/in use",
+   "label": "INDEPENDENT",
+   "confidence": "H",
+   "source_title": "The State of Enterprise AI: Budgets Are Growing & Platform Lineups Remain in Flux",
+   "publisher": "Morning Consult (Nick Laughlin)",
+   "url": "https://morningconsult.com/articles/state-of-enterprise-ai",
+   "pub_date": "2026-08-03",
+   "stale": false,
+   "note": "No sponsor named (Morning Consult self-published). 'Copilot' variant not specified (may include free Copilot Chat). Strongest independent evidence of Microsoft's large-enterprise distribution lead and Google's breadth among smaller firms."
+  },
+  {
+   "id": "IN-056",
+   "topic": "copilot-m365/vendor-commissioned",
+   "claim": "Google-commissioned Hypothesis Group study (Jan 2026): 54% of Workspace users say Gemini has high ROI vs 39% of M365 Copilot users.",
+   "value": 54,
+   "unit": "% high ROI (Gemini users)",
+   "label": "GOOGLE-CLAIM",
+   "confidence": "M",
+   "source_title": "Google Workspace vs Microsoft 365 AI report (Jan 2026)",
+   "publisher": "Google / Hypothesis Group",
+   "url": "https://services.google.com/fh/files/misc/gws_v_m365_ai_report_jan2026.pdf",
+   "pub_date": "2026-01",
+   "stale": false,
+   "note": "Vendor-commissioned: mirror image of Microsoft-commissioned Forrester TEI/GigaOm studies; not independent."
+  },
+  {
+   "id": "IN-057",
+   "topic": "copilot-m365/admin-sentiment",
+   "claim": "Microsoft paused automatic installation of the Microsoft 365 Copilot app after admin complaints (Dec 2025 / Mar 2026 coverage) before resuming a forced rollout targeted for completion by 1 Jul 2026; from 15 Apr 2026 unlicensed Copilot Chat users lost direct Copilot access inside Office apps.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "M",
+   "source_title": "Microsoft 365 pauses Copilot creep after admins cry foul",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/2026/03/18/automatic_deployment_copilot/",
+   "pub_date": "2026-03-18",
+   "stale": false,
+   "note": "PCWorld on resumed installs https://pcworld.com/article/3160796/microsoft-is-force-installing-m365-copilot-again-after-a-brief-pause.html ; Windows Central on paywalling https://www.windowscentral.com/microsoft/microsoft-office/microsoft-365-is-paywalling-most-of-copilot-in-office-apps-whats-changing . Dates from search snippets (M)."
+  },
+  {
+   "id": "IN-058",
+   "topic": "reliability/m365-outage-2026",
+   "claim": "The Register (Richard Speed, 2026-11-13): outage began 18:26 GMT 12 Nov; framed as a lesson in single-supplier dependence. Dame Chi Onwurah (chair, Commons Science and Technology Committee): the outage highlights 'the lack of resilience in the UK's digital infrastructure'.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "H",
+   "source_title": "Microsoft outage gives customers a crash course in dependence on Redmond",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/saas/2026/11/13/microsoft-outage-gives-customers-a-crash-course-in-dependence-on-redmond/5309805",
+   "pub_date": "2026-11-13",
+   "stale": false,
+   "note": "Also quotes Nextcloud and Civo CEOs (competitors with an interest). Google Workspace not mentioned."
+  },
+  {
+   "id": "IN-059",
+   "topic": "coding/microsoft-internal",
+   "claim": "Reported: Microsoft told engineers in its Experiences and Devices division to stop using most internal Claude Code licences by 2026-06-30 and move to GitHub Copilot CLI, citing cost - reports say adoption was high, not low.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "L",
+   "source_title": "Microsoft cancels Claude Code licences after engineers use it too much",
+   "publisher": "People Matters",
+   "url": "https://www.peoplematters.in/news/ai-and-emerging-tech/microsoft-cancels-claude-code-licences-after-engineers-use-it-too-much-49918",
+   "pub_date": "2026",
+   "stale": false,
+   "note": "Secondary outlet; original reporting not traced. Signals internal preference for a competitor's tool."
+  },
+  {
+   "id": "IN-060",
+   "topic": "models/msft-claims-unverified",
+   "claim": "Microsoft claims GitHub Copilot Fusion ranks above Claude Opus 5.5 on Terminal-Bench at under half the cost (Nadella keynote) and that Fusion Max is within two points of Opus 5.5 Max at half the cost; no independent Terminal-Bench or AA run of Fusion was found.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Satya sorry for SaaS-y SNAFU (keynote coverage)",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over-there,more-ai/5310594",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": "Fusion is a router across third-party and MAI models, so a single leaderboard entry would not be directly comparable to a model."
+  },
+  {
+   "id": "IN-061",
+   "topic": "security/sfi",
+   "claim": "Microsoft's fourth Secure Future Initiative progress report (July 2026) says 3 objectives reached target state, 3 are nearing completion and 12 made significant progress, with phishing-resistant MFA covering 99.97% of user/device pairs. No independent 2026 assessment of SFI was found.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Securing our future: July 2026 progress report on Microsoft's Secure Future Initiative",
+   "publisher": "Microsoft Security blog",
+   "url": "https://microsoft.com/en-us/security/blog/2026/07/10/securing-our-future-july-2026-progress-report-on-microsofts-secure-future-initiative",
+   "pub_date": "2026-07-10",
+   "stale": false,
+   "note": "Independent counter-evidence in the same period: three Copilot exfiltration chains (EchoLeak, Reprompt, SearchLeak), ToolShell, and the Nov 2026 outage traced to a defect that passed load testing."
   }
  ],
- "gaps": []
+ "gaps": [
+  "Gartner 2026 Microsoft 365/Copilot survey figures and 'M365 Copilot and Agents: Assessing Impact and Value in 2026' are paywalled (gartner.com returned 403); only the 2025 survey is quoted, via press.",
+  "Gartner 2026 MQ for AI Application Development Platforms (abstract dated 2026-11-03): placements not public. 2025 edition only.",
+  "Microsoft's placement in the Forrester Wave: AI Platforms, Q3 2026 was not found (Google's Leader placement is from Google's reprint).",
+  "Gartner/Forrester positions not verified for: Data Science & ML Platforms, Enterprise Conversational AI, Data Integration/Analytics & BI, SIEM/XDR, and 2026 Strategic Cloud Platform Services for Google (Microsoft's Leader claim is MSFT-CLAIM).",
+  "UBS and Jefferies CIO surveys: no public summaries retrieved. Morgan Stanley Q2 2026 sample size not published in coverage.",
+  "Microsoft-commissioned Forrester TEI and GigaOm (Copilot '84% cheaper than Claude') studies were not reviewed; both are MSFT-CLAIM by construction.",
+  "Reddit r/sysadmin and r/microsoft365 threads on Ignite 2026 were not retrieved (Reddit blocks automated fetch); community sentiment relies on Hacker News, which skews to developers.",
+  "Directions on Microsoft's Ignite 2026 analysis is paywalled; only a quoted E7 comment (via UC Today) is used. Stratechery and The Information were not accessed. The Ken's 'Microsoft is losing its lead in AI' is paywalled.",
+  "No independent benchmark (Artificial Analysis, SWE-bench, Terminal-Bench, tau-bench) of MAI Code 2, MAI Code 2 Flash, Copilot Fusion or Phi models was found; only Arena AutoEval (provisional) and a single-developer test exist.",
+  "Azure vs other providers: AA provider pages compared for Claude Opus/Sonnet 5.5 only; GPT-6.2 had no Azure row, and AA output-speed (tok/s) per provider was not exposed on the pages read.",
+  "No independent assessment of Microsoft's Secure Future Initiative in 2025-26 was found; the US CSRB, which authored the 2024 critique, was not checked for 2025-26 activity.",
+  "Azure OpenAI/Foundry-specific outages in 2025-26 were not systematically checked; Google Workspace status history was not systematically checked.",
+  "No named enterprise cancellation of M365 Copilot in 2026 was found; preference evidence (Amgen, Bain) is anecdotal and partly from 2025.",
+  "Cursor's >$4B ARR (June 2026) and any acquisition reports were not read in a primary source; GitHub Copilot revenue is undisclosed.",
+  "Searches budget (~38) reached; Bloomberg, Reuters and Gartner originals were cited via syndication or summaries where paywalled or blocked."
+ ]
 }

@@ -40,6 +40,29 @@ As of 2026-12-05. DRAFT IN PROGRESS: sections below are being filled progressive
 - Regional Provisioned (in-country with PTU) APAC: AU East gpt-5/5.1/5.2/5.4/5.6-sol/o3; Japan East gpt-5/5.1/5.2/5.4/o1/o4-mini;
   Korea Central gpt-5/5.2/5.4; SEA gpt-5.4-mini + 4.x; South India gpt-5/5.1/5.4-mini. No GPT-6.x regional in APAC (UAE North has gpt-6-sol).
 
+- GCR: Azure China (21Vianet) still sells OpenAI models; Bloomberg (via Verse Studio, 2026-06-21): ByteDance on track to spend >$1B on
+  Microsoft AI/cloud in 2026; Anthropic absent from Microsoft China line-up. https://buttondown.com/versestudio/archive/microsoft-is-openai-s-china-reseller/
+  2024-05 WSJ: Microsoft offered relocation to 700–800 China staff (mostly ML), to US/Ireland/AU/NZ; MS: "optional internal transfer opportunity".
+  https://www.theregister.com/2024/05/17/microsoft_china_staff_relocate/ ; https://siliconangle.com/2024/05/16/microsoft-offers-overseas-transfers-china-based-cloud-ai-staff-amid-geopolitical-tensions/
+  HK: MS 2024 "no change to our Azure OpenAI service offerings in Hong Kong" (SCMP) https://www.scmp.com/tech/big-tech/article/3268233/microsoft-maintains-ai-services-hong-kong-openai-curbs-api-access-china
+  CityU HK lists Azure OpenAI (Jun 2026). Google opened Gemini web app to all HK users 2026-03-16 (Caixin) https://www.caixinglobal.com/2026-03-17/google-to-open-gemini-to-all-users-in-hong-kong-102423987.html
+  Microsoft HK: E7 Frontier Suite GA in HK 2026-05-01 https://news.microsoft.com/source/asia/2026/04/22/from-ai-experiments-to-frontier-success-microsoft-brings-agentic-ai-to-hong-kong-organizations/
+- Local models: Sarvam-105B in Foundry (2026-03-30) https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/now-in-foundry-nvidia-nemotron-3-super-120b-a12b-ibm-granite-4-0/ba-p/4506917
+  tsuzumi 2 on Foundry from 2026-05-20 (evaluation purpose; managed compute; no tuning) https://www.nttdata.com/global/ja/news/topics/2026/052001 ; tsuzumi v1 MaaS from 2024-11-20.
+- Copilot Business Japan: ¥3,148 list, promo ¥2,698 user/month (annual, ex tax); USD $21 list/$18 promo to 2026-12-31; suites from 2026-07-01.
+  https://www.microsoft.com/ja-jp/microsoft-365/business/additional-services-plans-and-pricing ; https://blogs.windows.com/japan/2025/12/11/introducing-microsoft-365-copilot-business-empowering-small-and-medium-businesse/
+- Octoverse 2025: India 21.9M+ developers, +5.2M in a year (14% of new), projected 57.5M by 2030 https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/ ; https://www.business-standard.com/industry/news/github-india-57-million-developers-2030-ai-growth-125102801381_1.html
+- Japan groupware share: BOXIL (Jun 2025, n=1,704): M365 14.72%, Cybozu 12.86%, Workspace 7.21%; PIGNUS (Jul 2024, n=3,558): Microsoft 25.21%, Cybozu 14.67%, Workspace 9.0%.
+  https://boxil.jp/mag/a7630/ ; https://webtan.impress.co.jp/n/2024/07/15/47329
+- Singapore: US$5.5B 2025–2029 "on track to spend" (2026-04-01); free M365 Premium with Copilot 12 months for 200k+ tertiary students. GovTech LaunchPad
+  built on Azure OpenAI (MS source); GovTech 2026 deck lists MS Copilot, Claude, ChatGPT, Gemini as productivity surfaces.
+- Indonesia Central (3 AZ) + Malaysia West (3 AZ) opened 2025-05-27; US$1.7B (2024–28) and US$2.2B (2024–28). Southeast Asia 3 (Johor) preview.
+  https://news.microsoft.com/source/asia/2025/05/27/microsoft-opens-indonesia-central/ ; https://azure.microsoft.com/en-us/blog/microsofts-commitment-to-supporting-cloud-infrastructure-demand-in-asia/
+- M365 Copilot local inferencing roadmap RM571886: "In development", GA target December CY2026, AU/IN/UAE/UK/US (modified 2026-09-23) https://mc.merill.net/message/RM571886
+- GPU VM list prices (Retail Prices API, 2026-12-05, Linux PAYG/h): ND128isr GB200 v6: eastus2 $108.16; koreasouth $124.40; indonesiacentral $126.54;
+  koreacentral $146.00; australiaeast $156.84; southindia $163.32. ND96isr H200 v5: eastus2 $84.80; indonesia/malaysia $99.22; japaneast/koreasouth $106;
+  SEA $110.24; AU East $122.96; japanwest $131.44. H100 priced also in jioindiacentral/jioindiawest (Reliance Jio partner regions). No GB300 meter anywhere.
+
 ## Sources (interim)
 
 1. https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/
