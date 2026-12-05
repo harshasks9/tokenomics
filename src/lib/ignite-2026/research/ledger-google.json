@@ -98,6 +98,120 @@
      "date": "2026-08-04"
     }
    ]
+  },
+  {
+   "id": "PD-GOOG-W-020",
+   "company": "Google",
+   "theme": "competition with Microsoft (EU licensing complaint)",
+   "promise": "\"To give voice to the complaints we hear from customers ... and to seek a resolution that will benefit everyone, we are now taking the next step of filing a formal complaint with the European Commission.\" The post cited a Microsoft price markup of up to 400% for running Microsoft software on rival clouds.",
+   "promise_date": "2024-09-25",
+   "promise_source": {
+    "title": "Google Cloud files complaint with European Commission regarding Microsoft's anti-competitive licensing practices (A. Zavery, T. Brady)",
+    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/filing-eu-complaint-against-microsoft-licensing",
+    "date": "2024-09-25"
+   },
+   "promised_outcome": "An EC antitrust resolution of Microsoft's cloud-licensing terms that would make it cheaper to run Windows Server / Microsoft software on Google Cloud",
+   "timeline": "none stated",
+   "what_shipped": "Google withdrew the complaint on 2025-11-28 (editor's note: \"we are withdrawing it in light of the recent announcement that the EC will assess problematic practices affecting the cloud sector under a separate process. We stand behind the arguments...\"). The withdrawal followed the Commission's November 2025 decision to open Digital Markets Act market investigations into cloud computing (Azure and AWS). Microsoft had said it expected dismissal, citing its 2024 settlement with CISPE.",
+   "current_status": "Complaint withdrawn; Google's licensing case now rests on the EC DMA cloud process and UK CMA follow-up, neither of which Google controls. The outcome of the DMA cloud investigations as of 2026-12-05 was not verified in this run.",
+   "adoption_evidence": "n/a (regulatory action)",
+   "remaining_gap": "No remedy to Microsoft licensing terms has resulted from Google's own complaint.",
+   "customer_consequence": "Customers running Microsoft workloads on Google Cloud saw no licensing relief from this action; any relief depends on the separate EC DMA process.",
+   "verdict": "DEPRECATED-REPOSITIONED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Google Cloud files complaint with European Commission regarding Microsoft's anti-competitive licensing practices (with editor's note of 2025-11-28)",
+     "url": "https://cloud.google.com/blog/topics/inside-google-cloud/filing-eu-complaint-against-microsoft-licensing",
+     "date": "2024-09-25"
+    },
+    {
+     "title": "Google Withdraws EU Antitrust Complaint Targeting Microsoft's Cloud Business (PYMNTS, citing WSJ)",
+     "url": "https://www.pymnts.com/antitrust/2025/google-withdraws-european-union-antitrust-complaint-targeting-microsoft-cloud-business/",
+     "date": "2025-11-28"
+    },
+    {
+     "title": "Google ditches EU antitrust complaint about Microsoft cloud amid EU probe (Reuters via The Star)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2025/11/28/google-ditches-eu-antitrust-complaint-about-microsoft-cloud-amid-eu-probe",
+     "date": "2025-11-28"
+    },
+    {
+     "title": "The global harms of restrictive cloud licensing, one year later (Google Cloud)",
+     "url": "https://cloud.google.com/blog/topics/inside-google-cloud/global-harms-restrictive-cloud-licensing-one-year-later",
+     "date": "2025-09"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-021",
+   "company": "Google",
+   "theme": "competition / switching (free exit)",
+   "promise": "\"Google Cloud customers who wish to stop using Google Cloud and migrate their data to another cloud provider and/or on premises, can take advantage of free network data transfer to migrate their data out of Google Cloud.\" \"This applies to all customers globally.\"",
+   "promise_date": "2024-01-11",
+   "promise_source": {
+    "title": "Cloud switching just got easier: Removing data transfer fees when moving off Google Cloud (A. Zavery)",
+    "url": "https://cloud.google.com/blog/products/networking/eliminating-data-transfer-fees-when-migrating-off-google-cloud",
+    "date": "2024-01-11"
+   },
+   "promised_outcome": "No network egress charge for data migrated out of Google Cloud when switching",
+   "timeline": "effective on announcement",
+   "what_shipped": "Free exit programme (cloud.google.com/exit-cloud). The live post says free exit \"does not require a complete migration\" and can be done \"on a service-by-service basis\" (this wording may postdate the January 2024 original; not checked against an archive).",
+   "current_status": "Available globally; Google's post itself says removing transfer fees \"does not solve the fundamental issue\" of restrictive software licensing.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "Covers exit, not ongoing multicloud egress (addressed only in EU/UK, see PD-GOOG-W-022). Application conditions and time windows were not re-verified in this run.",
+   "customer_consequence": "Lower switching cost out of Google Cloud. Whether rivals' later exit waivers made this table stakes was not verified in this run.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Cloud switching just got easier: Removing data transfer fees when moving off Google Cloud",
+     "url": "https://cloud.google.com/blog/products/networking/eliminating-data-transfer-fees-when-migrating-off-google-cloud",
+     "date": "2024-01-11"
+    },
+    {
+     "title": "Google Cloud files complaint with European Commission... (cites 'waive exit fees')",
+     "url": "https://cloud.google.com/blog/topics/inside-google-cloud/filing-eu-complaint-against-microsoft-licensing",
+     "date": "2024-09-25"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-022",
+   "company": "Google",
+   "theme": "competition / multicloud (EU Data Act)",
+   "promise": "\"Although the Act allows cloud providers to pass through costs to customers, Data Transfer Essentials is available today at no cost to customers.\" Designed for \"'in-parallel' processing of workloads belonging to the same organization that are distributed across two or more cloud providers\"; EU and UK customers; opt-in.",
+   "promise_date": "2025-09-10",
+   "promise_source": {
+    "title": "New for the UK and EU: No-cost, multicloud Data Transfer Essentials (J. Manfra)",
+    "url": "https://cloud.google.com/blog/products/networking/new-for-the-uk-and-eu-no-cost-multicloud-data-transfer-essentials",
+    "date": "2025-09-10"
+   },
+   "promised_outcome": "Zero-charge network transfer for qualifying multicloud traffic in the EU and UK",
+   "timeline": "available on announcement (ahead of EU Data Act application on 2025-09-12)",
+   "what_shipped": "Opt-in service; qualifying traffic metered separately and billed at zero; other traffic at standard Network Service Tier rates. Press noted Microsoft moved to at-cost transfers for EU customers and AWS lets EU customers request reduced rates, so Google went beyond the Act's 'at cost' minimum.",
+   "current_status": "Available (EU and UK only).",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "Not offered outside the EU/UK; only 'in-parallel' same-organisation workloads qualify, which customers must identify and configure.",
+   "customer_consequence": "EU/UK multicloud architectures that keep Microsoft or AWS workloads alongside Google avoid egress charges on qualifying traffic.",
+   "verdict": "DELIVERED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "New for the UK and EU: No-cost, multicloud Data Transfer Essentials",
+     "url": "https://cloud.google.com/blog/products/networking/new-for-the-uk-and-eu-no-cost-multicloud-data-transfer-essentials",
+     "date": "2025-09-10"
+    },
+    {
+     "title": "Big clouds scramble as EU Data Act brings new data transfer rules (The Register)",
+     "url": "https://www.theregister.com/2025/09/10/big_clouds_scramble_over_eu/",
+     "date": "2025-09-10"
+    },
+    {
+     "title": "Google Cloud Launches Free Multicloud Transfers Amid EU Data Act (TechRepublic)",
+     "url": "https://www.techrepublic.com/article/news-google-cloud-free-multicloud-transfers-eu-data-act/",
+     "date": "2025-09-10"
+    }
+   ]
   }
  ]
 }
