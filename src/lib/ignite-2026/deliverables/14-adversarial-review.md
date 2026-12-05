@@ -164,7 +164,7 @@ The capability ratings in `03`, the gap ratings in `06` and the workload table i
 ### Where Microsoft could neutralize Google's advantages within 12–24 months
 
 - **Price contrast.** Fold basic agents into a future suite rise, extend Copilot Business promotions or raise included credits. Each can be done within a quarter.
-- **The agent layer over Microsoft 365.** An enterprise-agreement discount (about 14% erased W3A in the first draft; see `12` for the corrected figure), uniform pricing of context access, and better plugins for ChatGPT and Claude.
+- **The agent layer over Microsoft 365.** Metered symmetrically, W3A is level at list (1.00x); for E5-bound buyers, about 9% off E7 erases Google's edge. Add uniform pricing of context access and better plugins for ChatGPT and Claude.
 - **Training cost.** Deploy GB300 at volume and publish a price: NVIDIA's GB300 already matches Ironwood on MLPerf.
 - **In-country productivity AI.** Copilot local processing for Australia and India is due for end-2026; bringing Japan forward from 2028 would close Google's window there.
 - **Contract terms.** Publish GPT-6.2 provisioned prices and latency targets.
