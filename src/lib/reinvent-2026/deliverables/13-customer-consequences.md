@@ -502,7 +502,7 @@ Conclusions:
 1. Regional win/loss against AWS for AI workloads, by market and segment [INPUT: Google Cloud APAC win/loss, H2 2026, by country and segment].
 2. Available in-country Gemini capacity in Tokyo, Osaka, Mumbai, Delhi, Sydney, Singapore and Seoul, and the cost of offering pay-as-you-go there [INPUT: regional TPU and GPU capacity plan, 2027].
 3. Whether Claude Opus and Sonnet 5.5 are actually purchasable with Singapore ML processing on Vertex [INPUT: product confirmation from Cloud AI product management and Anthropic partnership team].
-4. The revenue at risk from the Gemini price increases in APAC [INPUT: APAC Gemini consumption by model and segment, before and after 2026-12-01].
+4. The revenue at risk from the Gemini price changes in APAC (the end of the Carbon and Argon promotion and the Flash list increase) [INPUT: APAC Gemini consumption by model and segment, before and after 2026-12-01].
 5. Government Cloud strategy in Japan after SAKURA's certification and the Digital Agency's concentration concern [INPUT: Japan public-sector pipeline and partner plan].
 6. Korean CSAP status and the national foundation-model program outcome (research gap).
 7. Bedrock availability in AWS's China Regions and whether OpenAI models on Bedrock are offered to China-controlled entities (research gap).
