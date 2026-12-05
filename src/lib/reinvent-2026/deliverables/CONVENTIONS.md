@@ -106,20 +106,22 @@ Use these consistently. If you find a better-sourced figure in the research, use
   - Gemini 3.6–3.8 Flash doubles on 2027-01-01.
   - Gemini 4 starts charging for cache writes from 2027-01-12.
 - **TPU 8t and 8i** were announced 2026-04-22 for "GA later this year". GA had not been verified as of 2026-12-05.
-- **Ironwood's GA date is disputed.** Google announced GA on 2025-11-06; an independent tracker gives 2026-03-31. Present both.
+- **Ironwood GA:** 2026-03-31 per Google's TPU release notes (see below).
 - **Trainium3.**
   - AWS claims more than 2x the tokens per dollar of GB300 on GLM-5.3 (AWS-CLAIM).
   - SemiAnalysis found Trainium3 with vLLM beats GB300 on cost per token at TCO across most of the curve, with weaker time to first token. That study had AWS engineering support (INDEPENDENT, M).
   - AWS does not submit Trainium to MLPerf.
 - **Enterprise LLM API spend** (Menlo, Sept 2026): Anthropic 55%, OpenAI 31%, Google 9% (down from 21%). Menlo is an Anthropic investor; say so whenever you cite it.
 - **Model rankings** (2026-12-04/05): Gemini 4 holds LMArena text #1–3. On the Artificial Analysis index, Claude Fable 5.2 scores 65, GPT-6.2 Astra 62 and Gemini 4 Neon 62.
-- **Delivery-ledger totals.**
-  - AWS, 50 entries: 19 DELIVERED, 12 DEPRECATED-REPOSITIONED, 5 PARTIAL, 5 LIMITED-AVAILABILITY, 4 DELAYED, 3 UNVERIFIABLE, 2 DELIVERED-LIMITED-ADOPTION, 0 MISSED-EXPLICIT.
-  - Google, 34 entries: 13 DELIVERED, 6 DEPRECATED-REPOSITIONED, 5 PARTIAL, 4 UNVERIFIABLE, 3 LIMITED-AVAILABILITY, 2 DELAYED, 1 DELIVERED-LIMITED-ADOPTION, 0 MISSED-EXPLICIT.
+- **Delivery-ledger totals, after the re-ratings in `04-promise-delivery-ledger.md`. Use these, not the research totals.**
+  - AWS, 50 entries: 19 DELIVERED, 11 DEPRECATED-REPOSITIONED, 6 LIMITED-AVAILABILITY, 4 PARTIAL, 4 DELAYED, 3 UNVERIFIABLE, 2 DELIVERED-LIMITED-ADOPTION, 1 ASPIRATIONAL-NOT-COMMITMENT, 0 MISSED-EXPLICIT.
+  - Google, 34 entries: 14 DELIVERED, 6 DEPRECATED-REPOSITIONED, 4 PARTIAL, 4 UNVERIFIABLE, 3 LIMITED-AVAILABILITY, 2 DELAYED, 1 DELIVERED-LIMITED-ADOPTION, 0 MISSED-EXPLICIT.
+  - Dated commitments: AWS 9 (4 on time, 3 late with a median slip of 5.1 months, 1 preview only, 1 unverifiable); Google 10 (5 on time, 2 late with a median slip of 2.3 months, 1 pending, 2 unverifiable).
 
-## Known conflicts to resolve, not paper over
+## Conflicts already resolved
 
-- Claude Managed Agents on Bedrock: `inventory-ai` says "no extra charge", while `pricing` says $0.08 per session-hour plus tokens, billed by AWS. Check both and state the result.
-- The status of OpenAI models on Bedrock: some are GA and some are for eligible customers only.
-- Ironwood's GA date (see above).
-- Whether AWS disclosed an AI revenue figure at re:Invent (it did not) versus at earnings (Q2 2026, more than $25B).
+- **Claude Managed Agents on Bedrock:** no extra charge during the preview. The $0.08 per session-hour is Anthropic's own-platform price; Anthropic's pricing page says it does not apply on Bedrock. The pricing brief was wrong on this. Both pages are cited in `04-promise-delivery-ledger.md`.
+- **Ironwood GA:** Google's TPU release notes give 2026-03-31; Google's 2025-11-06 announcement said "GA in coming weeks". Use 2026-03-31, citing the release notes.
+- **OpenAI on Bedrock:** GPT-6.2 is GA; the Daybreak (cyber) models are gated to eligible customers; the base Sol and Luna models are probably GA (HYPOTHESIS). See `02-announcement-inventory.md`.
+- **AWS AI revenue disclosures:** none at re:Invent; more than $25B run-rate at Q2 2026 earnings.
+- **Trainium2 availability:** launched in one region and is still sold out, so the ledger now rates it LIMITED-AVAILABILITY.
