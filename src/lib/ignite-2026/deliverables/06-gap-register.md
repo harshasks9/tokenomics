@@ -72,19 +72,6 @@ Response options: Build, Buy, Partner, Improve distribution, Deliberately conced
 - **Evidence:** licensing and packaging (FACT, H) [1] [2] [3] [4]; security bundling (FACT, H) [5]; adoption survey (INDEPENDENT, M) [6]; CIO survey (INDEPENDENT, M) [7]; seat economics (ESTIMATE from list prices) [8] [9]. [INPUT: win/loss against Microsoft in accounts holding E5 or E7, by reason code] [INPUT: realized discounts in Microsoft-competitive deals; whether any current Google commitment vehicle spans Workspace, Gemini Enterprise and Agent Platform]
 - **Accountable function:** Google Cloud and Workspace pricing and licensing, with partner sales.
 
-### G-MS-02 Coexistence with the Microsoft 365 estate
-
-- **Layer, type and re:Invent match:** Enterprise AI. Product and GTM. New.
-- **Severity:** Critical. Most large enterprises keep their documents, mail, meetings and groups in Microsoft 365. An agent suite that cannot work fully over that estate cannot be sold into them at scale, and Google's full Microsoft 365 data store reached GA only on 2026-11-19, two days after Ignite opened.
-- **Customer requirement:** Agents that read, reason over and act on SharePoint, OneDrive, Outlook, Teams and Office content, inside the apps employees already use, under existing Entra groups and Purview labels.
-- **Microsoft capability and status:** Microsoft IQ is GA with 350+ connectors and no new SKU. Copilot works inside Word, Excel, PowerPoint, Outlook and Teams; Office in Copilot is GA; Claude Opus 5.5 runs inside the Office apps. Agent 365 discovers agents on Google Cloud. A distribution advantage: Microsoft owns the estate.
-- **Google's actual limitation:** The Gemini Enterprise Microsoft 365 data store (SharePoint, OneDrive, Outlook, Teams, Entra groups) went GA on 2026-11-19. SharePoint, Outlook and OneDrive connectors have been GA since 2025-12-12, the Teams federated data store since 2026-07-28, and Outlook actions since 2026-09-29. Google advertises "over 100" integrations against Microsoft IQ's 350+. No Outlook, Teams or Office add-in was found, and the Gemini agent's Microsoft 365 "surface" has no dated release. MIP-label preservation in migration is promised, not shipped.
-- **Commercial consequence:** In Microsoft estates Gemini Enterprise runs beside the work, not inside it. Buyers compare an agent in a separate app with Copilot inside Outlook and Teams. HYPOTHESIS (M): this caps Gemini Enterprise at pilot scale in Microsoft-first enterprises, whatever the model quality. Google's Workspace migration tools serve only customers willing to leave Microsoft 365.
-- **Credible workaround:** Partial and new. The data store makes retrieval over Microsoft 365 possible today; actions and in-app presence are thin.
-- **Response:** **Build** connector and action coverage for the Microsoft 365 workloads customers use most, an Outlook and Teams add-in for Gemini Enterprise, and Entra-group and Purview-label awareness in retrieval (with G-MS-05 and G-MS-09). **Improve distribution:** sell Gemini Enterprise explicitly as an agent layer for Microsoft 365 estates, not as a Workspace migration. New action; not in the re:Invent plan. **Trade-off:** dependence on Microsoft APIs and add-in policies that Microsoft controls and can change, and investment that helps customers stay on Microsoft 365 rather than move to Workspace.
-- **Evidence:** Google release notes and product pages (FACT, H; M for the integration count) [10] [11] [12]; Microsoft IQ (FACT, H) [13] [14]; Copilot and Claude in Office (FACT, H) [15]. [INPUT: Gemini Enterprise deals in Microsoft 365 estates, and the share that stalled on missing connectors, actions or in-app presence] [INPUT: usage of the Microsoft 365 data store since GA]
-- **Accountable function:** Gemini Enterprise product management, with Workspace interoperability engineering.
-
 ### G-MS-03 Agentic and coding model quality
 
 - **Layer, type and re:Invent match:** Models. Product. re:Invent GAP-01; action P0-6.
@@ -101,6 +88,35 @@ Response options: Build, Buy, Partner, Improve distribution, Deliberately conced
 ---
 
 ## High gaps
+
+### G-MS-02 Coexistence with the Microsoft 365 estate
+
+- **Layer, type and re:Invent match:** Enterprise AI. Product and GTM. New.
+- **Severity:** High; Critical if the coexistence gate finds coexistence or labels as a blocker. Most large enterprises keep their documents, mail, meetings and groups in Microsoft 365. An agent suite that cannot work fully over that estate cannot be sold into them at scale, and Google's full Microsoft 365 data store reached GA only on 2026-11-19, two days after Ignite opened. The gap is critical to MS-BET-1, which is a gated P1 option, not a ranked bet. No public evidence shows lost business, and in regulated estates little will appear: an agent that cannot honor labels or sit in Outlook and Teams is screened out at security or architecture review, before a deal record exists. The gate (document 09, MS-PE-01) therefore counts Gemini Enterprise opportunities in Microsoft 365 estates lost, stalled, disqualified at security or architecture review, or not pursued since 2026-07-01, plus structured input from regulated design-partner customers. Missing data is treated as unknown, not as no loss.
+- **Customer requirement:** Agents that read, reason over and act on SharePoint, OneDrive, Outlook, Teams and Office content, inside the apps employees already use, under existing Entra groups and Purview labels.
+- **Microsoft capability and status:** Microsoft IQ is GA with 350+ connectors and no new SKU. Copilot works inside Word, Excel, PowerPoint, Outlook and Teams; Office in Copilot is GA; Claude Opus 5.5 runs inside the Office apps. Agent 365 discovery of agents on Google Cloud is in preview. A distribution advantage: Microsoft owns the estate.
+- **Google's actual limitation:** The Gemini Enterprise Microsoft 365 data store (SharePoint, OneDrive, Outlook, Teams, Entra groups) went GA on 2026-11-19. SharePoint, Outlook and OneDrive connectors have been GA since 2025-12-12, the Teams federated data store since 2026-07-28, and Outlook actions since 2026-09-29. Google advertises "over 100" integrations against Microsoft IQ's 350+. No Outlook, Teams or Office add-in was found, and the Gemini agent's Microsoft 365 "surface" has no dated release. Google's only dated label promise covers preserving MIP labels and encrypted email during migration into Workspace; it is due "by end of year" and not shipped. No public commitment or date exists for Gemini Enterprise honoring Purview labels, encryption and DLP when it reads content that stays in Microsoft 365.
+- **Commercial consequence:** In Microsoft estates Gemini Enterprise runs beside the work, not inside it. Buyers compare an agent in a separate app with Copilot inside Outlook and Teams. HYPOTHESIS (M): this caps Gemini Enterprise at pilot scale in Microsoft-first enterprises, whatever the model quality. Google's Workspace migration tools serve only customers willing to leave Microsoft 365.
+- **Credible workaround:** Partial and new. The data store makes retrieval over Microsoft 365 possible today; actions and in-app presence are thin.
+- **Coexistence control checklist.** For banks, insurers and public bodies, the add-in, labels and agent identity are only part of the gate:
+
+| Control | Status |
+|---|---|
+| Outlook, Teams and Office add-in for Gemini Enterprise | Not found; the Gemini agent's Microsoft 365 surface has no dated release |
+| Purview label-aware retrieval, encrypted-content handling and DLP enforcement over Microsoft 365 | Not shipped; no public commitment or date (document 09, MS-PE-03b) |
+| Preservation of MIP labels and encrypted email in migration into Workspace | Promised "by end of year"; not shipped (MS-PE-03a). It serves migration, not coexistence |
+| Retention, legal hold and eDiscovery of Gemini interactions in the customer's archive | [INPUT] |
+| Export of AI-interaction audit to the customer's SIEM | [INPUT] |
+| Data-store index location, copy semantics, permission-sync latency and deletion latency | [INPUT] |
+| Entra Conditional Access and Intune app protection for Gemini web and mobile clients | [INPUT] |
+| SLA for Gemini Enterprise and the Microsoft 365 data store | Not captured |
+| Joint escalation with Microsoft when a Graph change or throttle breaks the agent | None found |
+| Financial-services contract terms for Gemini Enterprise in the US, EU and Japan | [INPUT] |
+| Third-party-risk review and data-protection impact assessment for a new supplier | Customer-side; likely two to three quarters before a pilot on production content (HYPOTHESIS, M) |
+
+- **Response:** **Build** connector and action coverage for the Microsoft 365 workloads customers use most, an Outlook and Teams add-in for Gemini Enterprise, and Entra-group and Purview-label awareness in retrieval (with G-MS-05 and G-MS-09), then work down the checklist. **Improve distribution:** sell Gemini Enterprise explicitly as an agent layer for Microsoft 365 estates, not as a Workspace migration. Limit first targets to mid-size firms outside regulated industries until the checklist is complete. New action; P1 in document 09 (MS-PE-01), promoted to P0 if the gate finds coexistence or labels as a blocker. **Trade-off:** dependence on Microsoft APIs and add-in policies that Microsoft controls and can change; investment that helps customers stay on Microsoft 365 rather than move to Workspace; and coexistence spend raises the value of E5, E7 and Agent 365 before it earns Google revenue, so fund it in stages.
+- **Evidence:** Google release notes and product pages (FACT, H; M for the integration count) [10] [11] [12]; Microsoft IQ (FACT, H) [13] [14]; Copilot and Claude in Office (FACT, H) [15]. [INPUT: Gemini Enterprise opportunities in Microsoft 365 estates lost, stalled, disqualified at security or architecture review, or not pursued since 2026-07-01, with reason codes] [INPUT: usage of the Microsoft 365 data store since GA]
+- **Accountable function:** Gemini Enterprise product management, with Workspace interoperability engineering.
 
 ### G-MS-04 Large-enterprise adoption
 

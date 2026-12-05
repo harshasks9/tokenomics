@@ -61,7 +61,7 @@ Microsoft historically built its business around application distribution, per-s
 - **Serving cost.** Google says its Gemini serving unit cost fell 78% in 2025 (GOOGLE-CLAIM) [5].
 - **Price to the end customer.** Workspace includes Gemini in every Business plan. At list, Workspace Business Standard costs $14 a user-month against $35 for Microsoft 365 Business Standard with Copilot Business ($23.50 on a current bundle offer) (FACT, H) [6][7][8]. Both Business plans are capped at 300 users, and Google publishes no enterprise-edition price, so list prices allow no enterprise comparison [6][9]. Included Gemini is a pricing choice, not technology. Google raised Workspace Business Standard from $12 to $14 (+17%) and Plus from $18 to $22 (+22%) when it added Gemini; Microsoft raised E3 by about 8% and E5 by about 5% on 2026-07-01 [133][7].
 - **Microsoft's frontier quality is concentrated on one supplier.** Claude does much of Copilot's frontier work (FACT, H) [10][11], at Anthropic's list price, which is the same on every channel [17]. Buying rather than training frontier models is a deliberate capital-light choice; the exposure is concentration on Anthropic.
-- **Microsoft Cloud's gross margin is falling as AI infrastructure grows.** It fell from 68% to 66% and is guided to about 65%. Management attributes the fall to AI infrastructure and the mix shift toward Azure (FACT, H) [13]. Operating margin is not yet falling: in FY27 Q1 company operating income grew 21% against revenue growth of 19%, so operating margin rose from 48.9% to 49.7% (FACT, H; the margins are our arithmetic) [13]. Stifel expects Microsoft Cloud gross margin of about 63% (INDEPENDENT, M) [14].
+- **Microsoft Cloud's gross margin is falling as AI infrastructure grows.** It fell from 68% to 66% and is guided to about 65%. Management attributes the fall to AI infrastructure and the mix shift toward Azure (FACT, H) [13]. Operating margin is not yet falling: in FY27 Q1 company operating income grew 21% against revenue growth of 19%, so operating margin rose from 48.9% to 49.7% (FACT, H; the margins are our arithmetic) [13][151]. Stifel expects Microsoft Cloud gross margin of about 63% (INDEPENDENT, M) [14].
 - **Breadth of reach.** Morning Consult finds Gemini used at 55% of all US businesses, against 45% for Copilot (INDEPENDENT, M) [15]. Both figures measure presence, not paid adoption, and both likely include free use (the Gemini app and Copilot Chat).
 
 ### Evidence against: the application surface matters more
@@ -105,14 +105,14 @@ Four risks remain:
 
 ### Analysis
 
-- **The two companies own different layers.** Google's integration advantage is technological. It shows up in training efficiency, model quality and list price. Microsoft's advantage is distribution and control. It shows up in large-enterprise usage, CIO intent and the ability to reprice an installed base.
+- **The two companies own different layers.** Google's integration advantage is technological. It shows up in training efficiency and model quality, and helps Google sustain a lower list price, which is a pricing choice. Microsoft's advantage is distribution and control. It shows up in large-enterprise usage, CIO intent and the ability to reprice an installed base.
 - **In large-enterprise knowledge work, the application surface decides.** IT usually makes the purchase against an existing enterprise agreement. Microsoft can rent frontier intelligence of equal quality and put it where the work already happens (HYPOTHESIS, M).
 - **Integration matters more where the cost of intelligence decides the purchase.** That means AI-native companies, labs, inference-heavy applications and price-sensitive SMBs (HYPOTHESIS, M). Hypothesis F maps these segments.
 - **Microsoft is narrowing the integration gap from both ends.** Royalty-free GPT and cheap MAI models lower its intelligence cost. Maia 300 (2027) targets its serving cost (MSFT-CLAIM) [33]. Google's integration lead is an advantage Microsoft is working to reduce, not one it ignores.
 
 ### Verdict
 
-**Partly supported (M).** Google's integration is a demonstrated advantage in training efficiency, model quality and list price. In large-enterprise knowledge work, Microsoft's ownership of the application surface matters more today. Durability: Microsoft's surface advantage is Durable. Google's model-quality lead is Transient to Medium, because leads rotate and Microsoft rents Claude and GPT. Google's training-efficiency lead over Azure is also Transient to Medium: it holds while Azure's largest fleet is GB200, Ironwood is at parity with NVIDIA's GB300, and a durable lead depends on TPU 8t.
+**Partly supported (M).** Google's integration is a demonstrated advantage in training efficiency and model quality; its lower list price is a pricing choice that Microsoft could match. In large-enterprise knowledge work, Microsoft's ownership of the application surface matters more today. Durability: Microsoft's surface advantage is Durable. Google's model-quality lead is Transient to Medium, because leads rotate and Microsoft rents Claude and GPT. Google's training-efficiency lead over Azure is also Transient to Medium: it holds while Azure's largest fleet is GB200, Ironwood is at parity with NVIDIA's GB300, and a durable lead depends on TPU 8t.
 
 On the second question: Microsoft can move to seat-plus-consumption without compromising its licensing economics for now (Supported, M). The AI infrastructure behind it lowers Microsoft Cloud's gross margin; company operating margin is still rising. There is no evidence yet for the case where agents replace users.
 
@@ -489,7 +489,7 @@ The agent reads and acts on mail, files and Teams; queries a line-of-business sy
 
 | Function | Microsoft | Google |
 |---|---|---|
-| User surface | Microsoft Copilot app, Teams, Outlook | Gemini Enterprise web app and Chrome; Outlook actions GA; no Teams or Office add-in found |
+| User surface | Microsoft Copilot app, Teams, Outlook | Gemini Enterprise web app; Gemini in Chrome for Workspace users (availability without Workspace not verified); Outlook actions GA; no Teams or Office add-in found |
 | Agent build | Copilot Studio for makers, or Foundry Agent Service for developers; Microsoft Copilot SDK | Agent Platform with ADK and Agent Runtime, or Workflow Builder in Gemini Enterprise |
 | Models | GPT, Claude and MAI through Foundry and Copilot | Gemini; Claude through Model Garden and in Gemini Enterprise |
 | Microsoft 365 grounding | Work IQ, native and permissions-aware | Microsoft 365 data store (GA 2026-11-19), through connectors and Entra groups |
@@ -498,22 +498,22 @@ The agent reads and acts on mail, files and Teams; queries a line-of-business sy
 | Memory | Foundry memory (no published price) | Memory Bank (GA, priced) |
 | Agent identity | Entra Agent ID (preview for Autopilot and local agents) | Agent Identity (3LO auth manager GA 2026-11-13), federated to Entra through Workforce Identity Federation |
 | Governance and registry | Agent 365 ($15 per user) | Agent Registry and Agent Gateway (GA); cross-cloud gateway in limited preview |
-| Data protection | Purview sensitivity labels and DLP | Model Armor and VPC Service Controls; Workspace support for Microsoft sensitivity labels promised "by end of year", still open |
+| Data protection | Purview sensitivity labels and DLP | Model Armor and VPC Service Controls; preservation of Microsoft sensitivity labels during migration into Workspace promised "by end of year", still open; no commitment or date for label-aware retrieval over content that stays in Microsoft 365 |
 | Threat protection | Defender (runtime protection for local agents needs Defender for Endpoint P2) and Sentinel | Security Command Center, SecOps and Wiz |
 | Observability | Foundry Insights, Azure Monitor, Application Insights | Agent Observability (GA), Cloud Logging and Cloud Trace |
-| Cost control | Credit budgets; Foundry cost budgets (preview; GPT tokens only); Agent 365 cost management (preview) | Cloud Billing budgets; a budget alert that fired 10 hours late on a $76k bill was reported on 2026-12-04 |
+| Cost control | Credit budgets; Foundry cost budgets (preview; GPT tokens only); Agent 365 cost management (preview) | Cloud Billing budgets; a budget alert that fired 10 hours late on a $76k bill was reported on 2026-12-04 (OTHER-CLAIM) |
 
 Sources: [29][45][28][23][86][20][87][19][9][88][89].
 
 | Measure | Microsoft | Google |
 |---|---|---|
 | Services | 10–12 | 9–11, plus the Microsoft 365 and Entra services that the data and identity still depend on |
-| Licensing SKUs | 4–6: E3 or E5; Copilot or E7; Agent 365 (unless E7); Copilot Credits; an Azure subscription; Defender for Endpoint P2 for local agents | 2–3: Gemini Enterprise and Agent Platform consumption, plus the customer's existing Microsoft 365 and Entra licenses |
+| Licensing SKUs | 3–5 incremental: Copilot or E7; Agent 365 (unless E7); Copilot Credits; an Azure subscription; Defender for Endpoint P2 if on E3. The customer keeps Microsoft 365 and Entra | 2–3 incremental: Gemini Enterprise and Agent Platform consumption. The customer keeps Microsoft 365 and Entra |
 | Configuration steps | 25–40 | 30–45, adding connector consent, federation and label mapping |
 | Security boundaries | 1–2: one Entra tenant and an Azure subscription, plus Anthropic's boundary when Claude is used | 3: the Microsoft 365 tenant, the Google Cloud organization and the federation trust |
 | Operational dependencies | Microsoft 365, Entra, Azure | Microsoft 365, Entra and Google Cloud: strictly more |
 | Engineering effort | 6–12 person-weeks | 8–16 person-weeks |
-| Maintenance | High churn in names and SKUs (about 19 AI-related renames in 36 months) | Churn in Google's own line (six renames in 2025–26), plus Microsoft's connector and API changes |
+| Maintenance | High churn in names and SKUs (Azure AI Studio became Microsoft Foundry) | Churn in Google's own line at about the same rate (Vertex AI became Gemini Enterprise Agent Platform), plus Microsoft's connector and API changes |
 
 **Reading.** In this architecture Microsoft's fragmentation is commercial: more licenses and more Copilot names. Google's is architectural. Every Google design over the Microsoft estate adds a vendor boundary and an operational dependency, because the data and identity stay with Microsoft (ESTIMATE, L for the counts; HYPOTHESIS, M for the reading).
 
@@ -575,7 +575,7 @@ Forrester reported customers confused about whether they "needed to purchase all
 
 - Google's surfaces include the Gemini app, Gemini in Workspace, Gemini Enterprise (now marketed as "Gemini for business"), Workspace Studio, Workflow Builder, Gemini Notebook (renamed twice), Antigravity and Gemini in Chrome.
 - They are sold across Workspace Business Starter, Standard and Plus, the AI Ultra Access add-on, three Gemini Enterprise editions and pay-as-you-go (FACT, H) [6][9][20].
-- Google had six renames in 2025–26 and retired four developer products in 2026 [95][96][97][98].
+- Google renames about as often as Microsoft, and it is retiring four developer products [95][96][97][98]. No like-for-like rename count over one window exists for the two.
 - Google's tiers are fewer and cheaper, but not simpler by an order of magnitude.
 
 ### Flexibility, resilience and composability
@@ -593,7 +593,7 @@ Forrester reported customers confused about whether they "needed to purchase all
 
 ### What it means for Google
 
-- Do not sell "fewer services" in Microsoft shops; the count does not favor Google there. Sell fewer licenses, a predictable price and an architecture that works across clouds.
+- Do not sell "fewer services" in Microsoft shops; the count does not favor Google there. Sell fewer incremental licenses, contractual price protection once enterprise prices and spend caps are published, and an architecture that works across clouds.
 - Option: MS-1 (Microsoft 365 coexistence) and MS-2 (identity federation), which reduce Google's boundary count in Architecture 1. Gap response: Build. Trade-off: they deepen Google's dependence on Microsoft's APIs and policies.
 - Option: lead with Architecture 2 where the warehouse is BigQuery or can be reached through cross-cloud connections. Gap response: Improve distribution. Trade-off: the storage revenue stays with the incumbent cloud.
 
@@ -613,7 +613,7 @@ Does Microsoft's existing customer estate make AI adoption easier, or does it cr
 - Copilot is used at 73% of US firms with 5,000+ staff and 82% of those with 1,000–4,999 (INDEPENDENT, M) [15].
 - Large deployments ride existing agreements: Volkswagen with 330,000 employees; Infosys, TCS and Wipro with more than 100,000 seats each; 94% of the Nikkei 225 (MSFT-CLAIM) [27][36]. E7 reached "millions of paid seats" within months (MSFT-CLAIM) [101].
 - CIOs expect to spend more on Microsoft 365 (65%) and Azure (62%) (INDEPENDENT, M) [16].
-- Public bodies buy after evaluation even without a measured productivity result. HMRC bought more than 15,000 seats after a phase 3 study that estimated about £50m a year net at 50,000 licenses (FACT, H) [102].
+- Public bodies buy after evaluation even without a measured productivity result. HMRC bought more than 15,000 seats (MSFT-CLAIM, FY26 Q1 earnings call) [151] after a phase 3 study that estimated about £50m a year net at 50,000 licenses (FACT, H for the study) [102].
 
 ### Evidence for: retrofit and inertia
 
@@ -631,9 +631,9 @@ Does Microsoft's existing customer estate make AI adoption easier, or does it cr
 | Large-enterprise knowledge work on E3 or E5 | Incumbency | Copilot used at 73% of 5,000+ firms; E7; CIO intent [15][16][101] | Microsoft | Durable |
 | Regulated and public sector: productivity | Incumbency | UK departments buy Copilot after evaluations; Microsoft 365 Copilot in-country processing re-scoped [102][110] | Microsoft | Durable |
 | Regulated and public sector: sovereign and air-gapped AI | Reset | Air-gapped Gemini on GDC is GA (IL6), generation not confirmed; Microsoft runs GPT-5.2 only in its own classified clouds. In APAC neither vendor offers its newest frontier model in-country; Microsoft has the only pay-as-you-go in-country frontier model (Australia East) and an APAC Data Zone, Google has Gemini Enterprise in-country in Japan, India and Singapore [65][66][68][150] | Google on customer premises; mixed in APAC | Medium |
-| SMB and new companies | Reset on price | Workspace $168 a year against $420; Gemini 55% against Copilot 45% across all US businesses [6][15] | Google | Medium |
+| SMB and new companies | Reset on price | Workspace Business Standard at $14 a month against $35 for Microsoft 365 Business Standard with Copilot Business, both capped at 300 users; Gemini 55% against Copilot 45% across all US businesses, presence that likely includes free use on both sides [6][8][15] | Google | Medium |
 | Software engineering | Reset | Claude Code used by 65.5%; Copilot workplace use 29% to 21%; Cursor above $2B ARR [43][111][112] | Labs and independents; Microsoft keeps the repository | Transient to Medium |
-| AI-native startups and labs | Reset | Labs buy compute from every cloud; Google offers TPUs and up to $350,000 of credits; no Microsoft startup program found in our research [51][113] | Google on custom silicon; contested on GPUs | Medium |
+| AI-native startups and labs | Reset | Labs buy compute from every cloud; Google offers TPUs and up to $350,000 of credits; Microsoft for Startups offers up to $150,000 of Azure credits [51][113][149] | Google on custom silicon; contested on GPUs | Medium |
 | Data and analytics | Mixed: depends on the warehouse | AI inside BigQuery; Fabric above 40,000 paid customers, +60% [92][37] | Whoever holds the warehouse | Medium |
 | Security operations | Incumbency in E5 shops | Sentinel bundled into E5 and E7; Wiz is multicloud [86][114] | Microsoft in E5 shops; Google in multicloud estates | Medium (CMA decision due 2027-02-13) |
 | CRM and business applications | Partner-led | Salesforce in Copilot (preview); Agentforce on Gemini (GA); Dynamics 365 Activate migration from Salesforce [115][116] | Contested | Medium |
@@ -679,10 +679,10 @@ Evaluate Google's distribution through Search, Workspace, Android, Chrome, YouTu
 | Asset | Scale | Enterprise AI relevance | Verdict |
 |---|---|---|---|
 | Workspace | 3B+ users and 13M+ customers (GOOGLE-CLAIM; not paid seats); Gemini included in Business plans | The main seat surface for Gemini at work; strong in SMB, weaker in large enterprises | Relevant |
-| Chrome | Runs on Windows fleets; Gemini in Chrome GA for all Workspace plans and ChromeOS; support for Microsoft Purview DLP announced | The only Google surface on most Microsoft desktops | Relevant and underused (HYPOTHESIS, M) |
-| Developer reach | Google is an LLM provider for 54.5% of Stack Overflow respondents, against 26.4% for Microsoft; Antigravity has 2.4M weekly active users (GOOGLE-CLAIM) | Drives model adoption; weak in coding tools (Gemini Code Assist had 5.8M VS Code installs against Copilot's 75M) | Relevant for models; weak for tools |
+| Chrome | Runs on Windows fleets; Gemini in Chrome GA for Workspace plans and ChromeOS, not for customers under a HIPAA BAA; availability to Gemini Enterprise users without Workspace not verified; support for Microsoft Purview DLP announced | The only Google surface on many Microsoft desktops, but governed there by the customer's Intune and Edge policies, and many E5 estates standardize on Edge | Relevant for Workspace customers; unproven in Microsoft 365 estates (HYPOTHESIS, M) |
+| Developer reach | Google is an LLM provider for 54.5% of Stack Overflow respondents, against 26.4% for Microsoft; Antigravity has 2.4M weekly active users (GOOGLE-CLAIM) | Drives model adoption, including inside rivals' tools: Gemini 4 models are GA in GitHub Copilot (FACT, H for the listing). Weak in coding tools: GitHub Copilot has 75M VS Code installs, and no like-for-like adoption measure exists for Antigravity | Relevant for models; weak for tools |
 | Gemini app | 950M monthly active users (GOOGLE-CLAIM) | Builds familiarity and bring-your-own-AI demand; probably lifts Gemini's all-business usage figure | Partly relevant |
-| Search | AI Mode above 1B monthly users (GOOGLE-CLAIM); Grounding with Google Search at $14 per 1,000 | A grounding product, now undercut by Web IQ at $1 per 1,000; not an enterprise sales channel | Partly relevant, as an API |
+| Search | AI Mode above 1B monthly users (GOOGLE-CLAIM); Grounding with Google Search at $14 per 1,000 | A grounding product. Microsoft's Web IQ lists from $1 per 1,000 calls against $14 per 1,000 grounded prompts after 5,000 free; the units differ, and a like-for-like test is document 09's MS-CM-05. Not an enterprise sales channel | Partly relevant, as an API |
 | Android | Large installed base; Android XR's device-management list includes Microsoft Intune | Devices in Microsoft shops are often managed by Intune | Largely irrelevant to Google Cloud's commercial execution |
 | ChromeOS | About 1.56% of desktop traffic; about 5.7% of 2026 PC shipments | Too small to carry enterprise AI | Irrelevant at scale |
 | YouTube | 150M+ subscribers | No role in enterprise AI distribution | Irrelevant |
@@ -702,7 +702,7 @@ Sources: [6][118][43][119][120][79][121][35][122][123][114][124][125].
 | LinkedIn | No evidence of an AI distribution role in our research | — | Insufficient evidence |
 | Bing | Powers Web IQ (Places has 207.5M entities, MSFT-CLAIM); consumer Copilot has about 1.1% of AI chatbot web traffic | Grounding supply, not distribution | Partly relevant, as an API |
 | Enterprise agreements and procurement | E5 covers most of the enterprise base (MSFT-CLAIM); the AI Flex Plan is one commitment | AI arrives through an existing contract | Decisive |
-| Partners and marketplace | GSIs with more than 100,000 seats each; 33 sovereign-cloud partners; credits on by default for Copilot Business through CSP partners | Reach into SMB through CSP partners; delivery through GSIs | Relevant |
+| Partners and marketplace | GSIs with more than 100,000 seats each; 33 sovereign-cloud partners; credits reportedly on by default for Copilot Business through CSP partners (FACT, M) | Reach into SMB through CSP partners; delivery through GSIs | Relevant |
 
 Sources: [13][115][126][38][108][44][127][35][128][27][129][26][36].
 
@@ -714,7 +714,7 @@ Sources: [13][115][126][38][108][44][127][35][128][27][129][26][36].
 | US firms with 1,000–4,999 staff | 82% | 74% | 72% | — |
 | All US businesses | 45% | 55% | 48% | — |
 
-July 2026, n = 3,003. The figures measure usage, not the primary platform, and Copilot likely includes free Chat (INDEPENDENT, M) [15].
+July 2026, n = 3,003. The figures measure usage, not the primary platform, and both Copilot's and Gemini's figures likely include free use (INDEPENDENT, M) [15].
 
 - Microsoft's distribution lead is concentrated in large firms, where the enterprise agreement and IT purchasing decide.
 - Google leads on breadth across all businesses. That is consistent with Gemini's inclusion in Workspace and consumer familiarity with the Gemini app (HYPOTHESIS, M).
@@ -723,7 +723,7 @@ July 2026, n = 3,003. The figures measure usage, not the primary platform, and C
 
 ### Analysis
 
-- **Three of Google's assets create enterprise AI distribution:** Workspace, Chrome on Windows, and developer reach for its models. Security (Wiz) is a fourth way into Microsoft shops.
+- **Three of Google's assets create enterprise AI distribution:** Workspace, Chrome (for Workspace customers, and on Windows only where the customer's policies allow it), and developer reach for its models. Security (Wiz) is a fourth way into Microsoft shops.
 - **Search, YouTube, Android and ChromeOS create consumer reach and brand familiarity, not enterprise sales.** They are largely irrelevant to Google Cloud's commercial execution, except through grounding APIs and bring-your-own-AI pressure.
 - **Microsoft's decisive assets are Microsoft 365, the enterprise agreement and Entra.** GitHub and Teams are strong supporting channels. Windows, Edge, LinkedIn and Bing matter less to enterprise AI than their scale suggests.
 
@@ -733,7 +733,7 @@ July 2026, n = 3,003. The figures measure usage, not the primary platform, and C
 
 ### What it means for Google
 
-- Option: use Chrome as the Gemini surface inside Windows estates (Gemini in Chrome, Purview label support, managed through the customer's existing tools). Gap response: Improve distribution. Trade-off: it competes with Edge and Copilot on Microsoft's own desktop, and customers' IT teams may restrict it by policy.
+- Option: use Chrome as a Gemini surface inside Windows estates, once [INPUT: Gemini in Chrome entitlement for Gemini Enterprise-only tenants] is confirmed; today Gemini in Chrome is GA for Workspace users. Gap response: Improve distribution. Trade-off: it competes with Edge and Copilot on Microsoft's own desktop, Chrome on managed Windows sits under the customer's Intune and Edge policies, and many E5 estates standardize on Edge. This narrows the re:Invent stop on counting Chrome as an enterprise AI channel, because Chrome is the only Google surface on many Windows desktops.
 - Option: concentrate seat sales on firms with 1,000–4,999 employees, where Gemini usage is nearest to Copilot's. Gap response: Improve distribution. Trade-off: smaller deals per account. [INPUT: Google's account coverage and win rate in that band.]
 - Do not count Search, YouTube or Android reach as enterprise distribution, in planning or in claims to customers.
 
@@ -756,14 +756,14 @@ Do Microsoft's sales incentives, organizational structure, service ownership and
 | Organization | A Copilot organization reporting to the CEO was created on 2026-03-17; Microsoft AI is separate (FACT) [132]. No public evidence on the reasons | DeepMind is separate from Google Cloud (FACT). No public evidence on internal dynamics |
 | Cross-portfolio commitment | The AI Flex Plan spans Copilot Credits, Foundry, GitHub AI and Security Copilot. Credits pool across Copilot, Dynamics, Power Platform and Work IQ, and can pay for Fabric (FACT, H) [27][26] | No single AI commitment across Workspace, Gemini Enterprise and Agent Platform found in our research. [INPUT: whether Google Cloud commitments can be drawn down on Workspace and Gemini Enterprise] |
 | Pricing model | Seat plus consumption; suite repricing; the E7 bundle [7][23] | Gemini included in Workspace, then a paid add-on (AI Ultra Access); Gemini Enterprise per seat and pay-as-you-go (GA 2026-08-01) [6][133][134][9] |
-| Renames | About 19 AI-related renames in 36 months; Azure AI Studio to Azure AI Foundry to Microsoft Foundry; five more at Ignite | Six in 2025–26; Vertex AI to Gemini Enterprise Agent Platform; Agentspace to Gemini Enterprise to "Gemini for business" [20][135] |
+| Renames | Frequent: Azure AI Studio to Azure AI Foundry to Microsoft Foundry; five more at Ignite | Frequent, at about Microsoft's rate: Vertex AI to Gemini Enterprise Agent Platform; Agentspace to Gemini Enterprise to "Gemini for business". No like-for-like count over one window exists [20][135] |
 | Early-access gating | The Frontier program gates Autopilot, Workspaces, Today, business plugins and Copilot Code | Gemini 4 Neon GA only for "verified enterprise customers in select regions"; Gemini 3.x Pro in preview for about 11 months [70][71] |
 | Deprecations and repositioning | Copilot Pro and Copilot Workspace repositioned; Purview data governance retires on 2027-11-12; unlicensed users lost in-app Copilot | Code Assist stopped selling on 2026-10-09; Jules, Firebase Studio and Mariner shut or winding down; Gemini CLI moved to Antigravity CLI [95][97][98][136][96] |
-| Delivery record (study ledgers) | 47 entries: 17 DELIVERED, 4 DELAYED, 1 MISSED-EXPLICIT; median announcement-to-GA 7.5 months; slips cluster in Windows and regulatory commitments | 23 new entries: 10 DELIVERED, 5 DELAYED, 0 MISSED-EXPLICIT; "soon" means a median wait of about a year; dated items slip 1.5–8 months |
+| Delivery record (study ledgers) | 47 entries after re-rating: 19 DELIVERED, 10 UNVERIFIABLE, 2 DELAYED, 1 MISSED-EXPLICIT; median announcement-to-GA 7.5 months; slips cluster in Windows and regulatory commitments | 23 new entries: 10 DELIVERED, 5 DELAYED, 1 UNVERIFIABLE, 0 MISSED-EXPLICIT; "soon" means a median wait of about a year; dated items slip 1.5–8 months |
 | Openness to rivals | Claude in Office; Codex and Claude Code in Agent HQ; plugins for ChatGPT and Claude; coexistence with Salesforce and Genesys [10][44][35][115] | Claude in Gemini Enterprise since 2026-10-15; Salesforce partnership; Microsoft 365 data store [20][116] |
 | Internal tool use | Reported instruction to engineering staff to drop internal Claude Code by 2026-06-30 (INDEPENDENT, L) [137] | "75% of new Google code AI-generated" (GOOGLE-CLAIM) [138] |
-| Response to reliability problems | "Code Red" after the November outage, per Reuters' reporting of internal memos [109]; 3 of 18 Secure Future Initiative objectives at target [139] | A live trust issue in spend controls (a late budget alert, December 2026) [89] |
-| Regulatory limits on bundling | CMA SMS final decision due 2027-02-13; EU DMA cloud investigation; EU Teams commitments; open FTC inquiry [53][140][126][141] | No cloud-specific DMA or CMA action; Google withdrew its EU complaint against Microsoft on 2025-11-28 [142] |
+| Response to reliability problems | "Code Red" after the November outage, per Reuters' reporting of internal memos [109]; 3 of 18 Secure Future Initiative objectives at target [139] | A live trust issue in spend controls (a late budget alert reported in December 2026, OTHER-CLAIM) [89] |
+| Regulatory limits on bundling | CMA SMS final decision due 2027-02-13 (UK only); EU DMA cloud investigation (Azure as a cloud gatekeeper, not Microsoft 365); EU Teams commitments; open FTC inquiry [53][140][126][141] | No cloud-specific DMA or CMA action; Google withdrew its EU complaint against Microsoft on 2025-11-28 [142] |
 
 ### Analysis
 
@@ -771,7 +771,7 @@ Do Microsoft's sales incentives, organizational structure, service ownership and
 - **Its revenue model shapes its product design.** Agents carry a named human manager, Agent 365 is priced per user, and everyday AI sits inside the seat. Together these keep the human seat as the unit of value (FACT for the design; HYPOTHESIS, M that the revenue model drives it). This protects revenue in outcome (i) of hypothesis B, and would slow Microsoft's response if outcome (ii) arrives.
 - **Microsoft's openness to rivals fits a platform strategy, not a model-vendor strategy.** It hosts competitors' agents where it controls the identity, the repository or the bill.
 - **Google's structure separates model, cloud and applications commercially.** Separate pricing for Workspace, Gemini Enterprise and Agent Platform, plus naming churn and the 2026 coding consolidation, make an integrated proposition harder to buy, even though Google's technology is more integrated (HYPOTHESIS, M).
-- **Both companies face regulatory limits on bundling.** Microsoft's are live in 2027 (CMA, DMA). Google's are in search and ad tech, not cloud.
+- **Both companies face regulatory limits on bundling.** Microsoft's are live in 2027: the CMA case (UK only) and the EU DMA case (Azure, not Microsoft 365). They raise the cost of restricting a rival's access, not of pricing it uniformly. Google's are in search and ad tech, not cloud.
 
 ### Verdict
 
@@ -787,7 +787,7 @@ Durability: Medium on both sides. Pricing structures can change within a year; o
 ### What it means for Google
 
 - Option: a single AI commitment that spans Workspace, Gemini Enterprise, Agent Platform and Antigravity. Gap response: Build. Trade-off: it blurs revenue attribution between Google Cloud's products and may require harmonizing prices. [INPUT: whether existing commitment structures already allow this.]
-- Option: a naming freeze and long-term-support line for the enterprise AI portfolio. This is re:Invent D7. Microsoft's 19 renames show that churn is common to both, so stable naming is a parity requirement, not a differentiator. MS-3 applies the same idea to developer tools.
+- Option: a naming freeze and long-term-support line for the enterprise AI portfolio. This is re:Invent D7. Both companies rename often, so stable naming is a parity requirement, not a differentiator. MS-3 (MS-P0-1 in document 09) applies the same idea to developer tools.
 
 ### What would change the verdict
 
@@ -808,12 +808,12 @@ The same reversibility test, applied to Google.
 ### 2. Product and naming churn
 
 - **Evidence.**
-  - Six renames in 2025–26.
+  - Frequent renames: Vertex AI became Gemini Enterprise Agent Platform, and Agentspace became Gemini Enterprise, now marketed as "Gemini for business" [20][135].
   - The coding line was consolidated in 2026. Gemini Code Assist stopped selling on 2026-10-09; Gemini CLI moved to Antigravity CLI; Jules is winding down; Firebase Studio shuts on 2027-03-22. Gemini Enterprise entitlements for Code Assist end on 2027-03-31 (FACT, H) [95][96][97][98].
-  - Microsoft churns too, with about 19 AI-related renames in 36 months.
-- **Constraint.** Enterprise developer buyers discount Google's roadmap. Antigravity has 2.4M weekly active users (GOOGLE-CLAIM), but it faces GitHub Copilot's distribution and Claude Code's usage [120][125][43].
+  - Microsoft churns too, at about the same rate (Azure AI Studio became Microsoft Foundry). No like-for-like count over one window exists.
+- **Constraint.** Enterprise developer buyers discount Google's roadmap. Antigravity has 2.4M weekly active users (GOOGLE-CLAIM), but it faces GitHub Copilot's distribution and Claude Code's usage [120][125][43]. Gemini 4 models are GA inside GitHub Copilot, so displaced Code Assist users can keep Gemini there. Google may keep the model use but loses the seat [148]. [INPUT: Gemini's terms, token share and revenue inside GitHub Copilot.]
 - **Durability.** Medium. A record of stable names takes two to three years to build.
-- **Option.** MS-3: a published lifecycle commitment for Antigravity, within re:Invent D7. Trade-off: it slows future consolidation.
+- **Option.** MS-3, adopted at P0 in document 09 as MS-P0-1: continuity for Antigravity and its CLI for the longer of 36 months or the customer's current contract term plus 12 months, written into contracts, with extension on request to the end of the current term, and a parity statement against Code Assist Enterprise (data use, IP indemnity, private-repository customization) by 2026-12-31. It sits within re:Invent D7. Trade-off: longer support cost and less freedom to consolidate.
 
 ### 3. A consumer-first launch culture
 
@@ -835,7 +835,7 @@ The same reversibility test, applied to Google.
 
 ### 5. A smaller enterprise installed base
 
-- **Evidence.** Gemini is used at 47% of US firms with 5,000+ staff, against 73% for Copilot (INDEPENDENT, M) [15]. Synergy puts cloud share at 19% for Microsoft and 16% for Google (INDEPENDENT, H) [144]. Gemini Enterprise's defined anchor is 8M+ paid seats at 2,800+ companies (2026-02-04, GOOGLE-CLAIM) [5].
+- **Evidence.** Gemini is used at 47% of US firms with 5,000+ staff, against 73% for Copilot (INDEPENDENT, M) [15]. Synergy puts cloud share at 19% for Microsoft and 16% for Google (INDEPENDENT, H) [144]. At the last paired date, Microsoft reported 15M paid Copilot seats (2026-01-28, MSFT-CLAIM) and Google 8M+ paid Gemini Enterprise seats at 2,800+ companies (2026-02-04, GOOGLE-CLAIM). The definitions differ, and Workspace's included Gemini is not counted [127][5]. Microsoft later reported more than 30M (July 2026) and then stopped disclosing [32].
 - **Constraint.** Google enters most large enterprises as a second assistant, not the default.
 - **Durability.** Durable.
 - **Option.** Concentrate on reset segments and mid-size firms (hypotheses F and G). Trade-off: Google's share of the largest seat pools grows slowly.
@@ -845,7 +845,7 @@ The same reversibility test, applied to Google.
 - **Evidence.**
   - Google's identity story in Microsoft shops is federation to Entra (FACT, H) [145][19].
   - Android XR's device-management list includes Intune.
-  - Workspace support for Microsoft sensitivity labels is promised "by end of year" and is still open.
+  - Preservation of Microsoft sensitivity labels during migration into Workspace is promised "by end of year" and is still open. No commitment or date exists for Gemini Enterprise honoring Purview labels when it reads content that stays in Microsoft 365.
   - We found no Outlook, Office or Teams add-in, and Google has no equivalent of Intune, Purview or Defender for Endpoint (FACT, H) [20][118].
 - **Constraint.** Microsoft controls the identity and device policy under which Google's agents run. If Microsoft changes Graph access, Entra agent policy or Agent 365 requirements, Google must follow.
 - **Durability.** Durable.
@@ -853,36 +853,46 @@ The same reversibility test, applied to Google.
 
 ### 7. Go-to-market coverage
 
-- **Evidence.** Microsoft reaches SMB through CSP partners (credits are on by default for Copilot Business through CSP from 2026-12-01). It reaches large enterprises through enterprise agreements and GSIs; Infosys, TCS and Wipro each have more than 100,000 seats [26][36]. Google's public partner evidence includes Tech Mahindra (50,000 Gemini Enterprise users) [146] and Salesforce, but our research has no data on account coverage [116].
+- **Evidence.** Microsoft reaches SMB through CSP partners (credits are reportedly on by default for Copilot Business through CSP from 2026-12-01; FACT, M). It reaches large enterprises through enterprise agreements and GSIs; Infosys, TCS and Wipro each have more than 100,000 seats [26][36]. Google's public partner evidence includes Tech Mahindra (50,000 Gemini Enterprise users) [146] and Salesforce, but our research has no data on account coverage [116].
 - **Constraint.** In large-enterprise knowledge-work deals, distribution decides, not product (hypotheses A and G).
 - **Durability.** Medium. Partner channels can be built in two to three years.
 - **Option.** Partner-led coverage of mid-size firms and Microsoft-heavy accounts, including MS-5 for business-application partners. Trade-off: partner margins reduce Google's take. [INPUT: Google field and partner coverage of Microsoft 365 E5 accounts.]
 
+### 8. Per-seat revenue exposed to agent substitution
+
+- **Evidence.**
+  - Workspace and Gemini Enterprise are priced per user (FACT, H) [6][9]. When an agent does a person's work, Google loses that seat just as Microsoft does.
+  - Microsoft offsets part of its loss with a meter: Copilot Credits and a $1 agent account plus consumption [26]. Google has consumption lines too (Agent Platform and Gemini Enterprise pay-as-you-go), but its proposed flat-seat commitment (document 09, MS-CM-02) would remove the meter on everyday AI (HYPOTHESIS, M).
+  - In hypothesis B's example, counting the suite, Microsoft's revenue from the account falls by about 40–50% when the relationship moves elsewhere. The same test applies to a Workspace account; this study has not sized it. [INPUT: share of Workspace and Gemini Enterprise revenue in roles most exposed to agent substitution.]
+- **Constraint.** The flat seat Google sells against seat-plus-credits is the structure most exposed when agents replace users.
+- **Durability.** Medium. Prices can change within a year, but a published flat-seat commitment binds Google for its term.
+- **Option.** Price Gemini Enterprise agents per completed task or as a flat agent fee alongside the flat seat, so that revenue follows work rather than headcount (hypothesis B). Gap response: Build. Trade-off: it reintroduces a meter, which weakens the price-protection contrast, and Google carries the consumption risk when agents run long. [INPUT: serving cost per Workspace user-month at the 90th usage percentile; Workspace finance.]
+
 ## Where Microsoft's path dependency is actually an advantage
 
-1. **The seat base is a funding engine.** Microsoft repriced about 500M commercial seats (E3 +$3, E5 +$3, F3 +$2) and tied the rise to included AI and security [7]. Each $1 per user-month is about $6B a year at list (ESTIMATE, L). Microsoft 365 commercial cloud grew 17% [13]. No AI-native competitor can fund included AI this way.
-2. **Identity is the agent control plane.** Agents need identities, managers and audit trails, and Entra already holds the identities of the people they work for. Google federates to Entra rather than replacing it [145][19]. Agent 365 now discovers agents on AWS and Google Cloud [29].
-3. **The data is already there.** Work IQ spans more than 17 EB of Microsoft 365 data (MSFT-CLAIM) [34]. Every rival assistant, Gemini included, reaches that data through connectors that run on Microsoft's APIs and under Microsoft's policies [20].
+1. **The seat base is a funding engine.** Microsoft repriced about 500M commercial seats (E3 +$3, E5 +$3, F3 +$2) and tied the rise to included AI and security [7]. Each $1 per user-month is about $6B a year at list (ESTIMATE, L). Microsoft 365 commercial cloud grew 17% [13]. No AI-native competitor can fund included AI this way. Folding more AI into the suite and raising the price is how Microsoft monetizes included AI, not a cost it avoids. What it gives up by doing so is part of the Copilot add-on upside, at most about $10.8B a year at list (30M seats at $30; a ceiling, ESTIMATE, L).
+2. **Identity is the agent control plane.** Agents need identities, managers and audit trails, and Entra already holds the identities of the people they work for. Google federates to Entra rather than replacing it [145][19]. Agent 365 is GA for Microsoft-estate agents, and at Ignite Microsoft previewed discovery of agents on AWS and Google Cloud [23][29].
+3. **The data is already there.** Work IQ grounds agents in the Microsoft 365 work graph [35]. Every rival assistant, Gemini included, reaches that data through connectors that run on Microsoft's APIs and under Microsoft's policies [20].
 4. **The OpenAI position is a hedge no competitor has.** Royalty-free GPT rights to 2032, a revenue share from OpenAI to 2030 and about 24% equity mean Microsoft gains if OpenAI wins and keeps the models if OpenAI stumbles. Microsoft no longer pays OpenAI a revenue share (FACT, H) [39][52].
 5. **Fungible NVIDIA scale.** Microsoft put the first large GB300 cluster into service, built Fairwater with "hundreds of thousands" of GB200 and GB300 GPUs, and made the joint-largest MLPerf Training v6.1 submission [76][2]. Its short-lived, multi-supplier fleet avoids being stranded on one chip generation [69].
 6. **Neutrality from a position of control.** Microsoft offers GPT and Claude side by side, hosts Codex and Claude Code in GitHub, and opens its context to ChatGPT and Claude [10][44][35]. Google cannot match the GPT half of this while it does not carry OpenAI's proprietary models [64].
-7. **Contractual maturity.** Microsoft offers a financially backed latency SLA from December 2026, Data Zones in the US, the EU and APAC, and quota tiers tied to enterprise status [80][147]. Google's latency SLO covers only Gemini 2.5 models.
-8. **The enterprise agreement.** AI arrives through a contract that already exists, and the AI Flex Plan folds Copilot, Foundry, GitHub and Security Copilot consumption into one commitment [27]. Procurement friction, the largest barrier for a second vendor, works in Microsoft's favor.
+7. **Contractual maturity.** Microsoft offers a financially backed latency SLA from December 2026, Data Zones in the US, the EU and APAC, and quota tiers tied to enterprise status [80][147]. Google's latency SLO covers only Gemini 2.5 models. The lead is narrower than it looks: Microsoft's per-model latency targets and GPT-6.2 coverage are not published, the credit is 10%, and Claude on Foundry may sit outside the 99.9% term for "Foundry Models sold by Azure". Neither vendor has a verified latency term on its current flagship (FACT, M).
+8. **The enterprise agreement.** AI arrives through a contract that already exists, and the AI Flex Plan folds Copilot, Foundry, GitHub and Security Copilot consumption into one commitment [27]. Each renewal can commit a customer's AI budget to Microsoft for the term (HYPOTHESIS, M; enterprise-agreement terms are not in our research). Procurement friction, the largest barrier for a second vendor, works in Microsoft's favor.
 
 Where Google's path dependency cuts the other way:
 
 - its closed loop from model to silicon gives it demonstrated training efficiency and rentable custom silicon (hypothesis D);
-- including Gemini in Workspace gives it a price advantage in SMB (hypotheses A and F);
+- including Gemini in Workspace, a pricing choice, gives it a list-price advantage in firms of up to 300 users (hypotheses A and F);
 - its separation from the Microsoft estate makes it the natural second vendor for buyers who want to reduce concentration after the November outage, though no evidence yet shows that demand at scale [99].
 
 ## Summary
 
 | Hypothesis | Verdict | Confidence | Advantage to whom | Durability |
 |---|---|---|---|---|
-| A. Integration vs application surface | Partly supported. Integration is a real cost and quality advantage, but the application surface decides large-enterprise knowledge work. The move from seats to consumption works for now (Supported, M) | M | Microsoft in large enterprises; Google in cost-sensitive and AI-native segments | Microsoft Durable; Google's model lead Transient to Medium; Google's silicon Medium to Durable |
+| A. Integration vs application surface | Partly supported. Integration is a real cost and quality advantage, but the application surface decides large-enterprise knowledge work. The move from seats to consumption works for now (Supported, M) | M | Microsoft in large enterprises; Google in cost-sensitive and AI-native segments | Microsoft Durable; Google's model lead and training-efficiency lead Transient to Medium |
 | B. Economics of abstraction | Partly supported for both outcomes: (i) today in large enterprises, (ii) under way in coding and in firms with several assistants. The plugins are a hedge with a concession inside | M | Microsoft in the near term; labs in coding; Google only where Gemini wins the assistant | Medium |
-| C. Foundation-model dependency | Partly supported. Durable value comes from packaging, context and the OpenAI position, not model differentiation. Multi-model is an advantage for buyers who want several labs (Supported, M) | M | Microsoft for multi-lab buyers; Google for cost, sovereignty and single-vendor buyers | Medium |
-| D. Custom silicon and co-design | Partly supported. Google is demonstrated in training efficiency and silicon price; Microsoft in NVIDIA scale and latency terms; cost per task unproven for both | M | Google in training and rentable silicon; Microsoft in fleet scale and contract terms | Google Medium to Durable; Microsoft Medium |
+| C. Foundation-model dependency | Partly supported. Durable value comes from packaging, context and the OpenAI position, not model differentiation. Multi-model is an advantage for buyers who want several labs (Supported, M) | M | Microsoft for multi-lab buyers; Google for cost, air-gapped and single-vendor buyers; mixed for in-country processing in APAC | Medium |
+| D. Custom silicon and co-design | Partly supported. Google is demonstrated in training efficiency over Azure's GB200 (parity with NVIDIA's GB300) and in silicon list price; Microsoft in NVIDIA scale and, narrowly, latency terms; cost per task unproven for both | M | Google in training and rentable silicon; Microsoft in fleet scale and contract structure | Google Transient to Medium; Microsoft Medium |
 | E. Service fragmentation | Partly supported. Microsoft's complexity is commercial and in naming, not technical fragmentation inside its own estate | M | Microsoft inside its estate; Google where the data sits in BigQuery | Medium |
 | F. Installed base vs inertia | Supported that the base eases adoption; Partly supported that it drives retrofit. Inference is already a separate purchase for developer and API use, not for knowledge work | M | Microsoft in large-enterprise and regulated productivity; Google in reset segments | Durable for the base; Medium for the cost of retrofit |
 | G. Application and distribution | Supported that Microsoft leads in large enterprises; Partly supported for Google, through Workspace, Chrome, developers and security only | H for Microsoft; M for Google | Microsoft in large enterprises; Google in SMB, the mid-market and developers | Microsoft Durable; Google Medium |
@@ -1040,3 +1050,4 @@ Where Google's path dependency cuts the other way:
 148. Supported AI models in GitHub Copilot — GitHub Docs, 2026-12-05 (accessed). https://docs.github.com/en/copilot/reference/ai-models/supported-models
 149. Microsoft for Startups — Microsoft, 2026-12-05 (accessed). https://www.microsoft.com/en-us/startups
 150. Gemini Enterprise locations — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini/enterprise/docs/locations
+151. Microsoft FY26 Q1 earnings conference call — Microsoft IR, 2025-10-29. https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q1
