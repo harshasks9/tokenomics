@@ -1,0 +1,1691 @@
+{
+  "agent": "google-portfolio",
+  "as_of": "2026-12-05",
+  "capabilities": [
+    {
+      "id": "GC-W-001",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Gemini bundled into Workspace Business editions",
+      "product": "Google Workspace with Gemini",
+      "status": "GA",
+      "since": "2025-01-16",
+      "regions": "Global (Workspace)",
+      "pricing": "Business Starter $7 / Standard $14 / Plus $22 per user-month annual; $8.40 / $16.80 / $26.40 flexible",
+      "limits": "Business editions max 300 users; Starter has 32K Gemini app context and 5 Deep Research reports/month vs 1M context and 20/day on Standard/Plus; Gemini not included in custom editions such as Enterprise Essentials (Data Region Edition)",
+      "evidence": "Google knowledge-center pricing page lists AI features by edition; Gemini add-on charges stopped Jan 2025",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AI features and pricing updates for Google Workspace Business editions",
+          "url": "https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions",
+          "date": "last updated 2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-002",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Ask Gemini and AI Overviews in Drive",
+      "product": "Google Drive (Gemini in Workspace)",
+      "status": "GA",
+      "since": "2026-04-22",
+      "regions": "Global",
+      "pricing": "Included in eligible Workspace plans",
+      "limits": "Not captured",
+      "evidence": "Workspace Intelligence post: 'now generally available'",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Introducing Workspace Intelligence (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-workspace-intelligence",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-003",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Workspace Intelligence (cross-app real-time context layer for Gemini) with admin controls",
+      "product": "Google Workspace",
+      "status": "ANNOUNCED-UNDATED",
+      "since": "2026-04-22",
+      "regions": "Not stated",
+      "pricing": "Included in eligible paid business plans (per coverage)",
+      "limits": "Rolling out; GA date not found",
+      "evidence": "Announced at Next '26 as 'rolling out'; no GA post found",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing Workspace Intelligence (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-workspace-intelligence",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-004",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Ask Gemini in Chat (daily briefing, Workspace skills, Asana/Jira/Salesforce connectors), Sheets third-party import and canvas, Gemini in Docs infographics",
+      "product": "Google Workspace",
+      "status": "ANNOUNCED-DATED",
+      "since": "2026-04-22",
+      "regions": "Not stated",
+      "pricing": "Included",
+      "limits": "'Rolling out to customers in the coming weeks' as of 2026-04-22; per-feature GA not verified",
+      "evidence": "Next '26 Workspace posts",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing Workspace Intelligence (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-workspace-intelligence",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-005",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "AI Inbox and AI Overviews in Gmail search",
+      "product": "Gmail (Gemini)",
+      "status": "ANNOUNCED-UNDATED",
+      "since": "2026-04-22",
+      "regions": "Not stated",
+      "pricing": "Included",
+      "limits": "Status not stated in source",
+      "evidence": "Workspace Intelligence post describes features without a launch stage",
+      "label": "FACT",
+      "confidence": "L",
+      "sources": [
+        {
+          "title": "Introducing Workspace Intelligence (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-workspace-intelligence",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-006",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "One-shot editable Slides deck generation",
+      "product": "Google Slides (Gemini)",
+      "status": "ANNOUNCED-UNDATED",
+      "since": "2026-04-22",
+      "regions": "Not stated",
+      "pricing": "Included",
+      "limits": "'Soon' at Next '26",
+      "evidence": "Workspace Intelligence post",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing Workspace Intelligence (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-workspace-intelligence",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-007",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Gemini 4 Live Translate real-time speech translation in Meet",
+      "product": "Google Meet",
+      "status": "GA",
+      "since": "2026-12-02",
+      "regions": "Global rollout over up to 15 days",
+      "pricing": "Included in Business Standard/Plus, Enterprise Standard/Plus, Frontline Plus, AI Pro/Ultra, AI Expanded Access",
+      "limits": "Gradual rollout; on by default when Gemini for Meet is enabled",
+      "evidence": "Workspace Updates post 2026-12-03 (stage described as rolling out, not labelled GA/beta)",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Google Workspace Updates blog (weekly recap 2026-12-04; Gemini 4 Live Translate in Meet)",
+          "url": "https://workspaceupdates.googleblog.com/",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-008",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Meet 'Take notes for me' for in-person, Zoom and Teams meetings",
+      "product": "Google Meet",
+      "status": "ANNOUNCED-DATED",
+      "since": "2026-04-22",
+      "regions": "Not stated",
+      "pricing": "Included",
+      "limits": "Rolling out in coming weeks (Apr 2026)",
+      "evidence": "110M+ attendees in last month (GOOGLE-CLAIM)",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-009",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Google Vids AI video creation (avatars, voiceover, Help me create)",
+      "product": "Google Vids",
+      "status": "GA",
+      "since": "before 2026",
+      "regions": "Global",
+      "pricing": "Included in Business Starter/Standard/Plus",
+      "limits": "Some avatar features 'soon' (24 languages, Slides-to-video)",
+      "evidence": "7M+ MAU (GOOGLE-CLAIM, 2026-04-22)",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "AI features and pricing updates for Google Workspace Business editions",
+          "url": "https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions",
+          "date": "last updated 2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-010",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Workspace Studio no-code agents/automations (successor to Workspace Flows alpha)",
+      "product": "Google Workspace Studio",
+      "status": "GA",
+      "since": "2026-03-19",
+      "regions": "All Rapid and Scheduled Release domains",
+      "pricing": "Included in all Business and Enterprise plans",
+      "limits": "Agents built on Gemini 3; under-18 users cannot create AI agents",
+      "evidence": "Workspace Updates and Studio page (search excerpts)",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Workspace Studio (Workspace Updates; search excerpt)",
+          "url": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html",
+          "date": "2025-12"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-011",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Workspace MCP Server",
+      "product": "Google Workspace",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-04-22",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "limits": "Preview; official Workspace CLI 'coming soon'",
+      "evidence": "Next '26 Workspace post",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-012",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Gemini Enterprise editions (Business, Standard, Plus, Frontline, Pay-as-you-go, EDU, Emerging Market)",
+      "product": "Gemini Enterprise ('Gemini for business')",
+      "status": "GA",
+      "since": "2025-10-09",
+      "regions": "Global plus in-region options (us, eu, br allowlist, etc.)",
+      "pricing": "Business from $21/seat-month (1-300 seats); Standard/Plus from $30/seat-month; PAYG GA 2026-08-01; Frontline price not published",
+      "limits": "Business seat cap stated as 1-300 on product page (re:Invent study recorded 1-500 from editions doc)",
+      "evidence": "Formerly Agentspace (EA 2024-12, GA 2025-07-31); renamed 2025-10-09",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Gemini Enterprise editions (reused from re:Invent study)",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/editions",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise product page (search excerpts)",
+          "url": "https://cloud.google.com/gemini-enterprise",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Google ramps up its AI-in-the-workplace ambitions with Gemini Enterprise (TechCrunch)",
+          "url": "https://techcrunch.com/2025/10/09/google-ramps-up-its-ai-in-the-workplace-ambitions-with-gemini-enterprise",
+          "date": "2025-10-09"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-013",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Gemini agent: single universal agent (chat, autonomous, scheduled, event-driven tasks; sub-agents; persistent cloud execution; surfaces incl. Microsoft 365, Slack, Windows/Mac, CLI)",
+      "product": "Gemini Enterprise",
+      "status": "ANNOUNCED-UNDATED",
+      "since": "2026-10-08",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "limits": "No release-note stage; Pichai (2026-10-28): rolled out to enterprise first, 'in the process of expanding'",
+      "evidence": "Kurian: 'Gemini Enterprise now includes the Gemini agent' (Q3 call)",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent (Google Cloud blog, T. Kurian)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+          "date": "2026-10-08"
+        },
+        {
+          "title": "Alphabet 2026 Q3 Earnings Call transcript",
+          "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Google introduces Gemini agent as a universal AI agent for enterprise work (FoneArena)",
+          "url": "https://www.fonearena.com/blog/494521/google-gemini-universal-ai-agent-enterprise-work.html",
+          "date": "2026-10-08"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-014",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Coworker agents with own identity (@agents.company.com email, Workspace account, Drive, calendar)",
+      "product": "Gemini Enterprise / Workspace",
+      "status": "ANNOUNCED-UNDATED",
+      "since": "2026-10-08",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "limits": "No release-note entry found",
+      "evidence": "Gemini at Work 2026",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent (Google Cloud blog, T. Kurian)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+          "date": "2026-10-08"
+        },
+        {
+          "title": "Google introduces Gemini agent as a universal AI agent for enterprise work (FoneArena)",
+          "url": "https://www.fonearena.com/blog/494521/google-gemini-universal-ai-agent-enterprise-work.html",
+          "date": "2026-10-08"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-015",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Workflow Builder (formerly Agent Designer) no-code agent and workflow builder with Jira, ServiceNow, Confluence, OneDrive, SharePoint, Outlook connectors",
+      "product": "Gemini Enterprise",
+      "status": "GA",
+      "since": "2026-09-03",
+      "regions": "Gemini Enterprise locations",
+      "pricing": "Included in editions; usage above quota billed PAYG",
+      "limits": "No-code agents and agent flow nodes GA 2026-11-18; Teams/Notion/Salesforce connectors 2026-10-13",
+      "evidence": "Release notes",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-016",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Agent Marketplace / Agent Gallery with partner agents (Accenture, Oracle, ServiceNow); A2A and A2UI agent registration; BYO-MCP",
+      "product": "Gemini Enterprise",
+      "status": "GA",
+      "since": "2026-08-17",
+      "regions": "Gemini Enterprise locations",
+      "pricing": "Partner pricing varies",
+      "limits": "Marketplace in all editions except Frontline (re:Invent study)",
+      "evidence": "A2A/A2UI registration GA 2026-08-17; marketplace 'launching now' 2026-04-22",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise for the agentic task force (Google Cloud blog, M. Gholami)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "Gemini Enterprise editions (reused from re:Invent study)",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/editions",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-017",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Industry specialisations: Gemini for Financial Services (50+ skills; FactSet, LSEG, S&P Global data) and Legal (NetDocuments/iManage permissions)",
+      "product": "Gemini Enterprise",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-10-08",
+      "regions": "Not stated",
+      "pricing": "Not published",
+      "limits": "Government, Healthcare, Retail 'coming soon'",
+      "evidence": "Gemini at Work 2026",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent (Google Cloud blog, T. Kurian)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+          "date": "2026-10-08"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-018",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Gemini Notebook for business (formerly NotebookLM Enterprise)",
+      "product": "Gemini Notebook for business",
+      "status": "GA",
+      "since": "2026-11-12 (rename)",
+      "regions": "Gemini Enterprise locations",
+      "pricing": "Included in Gemini Enterprise editions",
+      "limits": "CMEK rotation GA 2026-09-14; website URL sources blocked under VPC-SC",
+      "evidence": "Release notes",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-019",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Deep Research agent in Gemini Enterprise and Workspace Gemini app",
+      "product": "Gemini Enterprise / Gemini app",
+      "status": "GA",
+      "since": "before 2026-04",
+      "regions": "Not stated",
+      "pricing": "Included; Workspace Starter capped at 5 reports/month, Standard/Plus 20/day",
+      "limits": "Caps by edition",
+      "evidence": "Workspace pricing page; Gemini Enterprise post",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "AI features and pricing updates for Google Workspace Business editions",
+          "url": "https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions",
+          "date": "last updated 2026-12-03"
+        },
+        {
+          "title": "Gemini Enterprise for the agentic task force (Google Cloud blog, M. Gholami)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-in-gemini-enterprise",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-020",
+      "company": "Google",
+      "layer": "commercial",
+      "capability": "Spend controls: overage controls, single-user quotas, prepaid credits with monthly spend limits; per-project real-time spend caps",
+      "product": "Gemini Enterprise",
+      "status": "GA",
+      "since": "2026-11-05",
+      "regions": "Self-serve and invoiced billing accounts",
+      "pricing": "n/a",
+      "limits": "Real-time spend caps announced 2026-10-08 without stage",
+      "evidence": "Release notes 09-01, 10-22, 11-05",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent (Google Cloud blog, T. Kurian)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+          "date": "2026-10-08"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-021",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Microsoft 365 data store (SharePoint, OneDrive, Excel, Outlook mail, Teams, Entra users and groups)",
+      "product": "Gemini Enterprise",
+      "status": "GA",
+      "since": "2026-11-19",
+      "regions": "Gemini Enterprise locations",
+      "pricing": "Included",
+      "limits": "Single data store replacing separate connectors",
+      "evidence": "Release notes 2026-11-19",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-022",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Actions on Microsoft Outlook (GA) and OneDrive/SharePoint/Teams (preview)",
+      "product": "Gemini Enterprise",
+      "status": "GA",
+      "since": "2026-09-29",
+      "regions": "Gemini Enterprise locations",
+      "pricing": "Included",
+      "limits": "OneDrive/Outlook/SharePoint/Teams actions Public Preview from 2026-09-18; Outlook GA 2026-09-29",
+      "evidence": "Release notes",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-023",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Gemini Enterprise Slack app (channel mentions, multi-turn)",
+      "product": "Gemini Enterprise",
+      "status": "GA",
+      "since": "2026-09-10",
+      "regions": "n/a",
+      "pricing": "Included",
+      "limits": "No equivalent Teams or Outlook add-in found",
+      "evidence": "Release notes",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-024",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Data import: Microsoft 365 (Exchange Online, SharePoint, OneDrive, Teams) migration to Workspace at no extra tool cost",
+      "product": "Google Workspace Admin console",
+      "status": "GA",
+      "since": "2026-10",
+      "regions": "Global",
+      "pricing": "No additional cost",
+      "limits": "OneDrive advanced mode GA 2026-08-25 (super admin; Business/Enterprise editions); MIP label and encrypted-mail preservation promised by end-2026, not verified as shipped; SMB setup-time import up to 10 users (2026-09)",
+      "evidence": "Workspace Updates posts; October GA date via search excerpt",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing data import (Workspace Updates)",
+          "url": "https://workspaceupdates.googleblog.com/2026/04/introducing-data-import-easier-faster-and-higher-fidelity-migration-to-Google-Workspace-at-no-additional-tool-cost.html",
+          "date": "2026-04"
+        },
+        {
+          "title": "Data import for Microsoft OneDrive advanced mode (Workspace Updates)",
+          "url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-OneDrive-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html",
+          "date": "2026-08-25"
+        },
+        {
+          "title": "Seamlessly import your team and data from Microsoft during setup (Workspace Updates)",
+          "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-team-and-data-from-Microsoft-to-Google-Workspace-during-setup.html",
+          "date": "2026-09"
+        },
+        {
+          "title": "Experience easier migration and collaboration between Google Workspace and Microsoft 365 (Workspace blog; search excerpt)",
+          "url": "https://workspace.google.com/blog/product-announcements/experience-easier-migration-and-collaboration-between-google-workspace-and-microsoft-365",
+          "date": "c. 2026-10"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-025",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Office interop: edit client-side-encrypted PowerPoint files in Slides",
+      "product": "Google Slides",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-12-04",
+      "regions": "Not stated",
+      "pricing": "Included in CSE-eligible editions",
+      "limits": "Beta; Office editing in Gmail, Docs redlining and AI macro converter announced 2026-04-22 as 'will allow'",
+      "evidence": "Workspace Updates weekly recap; Next '26 post",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Google Workspace Updates blog (weekly recap 2026-12-04; Gemini 4 Live Translate in Meet)",
+          "url": "https://workspaceupdates.googleblog.com/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-026",
+      "company": "Google",
+      "layer": "security",
+      "capability": "Microsoft Entra ID as IdP for Cloud Identity / Google Workspace (SAML SSO, one-way user and group provisioning)",
+      "product": "Cloud Identity / Workspace",
+      "status": "GA",
+      "since": "long-standing",
+      "regions": "Global",
+      "pricing": "Included",
+      "limits": "Uses Microsoft-maintained gallery app; provisioning one-way",
+      "evidence": "Architecture Center guide",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Federating Google Cloud with Microsoft Entra ID (Architecture Center)",
+          "url": "https://docs.cloud.google.com/architecture/identity/federating-gcp-with-azure-active-directory",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-027",
+      "company": "Google",
+      "layer": "security",
+      "capability": "Workforce Identity Federation with Microsoft Entra ID (OIDC/SAML) for Google Cloud console and supported services",
+      "product": "Google Cloud IAM",
+      "status": "GA",
+      "since": "long-standing",
+      "regions": "Global",
+      "pricing": "No charge",
+      "limits": "Only services that support Workforce Identity Federation",
+      "evidence": "IAM docs",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Configure Workforce Identity Federation with Microsoft Entra ID",
+          "url": "https://docs.cloud.google.com/iam/docs/workforce-sign-in-microsoft-entra-id",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-028",
+      "company": "Google",
+      "layer": "ecosystem",
+      "capability": "Managed remote MCP servers for Google services",
+      "product": "Google Cloud MCP servers",
+      "status": "GA",
+      "since": "2026-05-01",
+      "regions": "Global",
+      "pricing": "Underlying service pricing",
+      "limits": "Workspace MCP server separately in Preview",
+      "evidence": "Reused from re:Invent ledger",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Announcing official MCP support for Google services (reused)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-official-mcp-support-for-google-services",
+          "date": "2025-12-10"
+        },
+        {
+          "title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-029",
+      "company": "Google",
+      "layer": "ecosystem",
+      "capability": "A2A protocol governance: Linux Foundation project (Jun 2025), moved to the Agentic AI Foundation (a Linux Foundation directed fund) alongside MCP",
+      "product": "A2A",
+      "status": "GA",
+      "since": "2025-06-23",
+      "regions": "n/a",
+      "pricing": "Open source",
+      "limits": "Adoption 'quieter' than MCP (INDEPENDENT); 150+ supporting organisations by 2026-04-09",
+      "evidence": "LF press release; Axios report",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "A2A Protocol Surpasses 150 Organizations (Linux Foundation)",
+          "url": "https://www.linuxfoundation.org/press/a2a-protocol-surpasses-150-organizations-lands-in-major-cloud-platforms-and-sees-enterprise-production-use-in-first-year",
+          "date": "2026-04-09"
+        },
+        {
+          "title": "Google-backed agentic A2A protocol gets a new home (Axios; search excerpt)",
+          "url": "https://axios.com/2026/08/17/a2a-agentic-ai-foundation-open-ai-standards",
+          "date": "2026-08-17"
+        },
+        {
+          "title": "Linux Foundation announces the formation of the Agentic AI Foundation (not re-fetched)",
+          "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+          "date": "2025-12-09"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-030",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Agent Gateway for cross-cloud governance of agents on EKS, AKS, OpenShift (MCP and A2A traffic)",
+      "product": "Gemini Enterprise Agent Platform",
+      "status": "PRIVATE-PREVIEW",
+      "since": "2026-11-11",
+      "regions": "Not stated",
+      "pricing": "Agent Gateway billed per 15,000 calls",
+      "limits": "Limited Preview; Microsoft Agent 365 equivalent is GA",
+      "evidence": "Reused from re:Invent study",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes (reused)",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-031",
+      "company": "Google",
+      "layer": "coding",
+      "capability": "Google Antigravity (app, CLI, IDE extensions, SDK) as single agentic coding line",
+      "product": "Google Antigravity",
+      "status": "GA",
+      "since": "2026-10-20",
+      "regions": "Global",
+      "pricing": "Free tier; Google AI Pro/Ultra; Business via Google Cloud API consumption or included in eligible Gemini Enterprise editions",
+      "limits": "Antigravity 2.0 launched 2026-05-19; /swarm in preview",
+      "evidence": "2.4M WAU (GOOGLE-CLAIM, 2026-07-22); GA in Gemini Enterprise 2026-10-20",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Google launches Antigravity 2.0 (TechCrunch; search result)",
+          "url": "https://techcrunch.com/2026/05/19/google-launches-antigravity-2-0-with-an-updated-desktop-app-and-cli-tool/",
+          "date": "2026-05-19"
+        },
+        {
+          "title": "Google Antigravity pricing (reused)",
+          "url": "https://antigravity.google/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Q2 2026 earnings call: Remarks from our CEO (Google blog)",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/",
+          "date": "2026-07-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-032",
+      "company": "Google",
+      "layer": "coding",
+      "capability": "Gemini Code Assist Standard/Enterprise",
+      "product": "Gemini Code Assist",
+      "status": "DEPRECATED",
+      "since": "2026-10-09",
+      "regions": "n/a",
+      "pricing": "Last list: Standard $19-22.80, Enterprise $45-54 per user-month (ESTIMATE, re:Invent study)",
+      "limits": "No new subscriptions after 2026-10-09; Gemini Enterprise entitlement ends 2027-03-31",
+      "evidence": "Sunset doc",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Code Assist sunset (reused)",
+          "url": "https://docs.cloud.google.com/gemini/docs/codeassist/sunset",
+          "date": "last updated 2026-12-03"
+        },
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-033",
+      "company": "Google",
+      "layer": "coding",
+      "capability": "Gemini CLI",
+      "product": "Gemini CLI",
+      "status": "DEPRECATED",
+      "since": "2026-05-19",
+      "regions": "n/a",
+      "pricing": "n/a",
+      "limits": "Sunset in favour of Antigravity CLI; remains usable with paid API keys per announcement",
+      "evidence": "Google Developers Blog (search excerpt)",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "An important update: transitioning Gemini CLI to Antigravity CLI (Google Developers Blog; search excerpt)",
+          "url": "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+          "date": "2026-05-19"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-034",
+      "company": "Google",
+      "layer": "coding",
+      "capability": "Jules asynchronous coding agent",
+      "product": "Jules",
+      "status": "DEPRECATED",
+      "since": "2026-10-29",
+      "regions": "n/a",
+      "pricing": "n/a",
+      "limits": "Wind-down announced 2026-10-29; read-only after mid-Nov; shutdown 2026-12-31 per secondary reports (TechRadar prints 2027, likely error)",
+      "evidence": "TechRadar; ProPakistani",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Google kills off Jules (TechRadar)",
+          "url": "https://techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to",
+          "date": "2026-11-02"
+        },
+        {
+          "title": "Google is shutting down its AI coding tool (ProPakistani; search excerpt)",
+          "url": "https://propakistani.pk/2026/11/02/google-is-shutting-down-its-ai-coding-tool/",
+          "date": "2026-11-02"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-035",
+      "company": "Google",
+      "layer": "coding",
+      "capability": "Firebase Studio",
+      "product": "Firebase Studio",
+      "status": "DEPRECATED",
+      "since": "2026-06-22",
+      "regions": "n/a",
+      "pricing": "n/a",
+      "limits": "New workspaces disabled 2026-06-22 (per localised page); shutdown 2027-03-22; migrate to Antigravity",
+      "evidence": "Firebase docs (search excerpt)",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Firebase Studio sunset and project migration (Firebase docs; search excerpt)",
+          "url": "https://firebase.google.com/docs/studio/migrating-project",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-036",
+      "company": "Google",
+      "layer": "security",
+      "capability": "Agent identity: 3-legged OAuth with Agent Identity auth manager for A2A agents",
+      "product": "Gemini Enterprise / Agent Identity",
+      "status": "GA",
+      "since": "2026-11-13",
+      "regions": "Gemini Enterprise locations",
+      "pricing": "Included",
+      "limits": "Narrow scope; broader per-agent attested identities announced 2026-10-08",
+      "evidence": "Release notes; Gemini at Work",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent (Google Cloud blog, T. Kurian)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+          "date": "2026-10-08"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-037",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Gemini in Chrome for Workspace, with auto browse (agentic browsing with confirmation checkpoints)",
+      "product": "Chrome Enterprise",
+      "status": "GA",
+      "since": "2025-10-03",
+      "regions": "Auto browse: eligible US Workspace users",
+      "pricing": "Included in eligible Workspace editions",
+      "limits": "Blocked for HIPAA BAA customers; auto browse US-only as of 2026-04-22",
+      "evidence": "Workspace Updates; Chrome Enterprise blog",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Use Gemini in Chrome, your AI browsing assistant (Workspace Updates; search excerpt)",
+          "url": "https://workspaceupdates.googleblog.com/2025/10/use-gemini-in-chrome-ai-browsing-assistant.html",
+          "date": "2025-10-03"
+        },
+        {
+          "title": "New ways to navigate the AI era with Google's enterprise platforms and devices (Google Cloud blog)",
+          "url": "https://cloud.google.com/blog/products/chrome-enterprise/new-ways-to-navigate-the-ai-era-with-googles-enterprise-platforms-and-devices",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-038",
+      "company": "Google",
+      "layer": "security",
+      "capability": "Chrome Enterprise Premium: agent/extension activity telemetry to SecOps and SIEMs; shadow-AI report; MIP integration for Chrome DLP",
+      "product": "Chrome Enterprise Premium",
+      "status": "GA",
+      "since": "2026-04-22",
+      "regions": "Not stated",
+      "pricing": "Chrome Enterprise Premium licence (price not captured)",
+      "limits": "Shadow-AI report 'coming soon'; MIP integration announced without stage",
+      "evidence": "Chrome Enterprise blog",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "New ways to navigate the AI era with Google's enterprise platforms and devices (Google Cloud blog)",
+          "url": "https://cloud.google.com/blog/products/chrome-enterprise/new-ways-to-navigate-the-ai-era-with-googles-enterprise-platforms-and-devices",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "Next '26: Redefining security for the AI era with Google Cloud and Wiz (Google Cloud blog)",
+          "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-039",
+      "company": "Google",
+      "layer": "data",
+      "capability": "Conversational Analytics API (BigQuery and Looker); Looker Conversational Analytics for all Looker platform users",
+      "product": "BigQuery / Looker",
+      "status": "GA",
+      "since": "2026-06-23",
+      "regions": "Not stated",
+      "pricing": "Not captured",
+      "limits": "Preview for AlloyDB, Cloud SQL, Spanner; agent observability GA 2026-11-02; GA date conflict (06-23 vs 07-28)",
+      "evidence": "Release notes and blog (search excerpts)",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Conversational Analytics API release notes; Looker Conversational Analytics now GA (search excerpts)",
+          "url": "https://docs.cloud.google.com/gemini/data-agents/conversational-analytics-api/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-040",
+      "company": "Google",
+      "layer": "data",
+      "capability": "BigQuery cross-cloud connections to AWS, Azure and Salesforce Data 360 (successor to BigQuery Omni)",
+      "product": "BigQuery",
+      "status": "GA",
+      "since": "2026-11-25",
+      "regions": "All BigQuery regions",
+      "pricing": "Not captured",
+      "limits": "Lakehouse Iceberg/Delta ingestion and SAP BDC federation in Preview",
+      "evidence": "Reused from re:Invent study",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "BigQuery release notes (reused)",
+          "url": "https://docs.cloud.google.com/bigquery/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-041",
+      "company": "Google",
+      "layer": "data",
+      "capability": "Borderless Lakehouse and Knowledge Catalog: zero-copy reads of S3, ADLS, Salesforce Data 360, SAP, Workday; Iceberg federation across Databricks Unity, Snowflake Horizon, AWS Glue",
+      "product": "Google Cloud Lakehouse / Knowledge Catalog",
+      "status": "ANNOUNCED-UNDATED",
+      "since": "2026-10-08",
+      "regions": "Not stated",
+      "pricing": "'Without egress fees' (GOOGLE-CLAIM)",
+      "limits": "Parts GA (cross-cloud connections), parts Preview",
+      "evidence": "Gemini at Work 2026; BigQuery release notes",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent (Google Cloud blog, T. Kurian)",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+          "date": "2026-10-08"
+        },
+        {
+          "title": "BigQuery release notes (reused)",
+          "url": "https://docs.cloud.google.com/bigquery/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-042",
+      "company": "Google",
+      "layer": "security",
+      "capability": "Google Security Operations agents: Triage and Investigation (GA per Google), Threat Hunting and Detection Engineering (Preview), Third-Party Context (coming to preview); SecOps remote MCP server (GA)",
+      "product": "Google Security Operations",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-04-22",
+      "regions": "Not stated",
+      "pricing": "Not captured",
+      "limits": "Status after April 2026 not re-verified",
+      "evidence": "5M+ alerts processed by triage agent (GOOGLE-CLAIM)",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Next '26: Redefining security for the AI era with Google Cloud and Wiz (Google Cloud blog)",
+          "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
+          "date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-043",
+      "company": "Google",
+      "layer": "security",
+      "capability": "Wiz multicloud CNAPP incl. AI-APP, AI-BOM; scans Copilot Studio, AWS AgentCore, Agent Platform and Agentforce agents",
+      "product": "Wiz (Google Cloud)",
+      "status": "GA",
+      "since": "2026-03-11",
+      "regions": "AWS, Azure, Google Cloud, OCI, OpenAI SaaS",
+      "pricing": "Not published",
+      "limits": "AI-APP status not stated in Next '26 post",
+      "evidence": "Acquisition closed 2026-03-11; >95% of Wiz customers adopting AI features (GOOGLE-CLAIM)",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Google completes acquisition of Wiz (reused)",
+          "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz",
+          "date": "2026-03-11"
+        },
+        {
+          "title": "Next '26: Redefining security for the AI era with Google Cloud and Wiz (Google Cloud blog)",
+          "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "Alphabet 2026 Q3 Earnings Call transcript",
+          "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+          "date": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-044",
+      "company": "Google",
+      "layer": "security",
+      "capability": "Security Command Center: AI findings GA; runtime discovery of unmanaged agentic workloads; DSPM in SCC Standard at no extra cost",
+      "product": "Security Command Center",
+      "status": "ANNOUNCED-UNDATED",
+      "since": "2026-04-22",
+      "regions": "Not stated",
+      "pricing": "SCC Standard no extra cost; Premium includes Model Armor up to 3B tokens/month",
+      "limits": "Unmanaged-agent discovery 'coming soon in preview'",
+      "evidence": "Next '26 security post",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Next '26: Redefining security for the AI era with Google Cloud and Wiz (Google Cloud blog)",
+          "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "Model Armor (reused)",
+          "url": "https://cloud.google.com/security/products/model-armor",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-045",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "CX Agent Studio (Gemini Enterprise for Customer Experience, formerly Customer Engagement Suite)",
+      "product": "Gemini Enterprise for CX",
+      "status": "GA",
+      "since": "not verified",
+      "regions": "Not captured",
+      "pricing": "About $0.40-$0.50 per chat or voice session by commitment tier; voice overage $0.0025/s after 5 minutes (search excerpt)",
+      "limits": "Chat session rolls over after 50 turns or 30 min inactivity; GA scope not confirmed",
+      "evidence": "Pricing page (JS-rendered; excerpt only)",
+      "label": "FACT",
+      "confidence": "L",
+      "sources": [
+        {
+          "title": "CX Agent Studio pricing (search excerpt; page JS-rendered)",
+          "url": "https://cloud.google.com/products/gemini-enterprise-for-customer-experience/cx-agent-studio/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-046",
+      "company": "Google",
+      "layer": "ecosystem",
+      "capability": "Salesforce partnership: Agentforce Sales agents in Gemini Enterprise; Gemini Enterprise in Slack; Gemini natively in Agentforce (Reasoning Engine GA); Hyperforce on Google Cloud",
+      "product": "Salesforce x Google Cloud",
+      "status": "GA",
+      "since": "2026-09-15",
+      "regions": "North America (Hyperforce)",
+      "pricing": "Not published",
+      "limits": "Hyperforce NA GA reported Nov 2026; Salesforce also partners with Microsoft ('Copilotforce')",
+      "evidence": "Salesforce press materials (search excerpts)",
+      "label": "OTHER-CLAIM",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Salesforce and Google Cloud launch new integrations (Salesforce press release; search excerpt)",
+          "url": "https://www.salesforce.com/in/news/press-releases/2026/04/22/salesforce-google-cloud-launch-new-integrations-deep-context/",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "Salesforce and Google Cloud unify infrastructure and agents (Salesforce; search excerpt)",
+          "url": "https://www.salesforce.com/ca/news/stories/salesforce-google-cloud-unify-infrastructure-and-agents/",
+          "date": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-047",
+      "company": "Google",
+      "layer": "delivery",
+      "capability": "Gemini on Google Distributed Cloud air-gapped (IL6) and GDC connected",
+      "product": "Google Distributed Cloud",
+      "status": "GA",
+      "since": "2025-08-28",
+      "regions": "Customer and partner sites",
+      "pricing": "Not published",
+      "limits": "GDC connected Gemini in preview (2025-08)",
+      "evidence": "Reused from re:Invent study",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini is now available anywhere (GDC) (reused)",
+          "url": "https://cloud.google.com/blog/topics/hybrid-cloud/gemini-is-now-available-anywhere",
+          "date": "2025-08-28"
+        },
+        {
+          "title": "Sovereign cloud (reused)",
+          "url": "https://cloud.google.com/sovereign-cloud",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-048",
+      "company": "Google",
+      "layer": "delivery",
+      "capability": "Google Cloud Dedicated partner-operated sovereign cloud (S3NS France; Germany preview; T-Systems)",
+      "product": "Google Cloud Dedicated",
+      "status": "GA",
+      "since": "2025-12-17",
+      "regions": "France (S3NS); Germany preview",
+      "pricing": "Not published",
+      "limits": "S3NS SecNumCloud 3.2 qualification date from secondary source; Germany status from search excerpt",
+      "evidence": "Futurum; Google product page excerpt",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "S3NS & Sovereignty (Futurum; search excerpt)",
+          "url": "https://futurumgroup.com/insights/s3ns-sovereignty-can-thales-google-venture-make-ai-sovereignty-work-at-scale/",
+          "date": "2026"
+        },
+        {
+          "title": "Google Cloud Dedicated (product page; search excerpt)",
+          "url": "https://cloud.google.com/products/dedicated",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Sovereign cloud (reused)",
+          "url": "https://cloud.google.com/sovereign-cloud",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-W-049",
+      "company": "Google",
+      "layer": "delivery",
+      "capability": "Workspace sovereign controls: data processing and storage locked to US or EU; client-side encryption",
+      "product": "Google Workspace",
+      "status": "GA",
+      "since": "2026-04-22",
+      "regions": "US, EU (Germany, India named as future)",
+      "pricing": "Included in eligible editions",
+      "limits": "Gemini features excluded from 'Data Region Edition' custom SKU",
+      "evidence": "Workspace Next '26 posts; pricing page",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing Workspace Intelligence (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-workspace-intelligence",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+          "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "AI features and pricing updates for Google Workspace Business editions",
+          "url": "https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions",
+          "date": "last updated 2026-12-03"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "GC-W-F01",
+      "topic": "workspace-adoption",
+      "claim": "Google Workspace has over 3 billion users and more than 13 million customers",
+      "value": 13000000,
+      "unit": "customers",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+      "publisher": "Google",
+      "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+      "pub_date": "2026-04-22",
+      "stale": false,
+      "note": "Users include consumer accounts; not a paid-seat count"
+    },
+    {
+      "id": "GC-W-F02",
+      "topic": "workspace-adoption",
+      "claim": "Google Vids has over 7M monthly active users",
+      "value": 7000000,
+      "unit": "MAU",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+      "publisher": "Google",
+      "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+      "pub_date": "2026-04-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F03",
+      "topic": "workspace-adoption",
+      "claim": "Meet 'Take notes for me' used by over 110M attendees in the last month, 8.5x y/y",
+      "value": 110000000,
+      "unit": "attendees/month",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+      "publisher": "Google",
+      "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+      "pub_date": "2026-04-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F04",
+      "topic": "gemini-enterprise-adoption",
+      "claim": "Nearly 90% of the Fortune 100 use Gemini Enterprise",
+      "value": 90,
+      "unit": "% of Fortune 100",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet 2026 Q3 Earnings Call transcript",
+      "publisher": "Google",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": "'Use' is undefined; not a paid deployment count"
+    },
+    {
+      "id": "GC-W-F05",
+      "topic": "gemini-enterprise-adoption",
+      "claim": "Across all AI services Google has sold more than 100 million seats for knowledge work",
+      "value": 100000000,
+      "unit": "seats",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet 2026 Q3 Earnings Call transcript",
+      "publisher": "Google",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": "Mixes products (Workspace, Gemini Enterprise, possibly EDU); not comparable with Copilot paid seats"
+    },
+    {
+      "id": "GC-W-F06",
+      "topic": "gemini-enterprise-adoption",
+      "claim": "Customers who used Gemini Enterprise in Q3 2025 more than quadrupled their spend with Google y/y",
+      "value": 4,
+      "unit": "x spend",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet 2026 Q3 Earnings Call transcript",
+      "publisher": "Google",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F07",
+      "topic": "gemini-enterprise-adoption",
+      "claim": "Gemini Enterprise: 8M+ paid seats sold to 2,800+ companies",
+      "value": 8000000,
+      "unit": "paid seats",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Q4 earnings call: Remarks from our CEO (reused)",
+      "publisher": "Google",
+      "url": "https://blog.google/inside-google/message-ceo/alphabet-earnings-q4-2025/",
+      "pub_date": "2026-02-04",
+      "stale": false,
+      "note": "Last absolute seat figure disclosed"
+    },
+    {
+      "id": "GC-W-F08",
+      "topic": "gemini-enterprise-adoption",
+      "claim": "Gemini Enterprise now includes the Gemini agent; rolled out to enterprise first and 'in the process of expanding'",
+      "value": null,
+      "unit": null,
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet 2026 Q3 Earnings Call transcript",
+      "publisher": "Google",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": "No GA stage in release notes"
+    },
+    {
+      "id": "GC-W-F09",
+      "topic": "coding-adoption",
+      "claim": "Antigravity has more than 2.4 million weekly active users",
+      "value": 2400000,
+      "unit": "WAU",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Q2 2026 earnings call: Remarks from our CEO (Google blog)",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/",
+      "pub_date": "2026-07-22",
+      "stale": false,
+      "note": "1.5M WAU on 2026-02-04"
+    },
+    {
+      "id": "GC-W-F10",
+      "topic": "coding-internal",
+      "claim": "75% of all new code at Google is AI-generated and approved by engineers (up from ~50% in autumn 2025)",
+      "value": 75,
+      "unit": "% of new code",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "Google CEO says 75% of company's new code is AI-generated (Semafor; search excerpt)",
+      "publisher": "third party",
+      "url": "https://www.semafor.com/article/04/24/2026/google-ceo-says-75-of-companys-new-code-is-ai-generated",
+      "pub_date": "2026-04-24",
+      "stale": false,
+      "note": "Said by Pichai at Next '26; seen via search excerpt"
+    },
+    {
+      "id": "GC-W-F11",
+      "topic": "coding-internal",
+      "claim": "Teams using Gemini 4 Argon internally shipped 35% more code with 30% fewer errors",
+      "value": 35,
+      "unit": "% more code",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet 2026 Q3 Earnings Call transcript",
+      "publisher": "Google",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F12",
+      "topic": "coding-adoption",
+      "claim": "Stack Overflow 2026: Google AI used by 54.5% of LLM-using developers vs Anthropic 74.6%, OpenAI 74.3%, Microsoft 26.4%",
+      "value": 54.5,
+      "unit": "%",
+      "label": "INDEPENDENT",
+      "confidence": "H",
+      "source_title": "Stack Overflow 2026 survey: the AI coding agents devs use (Agentic Weekly; reused)",
+      "publisher": "third party",
+      "url": "https://www.agenticweeklyhq.com/posts/stack-overflow-2026-survey-ai-coding-agents-what-developers-use",
+      "pub_date": "2026-11-09",
+      "stale": false,
+      "note": "Reused from re:Invent independent study"
+    },
+    {
+      "id": "GC-W-F13",
+      "topic": "distribution",
+      "claim": "Gemini app reached one billion users (Q3); 950M MAU in Q2",
+      "value": 1000000000,
+      "unit": "users",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet 2026 Q3 Earnings Call transcript",
+      "publisher": "Google",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": "Q3 metric not stated as MAU"
+    },
+    {
+      "id": "GC-W-F14",
+      "topic": "distribution",
+      "claim": "AI Mode surpassed 1 billion monthly active users",
+      "value": 1000000000,
+      "unit": "MAU",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Q2 2026 earnings call: Remarks from our CEO (Google blog)",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/",
+      "pub_date": "2026-07-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F15",
+      "topic": "distribution",
+      "claim": "YouTube Music and Premium surpassed 150 million subscribers including trials",
+      "value": 150000000,
+      "unit": "subscribers",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet 2026 Q3 Earnings Call transcript",
+      "publisher": "Google",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": "Irrelevant to Cloud commercial execution (HYPOTHESIS)"
+    },
+    {
+      "id": "GC-W-F16",
+      "topic": "security-adoption",
+      "claim": "90% of the Fortune 100 are Google Cloud Security users; nearly 90% of Wiz customers using AI-powered features (Q2)",
+      "value": 90,
+      "unit": "% of Fortune 100",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Q2 2026 earnings call: Remarks from our CEO (Google blog)",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/",
+      "pub_date": "2026-07-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F17",
+      "topic": "security-adoption",
+      "claim": "More than 95% of Wiz customers are adopting AI-powered features",
+      "value": 95,
+      "unit": "%",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet 2026 Q3 Earnings Call transcript",
+      "publisher": "Google",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F18",
+      "topic": "security",
+      "claim": "SecOps Triage and Investigation agent processed 5M+ alerts in a year, cutting a 30-minute analysis to 60 seconds",
+      "value": 5000000,
+      "unit": "alerts",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Next '26: Redefining security for the AI era with Google Cloud and Wiz (Google Cloud blog)",
+      "publisher": "Google",
+      "url": "https://cloud.google.com/blog/products/identity-security/next26-redefining-security-for-the-ai-era-with-google-cloud-and-wiz",
+      "pub_date": "2026-04-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F19",
+      "topic": "endpoint",
+      "claim": "Chrome OS share of worldwide desktop OS web traffic ~1.56% (Aug 2026); Windows 63-71% depending on month",
+      "value": 1.56,
+      "unit": "%",
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "StatCounter desktop OS market share worldwide (search excerpt)",
+      "publisher": "third party",
+      "url": "https://gs.statcounter.com/os-market-share/desktop/worldwide",
+      "pub_date": "2026-08",
+      "stale": false,
+      "note": "StatCounter figures vary by month due to 'Unknown' classification"
+    },
+    {
+      "id": "GC-W-F20",
+      "topic": "endpoint",
+      "claim": "Chromebook shipments fell 8.6% y/y to 5.415M in Q2 2026; ChromeOS forecast at 5.7% of 2026 PC shipments",
+      "value": 5.7,
+      "unit": "% of PC shipments",
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Global Chromebook shipments decreased in Q2 2026 (Databoks citing Omdia; search excerpt)",
+      "publisher": "third party",
+      "url": "https://databoks.katadata.co.id/en/technology-telecommunications/statistics/6a7bc2bb77723/global-chromebook-shipments-decreased-in-q2-2026-lenovo-maintains-lead",
+      "pub_date": "2026",
+      "stale": false,
+      "note": "Omdia via secondary source"
+    },
+    {
+      "id": "GC-W-F21",
+      "topic": "pricing",
+      "claim": "Workspace Business Standard with Gemini included costs $14 per user-month annual ($168/year)",
+      "value": 14,
+      "unit": "USD per user-month",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "AI features and pricing updates for Google Workspace Business editions",
+      "publisher": "Google",
+      "url": "https://knowledge.workspace.google.com/admin/billing/ai-features-and-pricing-updates-for-google-workspace-business-editions",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": "Microsoft comparator Business Standard $14 + Copilot Business $21 list (sibling pricing.md)"
+    },
+    {
+      "id": "GC-W-F22",
+      "topic": "pricing",
+      "claim": "Gemini Enterprise Business starts at $21 per seat-month; Standard/Plus from $30",
+      "value": 21,
+      "unit": "USD per seat-month",
+      "label": "FACT",
+      "confidence": "M",
+      "source_title": "Gemini Enterprise product page (search excerpts)",
+      "publisher": "Google",
+      "url": "https://cloud.google.com/gemini-enterprise",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": "From search excerpts of Google product page"
+    },
+    {
+      "id": "GC-W-F23",
+      "topic": "interop",
+      "claim": "Gemini Enterprise advertises 'over 100' supported integrations including Microsoft 365 (Outlook, Teams, OneDrive)",
+      "value": 100,
+      "unit": "integrations",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "Gemini Enterprise product page (search excerpts)",
+      "publisher": "Google",
+      "url": "https://cloud.google.com/gemini-enterprise",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": "Microsoft IQ claims 350+ connectors (sibling inventory-ai)"
+    },
+    {
+      "id": "GC-W-F24",
+      "topic": "migration",
+      "claim": "Google claims Data import migrates from Microsoft 365 'up to five times faster'",
+      "value": 5,
+      "unit": "x",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "10 more announcements for Workspace at Next 2026 (Google Workspace blog)",
+      "publisher": "Google",
+      "url": "https://workspace.google.com/blog/product-announcements/10-more-announcements-workspace-at-next-2026",
+      "pub_date": "2026-04-22",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F25",
+      "topic": "customers",
+      "claim": "Named Gemini Enterprise deployments: BNP Paribas 65,000+ employees; SOMPO 10,000+ custom agents across 34,000 employees; Ryanair Gemini Enterprise + Workspace for 35,000; US CDAO 3M service members, 100,000+ agents",
+      "value": null,
+      "unit": null,
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "Welcome to Gemini at Work 2026: Introducing the Gemini agent (Google Cloud blog, T. Kurian)",
+      "publisher": "Google",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
+      "pub_date": "2026-10-08",
+      "stale": false,
+      "note": "Vendor-reported; no independent production verification"
+    },
+    {
+      "id": "GC-W-F26",
+      "topic": "data",
+      "claim": "BigQuery improved query speed over 40% y/y and reduced query processing cost over 50% y/y",
+      "value": 40,
+      "unit": "% faster",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet 2026 Q3 Earnings Call transcript",
+      "publisher": "Google",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "GC-W-F27",
+      "topic": "protocols",
+      "claim": "A2A is moving to the Agentic AI Foundation, home of MCP",
+      "value": null,
+      "unit": null,
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Google-backed agentic A2A protocol gets a new home (Axios; search excerpt)",
+      "publisher": "third party",
+      "url": "https://axios.com/2026/08/17/a2a-agentic-ai-foundation-open-ai-standards",
+      "pub_date": "2026-08-17",
+      "stale": false,
+      "note": "AAIF is a Linux Foundation directed fund (R18, not re-fetched)"
+    }
+  ],
+  "gaps": [
+    "Gemini agent: no GA/preview stage, editions or price found in release notes or blogs; Microsoft 365 surface and coworker agents unverified as shipped.",
+    "No Google-published Outlook add-in, Office add-in or Teams app for Gemini Enterprise found (absence, M).",
+    "Workspace per-feature GA status not verified for AI Inbox/AI Overviews in Gmail, Docs/Sheets Next '26 features, Slides deck generation; Workspace Intelligence GA date not found.",
+    "Workspace Enterprise edition prices and Gemini Enterprise Frontline price not captured (pages JS-rendered).",
+    "No 2026 paid Workspace seat count or Gemini-in-Workspace active-user figure found.",
+    "Microsoft 365 migration: October 2026 GA post for Exchange/SharePoint/OneDrive/Teams import seen only as a search excerpt; MIP label/encrypted email preservation (promised by end-2026) not verified.",
+    "SecOps Threat Hunting / Detection Engineering / Third-Party Context agent status after April 2026; SCC agent discovery; Sensitive Data Protection and Mandiant 2026 changes not re-verified.",
+    "Colab, Android Studio Gemini features, Google GitHub code-review app post Code Assist sunset, Gemini CLI final shutdown date not verified; Jules read-only date inconsistent across reports (2026 vs TechRadar's 2027).",
+    "Spanner AI features and BigQuery Data Science Agent status not verified.",
+    "CX Agent Studio GA scope and exact tier mapping of per-session prices not verified (search excerpt only).",
+    "Chrome browser share, Android enterprise device counts and AI Overviews users not verified; ChromeOS figures from secondary sources.",
+    "S3NS SecNumCloud date from secondary source; Google Cloud Dedicated Germany and T-Systems higher tiers GA not verified.",
+    "Alphabet Q3 2026 transcript PDF was parsed locally; the Q3 call contained no Workspace seat or customer figure."
+  ]
+}

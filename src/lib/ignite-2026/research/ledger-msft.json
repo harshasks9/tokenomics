@@ -1,0 +1,2158 @@
+{
+  "agent": "ledger-msft",
+  "as_of": "2026-12-05",
+  "summary": {
+    "entries": 47,
+    "verdict_counts": {
+      "DELIVERED": 17,
+      "UNVERIFIABLE": 9,
+      "PARTIAL": 7,
+      "DEPRECATED-REPOSITIONED": 5,
+      "DELAYED": 4,
+      "DELIVERED-LIMITED-ADOPTION": 2,
+      "LIMITED-AVAILABILITY": 1,
+      "ASPIRATIONAL-NOT-COMMITMENT": 1,
+      "MISSED-EXPLICIT": 1
+    },
+    "median_announcement_to_ga_months": {
+      "value": 7.5,
+      "n": 11,
+      "label": "ESTIMATE",
+      "method": "Median of announcement-to-GA durations for 11 product GAs in the timing table of ledger-msft.md (excludes EU Data Boundary and CISPE)"
+    }
+  },
+  "ledger": [
+    {
+      "id": "PD-MSFT-001",
+      "company": "Microsoft",
+      "theme": "custom silicon: Maia 100",
+      "promise": "Maia 100 and Cobalt 100: 'The chips will start to roll out early next year to Microsoft's datacenters, initially powering the company's services such as Microsoft Copilot or Azure OpenAI Service.' Maia to power 'some of the largest internal AI workloads running on Microsoft Azure'.",
+      "promise_date": "2023-11-15",
+      "promise_source": {
+        "title": "With a systems approach to chips, Microsoft aims to tailor everything 'from silicon to service' to meet AI demand",
+        "url": "https://news.microsoft.com/source/features/ai/in-house-chips-silicon-to-service-to-meet-ai-demand/",
+        "date": "2023-11-15"
+      },
+      "promised_outcome": "Maia 100 in production inside Microsoft datacenters serving Copilot and Azure OpenAI traffic; no external customer SKU was promised",
+      "timeline": "early 2024",
+      "what_shipped": "Maia 100 racks (with 'sidekick' liquid cooling) were shown publicly, but Microsoft never published deployment volumes or the share of Copilot or Azure OpenAI traffic served on Maia 100. It was never offered as an Azure VM or a named service tier. Microsoft's October 2026 Maia update does not mention Maia 100.",
+      "current_status": "Superseded by Maia 200 (launched 2026-01-26). Maia 100 was internal-only throughout.",
+      "adoption_evidence": "no public evidence found (no volumes or workload share disclosed)",
+      "remaining_gap": "The scale of Maia 100's contribution to serving cannot be checked from public sources",
+      "customer_consequence": "No direct effect on customers. Azure AI capacity offered to them stayed on NVIDIA (and some AMD) GPUs.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "With a systems approach to chips, Microsoft aims to tailor everything 'from silicon to service' to meet AI demand",
+          "url": "https://news.microsoft.com/source/features/ai/in-house-chips-silicon-to-service-to-meet-ai-demand/",
+          "date": "2023-11-15"
+        },
+        {
+          "title": "Microsoft Ignite 2023 Book of News",
+          "url": "https://news.microsoft.com/ignite-2023-book-of-news/",
+          "date": "2023-11-15"
+        },
+        {
+          "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments (Scott Guthrie)",
+          "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+          "date": "2026-10-12"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-002",
+      "company": "Microsoft",
+      "theme": "custom silicon: Maia successor cadence",
+      "promise": "Ignite 2023: Microsoft is 'already designing' second-generation Maia and Cobalt parts (no date given). Reported internal roadmap: Braga (Maia 2nd gen) in 2025, Braga-R in 2026, Clea in 2027.",
+      "promise_date": "2023-11-15",
+      "promise_source": {
+        "title": "With a systems approach to chips, Microsoft aims to tailor everything 'from silicon to service' to meet AI demand",
+        "url": "https://news.microsoft.com/source/features/ai/in-house-chips-silicon-to-service-to-meet-ai-demand/",
+        "date": "2023-11-15"
+      },
+      "promised_outcome": "Annual cadence of in-house AI accelerators",
+      "timeline": "2025 for the second generation (internal plan reported by The Information; not a public Microsoft commitment)",
+      "what_shipped": "The Information (via Reuters, 2025-06-27) reported Braga mass production slipping 'at least six months' into 2026, citing design changes, staffing limits and turnover, with performance expected below NVIDIA Blackwell. Maia 200 launched on 2026-01-26. Microsoft says Maia 300 'will begin production deployments in 2027'.",
+      "current_status": "Maia 200 in production (2026); Maia 300 announced for 2027",
+      "adoption_evidence": "Maia 200 serves Microsoft Copilot, Teams and Cowork features and MAI model development (MSFT-CLAIM, 2026-10-12)",
+      "remaining_gap": "The second generation arrived about a year after the reported 2025 target. The third generation's date (2027) is a new commitment.",
+      "customer_consequence": "Microsoft remains reliant on merchant GPUs for customer-facing capacity during the slip, which bears on Azure capacity limits (see PD-MSFT-006)",
+      "verdict": "DELAYED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Microsoft's next-gen AI chip production delayed to 2026, The Information reports (Reuters)",
+          "url": "https://www.thestar.com.my/tech/tech-news/2025/06/27/microsoft039s-next-gen-ai-chip-production-delayed-to-2026-the-information-reports",
+          "date": "2025-06-27"
+        },
+        {
+          "title": "Microsoft's own AI chip delayed six months in major setback (Tom's Hardware)",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/microsofts-own-ai-chip-delayed-six-months-in-major-setback-in-house-chip-now-reportedly-expected-in-2026-but-wont-hold-a-candle-to-nvidia-blackwell",
+          "date": "2025-06-27"
+        },
+        {
+          "title": "Maia 200: The AI accelerator built for inference",
+          "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/",
+          "date": "2026-01-26"
+        },
+        {
+          "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments (Scott Guthrie)",
+          "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+          "date": "2026-10-12"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-003",
+      "company": "Microsoft",
+      "theme": "custom silicon: Maia 200 availability",
+      "promise": "Maia 200 as an inference accelerator for Microsoft services and Foundry. On 2026-10-12 Microsoft said GitHub Copilot and Microsoft Foundry would follow 'by end of year', and claimed 'up to 1.7x more tokens per watt' than leading GPU infrastructure (MSFT-CLAIM).",
+      "promise_date": "2026-01-26",
+      "promise_source": {
+        "title": "Maia 200: The AI accelerator built for inference",
+        "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/",
+        "date": "2026-01-26"
+      },
+      "promised_outcome": "Maia-backed serving for first-party services, then for Foundry and GitHub Copilot",
+      "timeline": "Foundry and GitHub Copilot 'by end of year' 2026",
+      "what_shipped": "In production for Microsoft Copilot, Teams and Cowork features and for MAI models. Deploying in the US, Europe and Australia. Maia SDK in preview. No Maia VM or instance type is listed for customers.",
+      "current_status": "Internal and first-party only as of 2026-12-05. The end-of-2026 Foundry/GitHub milestone is still open.",
+      "adoption_evidence": "no public evidence found of external customer workloads on Maia",
+      "remaining_gap": "No customer-selectable Maia capacity. Efficiency claims not independently benchmarked.",
+      "customer_consequence": "Customers benefit only indirectly, through first-party service economics. Unlike Google TPUs or AWS Trainium, Maia cannot be rented directly.",
+      "verdict": "LIMITED-AVAILABILITY",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Maia 200: The AI accelerator built for inference",
+          "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/",
+          "date": "2026-01-26"
+        },
+        {
+          "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments (Scott Guthrie)",
+          "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+          "date": "2026-10-12"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-004",
+      "company": "Microsoft",
+      "theme": "custom silicon: Cobalt 100",
+      "promise": "Cobalt 100 Arm CPU to roll out 'early next year' (2024) to Microsoft datacenters, with Azure VMs to follow",
+      "promise_date": "2023-11-15",
+      "promise_source": {
+        "title": "With a systems approach to chips, Microsoft aims to tailor everything 'from silicon to service' to meet AI demand",
+        "url": "https://news.microsoft.com/source/features/ai/in-house-chips-silicon-to-service-to-meet-ai-demand/",
+        "date": "2023-11-15"
+      },
+      "promised_outcome": "Customer-available Arm VMs on Microsoft silicon",
+      "timeline": "2024",
+      "what_shipped": "Cobalt 100 VMs (Dpsv6/Dplsv6/Epsv6 families) reached GA in October 2024 with an MSFT-CLAIM of up to 50% better price-performance than prior Azure Arm VMs. Microsoft runs Teams media processing, Azure SQL and other first-party services on Cobalt.",
+      "current_status": "GA. Succeeded by Cobalt 200 (GA 2026-11-17), which runs Cobalt 100 workloads 'without changes'.",
+      "adoption_evidence": "Named customers include Databricks and Snowflake (MSFT-CLAIM). Microsoft publishes no customer or core counts for Cobalt 100.",
+      "remaining_gap": "No independent price-performance benchmark collected in this run",
+      "customer_consequence": "A credible Arm alternative arrived on schedule, about three years after AWS Graviton",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "With a systems approach to chips, Microsoft aims to tailor everything 'from silicon to service' to meet AI demand",
+          "url": "https://news.microsoft.com/source/features/ai/in-house-chips-silicon-to-service-to-meet-ai-demand/",
+          "date": "2023-11-15"
+        },
+        {
+          "title": "Azure Cobalt 100-based virtual machines are now generally available",
+          "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-100-based-virtual-machines-are-now-generally-available/",
+          "date": "2024-10-03"
+        },
+        {
+          "title": "Azure Cobalt 200 VMs now available: proven on real workloads and built for the agentic era",
+          "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-005",
+      "company": "Microsoft",
+      "theme": "custom silicon: Cobalt 200",
+      "promise": "Ignite 2025: Cobalt 200 'now in preview'. Claimed 'up to 50% higher performance than Cobalt 100' (MSFT-CLAIM), with customer availability in 2026.",
+      "promise_date": "2025-11-18",
+      "promise_source": {
+        "title": "Microsoft Ignite 2025 Book of News",
+        "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+        "date": "2025-11-18"
+      },
+      "promised_outcome": "Cobalt 200 VMs GA in 2026",
+      "timeline": "2026",
+      "what_shipped": "GA announced at Ignite 2026 (2026-11-17) in 14 regions, with 23 planned by end of 2026. VM families: Dpsv7, Dplsv7, Epsv7, Mpsv4 (new high-memory) and Lpsv5 (storage-optimised). TSMC 3nm, 132 Neoverse V3 cores.",
+      "current_status": "GA (14 regions)",
+      "adoption_evidence": "Named: Amadeus (>30% flight-search throughput in lab, OTHER-CLAIM), Databricks, InMobi, OpenAI, Snowflake, Xbox (MSFT-CLAIM)",
+      "remaining_gap": "Nine of the promised 23 regions were pending at GA, and no independent benchmarks were found",
+      "customer_consequence": "Inside the stated window, though at its very end (preview to GA took 12 months)",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Microsoft Ignite 2025 Book of News",
+          "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+          "date": "2025-11-18"
+        },
+        {
+          "title": "Announcing Cobalt 200: Azure's next cloud-native CPU (Azure Infrastructure Blog)",
+          "url": "https://techcommunity.microsoft.com/blog/azureinfrastructureblog/-/4469807",
+          "date": "2025-11-18"
+        },
+        {
+          "title": "Azure Cobalt 200 VMs now available: proven on real workloads and built for the agentic era",
+          "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-006",
+      "company": "Microsoft",
+      "theme": "capacity and regional availability",
+      "promise": "CFO guidance on when Azure capacity constraints would ease. Jan 2025: expected to remain constrained through the end of FY25 (June 2025) (paraphrase; transcript not re-fetched). Oct 2025: 'through at least the end of our fiscal year' (June 2026).",
+      "promise_date": "2025-01-29",
+      "promise_source": {
+        "title": "Microsoft FY25 Q2 earnings call (investor relations event page)",
+        "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q2",
+        "date": "2025-01-29"
+      },
+      "promised_outcome": "Supply catches up with demand by a stated date",
+      "timeline": "End of FY25 (2025-06-30), then end of FY26 (2026-06-30)",
+      "what_shipped": "July 2026: 'Customer demand continues to exceed available capacity', with no estimate of when this might improve. Oct 2026: 'Customer demand continues to exceed available supply', and some third-party capacity deliveries were delayed. Calendar-2026 capex is ~$170B. Ignite 2026: 'more capacity in the last 18 months than in Azure's first decade' (MSFT-CLAIM, no figure).",
+      "current_status": "Still constrained. Guidance has moved from a dated end-point to open-ended.",
+      "adoption_evidence": "Demand side: Azure growth +43% (FY26 Q4) and +48% (FY27 Q1) (FACT, IR releases)",
+      "remaining_gap": "No dated resolution. The end date has moved at least twice.",
+      "customer_consequence": "Quota and region limits on GPU and frontier-model capacity persist. Customers plan for provisioned throughput, alternative regions or other clouds.",
+      "verdict": "DELAYED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Microsoft FY25 Q2 earnings call (investor relations event page)",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q2",
+          "date": "2025-01-29"
+        },
+        {
+          "title": "Microsoft (MSFT) Q1 2026 earnings call transcript",
+          "url": "https://www.aol.com/finance/microsoft-msft-q1-2026-earnings-224602431.html",
+          "date": "2025-10-29"
+        },
+        {
+          "title": "Microsoft FY26 Q4 earnings call (investor relations event page)",
+          "url": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+          "date": "2026-07-29"
+        },
+        {
+          "title": "Microsoft expects capacity constraints, capex acceleration to continue (Directions on Microsoft)",
+          "url": "https://www.directionsonmicrosoft.com/microsoft-expect-capacity-constraints-capex-acceleration-to-continue/",
+          "date": "2026-07-30"
+        },
+        {
+          "title": "Microsoft FY27 Q1 earnings call (investor relations event page)",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI",
+          "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-007",
+      "company": "Microsoft",
+      "theme": "infrastructure investment",
+      "promise": "'In FY 2025, Microsoft is on track to invest approximately $80 billion to build out AI-enabled datacenters'",
+      "promise_date": "2025-01-03",
+      "promise_source": {
+        "title": "The golden opportunity for American AI (Brad Smith)",
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/01/03/the-golden-opportunity-for-american-ai/",
+        "date": "2025-01-03"
+      },
+      "promised_outcome": "~$80B AI datacenter investment in FY25",
+      "timeline": "FY25 (to 2025-06-30)",
+      "what_shipped": "FY25 capital expenditure including finance leases was about $88B (FY25 Q4 release; figure not re-derived line by line in this run). Spending then accelerated: ~$170B for calendar 2026 per the FY27 Q1 call.",
+      "current_status": "Exceeded",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "none for the stated promise",
+      "customer_consequence": "Spending was delivered, but capacity remains short (PD-MSFT-006)",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "The golden opportunity for American AI (Brad Smith)",
+          "url": "https://blogs.microsoft.com/on-the-issues/2025/01/03/the-golden-opportunity-for-american-ai/",
+          "date": "2025-01-03"
+        },
+        {
+          "title": "Microsoft FY25 Q4 press release and webcast",
+          "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2025-q4/press-release-webcast",
+          "date": "2025-07-30"
+        },
+        {
+          "title": "Microsoft FY27 Q1 earnings call (investor relations event page)",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+          "date": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-008",
+      "company": "Microsoft",
+      "theme": "serverless AI",
+      "promise": "Ignite 2024: serverless GPUs in Azure Container Apps (public preview) with scale-to-zero and per-second billing",
+      "promise_date": "2024-11-19",
+      "promise_source": {
+        "title": "Azure Container Apps serverless GPUs public preview (Apps on Azure Blog)",
+        "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/-/4288571",
+        "date": "2024-11-19"
+      },
+      "promised_outcome": "Production serverless GPU inference without cluster management",
+      "timeline": "none stated",
+      "what_shipped": "GA on 2025-03-18 for NVIDIA A100 and T4, later extended to 11 more regions. Dedicated GPUs GA at Build 2025. Foundry models on serverless GPUs in preview.",
+      "current_status": "GA",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "Only older GPU types (A100, T4) are serverless; the latest generations are not offered scale-to-zero. Regional coverage varies by GPU.",
+      "customer_consequence": "Suits small and medium inference workloads; frontier-scale serving still needs dedicated capacity",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Azure Container Apps serverless GPUs public preview (Apps on Azure Blog)",
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/-/4288571",
+          "date": "2024-11-19"
+        },
+        {
+          "title": "Announcing GA for Azure Container Apps serverless GPUs",
+          "url": "https://techcommunity.microsoft.com/blog/appsonazureblog/announcing-ga-for-azure-container-apps-serverless-gpus/4394302",
+          "date": "2025-03-18"
+        },
+        {
+          "title": "Using serverless GPUs in Azure Container Apps (Microsoft Learn)",
+          "url": "https://learn.microsoft.com/en-us/azure/container-apps/gpu-serverless-overview",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-009",
+      "company": "Microsoft",
+      "theme": "infrastructure price-performance claims",
+      "promise": "Repeated price-performance claims: Cobalt 200 'up to 50% better performance than Cobalt 100'; Maia 200 'up to 1.7x more tokens per watt'; Maia 300 '40% more tokens per megawatt' than leading GPU systems; model router 'up to 40% faster responses and 50% lower costs' (Ignite 2025)",
+      "promise_date": "2025-11-18",
+      "promise_source": {
+        "title": "Microsoft Ignite 2025 Book of News",
+        "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+        "date": "2025-11-18"
+      },
+      "promised_outcome": "Lower cost per unit of compute or tokens than alternatives",
+      "timeline": "none stated",
+      "what_shipped": "The products shipped (Cobalt 200 GA, Maia 200 in production, model router GA). The figures come from Microsoft benchmarks or 'early customer deployments'. One customer lab result (Amadeus, >30%) is OTHER-CLAIM.",
+      "current_status": "Claims stand unverified",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "No independent third-party benchmark found for any of these claims in this run",
+      "customer_consequence": "Procurement cases built on these figures need customer-run benchmarks",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Microsoft Ignite 2025 Book of News",
+          "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+          "date": "2025-11-18"
+        },
+        {
+          "title": "Azure Cobalt 200 VMs now available: proven on real workloads and built for the agentic era",
+          "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments (Scott Guthrie)",
+          "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+          "date": "2026-10-12"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-010",
+      "company": "Microsoft",
+      "theme": "first-party foundation models: MAI-1",
+      "promise": "MAI-1-preview, the first foundation model trained end-to-end in-house, to roll into 'certain text use cases within Copilot'. Positioned as a step toward model self-sufficiency alongside the OpenAI partnership.",
+      "promise_date": "2025-08-28",
+      "promise_source": {
+        "title": "Two new in-house models: MAI-Voice-1 and MAI-1-preview (Microsoft AI)",
+        "url": "https://microsoft.ai/news/two-new-in-house-models/",
+        "date": "2025-08-28"
+      },
+      "promised_outcome": "Competitive in-house text model",
+      "timeline": "'over the coming weeks' for Copilot use cases",
+      "what_shipped": "Debuted at #13 on the LMArena text leaderboard (INDEPENDENT). Later snapshots place it lower (e.g. ~31st multi-turn, undated). Microsoft published no detailed benchmarks. Superseded by MAI-Thinking-1 (2026-06-02).",
+      "current_status": "Superseded",
+      "adoption_evidence": "no public evidence found of Copilot traffic share",
+      "remaining_gap": "Was not frontier-competitive at launch",
+      "customer_consequence": "Copilot and Foundry stayed dependent on OpenAI (and from 2025, Anthropic) frontier models",
+      "verdict": "PARTIAL",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Two new in-house models: MAI-Voice-1 and MAI-1-preview (Microsoft AI)",
+          "url": "https://microsoft.ai/news/two-new-in-house-models/",
+          "date": "2025-08-28"
+        },
+        {
+          "title": "LMArena text leaderboard update: MAI-1-preview debuts at #13 (LMArena post, via Texxr)",
+          "url": "https://texxr.com/handle/lmarena_ai",
+          "date": "2025-08-28"
+        },
+        {
+          "title": "MAI-1-preview (AI Wiki summary of LMArena placements)",
+          "url": "https://aiwiki.ai/wiki/mai_1_preview/raw",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Building a hill-climbing machine: launching seven new MAI models (Microsoft Source Asia)",
+          "url": "https://news.microsoft.com/source/asia/features/building-a-hillclimbing-machine-launching-seven-new-mai-models/",
+          "date": "2026-06-02"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-011",
+      "company": "Microsoft",
+      "theme": "first-party foundation models: frontier claims 2026",
+      "promise": "MAI-Thinking-1 (2026-06-02): 'outperformed' Claude Sonnet 4.6 in blind evaluations and matched Opus 4.6 on a coding benchmark. Ignite 2026: MAI Code 2 delivers '98% of GPT-6.1 Sol performance at ~40% price' (all MSFT-CLAIM).",
+      "promise_date": "2026-06-02",
+      "promise_source": {
+        "title": "Building a hill-climbing machine: launching seven new MAI models (Microsoft Source Asia)",
+        "url": "https://news.microsoft.com/source/asia/features/building-a-hillclimbing-machine-launching-seven-new-mai-models/",
+        "date": "2026-06-02"
+      },
+      "promised_outcome": "Frontier-class first-party text and coding models at lower cost",
+      "timeline": "available at announcement (MAI-Code-2 on GitHub Copilot; 'coming soon' to Foundry)",
+      "what_shipped": "Models released: MAI-Thinking-1 (Jun 2026); MAI-Code-2 and Code-2-Flash GA on GitHub Copilot, Flash in limited-access preview in Foundry (Nov 2026). Microsoft notes MAI Code 2 is 'not tuned for long-horizon agentic work'.",
+      "current_status": "Shipped; competitive standing unverified",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "No independent leaderboard placement for MAI-Thinking-1 or MAI-Code-2 found in this run",
+      "customer_consequence": "Price-performance claims against named competitor models need customer evaluation",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Building a hill-climbing machine: launching seven new MAI models (Microsoft Source Asia)",
+          "url": "https://news.microsoft.com/source/asia/features/building-a-hillclimbing-machine-launching-seven-new-mai-models/",
+          "date": "2026-06-02"
+        },
+        {
+          "title": "At Build 2026, Mustafa Suleyman finally revealed Microsoft's AI moves (Digit)",
+          "url": "https://www.digit.in/features/general/at-build-2026-mustafa-suleyman-finally-revealed-microsofts-ai-moves.html",
+          "date": "2026-06"
+        },
+        {
+          "title": "Microsoft Ignite 2026: seven new world-class models at scalable price-performance (Microsoft AI)",
+          "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "What's new in Microsoft Foundry at Ignite 2026",
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-012",
+      "company": "Microsoft",
+      "theme": "first-party models: image and voice",
+      "promise": "MAI image models launched with top-tier Arena placements: MAI-Image-1 top 10 (Oct 2025); MAI-Image-2.5 'No. 3' (May 2026); MAI-Image-2.6 'No. 2 on Arena' (Aug 2026)",
+      "promise_date": "2026-08-01",
+      "promise_source": {
+        "title": "MAI-Image-2.6 launches at No. 2 on Arena ahead of Google, Meta and xAI (Microsoft AI)",
+        "url": "https://microsoft.ai/news/mai-image-2-6-launches-at-no-2-on-arena-ahead-of-google-meta-and-xai",
+        "date": "2026-08"
+      },
+      "promised_outcome": "Competitive image and voice models in Copilot and Foundry",
+      "timeline": "at launch",
+      "what_shipped": "Arena confirms high placements at launch. By 2026-11-16 MAI-Image-2.6 was #7 (score 1,331±5) as newer models arrived. MAI-Voice-1 is used in Copilot Daily and Podcasts. MAI-Image-2.7 is in Foundry preview (~$35 per 1,000 images).",
+      "current_status": "Available in Copilot and Foundry",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "Launch ranks decay within months, as for all vendors",
+      "customer_consequence": "A credible first-party image and voice option alongside OpenAI models",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "MAI-Image-2.6 launches at No. 2 on Arena ahead of Google, Meta and xAI (Microsoft AI)",
+          "url": "https://microsoft.ai/news/mai-image-2-6-launches-at-no-2-on-arena-ahead-of-google-meta-and-xai",
+          "date": "2026-08"
+        },
+        {
+          "title": "Arena text-to-image leaderboard: mai-image-2.6 model page",
+          "url": "https://arena.ai/leaderboard/image/text-to-image/models/mai-image-2.6-nchk",
+          "date": "accessed 2026-12-05 (ranking update 2026-11-16)"
+        },
+        {
+          "title": "Arena text-to-image leaderboard: mai-image-1 model page",
+          "url": "https://arena.ai/leaderboard/image/text-to-image/models/mai-image-1-if7e",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Microsoft takes on AI rivals with three new foundational models (TechCrunch)",
+          "url": "https://techcrunch.com/2026/04/02/microsoft-takes-on-ai-rivals-with-three-new-foundational-models/",
+          "date": "2026-04-02"
+        },
+        {
+          "title": "What's new in Microsoft Foundry at Ignite 2026",
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-013",
+      "company": "Microsoft",
+      "theme": "small language models: Phi",
+      "promise": "Phi-3 (2024-04-23): small language models that outperform models of the same size and larger on key benchmarks, available openly. Phi-4 (2024-12-12): SLM 'specializing in complex reasoning', strong in maths.",
+      "promise_date": "2024-04-23",
+      "promise_source": {
+        "title": "Tiny but mighty: The Phi-3 small language models with big potential",
+        "url": "https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/",
+        "date": "2024-04-23"
+      },
+      "promised_outcome": "Open, capable SLMs for on-device and low-cost use",
+      "timeline": "at announcement",
+      "what_shipped": "Phi-3, 3.5, 4, 4-mini and 4-reasoning shipped with open weights (MIT licence) on Azure and Hugging Face. Phi Silica is built into Copilot+ PCs as a Limited Access Feature. At Ignite 2026 Microsoft's own router model Microsoft-Decision-1.1 was built on Google's Gemma 4 26B A4B, not on Phi (FACT).",
+      "current_status": "Available. Benchmark claims are MSFT-CLAIM.",
+      "adoption_evidence": "no public evidence found (download totals not verified in this run)",
+      "remaining_gap": "Independent real-world comparisons were not collected. Microsoft chose a non-Phi base for a 2026 first-party SLM product.",
+      "customer_consequence": "Phi remains a usable open option, but its role as Microsoft's default SLM looks weaker",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Tiny but mighty: The Phi-3 small language models with big potential",
+          "url": "https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/",
+          "date": "2024-04-23"
+        },
+        {
+          "title": "Introducing Phi-4: Microsoft's newest small language model specializing in complex reasoning",
+          "url": "https://techcommunity.microsoft.com/blog/aiplatformblog/introducing-phi-4-microsoft%E2%80%99s-newest-small-language-model-specializing-in-comple/4357090",
+          "date": "2024-12-12"
+        },
+        {
+          "title": "Get started with Phi Silica in the Windows App SDK (Microsoft Learn)",
+          "url": "https://learn.microsoft.com/en-us/windows/ai/apis/phi-silica",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Microsoft-Decision-1.1 generally available (Microsoft Office of the CTO)",
+          "url": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-014",
+      "company": "Microsoft",
+      "theme": "Microsoft 365 Copilot GA and price",
+      "promise": "Microsoft 365 Copilot at $30 per user per month (2023-07-18), 'generally available for enterprise customers on November 1, 2023' (2023-09-21)",
+      "promise_date": "2023-09-21",
+      "promise_source": {
+        "title": "Announcing Microsoft Copilot, your everyday AI companion",
+        "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "date": "2023-09-21"
+      },
+      "promised_outcome": "GA on 1 Nov 2023 at $30/user/month",
+      "timeline": "2023-11-01",
+      "what_shipped": "GA on 2023-11-01 (300-seat minimum, removed on 2024-01-15 when SMB availability began). The $30 enterprise list price held. Additions: Copilot Business SKU for SMB; Microsoft 365 E7 at $99, bundling Copilot, E5, Entra and Agent 365 (on sale 2026-05-01); usage-based billing on by default for new Copilot Business CSP licences from 2026-12-01 (default cap 4,000 Copilot Credits per user per month).",
+      "current_status": "GA. The model is moving from per-seat to seat plus consumption ('expanding from per-seat subscriptions to include consumption', Nadella, 2026-10-28).",
+      "adoption_evidence": "see PD-MSFT-015",
+      "remaining_gap": "none for the dated promise",
+      "customer_consequence": "Delivered on the day stated. Total cost is becoming less predictable as consumption meters spread.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Furthering our AI ambitions: announcing Bing Chat Enterprise and Microsoft 365 Copilot pricing",
+          "url": "https://blogs.microsoft.com/blog/2023/07/18/furthering-our-ai-ambitions-announcing-bing-chat-enterprise-and-microsoft-365-copilot-pricing/",
+          "date": "2023-07-18"
+        },
+        {
+          "title": "Announcing Microsoft Copilot, your everyday AI companion",
+          "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+          "date": "2023-09-21"
+        },
+        {
+          "title": "Bringing the full power of Copilot to more people and businesses",
+          "url": "https://blogs.microsoft.com/blog/2024/01/15/bringing-the-full-power-of-copilot-to-more-people-and-businesses/",
+          "date": "2024-01-15"
+        },
+        {
+          "title": "Microsoft Q1: Copilot usage jumps, seat count goes missing (UC Today)",
+          "url": "https://uctoday.com/microsoft-q1-copilot-usage-jumps-seat-count-goes-missing",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Microsoft 365 E7 and Agent 365 are now generally available",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+          "date": "2026-05-01"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-015",
+      "company": "Microsoft",
+      "theme": "Microsoft 365 Copilot seat adoption",
+      "promise": "Copilot adoption faster 'than any other new Microsoft 365 suite' (Nadella, FY25 Q1 call)",
+      "promise_date": "2024-10-30",
+      "promise_source": {
+        "title": "Microsoft FY25 Q1 earnings call (investor relations event page)",
+        "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q1",
+        "date": "2024-10-30"
+      },
+      "promised_outcome": "Rapid paid-seat adoption",
+      "timeline": "none stated",
+      "what_shipped": "First paid-seat disclosure was 15M (2026-01-28), then >20M (Apr 2026) and >30M (Jul 2026). On the FY27 Q1 call (2026-10-28) no seat count was given; Hood: 'We did not disclose ... an update on the Copilot number this quarter.' Usage metrics were given instead: daily users up nearly 50% QoQ and >5x YoY; customers with >50,000 seats up >8x YoY.",
+      "current_status": "Seat disclosure discontinued after three quarters",
+      "adoption_evidence": "FACT: >30M paid seats (Jul 2026). ESTIMATE (L): under ~8% of a Microsoft 365 commercial base of 400M+ paid seats. The base is an assumption from earlier Microsoft disclosures, not re-verified here.",
+      "remaining_gap": "The comparative 'fastest' claim cannot be tested, because Microsoft never published comparable curves for earlier suites",
+      "customer_consequence": "Buyers cannot benchmark peer penetration; the disclosure switched from seats to engagement",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Microsoft FY25 Q1 earnings call (investor relations event page)",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q1",
+          "date": "2024-10-30"
+        },
+        {
+          "title": "Microsoft FY26 Q2 press release and webcast",
+          "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast",
+          "date": "2026-01-28"
+        },
+        {
+          "title": "Microsoft Q1: Copilot usage jumps, seat count goes missing (UC Today)",
+          "url": "https://uctoday.com/microsoft-q1-copilot-usage-jumps-seat-count-goes-missing",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Microsoft Q1 FY 2027: Copilot consumption expands the AI business (Futurum)",
+          "url": "https://futurumgroup.com/insights/microsoft-q1-fy-2027-copilot-consumption-expands-the-ai-business/",
+          "date": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-016",
+      "company": "Microsoft",
+      "theme": "enterprise adoption claims (Fortune 500)",
+      "promise": "'60% of the Fortune 500' have adopted Copilots (FY24 Q3, Apr 2024). 'Nearly 70% of the Fortune 500 now use Microsoft 365 Copilot' (Oct 2024). '90% of the Fortune 500' have used Copilot Studio (FY25 Q3, Apr 2025). 'Nearly 80% of the Fortune 500 companies use Cowork' (Ignite 2026).",
+      "promise_date": "2024-10-30",
+      "promise_source": {
+        "title": "Microsoft FY25 Q1 earnings call (investor relations event page)",
+        "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q1",
+        "date": "2024-10-30"
+      },
+      "promised_outcome": "Near-universal large-enterprise adoption",
+      "timeline": "n/a (adoption claims)",
+      "what_shipped": "The metric changes each time (Copilots, then Microsoft 365 Copilot, then Copilot Studio, then Cowork), and 'use' is never defined; it may mean a single paid licence or a pilot. INDEPENDENT public-sector evidence: UK GDS trial (20,000 staff, Sep–Dec 2024) self-reported 26 min/day saved; DBT evaluation (1,000 licences) found no discernible productivity gain (Sep 2025); DWP (Jan 2026) and HMRC (Jul 2026) evaluations reported positive satisfaction.",
+      "current_status": "Claims continue (Ignite 2026)",
+      "adoption_evidence": "Breadth claims are MSFT-CLAIM. The only depth figure is paid seats (PD-MSFT-015).",
+      "remaining_gap": "No seat depth per Fortune 500 company. Independent measured-productivity evidence is mixed.",
+      "customer_consequence": "Logo-penetration statistics should not be read as deployment depth or ROI",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Looking back on FY24: from Copilots empowering human achievement to leading AI Transformation",
+          "url": "https://blogs.microsoft.com/blog/2024/07/29/looking-back-on-fy24-from-copilots-empowering-human-achievement-to-leading-ai-transformation/",
+          "date": "2024-07-29"
+        },
+        {
+          "title": "Microsoft FY25 Q1 earnings call (investor relations event page)",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q1",
+          "date": "2024-10-30"
+        },
+        {
+          "title": "Microsoft FY25 Q3 earnings call (investor relations event page)",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q3",
+          "date": "2025-04-30"
+        },
+        {
+          "title": "Copilot at Microsoft Ignite: expanding what's possible with intelligence built for work (Jared Spataro)",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Microsoft 365 Copilot Experiment: Cross-Government Findings Report (GOV.UK)",
+          "url": "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report",
+          "date": "2025-06-02"
+        },
+        {
+          "title": "UK government trial of M365 Copilot finds no clear productivity boost (The Register)",
+          "url": "https://www.theregister.com/2025/09/04/m365_copilot_uk_government",
+          "date": "2025-09-04"
+        },
+        {
+          "title": "An evaluation of DWP's Microsoft 365 Copilot trial (GOV.UK)",
+          "url": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial",
+          "date": "2026-01"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-017",
+      "company": "Microsoft",
+      "theme": "Copilot Chat (free tier + pay-as-you-go agents)",
+      "promise": "'Copilot for all': Microsoft 365 Copilot Chat free for Entra ID users, with pay-as-you-go agents, in the renamed Microsoft 365 Copilot app",
+      "promise_date": "2025-01-15",
+      "promise_source": {
+        "title": "Copilot for all: Introducing Microsoft 365 Copilot Chat",
+        "url": "https://blogs.microsoft.com/blog/2025/01/15/copilot-for-all-introducing-microsoft-365-copilot-chat/",
+        "date": "2025-01-15"
+      },
+      "promised_outcome": "Secure chat for every commercial user; metered agents",
+      "timeline": "at announcement",
+      "what_shipped": "Launched as described. It has since evolved into Copilot 'Home' (Chat plus Cowork, GA at Ignite 2026) with consumption billing via Copilot Credits.",
+      "current_status": "GA (evolved)",
+      "adoption_evidence": "no public evidence found separating Chat users from paid seats",
+      "remaining_gap": "none for the promise",
+      "customer_consequence": "A low-friction entry point, but metered agent usage adds a variable cost line",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Copilot for all: Introducing Microsoft 365 Copilot Chat",
+          "url": "https://blogs.microsoft.com/blog/2025/01/15/copilot-for-all-introducing-microsoft-365-copilot-chat/",
+          "date": "2025-01-15"
+        },
+        {
+          "title": "Copilot at Microsoft Ignite: expanding what's possible with intelligence built for work (Jared Spataro)",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-018",
+      "company": "Microsoft",
+      "theme": "'Copilot for every person' vision",
+      "promise": "Ignite 2023 keynote framing: a Copilot for every person and every role in every organisation (paraphrase of Nadella), reprised as 'Copilot for all' (Jan 2025)",
+      "promise_date": "2023-11-15",
+      "promise_source": {
+        "title": "Microsoft Ignite 2023: AI transformation and the technology driving change (Frank X. Shaw)",
+        "url": "https://blogs.microsoft.com/blog/2023/11/15/microsoft-ignite-2023-ai-transformation-and-the-technology-driving-change/",
+        "date": "2023-11-15"
+      },
+      "promised_outcome": "Universal Copilot use",
+      "timeline": "none stated",
+      "what_shipped": "Copilot is available across Windows, Edge, Microsoft 365 and mobile. Paid Microsoft 365 Copilot reached >30M seats by Jul 2026. Consumer Copilot holds ~1–2% of AI web traffic (Similarweb, early 2026).",
+      "current_status": "Vision statement",
+      "adoption_evidence": "see PD-MSFT-015 and PD-MSFT-021",
+      "remaining_gap": "n/a (no measurable commitment)",
+      "customer_consequence": "n/a",
+      "verdict": "ASPIRATIONAL-NOT-COMMITMENT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Microsoft Ignite 2023: AI transformation and the technology driving change (Frank X. Shaw)",
+          "url": "https://blogs.microsoft.com/blog/2023/11/15/microsoft-ignite-2023-ai-transformation-and-the-technology-driving-change/",
+          "date": "2023-11-15"
+        },
+        {
+          "title": "Copilot for all: Introducing Microsoft 365 Copilot Chat",
+          "url": "https://blogs.microsoft.com/blog/2025/01/15/copilot-for-all-introducing-microsoft-365-copilot-chat/",
+          "date": "2025-01-15"
+        },
+        {
+          "title": "Microsoft Q1: Copilot usage jumps, seat count goes missing (UC Today)",
+          "url": "https://uctoday.com/microsoft-q1-copilot-usage-jumps-seat-count-goes-missing",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Is Microsoft losing the AI race? Copilot web is still stuck at 1% market share (Windows Latest, Similarweb data)",
+          "url": "https://www.windowslatest.com/2026/01/09/is-microsoft-losing-the-ai-race-copilot-web-is-still-stuck-at-1-market-share-we-dont-know-how-popular-it-is-on-windows-11",
+          "date": "2026-01-09"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-019",
+      "company": "Microsoft",
+      "theme": "consumer subscription: Copilot Pro",
+      "promise": "Copilot Pro at $20/month: priority access to the latest models and Copilot in Word, Excel, PowerPoint and Outlook for Microsoft 365 Personal/Family subscribers",
+      "promise_date": "2024-01-15",
+      "promise_source": {
+        "title": "Bringing the full power of Copilot to more people and businesses",
+        "url": "https://blogs.microsoft.com/blog/2024/01/15/bringing-the-full-power-of-copilot-to-more-people-and-businesses/",
+        "date": "2024-01-15"
+      },
+      "promised_outcome": "Premium consumer Copilot tier",
+      "timeline": "at announcement",
+      "what_shipped": "Launched in Jan 2024. Copilot features were bundled into Microsoft 365 Personal and Family (Jan 2025). Microsoft 365 Premium ($19.99/month) replaced Copilot Pro on 2025-10-01, and existing Copilot Pro support ends 2026-08-01 per Microsoft Support.",
+      "current_status": "Discontinued; repositioned as Microsoft 365 Premium",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "n/a",
+      "customer_consequence": "Subscribers had to migrate within ~21 months of launch",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Bringing the full power of Copilot to more people and businesses",
+          "url": "https://blogs.microsoft.com/blog/2024/01/15/bringing-the-full-power-of-copilot-to-more-people-and-businesses/",
+          "date": "2024-01-15"
+        },
+        {
+          "title": "Meet Microsoft 365 Premium: your AI and productivity powerhouse",
+          "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/10/01/meet-microsoft-365-premium-your-ai-and-productivity-powerhouse/",
+          "date": "2025-10-01"
+        },
+        {
+          "title": "Microsoft adds Microsoft 365 Premium, cuts Copilot Pro (PCWorld)",
+          "url": "https://www.pcworld.com/article/2925962/microsoft-adds-microsoft-365-premium-cuts-copilot-pro.html",
+          "date": "2025-10-01"
+        },
+        {
+          "title": "About Microsoft Copilot Pro (Microsoft Support, Japanese)",
+          "url": "https://support.microsoft.com/ja-JP/Microsoft-365-Copilot/about-microsoft-copilot-pro",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-020",
+      "company": "Microsoft",
+      "theme": "consumer bundling and price transparency",
+      "promise": "Copilot included in Microsoft 365 Personal and Family with a price increase; 'Classic' plans without Copilot available to existing subscribers",
+      "promise_date": "2025-01-16",
+      "promise_source": {
+        "title": "Copilot is now included in Microsoft 365 Personal and Family",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/01/16/copilot-is-now-included-in-microsoft-365-personal-and-family/",
+        "date": "2025-01-16"
+      },
+      "promised_outcome": "AI bundled at a higher price, with a no-AI option kept",
+      "timeline": "at announcement",
+      "what_shipped": "Bundle delivered: Australian Personal plan +45% to A$159 per year. The ACCC sued on 2025-10-27, alleging 2.7M Australians were misled because the Classic option was disclosed only in the cancellation flow. Microsoft apologised and offered refunds (Nov 2025).",
+      "current_status": "Bundle in force. No court outcome found as of 2026-12-05.",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "Litigation pending; possible penalty",
+      "customer_consequence": "Price increases tied to AI features drew regulator scrutiny over disclosure",
+      "verdict": "PARTIAL",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Copilot is now included in Microsoft 365 Personal and Family",
+          "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/01/16/copilot-is-now-included-in-microsoft-365-personal-and-family/",
+          "date": "2025-01-16"
+        },
+        {
+          "title": "Microsoft in court for allegedly misleading millions of Australians over Microsoft 365 subscriptions (ACCC)",
+          "url": "https://www.accc.gov.au/media-release/microsoft-in-court-for-allegedly-misleading-millions-of-australians-over-microsoft-365-subscriptions",
+          "date": "2025-10-27"
+        },
+        {
+          "title": "Microsoft apologizes for not explaining cheaper no-AI M365 plans (The Register)",
+          "url": "https://www.theregister.com/2025/11/06/microsoft_copilot_m365_apology/",
+          "date": "2025-11-06"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-021",
+      "company": "Microsoft",
+      "theme": "consumer assistant: Bing Chat → Copilot",
+      "promise": "Bing Chat and Bing Chat Enterprise 'will simply become Copilot' (Ignite 2023). Copilot as 'your everyday AI companion' across Windows, Edge, Bing and mobile.",
+      "promise_date": "2023-11-15",
+      "promise_source": {
+        "title": "Microsoft Ignite 2023: AI transformation and the technology driving change (Frank X. Shaw)",
+        "url": "https://blogs.microsoft.com/blog/2023/11/15/microsoft-ignite-2023-ai-transformation-and-the-technology-driving-change/",
+        "date": "2023-11-15"
+      },
+      "promised_outcome": "Mass-market consumer AI assistant",
+      "timeline": "at announcement",
+      "what_shipped": "Copilot apps on all platforms; voice and Vision features. Microsoft has claimed 100M+ and later 150M monthly active users across the Copilot family (MSFT-CLAIM, 2025; not re-verified). INDEPENDENT (Similarweb, via Windows Latest): ~1.1% of AI web traffic in Jan 2026 vs ChatGPT 64.5% and Gemini ~21%. It rose to ~2% in Mar 2026, partly because Similarweb began counting the m365 Copilot Chat domain. StatCounter referral share was 3.76% (Apr 2026).",
+      "current_status": "Available. Small share of independent web-traffic measures.",
+      "adoption_evidence": "Positive evidence of a limited share in web traffic. In-Windows and Edge sidebar usage is poorly captured by these trackers.",
+      "remaining_gap": "Distribution through Windows and Edge has not turned into web-measured share",
+      "customer_consequence": "Consumer engagement data gives Copilot less feedback signal than leading rivals have (HYPOTHESIS)",
+      "verdict": "DELIVERED-LIMITED-ADOPTION",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Microsoft Ignite 2023: AI transformation and the technology driving change (Frank X. Shaw)",
+          "url": "https://blogs.microsoft.com/blog/2023/11/15/microsoft-ignite-2023-ai-transformation-and-the-technology-driving-change/",
+          "date": "2023-11-15"
+        },
+        {
+          "title": "Announcing Microsoft Copilot, your everyday AI companion",
+          "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+          "date": "2023-09-21"
+        },
+        {
+          "title": "Is Microsoft losing the AI race? Copilot web is still stuck at 1% market share (Windows Latest, Similarweb data)",
+          "url": "https://www.windowslatest.com/2026/01/09/is-microsoft-losing-the-ai-race-copilot-web-is-still-stuck-at-1-market-share-we-dont-know-how-popular-it-is-on-windows-11",
+          "date": "2026-01-09"
+        },
+        {
+          "title": "ChatGPT reigns sovereign in the AI chatbot market share as Microsoft Copilot catches up on Perplexity (TechRadar)",
+          "url": "https://www.techradar.com/pro/chatgpt-reigns-sovereign-in-the-ai-chatbot-market-share-as-microsoft-copilot-catches-up-on-perplexity",
+          "date": "2026"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-022",
+      "company": "Microsoft",
+      "theme": "agents: Copilot Studio autonomous agents",
+      "promise": "Ability to create autonomous agents in Copilot Studio 'in public preview next month'; ten autonomous agents in Dynamics 365",
+      "promise_date": "2024-10-21",
+      "promise_source": {
+        "title": "New autonomous agents scale your team like never before",
+        "url": "https://blogs.microsoft.com/blog/2024/10/21/new-autonomous-agents-scale-your-team-like-never-before/",
+        "date": "2024-10-21"
+      },
+      "promised_outcome": "Event-triggered agents built by customers",
+      "timeline": "preview Nov 2024",
+      "what_shipped": "Public preview at Ignite 2024. GA in March 2025 ('Autonomous agents: now generally available'). Computer-using agents and agent-to-agent communication GA in May 2026.",
+      "current_status": "GA",
+      "adoption_evidence": "'230,000 organizations, including 90% of the Fortune 500' have used Copilot Studio (MSFT-CLAIM, Apr 2025); no production-depth data",
+      "remaining_gap": "Dynamics 365 autonomous-agent GA status not individually verified in this run",
+      "customer_consequence": "Preview to GA in ~4–5 months",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "New autonomous agents scale your team like never before",
+          "url": "https://blogs.microsoft.com/blog/2024/10/21/new-autonomous-agents-scale-your-team-like-never-before/",
+          "date": "2024-10-21"
+        },
+        {
+          "title": "What's new in Copilot Studio: March 2025",
+          "url": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/whats-new-in-copilot-studio-march-2025/",
+          "date": "2025-03"
+        },
+        {
+          "title": "Microsoft FY25 Q3 earnings call (investor relations event page)",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2025/earnings-fy-2025-q3",
+          "date": "2025-04-30"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-023",
+      "company": "Microsoft",
+      "theme": "agents: Azure AI Agent Service → Foundry Agent Service",
+      "promise": "Ignite 2024: Azure AI Agent Service (preview) for building, deploying and scaling enterprise agents",
+      "promise_date": "2024-11-19",
+      "promise_source": {
+        "title": "Microsoft Ignite 2024 Book of News",
+        "url": "https://news.microsoft.com/ignite-2024-book-of-news/",
+        "date": "2024-11-19"
+      },
+      "promised_outcome": "Managed agent runtime GA",
+      "timeline": "none stated at Ignite 2024",
+      "what_shipped": "GA at Build 2025 (May 2025). A next-generation Foundry Agent Service built on the OpenAI Responses API went GA on 2026-03-16, with private networking, MCP authentication options and hosted agents. External agent registration and hosted agents were GA by Ignite 2026.",
+      "current_status": "GA (second generation)",
+      "adoption_evidence": "no public evidence found (no independent production counts)",
+      "remaining_gap": "The v1 (classic) to v2 transition imposes migration work",
+      "customer_consequence": "Delivered in ~6 months, then re-platformed within a year",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Microsoft Ignite 2024 Book of News",
+          "url": "https://news.microsoft.com/ignite-2024-book-of-news/",
+          "date": "2024-11-19"
+        },
+        {
+          "title": "Microsoft Build 2025 Book of News",
+          "url": "https://news.microsoft.com/build-2025-book-of-news/",
+          "date": "2025-05-19"
+        },
+        {
+          "title": "Foundry Agent Service is generally available (Microsoft Foundry Blog)",
+          "url": "https://devblogs.microsoft.com/foundry/foundry-agent-service-ga/",
+          "date": "2026-03-16"
+        },
+        {
+          "title": "What's new in Microsoft Foundry at Ignite 2026",
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-024",
+      "company": "Microsoft",
+      "theme": "agent interoperability: A2A and MCP",
+      "promise": "Support Google's A2A protocol in Azure AI Foundry and Copilot Studio (2025-05-07). MCP support across Windows, Foundry, Copilot Studio and GitHub (Build 2025).",
+      "promise_date": "2025-05-07",
+      "promise_source": {
+        "title": "Empowering multi-agent apps with the open Agent2Agent (A2A) protocol",
+        "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/05/07/empowering-multi-agent-apps-with-the-open-agent2agent-a2a-protocol/",
+        "date": "2025-05-07"
+      },
+      "promised_outcome": "Open, interoperable agents",
+      "timeline": "none stated",
+      "what_shipped": "Foundry: A2A tool and inbound A2A endpoints on protocol v1.0 are GA (v0.3 remains in preview); MCP authentication (key, Entra Agent ID, managed identity, OAuth passthrough) GA with Agent Service (Mar 2026). Copilot Studio: agent-to-agent GA (May 2026). Microsoft MCP Server for Enterprise GA (Ignite 2026).",
+      "current_status": "GA in the main agent surfaces",
+      "adoption_evidence": "no public evidence found of production A2A traffic",
+      "remaining_gap": "MCP on Windows (agentic OS) status not verified in this run",
+      "customer_consequence": "Microsoft adopted a rival's standard and shipped it to GA within ~12 months",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Empowering multi-agent apps with the open Agent2Agent (A2A) protocol",
+          "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/2025/05/07/empowering-multi-agent-apps-with-the-open-agent2agent-a2a-protocol/",
+          "date": "2025-05-07"
+        },
+        {
+          "title": "Microsoft Build 2025 Book of News",
+          "url": "https://news.microsoft.com/build-2025-book-of-news/",
+          "date": "2025-05-19"
+        },
+        {
+          "title": "A2A endpoints and A2A tool in Microsoft Foundry agents (Foundry Blog)",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/a2a-endpoints-and-a2a-tool-in-microsoft-foundry-agents/4557115",
+          "date": "2026"
+        },
+        {
+          "title": "Foundry Agent Service is generally available (Microsoft Foundry Blog)",
+          "url": "https://devblogs.microsoft.com/foundry/foundry-agent-service-ga/",
+          "date": "2026-03-16"
+        },
+        {
+          "title": "Microsoft Ignite 2026 Book of News",
+          "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-025",
+      "company": "Microsoft",
+      "theme": "agent governance: Agent 365",
+      "promise": "Ignite 2025: Agent 365 as the control plane to observe, manage and secure agents, including third-party agents ('available now ... with the Frontier program')",
+      "promise_date": "2025-11-18",
+      "promise_source": {
+        "title": "Microsoft Ignite 2025 Book of News",
+        "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+        "date": "2025-11-18"
+      },
+      "promised_outcome": "Enterprise-wide agent registry, access control and security",
+      "timeline": "Frontier (early access) at announcement",
+      "what_shipped": "GA on 2026-05-01 at $15 per user per month, also included in Microsoft 365 E7 ($99). Gartner First Take (Mar 2026): not yet a complete agent governance solution; advised buyers to hold off until features mature. At Ignite 2026 several governance features were still preview or Frontier: shadow and local agent governance, MCP server governance, Dynamic Agent Risk, action centre (private preview Dec).",
+      "current_status": "GA core, with significant scope still in preview",
+      "adoption_evidence": "E7 'has already reached millions of paid seats' (MSFT-CLAIM, Oct 2026); Agent 365-specific counts not disclosed",
+      "remaining_gap": "Cross-vendor and local-agent governance is not yet GA",
+      "customer_consequence": "Per-user pricing for governance of agents; buyers pay before full scope is GA",
+      "verdict": "PARTIAL",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Microsoft Ignite 2025 Book of News",
+          "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+          "date": "2025-11-18"
+        },
+        {
+          "title": "Agent 365 will be generally available on May 1, 2026 (Microsoft Tech Community)",
+          "url": "https://techcommunity.microsoft.com/discussions/agent-365-discussions/agent-365-will-be-generally-available-on-may-1-2026/4500380",
+          "date": "2026-03"
+        },
+        {
+          "title": "Microsoft 365 E7 and Agent 365 are now generally available",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+          "date": "2026-05-01"
+        },
+        {
+          "title": "Gartner First Take on Microsoft Agent 365 (Gartner, abstract)",
+          "url": "https://www.gartner.com/en/documents/7567237",
+          "date": "2026-03"
+        },
+        {
+          "title": "Microsoft Ignite 2026 Book of News",
+          "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-026",
+      "company": "Microsoft",
+      "theme": "model choice: Models-as-a-Service and catalog",
+      "promise": "Ignite 2023: Models as a Service, pay-as-you-go API access to third-party models (Llama 2, Mistral and others) in the Azure AI model catalog",
+      "promise_date": "2023-11-15",
+      "promise_source": {
+        "title": "Microsoft Ignite 2023 Book of News",
+        "url": "https://news.microsoft.com/ignite-2023-book-of-news/",
+        "date": "2023-11-15"
+      },
+      "promised_outcome": "Multi-vendor model choice without managing infrastructure",
+      "timeline": "none stated",
+      "what_shipped": "Serverless APIs (later 'standard deployments') across Meta, Mistral, Cohere, xAI, DeepSeek and others. Catalog of more than 11,000 models (MSFT-CLAIM, Apr 2026). Ignite 2026: model router across the top 50 models; 45 models from 7 providers sold directly by Azure; Chat, Responses and Messages APIs.",
+      "current_status": "GA",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "Feature parity (fine-tuning, regions, SLAs) varies by model and provider",
+      "customer_consequence": "Model choice is real, but regions, quotas and terms differ per model",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Microsoft Ignite 2023 Book of News",
+          "url": "https://news.microsoft.com/ignite-2023-book-of-news/",
+          "date": "2023-11-15"
+        },
+        {
+          "title": "One year on: Progress on our European digital commitments",
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/04/29/one-year-on-progress-on-our-european-digital-commitments/",
+          "date": "2026-04-29"
+        },
+        {
+          "title": "What's new in Microsoft Foundry at Ignite 2026",
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-027",
+      "company": "Microsoft",
+      "theme": "model choice: Anthropic Claude",
+      "promise": "Claude models in Microsoft 365 Copilot (Researcher, Copilot Studio) (2025-09-24). Claude in Foundry, with Anthropic committing to buy $30B of Azure compute (2025-11-18).",
+      "promise_date": "2025-09-24",
+      "promise_source": {
+        "title": "Expanding model choice in Microsoft 365 Copilot",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/09/24/expanding-model-choice-in-microsoft-365-copilot/",
+        "date": "2025-09-24"
+      },
+      "promised_outcome": "Non-OpenAI frontier models inside Microsoft's flagship AI products",
+      "timeline": "at announcement",
+      "what_shipped": "Delivered. At launch, Anthropic models in Microsoft 365 Copilot were hosted outside Microsoft-managed environments under Anthropic's terms (per the Sep 2025 announcement). Ignite 2026: users can pick OpenAI or Anthropic models in Copilot subject to org policy; Claude available through a Messages API in Foundry.",
+      "current_status": "GA",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "Data-boundary and terms differences for third-party-hosted models must be checked per tenant",
+      "customer_consequence": "Reduces single-model dependency; data residency differs by model",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Expanding model choice in Microsoft 365 Copilot",
+          "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/09/24/expanding-model-choice-in-microsoft-365-copilot/",
+          "date": "2025-09-24"
+        },
+        {
+          "title": "Microsoft, NVIDIA and Anthropic announce strategic partnerships",
+          "url": "https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/",
+          "date": "2025-11-18"
+        },
+        {
+          "title": "Copilot at Microsoft Ignite: expanding what's possible with intelligence built for work (Jared Spataro)",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "What's new in Microsoft Foundry at Ignite 2026",
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-028",
+      "company": "Microsoft",
+      "theme": "unified developer experience: AI Studio → AI Foundry → Microsoft Foundry",
+      "promise": "Ignite 2024: Azure AI Foundry as one platform (portal and SDK) to design, customise and manage AI apps and agents, consolidating Azure AI Studio and Azure OpenAI tooling",
+      "promise_date": "2024-11-19",
+      "promise_source": {
+        "title": "The next wave of Azure innovation: Azure AI Foundry, intelligent data, and more",
+        "url": "https://azure.microsoft.com/en-us/blog/the-next-wave-of-azure-innovation-azure-ai-foundry-intelligent-data-and-more/",
+        "date": "2024-11-19"
+      },
+      "promised_outcome": "Single, unified AI developer platform",
+      "timeline": "none stated",
+      "what_shipped": "Azure AI Foundry portal and SDK shipped. Renamed Microsoft Foundry at Ignite 2025, with a new portal experience and Agent Service v2. Ignite 2026 adds the Foundry Dev Pack (azd ai CLI, VS Code toolkit) and Managed Compute GA.",
+      "current_status": "GA under its third name in three years",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "Classic and new portal, and v1 and v2 APIs, coexist; documentation spans three names",
+      "customer_consequence": "Consolidation delivered, at the cost of repeated renames and migrations",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "The next wave of Azure innovation: Azure AI Foundry, intelligent data, and more",
+          "url": "https://azure.microsoft.com/en-us/blog/the-next-wave-of-azure-innovation-azure-ai-foundry-intelligent-data-and-more/",
+          "date": "2024-11-19"
+        },
+        {
+          "title": "Microsoft Ignite 2025 Book of News",
+          "url": "https://news.microsoft.com/ignite-2025-book-of-news/",
+          "date": "2025-11-18"
+        },
+        {
+          "title": "What's new in Microsoft Foundry at Ignite 2026",
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-029",
+      "company": "Microsoft",
+      "theme": "Windows AI platform for developers",
+      "promise": "Build 2024: Windows Copilot Runtime with the Windows Copilot Library of on-device AI APIs, backed by 40+ on-device models (incl. Phi Silica), for apps on Copilot+ PCs",
+      "promise_date": "2024-05-21",
+      "promise_source": {
+        "title": "Unlock a new era of innovation with Windows Copilot Runtime and Copilot+ PCs",
+        "url": "https://blogs.windows.com/windowsdeveloper/2024/05/21/unlock-a-new-era-of-innovation-with-windows-copilot-runtime-and-copilot-pcs/",
+        "date": "2024-05-21"
+      },
+      "promised_outcome": "A broad on-device AI API platform for Windows developers",
+      "timeline": "APIs 'coming' through 2024",
+      "what_shipped": "Phi Silica, OCR (text recognition) and imaging APIs shipped in the Windows App SDK. Phi Silica is a Limited Access Feature that needs an unlock token and is unavailable in China. Renamed Windows AI Foundry (Build 2025), then Microsoft Foundry on Windows; 'Windows Copilot Runtime' is now an 'older umbrella term'. Inference now spans CPU, GPU and NPU, and Windows AI APIs on non-Copilot+ PCs are in preview.",
+      "current_status": "Partially available; repositioned away from NPU exclusivity",
+      "adoption_evidence": "Commentary reports 'few applications taking advantage of the NPU' (INDEPENDENT, PCWorld 2026-01-15); no usage data",
+      "remaining_gap": "Gated access to the flagship local LLM API; scope narrower than '40+ models' framing",
+      "customer_consequence": "ISVs had to track three platform names and gated APIs",
+      "verdict": "PARTIAL",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Unlock a new era of innovation with Windows Copilot Runtime and Copilot+ PCs",
+          "url": "https://blogs.windows.com/windowsdeveloper/2024/05/21/unlock-a-new-era-of-innovation-with-windows-copilot-runtime-and-copilot-pcs/",
+          "date": "2024-05-21"
+        },
+        {
+          "title": "Get started with Phi Silica in the Windows App SDK (Microsoft Learn)",
+          "url": "https://learn.microsoft.com/en-us/windows/ai/apis/phi-silica",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Windows AI comparison: naming history (Microsoft Learn)",
+          "url": "https://learn.microsoft.com/windows/ai/windows-ai-comparison",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Copilot+ laptops arrived in force at CES 2026 just as Windows left NPUs behind (PCWorld)",
+          "url": "https://www.pcworld.com/article/3028591/copilot-laptops-arrived-in-force-at-ces-2026-just-as-windows-left-npus-behind.html",
+          "date": "2026-01-15"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-030",
+      "company": "Microsoft",
+      "theme": "Windows AI: Recall",
+      "promise": "Recall, the flagship Copilot+ PC feature, shipping with Copilot+ PCs from 2024-06-18",
+      "promise_date": "2024-05-20",
+      "promise_source": {
+        "title": "Introducing Copilot+ PCs",
+        "url": "https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "date": "2024-05-20"
+      },
+      "promised_outcome": "Searchable on-device activity history at launch",
+      "timeline": "2024-06-18",
+      "what_shipped": "Pulled to Windows Insider preview on 2024-06-13 after security criticism, and redesigned (opt-in, VBS enclave, Windows Hello). GA 2025-04-25 outside the EEA. EEA rollout followed in mid-2025 (Release Preview in July; broad availability targeted for the August 2025 update) with an EEA-only export feature.",
+      "current_status": "GA (opt-in)",
+      "adoption_evidence": "no public evidence found of Recall usage",
+      "remaining_gap": "none for availability; trust deficit remains (Engadget author 'hasn't been especially useful')",
+      "customer_consequence": "~10-month slip (EEA ~14 months). Enterprises largely kept it disabled pending review (HYPOTHESIS).",
+      "verdict": "DELAYED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Introducing Copilot+ PCs",
+          "url": "https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+          "date": "2024-05-20"
+        },
+        {
+          "title": "Update on the Recall preview feature for Copilot+ PCs (Windows Experience Blog, updated 2024-06-13)",
+          "url": "https://blogs.windows.com/windowsexperience/2024/06/07/update-on-the-recall-preview-feature-for-copilot-pcs/",
+          "date": "2024-06-07"
+        },
+        {
+          "title": "Windows Recall general availability (Windows Central)",
+          "url": "https://www.windowscentral.com/software-apps/windows-11/windows-recall-general-availability-2025-copilot",
+          "date": "2025-04-25"
+        },
+        {
+          "title": "Microsoft adds export option to Windows Recall in Europe (The Register)",
+          "url": "https://www.theregister.com/2025/06/16/microsoft_snapshot_export_recall/",
+          "date": "2025-06-16"
+        },
+        {
+          "title": "Microsoft brings Recall feature to Europe (TechCentral.ie)",
+          "url": "https://www.techcentral.ie/microsoft-brings-recall-feature-to-europe/",
+          "date": "2025-07-30"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-031",
+      "company": "Microsoft",
+      "theme": "Windows AI: Copilot+ PC category and NPU ecosystem",
+      "promise": "Copilot+ PCs as 'the fastest, most intelligent Windows PCs ever built', a new category requiring 40+ TOPS NPUs, with exclusive on-device AI experiences",
+      "promise_date": "2024-05-20",
+      "promise_source": {
+        "title": "Introducing Copilot+ PCs",
+        "url": "https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+        "date": "2024-05-20"
+      },
+      "promised_outcome": "Mainstream NPU-centric Windows PC category",
+      "timeline": "from June 2024",
+      "what_shipped": "Devices shipped from Qualcomm, then Intel and AMD. IDC: 2.3% of Windows PCs sold in Q1 2025 (1.9% of the total market). Microsoft claimed 15% of premium PCs in the 2024 holiday season (MSFT-CLAIM). By late 2025 Microsoft had stopped promoting Copilot+ and pivoted to 'make every Windows 11 computer an AI PC'. New voice and Vision features are cloud-powered, and Windows AI Foundry targets CPU, GPU and NPU.",
+      "current_status": "Category exists; strategic emphasis reduced",
+      "adoption_evidence": "Positive evidence of limited adoption (IDC 2.3% of Windows PCs, Q1 2025)",
+      "remaining_gap": "Few NPU-exclusive experiences; ISV NPU usage thin",
+      "customer_consequence": "Buyers who paid for 40+ TOPS NPUs got few exclusive workloads",
+      "verdict": "DELIVERED-LIMITED-ADOPTION",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing Copilot+ PCs",
+          "url": "https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/",
+          "date": "2024-05-20"
+        },
+        {
+          "title": "Microsoft's Copilot+ AI PC plan fizzled, but it still served a purpose (Engadget)",
+          "url": "https://www.engadget.com/computing/laptops/microsofts-copilot-ai-pc-plan-fizzled-but-it-still-served-a-purpose-130000239.html",
+          "date": "2025-12-05"
+        },
+        {
+          "title": "Copilot+ laptops arrived in force at CES 2026 just as Windows left NPUs behind (PCWorld)",
+          "url": "https://www.pcworld.com/article/3028591/copilot-laptops-arrived-in-force-at-ces-2026-just-as-windows-left-npus-behind.html",
+          "date": "2026-01-15"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-032",
+      "company": "Microsoft",
+      "theme": "Ignite 2021 platform bet: Microsoft Mesh",
+      "promise": "Ignite 2021: Microsoft Mesh, a mixed-reality platform on Azure for shared holographic experiences across devices; Mesh for Teams",
+      "promise_date": "2021-03-02",
+      "promise_source": {
+        "title": "Microsoft Mesh: a new mixed-reality platform (Microsoft Source)",
+        "url": "https://news.microsoft.com/source/features/innovation/microsoft-mesh/",
+        "date": "2021-03-02"
+      },
+      "promised_outcome": "Cross-device mixed-reality collaboration platform",
+      "timeline": "none stated",
+      "what_shipped": "Mesh apps and Teams immersive spaces shipped. The standalone Mesh platform (PC/Quest apps, website, Teams 'Immersive space (3D)') was retired on 2025-12-01. Immersive events in Teams went GA as the replacement; organisers need Teams Premium, and immersive meetings are capped at 16 people vs 330 for Mesh events.",
+      "current_status": "Retired; partly folded into Teams",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "Platform ambition abandoned",
+      "customer_consequence": "Customers' Mesh custom environments and Unity toolkit investments were stranded",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Microsoft Mesh: a new mixed-reality platform (Microsoft Source)",
+          "url": "https://news.microsoft.com/source/features/innovation/microsoft-mesh/",
+          "date": "2021-03-02"
+        },
+        {
+          "title": "Microsoft Ignite March 2021 Book of News",
+          "url": "https://news.microsoft.com/ignite-march-2021-book-of-news/",
+          "date": "2021-03-02"
+        },
+        {
+          "title": "Microsoft mops up Mesh after another metaverse misfire (The Register)",
+          "url": "https://www.theregister.com/2025/12/02/microsoft_mesh_axed/",
+          "date": "2025-12-02"
+        },
+        {
+          "title": "Microsoft retires Mesh app, launches immersive spaces for Teams (Computerworld)",
+          "url": "https://www.computerworld.com/article/4100319/microsoft-retires-mesh-app-launches-immersive-spaces-for-teams.html",
+          "date": "2025-12"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-033",
+      "company": "Microsoft",
+      "theme": "Ignite 2021 edge AI: Azure Percept",
+      "promise": "Ignite 2021: Azure Percept, an end-to-end edge AI platform (dev kit, vision and audio modules) integrated with Azure AI",
+      "promise_date": "2021-03-02",
+      "promise_source": {
+        "title": "Microsoft Ignite March 2021 Book of News",
+        "url": "https://news.microsoft.com/ignite-march-2021-book-of-news/",
+        "date": "2021-03-02"
+      },
+      "promised_outcome": "Edge AI hardware and software platform",
+      "timeline": "none stated",
+      "what_shipped": "Dev kits shipped. Azure Percept DK and Audio retired on 2023-03-30, about two years after announcement.",
+      "current_status": "Retired",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "n/a",
+      "customer_consequence": "Hardware purchasers lost updates after ~2 years",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Microsoft Ignite March 2021 Book of News",
+          "url": "https://news.microsoft.com/ignite-march-2021-book-of-news/",
+          "date": "2021-03-02"
+        },
+        {
+          "title": "Retirement of Azure Percept DK and Azure Percept Audio (Microsoft Learn)",
+          "url": "https://learn.microsoft.com/en-us/azure/azure-percept/retirement-of-azure-percept-dk-updates",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-034",
+      "company": "Microsoft",
+      "theme": "OpenAI exclusivity",
+      "promise": "'As OpenAI's exclusive cloud provider, Azure will power all OpenAI workloads across research, products and API services'",
+      "promise_date": "2023-01-23",
+      "promise_source": {
+        "title": "Microsoft and OpenAI extend partnership",
+        "url": "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+        "date": "2023-01-23"
+      },
+      "promised_outcome": "Azure-exclusive OpenAI compute and API distribution",
+      "timeline": "multi-year",
+      "what_shipped": "Jan 2025: exclusivity replaced by a right of first refusal on new capacity. Oct 2025: ROFR removed, OpenAI commits an incremental $250B to Azure, and API exclusivity on Azure is kept until AGI. 2026-04-27: 'Microsoft's license will now be non-exclusive'; OpenAI may serve all products on any cloud; products 'ship first on Azure, unless Microsoft cannot and chooses not to support the necessary capabilities'; Microsoft no longer pays a revenue share to OpenAI. OpenAI signed AWS ($38B), Google Cloud and CoreWeave deals.",
+      "current_status": "Exclusivity ended; first-ship priority remains",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "n/a",
+      "customer_consequence": "OpenAI models are no longer an Azure-only differentiator; buyers can source them elsewhere",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Microsoft and OpenAI extend partnership",
+          "url": "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+          "date": "2023-01-23"
+        },
+        {
+          "title": "Microsoft is no longer OpenAI's exclusive cloud provider (TechCrunch)",
+          "url": "https://techcrunch.com/2025/01/21/microsoft-is-no-longer-openais-exclusive-cloud-provider",
+          "date": "2025-01-21"
+        },
+        {
+          "title": "The next chapter of the Microsoft-OpenAI partnership",
+          "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
+          "date": "2025-10-28"
+        },
+        {
+          "title": "The next phase of the Microsoft-OpenAI partnership",
+          "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+          "date": "2026-04-27"
+        },
+        {
+          "title": "Microsoft and OpenAI's open relationship is now official (The Register)",
+          "url": "https://www.theregister.com/2026/04/27/microsofts_and_openai_change_relationship/",
+          "date": "2026-04-27"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-035",
+      "company": "Microsoft",
+      "theme": "OpenAI model access timing on Azure",
+      "promise": "New OpenAI flagship models available to Azure customers at OpenAI's launch (e.g. GPT-4o preview 2024-05-13; GPT-5 in Azure AI Foundry 2025-08-07); reaffirmed 2026-04-27 as 'ship first on Azure'",
+      "promise_date": "2024-05-13",
+      "promise_source": {
+        "title": "Introducing GPT-4o: OpenAI's new flagship multimodal model now in preview on Azure",
+        "url": "https://azure.microsoft.com/en-us/blog/introducing-gpt-4o-openais-new-flagship-multimodal-model-now-in-preview-on-azure/",
+        "date": "2024-05-13"
+      },
+      "promised_outcome": "Day-one parity with OpenAI's own API",
+      "timeline": "same day",
+      "what_shipped": "Same-day availability for GPT-4o (playground preview) and GPT-5 (Foundry). Early access to some flagship models required registration and was limited to a few regions; capacity constraints applied (PD-MSFT-006). Ignite 2026 lists GPT-6.x models in Foundry.",
+      "current_status": "Pattern held through 2026",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "Launch-day access is often region- and registration-gated",
+      "customer_consequence": "Model availability is at parity; quota and regional parity lags",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing GPT-4o: OpenAI's new flagship multimodal model now in preview on Azure",
+          "url": "https://azure.microsoft.com/en-us/blog/introducing-gpt-4o-openais-new-flagship-multimodal-model-now-in-preview-on-azure/",
+          "date": "2024-05-13"
+        },
+        {
+          "title": "GPT-5 in Azure AI Foundry: the future of AI apps and agents starts here",
+          "url": "https://azure.microsoft.com/en-us/blog/gpt-5-in-azure-ai-foundry-the-future-of-ai-apps-and-agents-starts-here/",
+          "date": "2025-08-07"
+        },
+        {
+          "title": "The next phase of the Microsoft-OpenAI partnership",
+          "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+          "date": "2026-04-27"
+        },
+        {
+          "title": "What's new in Microsoft Foundry at Ignite 2026",
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-036",
+      "company": "Microsoft",
+      "theme": "OpenAI restructuring commitments",
+      "promise": "Oct 2025 restructuring: OpenAI 'contracted to purchase an incremental $250B of Azure services'; Microsoft holds ~27% of OpenAI Group PBC; IP rights through 2032; AGI declaration to be verified by an expert panel",
+      "promise_date": "2025-10-28",
+      "promise_source": {
+        "title": "The next chapter of the Microsoft-OpenAI partnership",
+        "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
+        "date": "2025-10-28"
+      },
+      "promised_outcome": "Durable commercial ties and committed Azure consumption",
+      "timeline": "multi-year",
+      "what_shipped": "Commercial RPO rose to $625B (+110%) in FY26 Q2, consistent with the OpenAI contract (FACT, IR). Terms amended again on 2026-04-27: non-exclusive licence; revenue share from OpenAI continues through 2030 with a cap. The pace of drawdown of the $250B is not disclosed.",
+      "current_status": "In force as amended",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "Consumption against the $250B commitment is not reported",
+      "customer_consequence": "A large share of Azure backlog depends on one customer (concentration risk, HYPOTHESIS)",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "The next chapter of the Microsoft-OpenAI partnership",
+          "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
+          "date": "2025-10-28"
+        },
+        {
+          "title": "Microsoft FY26 Q2 press release and webcast",
+          "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast",
+          "date": "2026-01-28"
+        },
+        {
+          "title": "The next phase of the Microsoft-OpenAI partnership",
+          "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+          "date": "2026-04-27"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-037",
+      "company": "Microsoft",
+      "theme": "Azure OpenAI Service (Ignite 2021)",
+      "promise": "Ignite 2021: Azure OpenAI Service, invitation-only access to GPT-3 with enterprise security and responsible-AI controls",
+      "promise_date": "2021-11-02",
+      "promise_source": {
+        "title": "Microsoft announces new Azure OpenAI Service",
+        "url": "https://blogs.microsoft.com/ai/new-azure-openai-service/",
+        "date": "2021-11-02"
+      },
+      "promised_outcome": "Enterprise-grade OpenAI models on Azure",
+      "timeline": "none stated",
+      "what_shipped": "GA on 2023-01-16 (~14 months). ChatGPT/GPT-4 added in 2023. Absorbed into Azure AI Foundry (Nov 2024) and Microsoft Foundry (Nov 2025) as 'Azure OpenAI in Foundry Models'.",
+      "current_status": "GA (renamed and absorbed)",
+      "adoption_evidence": "'65% of the Fortune 500 use Azure OpenAI Service' (MSFT-CLAIM, FY24)",
+      "remaining_gap": "n/a",
+      "customer_consequence": "The foundational Azure AI bet delivered; the brand has since dissolved into Foundry",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Microsoft announces new Azure OpenAI Service",
+          "url": "https://blogs.microsoft.com/ai/new-azure-openai-service/",
+          "date": "2021-11-02"
+        },
+        {
+          "title": "General availability of Azure OpenAI Service expands access to large, advanced AI models with added enterprise benefits",
+          "url": "https://azure.microsoft.com/en-us/blog/general-availability-of-azure-openai-service-expands-access-to-large-advanced-ai-models-with-added-enterprise-benefits/",
+          "date": "2023-01-16"
+        },
+        {
+          "title": "Looking back on FY24: from Copilots empowering human achievement to leading AI Transformation",
+          "url": "https://blogs.microsoft.com/blog/2024/07/29/looking-back-on-fy24-from-copilots-empowering-human-achievement-to-leading-ai-transformation/",
+          "date": "2024-07-29"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-038",
+      "company": "Microsoft",
+      "theme": "Secure Future Initiative",
+      "promise": "Secure Future Initiative (2023-11-02), expanded on 2024-05-03: 'prioritizing security above all else', with senior leadership compensation tied to security progress and regular progress reports",
+      "promise_date": "2024-05-03",
+      "promise_source": {
+        "title": "Prioritizing security above all else (Satya Nadella)",
+        "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+        "date": "2024-05-03"
+      },
+      "promised_outcome": "Measurable reduction in security failures across Microsoft cloud",
+      "timeline": "ongoing; periodic reports",
+      "what_shipped": "Progress reports Sep 2024, Apr 2025, Nov 2025 and Jul 2026. The 4th report says three objectives reached target state, three are close and twelve made significant progress (MSFT-CLAIM). Incidents during the period: on-premises SharePoint 'ToolShell' mass exploitation (Jul 2025); Copilot DLP bypass bug (Jan–Feb 2026, PD-MSFT-040); global Microsoft 365 outage 12–14 Nov 2026 (latent Exchange Online gateway defect; a reliability event, not a breach).",
+      "current_status": "Ongoing; self-reported progress",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "No independent audit of SFI objectives; incidents continue",
+      "customer_consequence": "Customers must keep compensating controls; SFI progress cannot be third-party verified",
+      "verdict": "PARTIAL",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Announcing Microsoft Secure Future Initiative to advance security engineering",
+          "url": "https://blogs.microsoft.com/on-the-issues/2023/11/02/secure-future-initiative-sfi-cybersecurity-cyberattacks/",
+          "date": "2023-11-02"
+        },
+        {
+          "title": "Prioritizing security above all else (Satya Nadella)",
+          "url": "https://blogs.microsoft.com/blog/2024/05/03/prioritizing-security-above-all-else/",
+          "date": "2024-05-03"
+        },
+        {
+          "title": "Securing our future: July 2026 progress report on Microsoft's Secure Future Initiative",
+          "url": "https://microsoft.com/en-us/security/blog/2026/07/10/securing-our-future-july-2026-progress-report-on-microsofts-secure-future-initiative",
+          "date": "2026-07-10"
+        },
+        {
+          "title": "Disrupting active exploitation of on-premises SharePoint vulnerabilities (Microsoft Security Blog)",
+          "url": "https://www.microsoft.com/en-us/security/blog/2025/07/22/disrupting-active-exploitation-of-on-premises-sharepoint-vulnerabilities/",
+          "date": "2025-07-22"
+        },
+        {
+          "title": "Microsoft 365 outage: company exec lifts lid on the cascading failure (ITPro)",
+          "url": "https://www.itpro.com/software/microsoft/microsoft-365-outage-company-exec-lifts-lid-on-the-cascading-failure-that-caused-lengthy-disruption",
+          "date": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-039",
+      "company": "Microsoft",
+      "theme": "CSRB follow-through",
+      "promise": "After the CSRB report (2024-04-02) found Storm-0558 'preventable' and Microsoft's security culture 'inadequate', Microsoft accepted responsibility and committed to act on the Board's recommendations (Brad Smith, House testimony 2024-06-13)",
+      "promise_date": "2024-06-13",
+      "promise_source": {
+        "title": "Microsoft's work to strengthen cybersecurity protection (Brad Smith House testimony)",
+        "url": "https://blogs.microsoft.com/on-the-issues/2024/06/13/microsofts-work-to-strengthen-cybersecurity-protection/",
+        "date": "2024-06-13"
+      },
+      "promised_outcome": "Implementation of the CSRB recommendations, plus a public plan with timelines",
+      "timeline": "none stated",
+      "what_shipped": "Microsoft reports progress through SFI (added objectives tied to the Storm-0558 shortfalls). No independent follow-up review was found; the CSRB itself was reportedly disbanded in Jan 2025 (not re-verified in this run).",
+      "current_status": "Self-reported only",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "No independent verification body or published audit",
+      "customer_consequence": "Government and regulated customers rely on Microsoft's own attestations",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Cyber Safety Review Board releases report on Microsoft Online Exchange incident from Summer 2023 (DHS)",
+          "url": "https://www.dhs.gov/news/2024/04/02/cyber-safety-review-board-releases-report-microsoft-online-exchange-incident-summer",
+          "date": "2024-04-02"
+        },
+        {
+          "title": "Microsoft's work to strengthen cybersecurity protection (Brad Smith House testimony)",
+          "url": "https://blogs.microsoft.com/on-the-issues/2024/06/13/microsofts-work-to-strengthen-cybersecurity-protection/",
+          "date": "2024-06-13"
+        },
+        {
+          "title": "Securing our future: July 2026 progress report on Microsoft's Secure Future Initiative",
+          "url": "https://microsoft.com/en-us/security/blog/2026/07/10/securing-our-future-july-2026-progress-report-on-microsofts-secure-future-initiative",
+          "date": "2026-07-10"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-040",
+      "company": "Microsoft",
+      "theme": "Copilot data protection",
+      "promise": "Microsoft 365 Copilot only surfaces data a user can access and honours existing permissions, sensitivity labels and DLP policies (enterprise data protection)",
+      "promise_date": "2023-09-21",
+      "promise_source": {
+        "title": "Announcing Microsoft Copilot, your everyday AI companion",
+        "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+        "date": "2023-09-21"
+      },
+      "promised_outcome": "No data leakage beyond existing controls",
+      "timeline": "at GA",
+      "what_shipped": "EchoLeak (CVE-2025-32711, CVSS 9.3): a zero-click indirect prompt-injection exfiltration path reported in Jan 2025, fixed server-side in May 2025 and disclosed in Jun 2025, with no evidence of exploitation. CW1226324: from 2026-01-21 Copilot Chat summarised confidential-labelled emails in Sent Items and Drafts despite DLP; fix rolled out Feb 2026.",
+      "current_status": "Fixed. Recurring class of AI-specific control failures.",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "Prompt-injection and label-enforcement gaps recur in new surfaces",
+      "customer_consequence": "Customers need audit-log monitoring of Copilot access to labelled content",
+      "verdict": "PARTIAL",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Announcing Microsoft Copilot, your everyday AI companion",
+          "url": "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+          "date": "2023-09-21"
+        },
+        {
+          "title": "EchoLeak AI attack enabled theft of sensitive data via Microsoft 365 Copilot (SecurityWeek)",
+          "url": "https://www.securityweek.com/echoleak-ai-attack-enabled-theft-of-sensitive-data-via-microsoft-365-copilot/",
+          "date": "2025-06-11"
+        },
+        {
+          "title": "Researchers detail zero-click Copilot exploit 'EchoLeak' (Dark Reading)",
+          "url": "https://www.darkreading.com/application-security/researchers-detail-zero-click-copilot-exploit-echoleak",
+          "date": "2025-06-11"
+        },
+        {
+          "title": "Copilot spills the beans, summarizing emails it's not supposed to read (The Register)",
+          "url": "https://www.theregister.com/2026/02/18/microsoft_copilot_data_loss_prevention/",
+          "date": "2026-02-18"
+        },
+        {
+          "title": "Microsoft says bug causes Copilot to summarize confidential emails (BleepingComputer)",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-bug-causes-copilot-to-summarize-confidential-emails/",
+          "date": "2026-02"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-041",
+      "company": "Microsoft",
+      "theme": "Responsible AI: Copilot Copyright Commitment",
+      "promise": "Microsoft will defend commercial Copilot customers sued for copyright infringement over outputs and pay adverse judgments, provided guardrails are used (later extended to Azure OpenAI as the Customer Copyright Commitment)",
+      "promise_date": "2023-09-07",
+      "promise_source": {
+        "title": "Microsoft announces new Copilot Copyright Commitment for customers",
+        "url": "https://blogs.microsoft.com/on-the-issues/2023/09/07/copilot-copyright-commitment-ai-legal-concerns/",
+        "date": "2023-09-07"
+      },
+      "promised_outcome": "Indemnity for generated output",
+      "timeline": "ongoing",
+      "what_shipped": "In product terms. No public case was found in which Microsoft invoked or paid under the commitment.",
+      "current_status": "In force",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "Untested in public",
+      "customer_consequence": "Contractual comfort; scope conditions (guardrails, content filters) matter",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Microsoft announces new Copilot Copyright Commitment for customers",
+          "url": "https://blogs.microsoft.com/on-the-issues/2023/09/07/copilot-copyright-commitment-ai-legal-concerns/",
+          "date": "2023-09-07"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-042",
+      "company": "Microsoft",
+      "theme": "zero-ETL data integration: Fabric, OneLake, mirroring",
+      "promise": "Fabric GA at Ignite 2023, with OneLake shortcuts and new 'Mirroring' to replicate operational databases (Azure SQL, Cosmos DB, Snowflake and others) into OneLake without ETL (preview)",
+      "promise_date": "2023-11-15",
+      "promise_source": {
+        "title": "Prepare your data for AI innovation with Microsoft Fabric, now generally available",
+        "url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2023/11/15/prepare-your-data-for-ai-innovation-with-microsoft-fabric-now-generally-available/",
+        "date": "2023-11-15"
+      },
+      "promised_outcome": "Zero-ETL analytics across sources",
+      "timeline": "none stated for mirroring",
+      "what_shipped": "Fabric GA 2023-11-15. Cosmos DB mirroring preview 2024-03-26. Azure SQL Database mirroring GA 2024-11-19. Snowflake mirroring GA (Ignite 2024). SQL Server, PostgreSQL and Cosmos DB mirroring GA later (date not verified). Ignite 2026: Salesforce Data Federation zero-copy with Fabric GA.",
+      "current_status": "GA for main sources",
+      "adoption_evidence": "no public evidence found (independent)",
+      "remaining_gap": "Source coverage and GA dates vary by connector",
+      "customer_consequence": "About 12 months from announcement to first mirroring GA",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Prepare your data for AI innovation with Microsoft Fabric, now generally available",
+          "url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2023/11/15/prepare-your-data-for-ai-innovation-with-microsoft-fabric-now-generally-available/",
+          "date": "2023-11-15"
+        },
+        {
+          "title": "Microsoft Ignite 2023 Book of News",
+          "url": "https://news.microsoft.com/ignite-2023-book-of-news/",
+          "date": "2023-11-15"
+        },
+        {
+          "title": "Public preview: Mirroring Azure Cosmos DB in Microsoft Fabric",
+          "url": "https://devblogs.microsoft.com/cosmosdb/public-preview-mirroring-azure-cosmos-db-in-microsoft-fabric/",
+          "date": "2024-03-26"
+        },
+        {
+          "title": "Announcing Mirroring Azure SQL Database in Fabric now generally available",
+          "url": "https://blog.fabric.microsoft.com/en-us/blog/announcing-mirroring-azure-sql-database-in-fabric-now-generally-available-ga",
+          "date": "2024-11-19"
+        },
+        {
+          "title": "Mirroring SQL Server, Postgres DB, Cosmos DB and updates to Snowflake mirroring now GA",
+          "url": "https://blog.fabric.microsoft.com/en/blog/mirroring-sql-server-postgres-db-cosmos-db-and-updates-to-snowflake-mirroring-now-ga",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-043",
+      "company": "Microsoft",
+      "theme": "partner ecosystem openness: Oct 2022 licensing changes",
+      "promise": "Licensing changes effective 2022-10-01 'make bringing workloads and licenses to partners' clouds easier', excluding 'Listed Providers' (AWS, Google, Alibaba)",
+      "promise_date": "2022-08-29",
+      "promise_source": {
+        "title": "New licensing benefits make bringing workloads and licenses to partners' clouds easier",
+        "url": "https://blogs.microsoft.com/blog/2022/08/29/new-licensing-benefits-make-bringing-workloads-and-licenses-to-partners-clouds-easier/",
+        "date": "2022-08-29"
+      },
+      "promised_outcome": "More flexibility for customers using non-Microsoft clouds",
+      "timeline": "2022-10-01",
+      "what_shipped": "Benefits applied to smaller partner clouds; the hyperscaler exclusion stayed. The CMA cloud market investigation (final decision Jul 2025) found Microsoft's licensing practices harm competition. The CMA opened an SMS investigation into Microsoft's business software ecosystem in May 2026 (nine months) and was consulting on a proposed SMS designation in Oct 2026.",
+      "current_status": "Under UK regulatory investigation",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "The core licensing differential against rival hyperscalers persists",
+      "customer_consequence": "Higher cost to run Microsoft software on AWS and Google Cloud; remedies pending",
+      "verdict": "PARTIAL",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "New licensing benefits make bringing workloads and licenses to partners' clouds easier",
+          "url": "https://blogs.microsoft.com/blog/2022/08/29/new-licensing-benefits-make-bringing-workloads-and-licenses-to-partners-clouds-easier/",
+          "date": "2022-08-29"
+        },
+        {
+          "title": "Cloud services market investigation (CMA case page)",
+          "url": "https://www.gov.uk/cma-cases/cloud-services-market-investigation",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "CMA launches strategic market status investigation into Microsoft's business software ecosystem",
+          "url": "https://www.gov.uk/government/news/cma-launches-strategic-market-status-investigation-into-microsofts-business-software-ecosystem",
+          "date": "2026-05-14"
+        },
+        {
+          "title": "CMA consults on designating Microsoft with SMS under DMCC Act (Society for Computers and Law)",
+          "url": "https://www.scl.org/cma-consults-on-designating-microsoft-with-sms-under-dmcc-act/",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "CMA announces package of actions on business software and cloud services",
+          "url": "https://www.gov.uk/government/news/cma-announces-package-of-actions-on-business-software-and-cloud-services",
+          "date": "2026"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-044",
+      "company": "Microsoft",
+      "theme": "partner ecosystem: CISPE settlement",
+      "promise": "Settlement with CISPE (2024-07-10): Microsoft to develop, within nine months, a version of Azure Stack HCI (Azure Local) letting European cloud providers run Microsoft software at prices equivalent to Microsoft's own, monitored by the European Cloud Competition Observatory (ECCO); reported payment ~EUR 20M",
+      "promise_date": "2024-07-10",
+      "promise_source": {
+        "title": "Microsoft settles with European cloud trade body over antitrust complaints (TechCrunch)",
+        "url": "https://techcrunch.com/2024/07/10/microsoft-settles-with-european-cloud-trade-body-over-antitrust-complaints",
+        "date": "2024-07-10"
+      },
+      "promised_outcome": "A licensing product for EU hosters within nine months",
+      "timeline": "~April 2025",
+      "what_shipped": "Deadline missed. ECCO (May 2025): 'Both Microsoft and CISPE have now agreed that Azure Local will not deliver the full set of features outlined in the Agreement'; Amber rating. Revised terms in Jul 2025 (pay-as-you-go via CSP-Hoster, Microsoft 365 Local on EU infrastructure; Listed Providers excluded). Critics called it a 'stalling tactic'; the Entra ID tie remains.",
+      "current_status": "Original deliverable abandoned; substitute terms",
+      "adoption_evidence": "no public evidence found of take-up of the revised terms",
+      "remaining_gap": "Feature set promised in the agreement not delivered",
+      "customer_consequence": "EU hosters received a substitute commercial offer, months late",
+      "verdict": "MISSED-EXPLICIT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Microsoft settles with European cloud trade body over antitrust complaints (TechCrunch)",
+          "url": "https://techcrunch.com/2024/07/10/microsoft-settles-with-european-cloud-trade-body-over-antitrust-complaints",
+          "date": "2024-07-10"
+        },
+        {
+          "title": "CISPE and Microsoft agree settlement in fair software licensing case (CISPE)",
+          "url": "https://cispe.cloud/cispe-and-microsoft-agree-settlement-in-fair-software-licensing-case/",
+          "date": "2024-07-10"
+        },
+        {
+          "title": "Microsoft blows deadline for special Azure for EU hosters (The Register)",
+          "url": "https://www.theregister.com/2025/05/16/cispe_and_microsoft_abandon_dreams/",
+          "date": "2025-05-16"
+        },
+        {
+          "title": "Microsoft offers EU cloud providers fresh commercial terms, staves off risk of litigation (The Register)",
+          "url": "https://www.theregister.com/2025/07/11/microsoft_offers_eu_cloud_providers/",
+          "date": "2025-07-11"
+        },
+        {
+          "title": "EU cloud gang wins Microsoft concessions, but fair software licensing group brands them 'stalling tactic' (The Register)",
+          "url": "https://www.theregister.com/2025/07/18/cispe_microsoft_concessions/",
+          "date": "2025-07-18"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-045",
+      "company": "Microsoft",
+      "theme": "regional availability: EU Data Boundary",
+      "promise": "Store and process all EU commercial customer data for core cloud services within the EU, with the engineering work completed by the end of 2022",
+      "promise_date": "2021-05-06",
+      "promise_source": {
+        "title": "Answering Europe's call: storing and processing EU data in the EU (Brad Smith)",
+        "url": "https://blogs.microsoft.com/eupolicy/2021/05/06/eu-data-boundary/",
+        "date": "2021-05-06"
+      },
+      "promised_outcome": "Complete EU data residency for core services",
+      "timeline": "end of 2022",
+      "what_shipped": "Phase 1 (customer data) Jan 2023; Phase 2 (pseudonymised personal data) Jan 2024; Phase 3 (professional-services and support data) completed 2025-02-26. Some Azure services need customer action; later extended to Copilot.",
+      "current_status": "Complete",
+      "adoption_evidence": "n/a",
+      "remaining_gap": "Data Boundary does not resolve extraterritorial legal access (see PD-MSFT-046)",
+      "customer_consequence": "Full boundary arrived ~26 months after the original target",
+      "verdict": "DELAYED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Answering Europe's call: storing and processing EU data in the EU (Brad Smith)",
+          "url": "https://blogs.microsoft.com/eupolicy/2021/05/06/eu-data-boundary/",
+          "date": "2021-05-06"
+        },
+        {
+          "title": "Microsoft completes landmark EU Data Boundary, offering enhanced data residency and transparency",
+          "url": "https://blogs.microsoft.com/on-the-issues/2025/02/26/microsoft-completes-landmark-eu-data-boundary/",
+          "date": "2025-02-26"
+        },
+        {
+          "title": "One year on: Progress on our European digital commitments",
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/04/29/one-year-on-progress-on-our-european-digital-commitments/",
+          "date": "2026-04-29"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-046",
+      "company": "Microsoft",
+      "theme": "regional capacity and sovereignty: European digital commitments",
+      "promise": "Five European digital commitments: increase European datacenter capacity by 40% over two years with operations in 16 countries and 200+ datacenters by 2027; a Digital Resilience Commitment; sovereign cloud options; Data Guardian",
+      "promise_date": "2025-04-30",
+      "promise_source": {
+        "title": "Microsoft announces new European digital commitments (Brad Smith)",
+        "url": "https://blogs.microsoft.com/on-the-issues/2025/04/30/european-digital-commitments/",
+        "date": "2025-04-30"
+      },
+      "promised_outcome": "More EU capacity and stronger sovereignty assurances",
+      "timeline": "2025–2027",
+      "what_shipped": "The one-year review (2026-04-29) cites new regions (Austria, Denmark, Belgium), a resilience commitment 'legally binding in contracts with European national governments', expanded Sovereign Private Cloud capabilities, and Data Guardian (announced Jun 2025). It gives no figure for capacity growth achieved. ITPro reports doubts about whether the offerings are truly 'sovereign'.",
+      "current_status": "In progress; 2027 target pending",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "The capacity target is unreported; the sovereignty definition is contested",
+      "customer_consequence": "EU buyers cannot verify progress on capacity; sovereignty claims need legal review",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Microsoft announces new European digital commitments (Brad Smith)",
+          "url": "https://blogs.microsoft.com/on-the-issues/2025/04/30/european-digital-commitments/",
+          "date": "2025-04-30"
+        },
+        {
+          "title": "One year on: Progress on our European digital commitments",
+          "url": "https://blogs.microsoft.com/on-the-issues/2026/04/29/one-year-on-progress-on-our-european-digital-commitments/",
+          "date": "2026-04-29"
+        },
+        {
+          "title": "Microsoft pats itself on the back over European commitments (ITPro)",
+          "url": "https://www.itpro.com/software/microsoft/microsoft-pats-itself-on-the-back-over-european-commitments",
+          "date": "2026-04"
+        }
+      ]
+    },
+    {
+      "id": "PD-MSFT-047",
+      "company": "Microsoft",
+      "theme": "developer agents: GitHub Copilot Workspace",
+      "promise": "GitHub Copilot Workspace, a 'Copilot-native developer environment' from issue to pull request (technical preview)",
+      "promise_date": "2024-04-29",
+      "promise_source": {
+        "title": "GitHub Copilot Workspace: welcome to the Copilot-native developer environment",
+        "url": "https://github.blog/news-insights/product-news/github-copilot-workspace/",
+        "date": "2024-04-29"
+      },
+      "promised_outcome": "Agentic end-to-end development environment",
+      "timeline": "technical preview",
+      "what_shipped": "The technical preview was sunset on 2025-05-30; Workspaces could no longer be created or opened. The capabilities moved into the Copilot coding agent and Copilot Spaces.",
+      "current_status": "Retired; repositioned",
+      "adoption_evidence": "no public evidence found",
+      "remaining_gap": "n/a",
+      "customer_consequence": "Preview users lost their workspaces; successor features differ",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "GitHub Copilot Workspace: welcome to the Copilot-native developer environment",
+          "url": "https://github.blog/news-insights/product-news/github-copilot-workspace/",
+          "date": "2024-04-29"
+        },
+        {
+          "title": "Copilot Workspace project page (GitHub Next): technical preview sunset 2025-05-30",
+          "url": "https://githubnext.com/projects/copilot-workspace",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F-001",
+      "topic": "M365 Copilot seats",
+      "claim": "Paid Microsoft 365 Copilot seats: 15M (Jan 2026), >20M (Apr 2026), >30M (Jul 2026); no update given at FY27 Q1 (2026-10-28)",
+      "value": 30000000,
+      "unit": "paid seats",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Microsoft Q1: Copilot usage jumps, seat count goes missing",
+      "publisher": "UC Today",
+      "url": "https://uctoday.com/microsoft-q1-copilot-usage-jumps-seat-count-goes-missing",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": "Seat count disclosed for three quarters only"
+    },
+    {
+      "id": "F-002",
+      "topic": "Azure capacity",
+      "claim": "'Customer demand continues to exceed available supply' (Hood, FY27 Q1 call); no end date for constraints",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Microsoft FY27 Q1 earnings call",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-003",
+      "topic": "Copilot+ PCs",
+      "claim": "Copilot+ PCs were 2.3% of Windows PCs sold in Q1 2025 (1.9% of the total PC market), per IDC as reported by Engadget",
+      "value": 2.3,
+      "unit": "% of Windows PCs sold",
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Microsoft's Copilot+ AI PC plan fizzled, but it still served a purpose",
+      "publisher": "Engadget",
+      "url": "https://www.engadget.com/computing/laptops/microsofts-copilot-ai-pc-plan-fizzled-but-it-still-served-a-purpose-130000239.html",
+      "pub_date": "2025-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-004",
+      "topic": "Consumer Copilot share",
+      "claim": "Copilot ~1.1% of AI chatbot web traffic in Jan 2026 vs ChatGPT 64.5% and Gemini ~21% (Similarweb)",
+      "value": 1.1,
+      "unit": "% of AI web traffic",
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Is Microsoft losing the AI race? Copilot web is still stuck at 1% market share",
+      "publisher": "Windows Latest",
+      "url": "https://www.windowslatest.com/2026/01/09/is-microsoft-losing-the-ai-race-copilot-web-is-still-stuck-at-1-market-share-we-dont-know-how-popular-it-is-on-windows-11",
+      "pub_date": "2026-01-09",
+      "stale": false,
+      "note": "Web traffic only; in-Windows and Edge usage not captured"
+    },
+    {
+      "id": "F-005",
+      "topic": "OpenAI terms",
+      "claim": "Microsoft's licence to OpenAI IP 'will now be non-exclusive'; OpenAI products 'ship first on Azure' unless Microsoft cannot or chooses not to support them; Microsoft no longer pays a revenue share to OpenAI",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "The next phase of the Microsoft-OpenAI partnership",
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+      "pub_date": "2026-04-27",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-006",
+      "topic": "Maia 200",
+      "claim": "Maia 200 in production for Microsoft Copilot and MAI; GitHub Copilot and Foundry 'by end of year'; Maia 300 production deployments in 2027; 'up to 1.7x more tokens per watt' (MSFT-CLAIM)",
+      "value": 1.7,
+      "unit": "x tokens per watt vs leading GPU infrastructure",
+      "label": "MSFT-CLAIM",
+      "confidence": "H",
+      "source_title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments",
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+      "pub_date": "2026-10-12",
+      "stale": false,
+      "note": "No customer-rentable Maia instance found"
+    },
+    {
+      "id": "F-007",
+      "topic": "Cobalt 200",
+      "claim": "Cobalt 200 VMs GA in 14 regions on 2026-11-17, 23 planned by end-2026",
+      "value": 14,
+      "unit": "regions at GA",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Azure Cobalt 200 VMs now available",
+      "publisher": "Microsoft",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+      "pub_date": "2026-11-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-008",
+      "topic": "Agent 365",
+      "claim": "Agent 365 GA 2026-05-01 at $15 per user per month; included in Microsoft 365 E7 ($99)",
+      "value": 15,
+      "unit": "USD per user-month",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Microsoft 365 E7 and Agent 365 are now generally available",
+      "publisher": "Microsoft",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+      "pub_date": "2026-05-01",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-009",
+      "topic": "CISPE",
+      "claim": "ECCO: 'Both Microsoft and CISPE have now agreed that Azure Local will not deliver the full set of features outlined in the Agreement'",
+      "value": null,
+      "unit": null,
+      "label": "INDEPENDENT",
+      "confidence": "H",
+      "source_title": "Microsoft blows deadline for special Azure for EU hosters",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2025/05/16/cispe_and_microsoft_abandon_dreams/",
+      "pub_date": "2025-05-16",
+      "stale": false,
+      "note": "Historical point"
+    },
+    {
+      "id": "F-010",
+      "topic": "UK public-sector Copilot evidence",
+      "claim": "UK Department for Business and Trade evaluation (1,000 licences) found no discernible productivity gain; cross-government trial (20,000 staff) self-reported 26 minutes per day saved",
+      "value": null,
+      "unit": null,
+      "label": "INDEPENDENT",
+      "confidence": "H",
+      "source_title": "UK government trial of M365 Copilot finds no clear productivity boost",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2025/09/04/m365_copilot_uk_government",
+      "pub_date": "2025-09-04",
+      "stale": false,
+      "note": ""
+    }
+  ],
+  "gaps": [
+    "Several promise-side URLs for 2021–2024 items come from known Microsoft publication paths and were not re-fetched in this run: the EU Data Boundary May 2021 blog (URL path and exact 'end of 2022' wording), the Ignite March 2021 Book of News (Mesh, Percept), Cobalt 100 GA blog, Copilot Pro and consumer-bundle blogs, the Aug 2022 licensing blog, the GPT-4o and GPT-5 Azure blogs, the Phi-4 blog and the Mesh 2021 feature. Confidence is M where these carry the promise.",
+    "The Jan 2025 capacity-constraint wording (FY25 Q2 call) is a paraphrase; the transcript was not re-fetched. Later statements (Oct 2025, Jul 2026, Oct 2026) were verified via transcripts or secondary reports.",
+    "Maia 100 deployment scale is not disclosed. Whether Maia 200 serves Foundry and GitHub Copilot 'by end of year' 2026 cannot be known before 2026-12-31.",
+    "No independent leaderboard placement for MAI-Thinking-1 or MAI-Code-2 was found. The 2026 MAI text and coding claims remain MSFT-CLAIM.",
+    "The ACCC v Microsoft outcome (filed 2025-10-27) and the CMA SMS final decision (investigation opened May 2026, nine-month clock) were not found as concluded.",
+    "The CSRB's reported disbandment (Jan 2025) was not re-verified, and no independent audit of SFI objectives was found.",
+    "The status of the ten Dynamics 365 autonomous agents (announced Oct 2024) was not individually verified.",
+    "Microsoft's consumer Copilot MAU claims (100M+, 150M) and the FY25 Q3 'Copilot Studio ... 90% of the Fortune 500' wording were not re-fetched.",
+    "The Microsoft 365 commercial paid-seat base used for the penetration ESTIMATE in PD-MSFT-015 (400M+) was not re-verified, so that estimate is L confidence.",
+    "GA dates for Fabric mirroring of Cosmos DB, PostgreSQL and SQL Server were not pinned down.",
+    "Windows 'agentic OS' commitments from Ignite 2025 (agent workspace, MCP on Windows) were not audited as separate entries. Ignite 2026 shows related features still in preview.",
+    "Search budget: about 37 web searches and 17 fetches. Ignite 2026 and earnings facts were reused from sibling research files (inventory-ai, inventory-infra, msft-strategy, independent) by citing their underlying URLs."
+  ]
+}

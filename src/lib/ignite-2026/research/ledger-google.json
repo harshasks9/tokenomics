@@ -1,0 +1,1155 @@
+{
+ "agent": "ledger-google",
+ "as_of": "2026-12-05",
+ "scope_note": "New Google ledger entries on themes where Google competes with Microsoft (Workspace AI, assistants, enterprise agents, coding, Chrome/Android, Workspace sovereignty, competition/multicloud commitments). Complements src/lib/reinvent-2026/research/ledger-google.json (PD-G-001..034), which is referenced, not repeated.",
+ "ledger": [
+  {
+   "id": "PD-GOOG-W-001",
+   "company": "Google",
+   "theme": "Workspace AI (Duet AI in Meet: take notes for me)",
+   "promise": "Duet AI in Meet \"will soon be able to capture notes, action items, and video snippets in real time\" (\"take notes for me\"), announced with Duet AI for Workspace GA at $30 per user-month for enterprises.",
+   "promise_date": "2023-08-29",
+   "promise_source": {
+    "title": "Duet AI for Google Workspace now generally available",
+    "url": "https://workspace.google.com/blog/product-announcements/duet-ai-in-workspace-now-available",
+    "date": "2023-08-29"
+   },
+   "promised_outcome": "Automatic AI meeting notes in Google Meet",
+   "timeline": "\"soon\"",
+   "what_shipped": "\"Take notes for me\" announced as available 2024-08-27, rollout complete ~2024-09-10, initially only for the Gemini Enterprise, Gemini Education Premium and AI Meetings & Messaging add-ons. Since 2025 it is part of Gemini-included Workspace plans; Help Center lists English, French, German and Italian note-taking, and an in-person-meeting variant in beta.",
+   "current_status": "GA in eligible Workspace editions, limited languages.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "Language coverage (four note-taking languages listed) and in-person meetings still beta.",
+   "customer_consequence": "Customers who bought Duet AI at $30 in late 2023 waited about a year for the flagship Meet feature shown at launch.",
+   "verdict": "DELAYED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Duet AI for Google Workspace now generally available",
+     "url": "https://workspace.google.com/blog/product-announcements/duet-ai-in-workspace-now-available",
+     "date": "2023-08-29"
+    },
+    {
+     "title": "Google's Duet AI becomes a meeting assistant, doc summarizer and chat companion (TechCrunch)",
+     "url": "https://techcrunch.com/2023/08/29/googles-duet-ai-becomes-a-meeting-assistant-doc-summarizer-and-chat-companion",
+     "date": "2023-08-29"
+    },
+    {
+     "title": "\"Take notes for me\" in Google Meet is now available (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2024/08/take-notes-for-me-google-meet-gemini.html",
+     "date": "2024-08-27"
+    },
+    {
+     "title": "Take notes for me in Google Meet (Meet Help)",
+     "url": "https://support.google.com/meet/answer/14754931?hl=en",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-002",
+   "company": "Google",
+   "theme": "Workspace AI (Duet AI in Meet: attend for me)",
+   "promise": "Duet AI in Meet \"will be able to join the meeting on your behalf\" (\"attend for me\"); shown at the Duet AI GA launch.",
+   "promise_date": "2023-08-29",
+   "promise_source": {
+    "title": "Duet AI for Google Workspace now generally available",
+    "url": "https://workspace.google.com/blog/product-announcements/duet-ai-in-workspace-now-available",
+    "date": "2023-08-29"
+   },
+   "promised_outcome": "An AI delegate that attends meetings for a user",
+   "timeline": "none stated",
+   "what_shipped": "No launch, Labs release or withdrawal notice for \"attend for me\" was found in searches of Google's Workspace Updates blog, Meet Help Center and press (2026-12-05). Related features that did ship: \"take notes for me\" (PD-GOOG-W-001) and \"summary so far\". Constellation Research questioned at the time whether it was the 'killer app' (search snippet: details beyond the demo were scarce).",
+   "current_status": "Not found as an available feature; not publicly withdrawn.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "The headline 'AI attends for you' capability from the $30 Duet AI launch, 39 months on.",
+   "customer_consequence": "A key differentiator in the 2023 pitch against Microsoft 365 Copilot cannot be planned for.",
+   "verdict": "UNVERIFIABLE",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Duet AI for Google Workspace now generally available",
+     "url": "https://workspace.google.com/blog/product-announcements/duet-ai-in-workspace-now-available",
+     "date": "2023-08-29"
+    },
+    {
+     "title": "Google's Duet AI becomes a meeting assistant, doc summarizer and chat companion (TechCrunch)",
+     "url": "https://techcrunch.com/2023/08/29/googles-duet-ai-becomes-a-meeting-assistant-doc-summarizer-and-chat-companion",
+     "date": "2023-08-29"
+    },
+    {
+     "title": "Google Workspace's generative AI overhaul: Is 'Attend for me' the killer app? (Constellation Research)",
+     "url": "https://www.constellationr.com/insights/news/google-workspaces-generative-ai-overhaul-attend-me-killer-app",
+     "date": "2023-08 (search snippet; not fetched)"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-003",
+   "company": "Google",
+   "theme": "Workspace AI pricing (no add-ons)",
+   "promise": "Google is \"bringing the latest generative AI capabilities to our business customers without the need to purchase any add-ons\" and is \"removing the need to pay for an add-on to access our latest generative AI capabilities\" (Gemini app, NotebookLM Plus, AI in Gmail, Docs, Sheets, Meet, Chat, Vids).",
+   "promise_date": "2025-01-15",
+   "promise_source": {
+    "title": "Google Workspace enables the future of AI-powered work for every business (J. Dischler)",
+    "url": "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI",
+    "date": "2025-01-15"
+   },
+   "promised_outcome": "One Workspace price includes Google's latest generative AI; no separate AI add-on",
+   "timeline": "new customers from 2025-01-16; existing customers from 2025-03-17 (>10 users) or 2025-07-07 (1-10 users)",
+   "what_shipped": "Gemini bundled with list-price rises (covered in re:Invent PD-G-006). Five months later (2025-06-26) Google launched \"Google AI Ultra for Business\", a self-serve paid add-on for Business and Enterprise editions with Veo 3, Flow, Deep Think, higher Gemini 2.5 Pro limits and Project Mariner (later renamed \"AI Ultra Access\" for most Workspace customers). Workspace Studio (Dec 2025) offered \"promotional access to higher usage limits\", with per-user limits to be published later.",
+   "current_status": "Core Gemini features are included in Business and Enterprise plans; Google's newest and highest-limit capabilities sit in a paid add-on (AI Ultra Access) and, for agents and enterprise search, in Gemini Enterprise seats (from $21/$30, see pricing.md).",
+   "adoption_evidence": "no public evidence found (no add-on seat counts)",
+   "remaining_gap": "\"Latest generative AI ... without ... any add-ons\" did not hold beyond five months for frontier features; AI Ultra Access price was not captured in this run (localised, click-through pricing).",
+   "customer_consequence": "Workspace buyers again face a base-plus-premium AI structure, similar to Microsoft's included Copilot Chat plus paid Microsoft 365 Copilot, though Google's base tier includes more in-app AI.",
+   "verdict": "PARTIAL",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Google Workspace enables the future of AI-powered work for every business",
+     "url": "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI",
+     "date": "2025-01-15"
+    },
+    {
+     "title": "Google AI Ultra for Business (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2025/06/google-ai-ultra-for-business.html",
+     "date": "2025-06-26"
+    },
+    {
+     "title": "Google AI Ultra for Business add-on (9to5Google)",
+     "url": "https://9to5google.com/2025/06/26/google-ai-ultra-business/",
+     "date": "2025-06-26"
+    },
+    {
+     "title": "AI Ultra Access (Google Workspace Admin Help)",
+     "url": "https://knowledge.workspace.google.com/admin/gemini/ai-ultra-access",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Workspace Studio (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html",
+     "date": "2025-12-03"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-004",
+   "company": "Google",
+   "theme": "Workspace AI (agents / automation)",
+   "promise": "Google Workspace Flows: Gemini-powered multi-step workflow automation with custom agents (\"Gems\") across Workspace, announced at Cloud Next 2025 in alpha for enterprise customers.",
+   "promise_date": "2025-04-09",
+   "promise_source": {
+    "title": "Google Workspace Studio launch coverage noting Flows entered alpha at Next 2025 (9to5Google)",
+    "url": "https://9to5google.com/2025/12/03/google-workspace-studio/",
+    "date": "2025-12-03"
+   },
+   "promised_outcome": "No-code agents and automations inside Workspace for business users (Google's answer to Copilot Studio-style agent building in Microsoft 365)",
+   "timeline": "none stated at alpha",
+   "what_shipped": "GA announced 2025-12-03 as Google Workspace Studio, \"an evolution of the capabilities we released in alpha as Google Workspace Flows\". Admin rollout from 2025-12-03; Scheduled Release end users from 2026-03-02; Google's 2026-03-19 update says it \"has now launched to all Rapid Release and Scheduled Release domains\". Editions: Business Starter/Standard/Plus, Enterprise Starter/Standard/Plus, Education, AI Ultra for Business. Connectors to Asana, Jira, Mailchimp, Salesforce.",
+   "current_status": "GA across Business, Enterprise and Education editions, with promotional usage limits.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "Per-user usage limits were deferred to a later update; the boundary with Gemini Enterprise's Workflow Builder (GA 2026-09-03, see re:Invent google-portfolio) leaves two Google no-code agent builders.",
+   "customer_consequence": "Alpha to full availability took ~11 months with one rename; buyers must choose between Workspace Studio and Gemini Enterprise for agent building.",
+   "verdict": "DELIVERED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Introducing Google Workspace Studio: agents for everyday work (Google Workspace blog)",
+     "url": "https://workspace.google.com/blog/product-announcements/introducing-google-workspace-studio-agents-for-everyday-work",
+     "date": "2025-12-03"
+    },
+    {
+     "title": "Workspace Studio (Workspace Updates, with 2026-03-19 update)",
+     "url": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html",
+     "date": "2025-12-03"
+    },
+    {
+     "title": "Google Workspace Studio (9to5Google)",
+     "url": "https://9to5google.com/2025/12/03/google-workspace-studio/",
+     "date": "2025-12-03"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-005",
+   "company": "Google",
+   "theme": "assistant migration (Google Assistant to Gemini, mobile)",
+   "promise": "\"Over the coming months, we're upgrading more users on mobile devices from Google Assistant to Gemini; and later this year, the classic Google Assistant will no longer be accessible on most mobile devices or available for new downloads on mobile app stores.\" Tablets, cars and devices that connect to the phone (headphones, watches) to be upgraded too, undated.",
+   "promise_date": "2025-03-14",
+   "promise_source": {
+    "title": "The Assistant experience on mobile is upgrading to Gemini (B. Marquardt)",
+    "url": "https://blog.google/products/gemini/google-assistant-gemini-mobile/",
+    "date": "2025-03-14"
+   },
+   "promised_outcome": "Classic Assistant retired on most phones by end of 2025; Gemini as the only assistant on mobile",
+   "timeline": "\"later this year\" (2025) for most mobile devices; no date for tablets, cars, paired devices",
+   "what_shipped": "2025-12-19: Google said it was \"adjusting\" the plan to upgrade \"most mobile devices by the end of 2025\" and that the work would \"continue into 2026\". 2026-08-04: users emailed that Assistant is \"going away on mobile devices\" from 2026-09-04 (phones, tablets, Wear OS, headphones, Android Auto projected from a phone); cars with Google built-in keep Assistant beyond that date. 2026-09-28: 9to5Google found Assistant gone on every device it checked in the US and Europe and the \"Switch to Google Assistant\" option removed.",
+   "current_status": "Gemini has replaced Assistant on Android phones, tablets and paired devices (rollout from 2026-09-04). Cars with Google built-in and home devices are outside this change (see PD-GOOG-W-006).",
+   "adoption_evidence": "GOOGLE-CLAIM (Q3 2026 call): Gemini app \"one billion users\" (metric not stated as MAU), per re:Invent ledger source [PD-G context]; no figure for Assistant users migrated.",
+   "remaining_gap": "None for phones; in-car (Google built-in) still on Assistant with no published date.",
+   "customer_consequence": "The end-2025 deadline slipped about 8 months. Assistant routines and integrations that Gemini did not replicate had a longer runway, but the switch is now one-way (no switch back). Managed Android fleets had to plan for Gemini as the default assistant.",
+   "verdict": "DELAYED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "The Assistant experience on mobile is upgrading to Gemini",
+     "url": "https://blog.google/products/gemini/google-assistant-gemini-mobile/",
+     "date": "2025-03-14"
+    },
+    {
+     "title": "Google Assistant will go away in 2026 (9to5Google), citing Google support-community update",
+     "url": "https://9to5google.com/2025/12/19/google-assistant-gemini-2026/",
+     "date": "2025-12-19"
+    },
+    {
+     "title": "Here's an update on our work to upgrade mobile Assistant devices to Gemini (Google Gemini Help community)",
+     "url": "https://support.google.com/gemini/thread/396052272/here%E2%80%99s-an-update-on-our-work-to-upgrade-mobile-assistant-devices-to-gemini",
+     "date": "2025-12-19"
+    },
+    {
+     "title": "Google Assistant going away on mobile September 4, 2026 (9to5Google)",
+     "url": "https://9to5google.com/2026-08-04/google-assistant-september-2026-shutdown/",
+     "date": "2026-08-04"
+    },
+    {
+     "title": "Gemini fully replaces Google Assistant on Android (9to5Google)",
+     "url": "https://9to5google.com/2026/09/28/google-assistant-gemini-android/",
+     "date": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-006",
+   "company": "Google",
+   "theme": "assistant migration (home devices and cars)",
+   "promise": "Home devices (speakers, displays, TVs) to get \"a new experience powered by Gemini\"; \"We look forward to sharing more details with you in the next few months\"; until then \"Google Assistant will continue to operate on these devices.\" Later (Oct 2025) Gemini for Home announced with early access from October 2025.",
+   "promise_date": "2025-03-14",
+   "promise_source": {
+    "title": "The Assistant experience on mobile is upgrading to Gemini",
+    "url": "https://blog.google/products/gemini/google-assistant-gemini-mobile/",
+    "date": "2025-03-14"
+   },
+   "promised_outcome": "Gemini replaces Assistant on Nest speakers/displays, Google TV and cars",
+   "timeline": "none stated for home devices or cars",
+   "what_shipped": "Gemini for Home early access began 2025-10-28 (opt-in, home-based). Expanded to 16 more countries and seven languages in April 2026. As of 2026-12-05 Google's help page still says \"Early access ... is rolling out\" to 20 countries, with Brazil, Colombia, India, Singapore, South Korea and Taiwan \"coming in December\". Basic features free; Gemini Live on speakers needs Google Home Premium (from $10/month). Once switched a home cannot return to Assistant. Cars with Google built-in keep Assistant beyond 2026-09-04.",
+   "current_status": "Opt-in early access on home devices after ~14 months; Assistant remains the default for homes that have not opted in; no retirement date for Assistant on home devices or built-in car systems.",
+   "adoption_evidence": "no public evidence found (no opt-in counts published)",
+   "remaining_gap": "General availability and an Assistant end date for home devices, Google TV and cars with Google built-in; Gemini Live on speakers is paywalled.",
+   "customer_consequence": "Two assistant stacks coexist; some Gemini capabilities on home devices require a paid subscription that Assistant did not.",
+   "verdict": "PARTIAL",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "The Assistant experience on mobile is upgrading to Gemini",
+     "url": "https://blog.google/products/gemini/google-assistant-gemini-mobile/",
+     "date": "2025-03-14"
+    },
+    {
+     "title": "Gemini for Home voice assistant preview (9to5Google)",
+     "url": "https://9to5google.com/2025/10/28/gemini-for-home-voice-assistant-preview/",
+     "date": "2025-10-28"
+    },
+    {
+     "title": "Google Home expands Gemini access globally (9to5Google)",
+     "url": "https://9to5google.com/2026/04/08/google-home-expands-gemini-access-globally-as-the-assistant-replacement-improves",
+     "date": "2026-04-08"
+    },
+    {
+     "title": "Learn about Gemini for Home voice assistant (Google Home Help)",
+     "url": "https://support.google.com/googlehome/answer/16618650?hl=en",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Google Assistant going away on mobile September 4, 2026 (9to5Google)",
+     "url": "https://9to5google.com/2026-08-04/google-assistant-september-2026-shutdown/",
+     "date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-007",
+   "company": "Google",
+   "theme": "enterprise agents (Agentspace / Gemini Enterprise reach into Microsoft 365)",
+   "promise": "\"With pre-built connectors for the most commonly used third-party applications, such as Confluence, Google Drive, Jira, Microsoft SharePoint, ServiceNow, and more, your employees can now easily access and query relevant data sources\" (Agentspace early access).",
+   "promise_date": "2024-12-13",
+   "promise_source": {
+    "title": "Introducing Google Agentspace: Bringing AI agents and AI-powered search to enterprises (S. Tiwary)",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+    "date": "2024-12-13"
+   },
+   "promised_outcome": "Google's enterprise agent/search product works over Microsoft 365 content, so customers need not be on Workspace",
+   "timeline": "early access at announcement; no GA date",
+   "what_shipped": "Per Gemini Enterprise release notes: SharePoint, Outlook and OneDrive connectors GA in a unified flow 2025-12-12 (Teams preview); chat with files in SharePoint (2026-02-19) and Outlook (2026-03-04) GA; Entra ID mobile sign-in GA with allowlist 2026-06-12; Microsoft Teams federated data store GA 2026-07-28; Workflow Builder GA with OneDrive/SharePoint/Outlook connectors 2026-09-03; new OneDrive/Outlook/SharePoint/Teams actions preview 2026-09-18; Microsoft 365 data store GA 2026-11-19.",
+   "current_status": "Microsoft 365 content and actions are GA in Gemini Enterprise; several write actions remain preview.",
+   "adoption_evidence": "GOOGLE-CLAIM: ~90% of the Fortune 100 use Gemini Enterprise (Q2-Q3 2026, re:Invent ledger PD-G-008); no figure for Microsoft-365-connected deployments.",
+   "remaining_gap": "GA for SharePoint came ~12 months after the 'now' framing; Teams ~19 months; a unified Microsoft 365 data store ~23 months. Some Microsoft actions still preview.",
+   "customer_consequence": "Microsoft 365 shops evaluating Gemini Enterprise against Microsoft 365 Copilot could only run GA, production-grade grounding on SharePoint/Outlook from Dec 2025 and on Teams from Jul 2026.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Introducing Google Agentspace",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+     "date": "2024-12-13"
+    },
+    {
+     "title": "Gemini Enterprise release notes",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-008",
+   "company": "Google",
+   "theme": "enterprise agents (no-code agent builder in Agentspace / Gemini Enterprise)",
+   "promise": "\"Soon, employees will be able to use a low-code visual tool to build and tune their own expert agents with Google Agentspace.\"",
+   "promise_date": "2024-12-13",
+   "promise_source": {
+    "title": "Introducing Google Agentspace",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+    "date": "2024-12-13"
+   },
+   "promised_outcome": "Business users build their own agents without code (Google's counterpart to Copilot Studio / Copilot agent builder)",
+   "timeline": "\"Soon\"",
+   "what_shipped": "Agent Designer (preview in 2025); visual flow builder preview 2025-11-19; scheduled executions preview 2025-12-19; Agent Designer GA 2026-01-12; sharing GA 2026-02-23; workflow agents GA with allowlist 2026-06-18; renamed Workflow Builder and GA 2026-09-03 (imports A2A/ADK agents).",
+   "current_status": "GA as Workflow Builder in Gemini Enterprise.",
+   "adoption_evidence": "no public evidence found (no agent-count disclosure for Workflow Builder)",
+   "remaining_gap": "None functionally; ~13 months from 'soon' to first GA and a rename at the 21-month mark.",
+   "customer_consequence": "Customers comparing with Copilot Studio (GA since 2023) waited until 2026 for a GA Google no-code builder; two Google builders now exist (Workflow Builder and Workspace Studio, PD-GOOG-W-004).",
+   "verdict": "DELAYED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Introducing Google Agentspace",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+     "date": "2024-12-13"
+    },
+    {
+     "title": "Gemini Enterprise release notes",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-009",
+   "company": "Google",
+   "theme": "NotebookLM enterprise",
+   "promise": "\"You can sign up for the early access program for NotebookLM for enterprise today\" (with Agentspace); NotebookLM Plus for Workspace. Then (2025-01-15) NotebookLM Plus included in Workspace Business/Enterprise plans.",
+   "promise_date": "2024-12-13",
+   "promise_source": {
+    "title": "Introducing Google Agentspace",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+    "date": "2024-12-13"
+   },
+   "promised_outcome": "An enterprise-grade NotebookLM under Google Cloud terms (VPC-SC, data in the customer's project)",
+   "timeline": "early access; no GA date",
+   "what_shipped": "NotebookLM Enterprise documented as VPC-SC compliant, data in the customer's Google Cloud project, US/EU multi-region and global. Release notes: usage audit logs GA 2026-02-04; BSI C5:2020 certification 2026-03-31; EU data residency and ML processing for adding and chatting with sources 2026-06-03 (Discover Sources and Studio excluded); India, Singapore, Japan, UK regions GA with allowlist (Jun-Jul 2026); Podcast API deprecated 2026-05-20. Renamed Gemini Notebook Enterprise (2026-07-16) and Gemini Notebook for business (2026-11-12).",
+   "current_status": "Available as Gemini Notebook for business; NotebookLM Plus features included in Workspace plans.",
+   "adoption_evidence": "no public evidence found for the enterprise edition",
+   "remaining_gap": "EU ML-processing commitment excludes some features; new regions are allowlist-gated; GA date of the edition itself not captured.",
+   "customer_consequence": "Two renames in four months of 2026 and an API deprecation add procurement and integration churn; EU-regulated users must avoid features outside the residency commitment.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Introducing Google Agentspace",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+     "date": "2024-12-13"
+    },
+    {
+     "title": "What is NotebookLM Enterprise? (Google Cloud docs)",
+     "url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Gemini Enterprise release notes",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Google Workspace enables the future of AI-powered work for every business",
+     "url": "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI",
+     "date": "2025-01-15"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-010",
+   "company": "Google",
+   "theme": "computer use (Project Mariner capabilities for developers and enterprises)",
+   "promise": "At I/O 2025 Google said Project Mariner's computer-use capabilities were \"coming to\" the Gemini API and Vertex AI (re:Invent ledger PD-G-013, TechCrunch 2025-05-20). Mariner itself was shut on 2026-05-04 (PD-G-013); this entry tests the developer/enterprise API promise.",
+   "promise_date": "2025-05-20",
+   "promise_source": {
+    "title": "Google rolls out Project Mariner, its web-browsing AI agent (TechCrunch)",
+    "url": "https://techcrunch.com/2025/05/20/google-rolls-out-project-mariner-its-web-browsing-ai-agent/",
+    "date": "2025-05-20"
+   },
+   "promised_outcome": "Computer-use (browser/UI control) available to developers and enterprises through Google's APIs",
+   "timeline": "none firmly dated in the sources reviewed",
+   "what_shipped": "Gemini 2.5 Computer Use model in preview (October 2025, model id gemini-2.5-computer-use-preview-10-2025). Computer use as a built-in tool in Gemini 3.5 Flash (June 2026) on the Gemini API and Gemini Enterprise Agent Platform. Secondary reports (datastudios.org, FourWeekMBA) cite a Google release note making Computer Use GA on 2026-10-30 in the Interactions and GenerateContent APIs, 388 days after first preview, with Gemini 3.8 Flash recommended; paid tier only.",
+   "current_status": "Reported GA in the Gemini API (2026-10-30); Agent Platform GA status not independently confirmed in this run.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "~17 months from I/O promise to reported GA; GA date rests on secondary reports (Google page fetch was rate-limited).",
+   "customer_consequence": "Enterprises wanting a supported computer-use agent from Google had preview-only terms for about a year, while the consumer Mariner product was retired.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Google rolls out Project Mariner, its web-browsing AI agent (TechCrunch)",
+     "url": "https://techcrunch.com/2025/05/20/google-rolls-out-project-mariner-its-web-browsing-ai-agent/",
+     "date": "2025-05-20"
+    },
+    {
+     "title": "Introducing the Gemini 2.5 Computer Use model (Google)",
+     "url": "https://blog.google/technology/google-deepmind/gemini-computer-use-model/",
+     "date": "2025-10"
+    },
+    {
+     "title": "gemini-2.5-computer-use-preview-10-2025 (Gemini API docs)",
+     "url": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-computer-use-preview-10-2025",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Introducing computer use in Gemini 3.5 Flash (Google)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3.5-flash/",
+     "date": "2026-06"
+    },
+    {
+     "title": "Gemini Computer Use Reaches GA 388 Days After First Preview (FourWeekMBA, secondary)",
+     "url": "https://fourweekmba.com/ai-gemini-computer-use-reaches-ga-388-days-after-first-preview/",
+     "date": "2026-10/11"
+    },
+    {
+     "title": "Gemini API computer use generally available (Data Studios, secondary)",
+     "url": "https://www.datastudios.org/post/gemini-api-computer-use-generally-available-interactions-generatecontent",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-011",
+   "company": "Google",
+   "theme": "enterprise agents (Gemini Enterprise editions and bundle)",
+   "promise": "Gemini Enterprise launch (2025-10-09): Standard/Plus at $30 per seat-month, and a Gemini Business edition from $21 for smaller organisations \"in the coming weeks\" (per re:Invent ledger PD-G-008, 9to5Google); Standard/Plus positioned as including Gemini Code Assist and third-party agents (Ignite pricing.md).",
+   "promise_date": "2025-10-09",
+   "promise_source": {
+    "title": "Google launches Gemini Enterprise (9to5Google)",
+    "url": "https://9to5google.com/2025/10/09/google-gemini-enterprise/",
+    "date": "2025-10-09"
+   },
+   "promised_outcome": "A seat-priced enterprise agent platform priced at or below Microsoft 365 Copilot ($30), with an SMB tier",
+   "timeline": "Business edition \"in the coming weeks\"",
+   "what_shipped": "Business edition live: release notes reference \"Gemini Enterprise and Business\" from 2025-12-29; editions page lists Business (1-500 users) from $21 (confidence M, localised page). From 2026-10-09 new Gemini Enterprise Standard/Plus subscriptions no longer include Gemini Code Assist; agentic coding moves to Antigravity (included in Gemini Enterprise editions). Product now marketed as \"Gemini for business\".",
+   "current_status": "Editions delivered; the coding component of the bundle was swapped after 12 months; Plus and Enterprise-level prices contact-sales.",
+   "adoption_evidence": "GOOGLE-CLAIM: 8M+ paid seats sold to 2,800+ companies (Feb 2026); paid MAU +40% q/q (Q1 2026); ~90% of Fortune 100 (Q2-Q3 2026) — see re:Invent ledger PD-G-008.",
+   "remaining_gap": "Business-edition GA date not pinned down; bundle contents changed within a year.",
+   "customer_consequence": "Price parity with Microsoft 365 Copilot at list; buyers who valued the included Code Assist must move to Antigravity.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Google launches Gemini Enterprise (9to5Google)",
+     "url": "https://9to5google.com/2025/10/09/google-gemini-enterprise/",
+     "date": "2025-10-09"
+    },
+    {
+     "title": "Compare Gemini Enterprise editions",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/editions?hl=en",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Gemini Enterprise release notes",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Gemini Code Assist sunset",
+     "url": "https://docs.cloud.google.com/gemini/docs/codeassist/sunset",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-012",
+   "company": "Google",
+   "theme": "coding (free tier for individuals)",
+   "promise": "\"Get coding help from Gemini Code Assist — now for free\": \"practically unlimited capacity with up to 180,000 code completions per month\" (6,000 requests/day) in \"the public preview of Gemini Code Assist for individuals\".",
+   "promise_date": "2025-02-25",
+   "promise_source": {
+    "title": "Get coding help from Gemini Code Assist — now for free",
+    "url": "https://blog.google/technology/developers/gemini-code-assist-free/",
+    "date": "2025-02-25"
+   },
+   "promised_outcome": "A free, high-allowance AI coding assistant for individual developers (positioned against GitHub Copilot Free's 2,000 completions/month)",
+   "timeline": "public preview; no end date stated",
+   "what_shipped": "Free tier ran ~16 months. On 2026-05-19 Google announced that from 2026-06-18 Gemini Code Assist IDE extensions and Gemini CLI \"stopped serving requests\" for Gemini Code Assist for individuals and for Google AI Pro/Ultra consumer tiers; \"Login with Google\" no longer works. Users are pointed to the Antigravity family (Antigravity Free plan uses a weekly quota, per re:Invent google-portfolio).",
+   "current_status": "Discontinued for consumer accounts; replaced by Antigravity.",
+   "adoption_evidence": "INDEPENDENT proxy: Gemini Code Assist VS Code extension 5.83M installs (accessed 2026-12-05, re:Invent independent.md); no active-user figures.",
+   "remaining_gap": "The 180,000-completions free allowance no longer exists in its original form.",
+   "customer_consequence": "Individual developers who standardised on the free extension had ~30 days' notice to move tools; the free offer that undercut GitHub Copilot Free was withdrawn rather than converted.",
+   "verdict": "DEPRECATED-REPOSITIONED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Get coding help from Gemini Code Assist — now for free",
+     "url": "https://blog.google/technology/developers/gemini-code-assist-free/",
+     "date": "2025-02-25"
+    },
+    {
+     "title": "An important update: Transitioning Gemini CLI to Antigravity CLI (Google Developers Blog)",
+     "url": "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+     "date": "2026-05-19"
+    },
+    {
+     "title": "Gemini Code Assist consumer accounts (deprecation page)",
+     "url": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Gemini CLI and Code Assist shutting down for consumers (9to5Google)",
+     "url": "https://9to5google.com/2026/06/17/gemini-cli-code-assist-shutting-down/",
+     "date": "2026-06-17"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-013",
+   "company": "Google",
+   "theme": "coding (Gemini CLI)",
+   "promise": "Gemini CLI, \"fully open source (Apache 2.0)\", with \"the industry's largest allowance: 60 model requests per minute and 1,000 requests per day at no charge\" for personal Google accounts, \"during this preview\".",
+   "promise_date": "2025-06-25",
+   "promise_source": {
+    "title": "Gemini CLI: your open-source AI agent",
+    "url": "https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/",
+    "date": "2025-06-25"
+   },
+   "promised_outcome": "Free, open-source terminal coding agent with a generous free quota",
+   "timeline": "preview; no end date stated",
+   "what_shipped": "Gemini CLI shipped and was widely used. On 2026-05-19 Google announced a transition to the closed-harness Antigravity CLI (\"we can serve you best by pouring our energy into a single product\"); from 2026-06-18 the free Login-with-Google tier and AI Pro/Ultra access stopped. Gemini CLI remains usable with paid Gemini API / Agent Platform keys and Code Assist Standard/Enterprise licences (themselves stop-sold 2026-10-09, see PD-GOOG-W-014). Google says Antigravity CLI will not have 1:1 feature parity at launch.",
+   "current_status": "Open-source CLI still exists but its free quota has ended and Google's investment has moved to Antigravity CLI.",
+   "adoption_evidence": "INDEPENDENT proxies (accessed 2026-12-05, re:Invent independent.md): google-gemini/gemini-cli 109.6k GitHub stars; 2.19M npm downloads in 30 days to 2026-12-03 (vs 71.0M Claude Code, 117.3M OpenAI Codex).",
+   "remaining_gap": "Free allowance withdrawn after ~12 months; feature parity in the successor not guaranteed.",
+   "customer_consequence": "Teams that scripted CI and developer workflows around Gemini CLI's free tier must move to paid keys or a new tool with different extension semantics.",
+   "verdict": "DEPRECATED-REPOSITIONED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Gemini CLI: your open-source AI agent",
+     "url": "https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/",
+     "date": "2025-06-25"
+    },
+    {
+     "title": "An important update: Transitioning Gemini CLI to Antigravity CLI",
+     "url": "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+     "date": "2026-05-19"
+    },
+    {
+     "title": "Bye-bye Gemini CLI: Google nudges devs toward Antigravity (The Register)",
+     "url": "https://www.theregister.com/ai-ml/2026/05/20/bye-bye-gemini-cli-google-nudges-devs-toward-antigravity/5243605",
+     "date": "2026-05-20"
+    },
+    {
+     "title": "Gemini Code Assist consumer accounts (deprecation page)",
+     "url": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-014",
+   "company": "Google",
+   "theme": "coding (enterprise: Gemini Code Assist Standard/Enterprise)",
+   "promise": "Gemini Code Assist Enterprise generally available from $45 per user-month ($19 on a 1-year promo to 2025-03-31), with code customization from private repositories; GitHub.com and GitLab.com first, \"additional source control systems and self-hosted, on-prem repos coming in early 2025\".",
+   "promise_date": "2024-10",
+   "promise_source": {
+    "title": "Introducing Gemini Code Assist Enterprise (Google Cloud blog)",
+    "url": "https://cloud.google.com/blog/products/application-development/introducing-gemini-code-assist-enterprise",
+    "date": "2024-10 (search snippet; not fetched)"
+   },
+   "promised_outcome": "An enterprise AI coding product competing with GitHub Copilot Business/Enterprise, grounded in the customer's own code",
+   "timeline": "GA at announcement; more repo hosts \"early 2025\"",
+   "what_shipped": "Code customization GA 2024-09-30 (release notes); docs now list GitHub Enterprise, GitLab Enterprise and Bitbucket Data Center hosts and up to 20,000 indexed repos; customization in Gemini CLI/agent mode in preview 2025-11-12. Then the product was sunset: no new Standard/Enterprise purchases from 2026-10-09; new Gemini Enterprise Standard/Plus subscriptions no longer include Code Assist; annual auto-renewal until 2027-01-31, monthly until 2027-12-31; Gemini Enterprise entitlement ends 2027-03-31; \"Support will be limited to the Gemini 3.x model family only.\" \"Going forward, agentic coding assistance will be available through Antigravity.\"",
+   "current_status": "Stop-sold exactly two years after the Enterprise launch; supported to contract end on frozen models.",
+   "adoption_evidence": "INDEPENDENT proxy: 5.83M VS Code installs (all tiers). Management conceded (Q2 2026 call) \"coding and agentic coding is an example of [areas where] we need to improve\" (re:Invent ledger source [2]).",
+   "remaining_gap": "Customers must re-platform to Antigravity in Gemini Enterprise before final renewal; whether code-customization indexes carry over was not documented on the sunset page.",
+   "customer_consequence": "Enterprise buyers who chose Google over GitHub Copilot face a forced product migration within 2-3 years of purchase, with models frozen in the interim.",
+   "verdict": "DEPRECATED-REPOSITIONED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Introducing Gemini Code Assist Enterprise",
+     "url": "https://cloud.google.com/blog/products/application-development/introducing-gemini-code-assist-enterprise",
+     "date": "2024-10"
+    },
+    {
+     "title": "Gemini Code Assist release notes",
+     "url": "https://docs.cloud.google.com/gemini/docs/codeassist/release-notes",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Code customization overview",
+     "url": "https://docs.cloud.google.com/gemini/docs/codeassist/code-customization-overview",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Gemini Code Assist sunset",
+     "url": "https://docs.cloud.google.com/gemini/docs/codeassist/sunset",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-015",
+   "company": "Google",
+   "theme": "Chrome Enterprise AI (Gemini in Chrome for business)",
+   "promise": "\"We're bringing these capabilities to Google Workspace business and education customers with enterprise-grade data protections, ensuring IT teams stay in control of their company's data\"; IT can configure Gemini in Chrome via Chrome Enterprise Core policies; \"enterprise data protections automatically extend to customers with qualifying editions of Google Workspace.\"",
+   "promise_date": "2025-09-19",
+   "promise_source": {
+    "title": "Supercharging Employee Productivity with AI, Securely, with Gemini in Chrome Enterprise (M. Berschadski, L. Crowley)",
+    "url": "https://cloud.google.com/blog/products/chrome-enterprise/supercharging-employee-productivity-with-ai-securely-with-gemini-in-chrome-enterprise",
+    "date": "2025-09-19"
+   },
+   "promised_outcome": "AI browser assistant for managed enterprise users under Workspace data protections and Chrome admin policy (Google's answer to Copilot in Edge for business)",
+   "timeline": "none stated for business customers",
+   "what_shipped": "Admin settings published Sept 2025; Workspace rollout from 2025-10-03 (Mac and Windows; Business Starter/Standard/Plus and other editions). Access requires both the Gemini app setting and Chrome's GeminiSettings policy. 2026-06-16: expanded to \"all Google Workspace plans\" and ChromeOS, with an extended rollout from 2026-06-10; on by default unless admins disable it. Usage metrics in Admin console Gemini Reports.",
+   "current_status": "GA for Workspace on ChromeOS, macOS and Windows. Whether agentic auto-browse is available to Workspace business users was not stated in the June 2026 post.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "Agentic browsing for managed users not confirmed; at launch some compliance certifications covering the Gemini app reportedly did not extend to Gemini in Chrome (BAA customers blocked by default) — not re-verified.",
+   "customer_consequence": "Admins must actively govern a default-on browser AI; regulated customers need to check compliance scope before enabling.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Supercharging Employee Productivity with AI, Securely, with Gemini in Chrome Enterprise",
+     "url": "https://cloud.google.com/blog/products/chrome-enterprise/supercharging-employee-productivity-with-ai-securely-with-gemini-in-chrome-enterprise",
+     "date": "2025-09-19"
+    },
+    {
+     "title": "Gemini in Google Chrome admin settings available (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2025/09/gemini-in-google-chrome-admin-settings-available.html",
+     "date": "2025-09"
+    },
+    {
+     "title": "Use Gemini in Chrome, an AI browsing assistant (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2025/10/use-gemini-in-chrome-ai-browsing-assistant.html",
+     "date": "2025-10-03"
+    },
+    {
+     "title": "Expanded availability: Gemini in Chrome (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2026/06/expanded-availability-gemini-in-chrome.html",
+     "date": "2026-06-16"
+    },
+    {
+     "title": "Gemini in Chrome (Chrome Enterprise and Education Help)",
+     "url": "https://support.google.com/chrome/a/answer/16291696",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-016",
+   "company": "Google",
+   "theme": "Workspace security and sovereignty (EU Sovereign Controls)",
+   "promise": "Sovereign Controls for Workspace for EU public and private organisations: transfer controls \"starting at the end of 2022, with additional capabilities delivered throughout 2023\"; client-side encryption (GA for Drive/Docs/Sheets/Slides) extended with \"plans to extend the functionality to Gmail, Google Calendar, and Meet by the end of 2022\"; data location controls to cover in-region storage and processing (\"We will enhance this capability by the end of 2023\"); \"a series of new Access Controls by the end of 2023\" (Access Approvals; support limited to EU-based staff).",
+   "promise_date": "2022-05-04",
+   "promise_source": {
+    "title": "Announcing Sovereign Controls for Google Workspace",
+    "url": "https://workspace.google.com/blog/product-announcements/announcing-sovereign-controls-for-google-workspace",
+    "date": "2022-05-04"
+   },
+   "promised_outcome": "EU customers can keep Workspace data, processing, keys and support access under EU control",
+   "timeline": "CSE for Gmail/Calendar/Meet by end-2022; data-location and access controls by end-2023",
+   "what_shipped": "Gmail CSE beta Dec 2022; Calendar CSE GA (web) 2023-02-14 and Gmail CSE GA Feb 2023 (Enterprise Plus, Education Plus/Standard); mobile Calendar CSE GA Jul 2023, mobile Gmail Sept 2023; CSE on-by-default option Dec 2023. Assured Controls and Assured Controls Plus (in-region processing choice, support-location control, Access Management GA in the EU) announced GA 2024-07-08. Meet CSE timing not re-verified. Today Google confines Gemini-in-Workspace processing to the US or EU on request and offers in-country storage copies.",
+   "current_status": "Delivered, at Enterprise Plus plus the Assured Controls (Plus) add-on only.",
+   "adoption_evidence": "GOOGLE-CLAIM: customer examples in Google posts (Randstad, Airbus in the Assured Controls GA post); no counts.",
+   "remaining_gap": "None against the 2022 list; slips of ~1.5 months (CSE Gmail/Calendar) and ~6 months (access/processing controls). Business editions do not get CSE or data regions.",
+   "customer_consequence": "EU sovereignty features cost top-tier licences plus an add-on; mid-market Business customers cannot use them.",
+   "verdict": "DELAYED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Announcing Sovereign Controls for Google Workspace",
+     "url": "https://workspace.google.com/blog/product-announcements/announcing-sovereign-controls-for-google-workspace",
+     "date": "2022-05-04"
+    },
+    {
+     "title": "Client-side encryption for Gmail available in beta (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2022/12/client-side-encryption-for-gmail-beta.html",
+     "date": "2022-12"
+    },
+    {
+     "title": "Client-side encryption for Google Calendar is now generally available (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2023/02/client-side-encryption-google-calendar.html",
+     "date": "2023-02-14"
+    },
+    {
+     "title": "Set client-side encryption as the default mode for new emails, events, and files (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2023/12/turn-client-side-encryption-on-by-default.html",
+     "date": "2023-12"
+    },
+    {
+     "title": "Announcing the general availability of Google Workspace's Assured Controls",
+     "url": "https://workspace.google.com/blog/identity-and-security/general-availability-google-workspace-assured-controls-future-digital-sovereignty",
+     "date": "2024-07-08"
+    },
+    {
+     "title": "Digital data sovereignty and how it works (Google Workspace)",
+     "url": "https://workspace.google.com/security/digital-sovereignty/",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Generative AI security, compliance and privacy (Google Workspace)",
+     "url": "https://workspace.google.com/security/ai-privacy/",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-017",
+   "company": "Google",
+   "theme": "sovereign cloud (France: S3NS / SecNumCloud)",
+   "promise": "S3NS (Thales-controlled joint venture running Google Cloud technology) expected ANSSI SecNumCloud 3.2 qualification \"au troisième trimestre 2025\"; \"attendue à la fin de l'été, si tout se passe bien\" (S3NS, April 2025). OTHER-CLAIM (partner) underpinning Google's EU sovereignty pitch.",
+   "promise_date": "2025-04-29",
+   "promise_source": {
+    "title": "S3NS : dernière ligne droite avant la qualification SecNumCloud (Le Monde Informatique)",
+    "url": "https://www.lemondeinformatique.fr/actualites/lire-s3ns-derniere-ligne-droite-avant-la-qualification-secnumcloud-96744.html",
+    "date": "2025-04-30"
+   },
+   "promised_outcome": "A SecNumCloud-qualified Google-technology cloud for French public bodies and operators of vital importance (Compute Engine, Cloud Storage, GKE, BigQuery, Cloud SQL; Vertex AI to follow)",
+   "timeline": "Q3 2025 / end of summer 2025",
+   "what_shipped": "S3NS announced SecNumCloud 3.2 qualification of PREMI3NS on 2025-12-18 (Business Wire; Thales). Futurum noted a second wave of services pending qualification for H1 2026. Google Workspace was not part of the described offer.",
+   "current_status": "Qualified (first wave). Status of the second wave not verified in this run.",
+   "adoption_evidence": "no public evidence found (no customer counts in sources reviewed)",
+   "remaining_gap": "~3-month slip vs. the April 2025 expectation; scope limited to an initial service set; no SecNumCloud-qualified Workspace equivalent, which matters for French public-sector collaboration suites.",
+   "customer_consequence": "French regulated buyers could contract on a qualified Google-technology cloud from late 2025; collaboration and AI services outside the qualified scope still need separate assessment.",
+   "verdict": "DELAYED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "S3NS : dernière ligne droite avant la qualification SecNumCloud (Le Monde Informatique)",
+     "url": "https://www.lemondeinformatique.fr/actualites/lire-s3ns-derniere-ligne-droite-avant-la-qualification-secnumcloud-96744.html",
+     "date": "2025-04-30"
+    },
+    {
+     "title": "S3NS Announces SecNumCloud Qualification for PREMI3NS its Trusted Cloud Offering (Business Wire)",
+     "url": "https://www.businesswire.com/news/home/20251218817208/en/S3NS-Announces-SecNumCloud-Qualification-for-PREMI3NS-its-Trusted-Cloud-Offering",
+     "date": "2025-12-18"
+    },
+    {
+     "title": "S3NS announces SecNumCloud qualification for PREMI3NS (Thales)",
+     "url": "https://www.thalesgroup.com/en/news-centre/press-releases/s3ns-announces-secnumcloud-qualification-premi3ns-its-trusted-cloud",
+     "date": "2025-12-18"
+    },
+    {
+     "title": "S3NS & Sovereignty: Can Thales-Google Venture Make AI Sovereignty Work at Scale? (Futurum)",
+     "url": "https://futurumgroup.com/?p=87308",
+     "date": "2025-12 (search snippet)"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-018",
+   "company": "Google",
+   "theme": "ChromeOS / Android platform (AI laptops)",
+   "promise": "Sameer Samat (President, Android Ecosystem): \"we're going to be combining ChromeOS and Android into a single platform\" (July 2025); in March 2026 he said the project (Aluminium OS) was on track for 2026: \"super excited about later this year\".",
+   "promise_date": "2025-07",
+   "promise_source": {
+    "title": "Android head says 'we're going to be combining ChromeOS and Android into a single platform' (Tom's Guide)",
+    "url": "https://www.tomsguide.com/computing/chromebooks/googles-combining-chrome-os-and-android-and-its-the-smartest-move-its-made-in-years",
+    "date": "2025-07"
+   },
+   "promised_outcome": "One Android-based PC platform carrying Gemini across phones and laptops (vs Windows + Copilot+ PCs)",
+   "timeline": "2026 (stated March 2026)",
+   "what_shipped": "Googlebook announced 2026-05-12 (\"designed for Gemini Intelligence\"): an Android-17-based desktop OS (formerly Aluminium OS) with full Chrome, Linux, native Android apps and Gemini \"Magic Pointer\"; laptops from Acer, ASUS, Dell, HP and Lenovo from $899, shipping in the fall; Google promises up to 10 years of updates. Android Authority reported ChromeOS is not going away immediately (dual-OS period).",
+   "current_status": "New platform launched on premium laptops in 2026; ChromeOS continues on the installed base. Chrome Enterprise / managed-fleet support for Googlebook was not verified in this run.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "A single platform across the existing Chromebook fleet (education and enterprise) and confirmed enterprise management for Googlebook.",
+   "customer_consequence": "Enterprise and education ChromeOS fleets face a platform transition whose management and migration path was not documented in the sources reviewed.",
+   "verdict": "PARTIAL",
+   "confidence": "L",
+   "sources": [
+    {
+     "title": "Android head says 'we're going to be combining ChromeOS and Android into a single platform' (Tom's Guide)",
+     "url": "https://www.tomsguide.com/computing/chromebooks/googles-combining-chrome-os-and-android-and-its-the-smartest-move-its-made-in-years",
+     "date": "2025-07"
+    },
+    {
+     "title": "Introducing Googlebook, designed for Gemini Intelligence (Google)",
+     "url": "https://blog.google/products-and-platforms/platforms/android/meet-googlebook/",
+     "date": "2026-05-12"
+    },
+    {
+     "title": "Google Googlebook laptops: launch, features, models, price, availability (Android Authority)",
+     "url": "https://www.androidauthority.com/google-googlebook-laptops-launch-features-models-price-availability-3713215/",
+     "date": "2026"
+    },
+    {
+     "title": "Google killed the Chromebook; its replacement turns your cursor into an AI agent (TheNextWeb)",
+     "url": "https://thenextweb.com/news/google-killed-the-chromebook-its-replacement-turns-your-cursor-into-an-ai-agent",
+     "date": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-019",
+   "company": "Google",
+   "theme": "competition with Microsoft (US federal: Workspace discount, Gemini for Government)",
+   "promise": "GSA OneGov: \"agencies paying $0.47 per agency for Google's AI tools\" (Gemini for Government: Gemini models, agentic tools, NotebookLM, on accredited commercial cloud); \"The offering, which is valid through 2026, builds upon the previous agreement with Google to provide Google Workspace to all federal agencies at a 71% price reduction\" (temporary reduction off MAS pricing, through 2025-09-30).",
+   "promise_date": "2025-08-21",
+   "promise_source": {
+    "title": "GSA, Google announce Gemini OneGov agreement (GSA news release)",
+    "url": "https://www.gsa.gov/about-us/newsroom/news-releases/gsa-google-announce-gemini-onegov-agreement-08212025",
+    "date": "2025-08-21"
+   },
+   "promised_outcome": "Near-free Gemini and deeply discounted Workspace to win federal seats from the Microsoft 365 incumbent",
+   "timeline": "Workspace discount to 2025-09-30; Gemini for Government offer \"through 2026\" (reseller Carahsoft: through 2026-09-30)",
+   "what_shipped": "Offers published on GSA schedules and through resellers; Google Cloud blog launched Gemini for Government (2025-08-21). Comparable OneGov deals from OpenAI ($1) and Anthropic ($1) ran in parallel.",
+   "current_status": "Offer terms delivered as published; promotional window ends in 2026 (exact end date differs between GSA wording and reseller).",
+   "adoption_evidence": "no public evidence found (no agency counts or seat numbers located)",
+   "remaining_gap": "Post-promotion pricing and agency uptake not disclosed.",
+   "customer_consequence": "Agencies could pilot Gemini at negligible cost; budget exposure arrives when the promotion ends.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "GSA, Google announce Gemini OneGov agreement",
+     "url": "https://www.gsa.gov/about-us/newsroom/news-releases/gsa-google-announce-gemini-onegov-agreement-08212025",
+     "date": "2025-08-21"
+    },
+    {
+     "title": "Introducing Gemini for Government (Google Cloud blog)",
+     "url": "https://cloud.google.com/blog/topics/public-sector/introducing-gemini-for-government-supporting-the-us-governments-transformation-with-ai/",
+     "date": "2025-08-21"
+    },
+    {
+     "title": "GSA, Google reach agreement on Gemini availability and pricing (Nextgov)",
+     "url": "https://www.nextgov.com/acquisition/2025/08/gsa-google-reach-agreement-gemini-availability-and-pricing/407586/",
+     "date": "2025-08-21"
+    },
+    {
+     "title": "Gemini for Government through GSA OneGov (Carahsoft)",
+     "url": "https://www.carahsoft.com/google/gemini-gsa-onegov",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-020",
+   "company": "Google",
+   "theme": "competition with Microsoft (EU licensing complaint)",
+   "promise": "\"To give voice to the complaints we hear from customers ... and to seek a resolution that will benefit everyone, we are now taking the next step of filing a formal complaint with the European Commission.\" The post cited a Microsoft price markup of up to 400% for running Microsoft software on rival clouds.",
+   "promise_date": "2024-09-25",
+   "promise_source": {
+    "title": "Google Cloud files complaint with European Commission regarding Microsoft's anti-competitive licensing practices (A. Zavery, T. Brady)",
+    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/filing-eu-complaint-against-microsoft-licensing",
+    "date": "2024-09-25"
+   },
+   "promised_outcome": "An EC antitrust resolution of Microsoft's cloud-licensing terms that would make it cheaper to run Windows Server / Microsoft software on Google Cloud",
+   "timeline": "none stated",
+   "what_shipped": "Google withdrew the complaint on 2025-11-28 (editor's note: \"we are withdrawing it in light of the recent announcement that the EC will assess problematic practices affecting the cloud sector under a separate process. We stand behind the arguments...\"). The Commission had opened three Digital Markets Act market investigations into cloud computing on 2025-11-18 (whether AWS and Azure should be designated gatekeepers despite missing the quantitative thresholds, and whether the DMA can address interoperability, data-access, tying and bundling practices). Microsoft had said it expected dismissal, citing its 2024 settlement with CISPE.",
+   "current_status": "Complaint withdrawn. On 2026-06-25 the Commission informed Amazon and Microsoft of its preliminary view that AWS and Azure should be designated DMA gatekeepers; no final designation decision was found as of 2026-12-05. Licensing relief for Google's customers therefore depends on a process Google does not control.",
+   "adoption_evidence": "n/a (regulatory action)",
+   "remaining_gap": "No remedy to Microsoft licensing terms has resulted from Google's own complaint.",
+   "customer_consequence": "Customers running Microsoft workloads on Google Cloud saw no licensing relief from this action; any relief depends on the separate EC DMA process.",
+   "verdict": "DEPRECATED-REPOSITIONED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Google Cloud files complaint with European Commission regarding Microsoft's anti-competitive licensing practices (with editor's note of 2025-11-28)",
+     "url": "https://cloud.google.com/blog/topics/inside-google-cloud/filing-eu-complaint-against-microsoft-licensing",
+     "date": "2024-09-25"
+    },
+    {
+     "title": "Google Withdraws EU Antitrust Complaint Targeting Microsoft's Cloud Business (PYMNTS, citing WSJ)",
+     "url": "https://www.pymnts.com/antitrust/2025/google-withdraws-european-union-antitrust-complaint-targeting-microsoft-cloud-business/",
+     "date": "2025-11-28"
+    },
+    {
+     "title": "Google ditches EU antitrust complaint about Microsoft cloud amid EU probe (Reuters via The Star)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2025/11/28/google-ditches-eu-antitrust-complaint-about-microsoft-cloud-amid-eu-probe",
+     "date": "2025-11-28"
+    },
+    {
+     "title": "The global harms of restrictive cloud licensing, one year later (Google Cloud)",
+     "url": "https://cloud.google.com/blog/topics/inside-google-cloud/global-harms-restrictive-cloud-licensing-one-year-later",
+     "date": "2025-09"
+    },
+    {
+     "title": "Commission launches market investigations on cloud computing services under the Digital Markets Act",
+     "url": "https://digital-markets-act.ec.europa.eu/commission-launches-market-investigations-cloud-computing-services-under-digital-markets-act-2025-11-18_en",
+     "date": "2025-11-18"
+    },
+    {
+     "title": "European Commission press release IP/26/1444 (preliminary view: AWS and Azure should be designated gatekeepers)",
+     "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-1444_en.pdf",
+     "date": "2026-06-25"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-021",
+   "company": "Google",
+   "theme": "competition / switching (free exit)",
+   "promise": "\"Google Cloud customers who wish to stop using Google Cloud and migrate their data to another cloud provider and/or on premises, can take advantage of free network data transfer to migrate their data out of Google Cloud.\" \"This applies to all customers globally.\"",
+   "promise_date": "2024-01-11",
+   "promise_source": {
+    "title": "Cloud switching just got easier: Removing data transfer fees when moving off Google Cloud (A. Zavery)",
+    "url": "https://cloud.google.com/blog/products/networking/eliminating-data-transfer-fees-when-migrating-off-google-cloud",
+    "date": "2024-01-11"
+   },
+   "promised_outcome": "No network egress charge for data migrated out of Google Cloud when switching",
+   "timeline": "effective on announcement",
+   "what_shipped": "Free exit programme (cloud.google.com/exit-cloud). The live post says free exit \"does not require a complete migration\" and can be done \"on a service-by-service basis\" (this wording may postdate the January 2024 original; not checked against an archive).",
+   "current_status": "Available globally; Google's post itself says removing transfer fees \"does not solve the fundamental issue\" of restrictive software licensing.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "Covers exit, not ongoing multicloud egress (addressed only in EU/UK, see PD-GOOG-W-022). Application conditions and time windows were not re-verified in this run.",
+   "customer_consequence": "Lower switching cost out of Google Cloud. Whether rivals' later exit waivers made this table stakes was not verified in this run.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Cloud switching just got easier: Removing data transfer fees when moving off Google Cloud",
+     "url": "https://cloud.google.com/blog/products/networking/eliminating-data-transfer-fees-when-migrating-off-google-cloud",
+     "date": "2024-01-11"
+    },
+    {
+     "title": "Google Cloud files complaint with European Commission... (cites 'waive exit fees')",
+     "url": "https://cloud.google.com/blog/topics/inside-google-cloud/filing-eu-complaint-against-microsoft-licensing",
+     "date": "2024-09-25"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-022",
+   "company": "Google",
+   "theme": "competition / multicloud (EU Data Act)",
+   "promise": "\"Although the Act allows cloud providers to pass through costs to customers, Data Transfer Essentials is available today at no cost to customers.\" Designed for \"'in-parallel' processing of workloads belonging to the same organization that are distributed across two or more cloud providers\"; EU and UK customers; opt-in.",
+   "promise_date": "2025-09-10",
+   "promise_source": {
+    "title": "New for the UK and EU: No-cost, multicloud Data Transfer Essentials (J. Manfra)",
+    "url": "https://cloud.google.com/blog/products/networking/new-for-the-uk-and-eu-no-cost-multicloud-data-transfer-essentials",
+    "date": "2025-09-10"
+   },
+   "promised_outcome": "Zero-charge network transfer for qualifying multicloud traffic in the EU and UK",
+   "timeline": "available on announcement (ahead of EU Data Act application on 2025-09-12)",
+   "what_shipped": "Opt-in service; qualifying traffic metered separately and billed at zero; other traffic at standard Network Service Tier rates. Press noted Microsoft moved to at-cost transfers for EU customers and AWS lets EU customers request reduced rates, so Google went beyond the Act's 'at cost' minimum.",
+   "current_status": "Available (EU and UK only).",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "Not offered outside the EU/UK; only 'in-parallel' same-organisation workloads qualify, which customers must identify and configure.",
+   "customer_consequence": "EU/UK multicloud architectures that keep Microsoft or AWS workloads alongside Google avoid egress charges on qualifying traffic.",
+   "verdict": "DELIVERED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "New for the UK and EU: No-cost, multicloud Data Transfer Essentials",
+     "url": "https://cloud.google.com/blog/products/networking/new-for-the-uk-and-eu-no-cost-multicloud-data-transfer-essentials",
+     "date": "2025-09-10"
+    },
+    {
+     "title": "Big clouds scramble as EU Data Act brings new data transfer rules (The Register)",
+     "url": "https://www.theregister.com/2025/09/10/big_clouds_scramble_over_eu/",
+     "date": "2025-09-10"
+    },
+    {
+     "title": "Google Cloud Launches Free Multicloud Transfers Amid EU Data Act (TechRepublic)",
+     "url": "https://www.techrepublic.com/article/news-google-cloud-free-multicloud-transfers-eu-data-act/",
+     "date": "2025-09-10"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-023",
+   "company": "Google",
+   "theme": "competition with Microsoft (Workspace switching offers)",
+   "promise": "May 2024, citing the US CSRB report on Microsoft: \"The repeated security challenges with Microsoft call for a better alternative\"; \"For a limited time, new enterprise customers can get special pricing for Workspace Enterprise Plus\" (reported as 18 months at no cost on a three-year contract, with migration assistance; public-sector organisations moving 500+ users to Enterprise Plus get a free year). October 2025: \"Business Continuity\", \"a secure and affordable solution that runs Google Workspace in parallel with Microsoft 365\" \"without the need for migration\", and a \"Work Transformation Set\" (Workspace with Gemini plus Okta/Omnissa or JumpCloud) at \"a unified discounted price\".",
+   "promise_date": "2024-05-20",
+   "promise_source": {
+    "title": "Google slams Microsoft cybersecurity, offers Workspace deal (CIO Dive)",
+    "url": "https://www.ciodive.com/news/google-slams-microsoft-cybersecurity-enterprise-software-cloud/716649/",
+    "date": "2024-05-20"
+   },
+   "promised_outcome": "Lower the cost and risk of leaving Microsoft 365 for Workspace",
+   "timeline": "\"for a limited time\" (2024); 2025 offers undated",
+   "what_shipped": "The 2024 promotion and the October 2025 Business Continuity and Work Transformation Set offers were announced and sold through Google and partners. The 2025 post gives no list price or discount percentage. It cites a Workspace-commissioned survey (82% of Workspace users vs 66% of Microsoft 365 users say AI features provide value) and an At-Bay figure of 3x fewer email security incidents (OTHER-CLAIM).",
+   "current_status": "Offers exist; Business Continuity positions Workspace as a backup alongside Microsoft 365 rather than a replacement.",
+   "adoption_evidence": "no public evidence found (no migration or seat-conversion numbers published)",
+   "remaining_gap": "Prices for the 2025 offers are not published; no disclosure of how many Microsoft customers switched.",
+   "customer_consequence": "Large discounts are available to Microsoft 365 customers willing to commit for three years; the 2025 'run in parallel' offer is an admission that full migration is the barrier.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Google slams Microsoft cybersecurity, offers Workspace deal (CIO Dive)",
+     "url": "https://www.ciodive.com/news/google-slams-microsoft-cybersecurity-enterprise-software-cloud/716649/",
+     "date": "2024-05-20"
+    },
+    {
+     "title": "Google Pitches Workspace as Microsoft Email Alternative, Citing CSRB Report (Dark Reading)",
+     "url": "https://darkreading.com/application-security/google-pitches-workspace-as-more-secure-option-to-microsoft-email-citing-csrb-report",
+     "date": "2024-05"
+    },
+    {
+     "title": "Break free from Microsoft 365's lock-in, vulnerabilities, and outages with Google Workspace and partners (C. Wallin, G. Chilakapati)",
+     "url": "https://workspace.google.com/blog/product-announcements/m365-alternative-business-continuity?hl=en",
+     "date": "2025-10-16"
+    }
+   ]
+  }
+ ],
+ "cross_references": [
+  {
+   "id": "PD-G-001",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "Bard renamed Gemini; Ultra 1.0 on time",
+   "verdict": "DELIVERED"
+  },
+  {
+   "id": "PD-G-005",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "Duet AI for Workspace -> Gemini for Workspace -> bundled",
+   "verdict": "DEPRECATED-REPOSITIONED"
+  },
+  {
+   "id": "PD-G-006",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "Gemini included in Workspace with list-price rises (Jan 2025)",
+   "verdict": "DELIVERED (at higher price)"
+  },
+  {
+   "id": "PD-G-007",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "Share of new Google code written by AI: >25% -> 50% -> 75%",
+   "verdict": "UNVERIFIABLE"
+  },
+  {
+   "id": "PD-G-008",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "Agentspace -> Gemini Enterprise; adoption claims",
+   "verdict": "DELIVERED (rebranded)"
+  },
+  {
+   "id": "PD-G-010",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "A2A: 50+ partners -> Linux Foundation -> 150+ orgs -> Agentic AI Foundation; MCP won mindshare",
+   "verdict": "DELIVERED-LIMITED-ADOPTION"
+  },
+  {
+   "id": "PD-G-011",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "Project Astra -> Gemini Live camera/screen sharing",
+   "verdict": "DELIVERED"
+  },
+  {
+   "id": "PD-G-012",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "Astra glasses -> audio-only Android XR eyewear",
+   "verdict": "PARTIAL"
+  },
+  {
+   "id": "PD-G-013",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "Project Mariner shut 2026-05-04",
+   "verdict": "DEPRECATED-REPOSITIONED"
+  },
+  {
+   "id": "PD-G-014",
+   "file": "src/lib/reinvent-2026/research/ledger-google.json",
+   "topic": "Jules GA 2025-08-06",
+   "verdict": "DELIVERED"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F-GW-001",
+   "topic": "Assistant migration",
+   "claim": "Google Assistant removed from Android phones, tablets, Wear OS, headphones and Android Auto (projected) from 2026-09-04; cars with Google built-in keep Assistant",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "9to5Google",
+   "publisher": "9to5Google",
+   "url": "https://9to5google.com/2026-08-04/google-assistant-september-2026-shutdown/",
+   "pub_date": "2026-08-04",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-GW-002",
+   "topic": "Gemini for Home",
+   "claim": "Gemini for Home still 'early access' on 2026-12-05 in 20 countries; Gemini Live on speakers requires Google Home Premium",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Learn about Gemini for Home voice assistant",
+   "publisher": "Google",
+   "url": "https://support.google.com/googlehome/answer/16618650?hl=en",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-GW-003",
+   "topic": "Coding",
+   "claim": "Free Gemini Code Assist for individuals and free Gemini CLI login stopped serving 2026-06-18; Code Assist Standard/Enterprise stop-sold 2026-10-09",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Gemini Code Assist consumer accounts; Gemini Code Assist sunset",
+   "publisher": "Google",
+   "url": "https://docs.cloud.google.com/gemini/docs/codeassist/sunset",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-GW-004",
+   "topic": "Microsoft 365 connectivity",
+   "claim": "Gemini Enterprise: SharePoint/Outlook/OneDrive connectors GA 2025-12-12; Teams federated data store GA 2026-07-28; Microsoft 365 data store GA 2026-11-19",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Gemini Enterprise release notes",
+   "publisher": "Google Cloud",
+   "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-GW-005",
+   "topic": "EU regulation",
+   "claim": "EC preliminary view (2026-06-25) that AWS and Azure should be designated DMA gatekeepers; Google withdrew its own complaint 2025-11-28",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "EC IP/26/1444; Google Cloud blog editor's note",
+   "publisher": "European Commission; Google",
+   "url": "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-1444_en.pdf",
+   "pub_date": "2026-06-25",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-GW-006",
+   "topic": "Renames",
+   "claim": "NotebookLM Enterprise renamed Gemini Notebook Enterprise (2026-07-16) then Gemini Notebook for business (2026-11-12); Agent Designer renamed Workflow Builder (GA 2026-09-03); Google AI Ultra for Business renamed AI Ultra Access",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Gemini Enterprise release notes; AI Ultra Access help",
+   "publisher": "Google",
+   "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
+  }
+ ],
+ "gaps": [
+  "'Attend for me' (Meet, Aug 2023): no launch or withdrawal notice found; Workspace Updates and Meet Help were searched only via web search, so UNVERIFIABLE rather than MISSED.",
+  "Computer Use GA date (2026-10-30) rests on secondary reports; the Google pages (blog.google, fourweekmba) could not be fetched because of a shared rate limit on domain safety checks.",
+  "Prices for AI Ultra Access (ex-Google AI Ultra for Business), Workspace Business Continuity and Work Transformation Set were not published or were click-through/localised.",
+  "Google Meet client-side encryption GA date not re-verified (2022 Sovereign Controls commitment).",
+  "S3NS second-wave SecNumCloud services (expected H1 2026) not verified; original 2021 S3NS target date not found in a fetchable source.",
+  "Googlebook enterprise management (Chrome Enterprise / managed fleets) and ChromeOS end-of-life plans not verified.",
+  "Android Enterprise AI commitments (Gemini on managed Android, work profiles) not researched within the search budget.",
+  "No adoption counts for Workspace Studio, Gemini in Chrome (enterprise), Gemini for Government, Data Transfer Essentials, free exit or the Workspace switching offers.",
+  "Final EC DMA designation decision for AWS/Azure after the 2026-06-25 preliminary view not found.",
+  "Gemini Enterprise Business edition exact GA date not pinned down (first release-note reference 2025-12-29)."
+ ]
+}
