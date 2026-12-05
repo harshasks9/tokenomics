@@ -1,0 +1,4036 @@
+{
+ "agent": "inventory-ai",
+ "as_of": "2026-12-05",
+ "scope": "Microsoft Ignite 2026 (17-20 Nov 2026, San Francisco) AI announcements, plus pre-Ignite items re-announced or relied on at Ignite (flagged pre_ignite=true).",
+ "announcements": [
+  {
+   "id": "IG-AI-001",
+   "date": "2026-11-17",
+   "title": "OpenAI GPT-6.2 (Astra, Sol) available in Microsoft Foundry",
+   "service": "Microsoft Foundry Models (Azure OpenAI)",
+   "area": "models",
+   "where": "keynote-nadella",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Global Standard in 28 regions (InfoQ, secondary)",
+   "pricing": "Azure price not found; OpenAI API list $2/$10 per 1M in/out for Astra per aggregator (L)",
+   "msft_claims": [
+    "Nadella: 'We are very excited to bring GPT 6.2 to Foundry'; cheaper and better on professional benchmarks than predecessor (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "The Register: OpenAI announced GPT-6.2 Astra and Sol shortly after the keynote",
+    "Artificial Analysis capability index places GPT-6.2 Astra generally 3rd-4th in professional domains (via google-portfolio research)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini 4 Carbon / Neon / Hydrogen on Gemini Enterprise Agent Platform",
+    "status": "GA",
+    "note": "Carbon GA 11-10, Hydrogen 11-12, Neon 11-18 (Neon gated to verified enterprise customers in select regions); source G1 / google-portfolio"
+   },
+   "materiality": "high",
+   "why_it_matters": "Keeps Foundry at day-zero parity with OpenAI's newest frontier models; GPT remains Microsoft's default premium model family.",
+   "sources": [
+    {
+     "title": "Satya sorry for SaaS-y SNAFU - look over there, more AI! (The Register, Thomas Claburn)",
+     "url": "https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over-there,more-ai/5310594",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "Microsoft Foundry model catalog: gpt-6.2-sol",
+     "url": "https://ai.azure.com/catalog/models/gpt-6.2-sol",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "GPT-6.2 Astra on Azure OpenAI (LLM Reference aggregator)",
+     "url": "https://www.llmreference.com/model/gpt-6.2-astra/azure-openai",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "availability": {
+    "technical": "catalog listing gpt-6.2-sol exists",
+    "commercial": "no Microsoft pricing/regions page found",
+    "production": "GA per InfoQ; no Microsoft blog found"
+   },
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-002",
+   "date": "2026-11-09",
+   "title": "Anthropic Claude Fable 5.2 and Claude Mythos 5.2 in Microsoft Foundry",
+   "service": "Microsoft Foundry Models (Anthropic, Anthropic-hosted)",
+   "area": "models",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Anthropic-hosted (not Azure-hosted); regions not published",
+   "pricing": "Fable 5.2 $8 input / $40 output per 1M tokens (secondary)",
+   "msft_claims": [
+    "Nadella on stage cited 'Fable 5.2 released last week' (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Claude Fable 5.2 on Agent Platform (Model Garden)",
+    "status": "GA",
+    "note": "Same-day availability 2026-11-09 at $8/$40; Mythos 5.2 absent from public price list"
+   },
+   "materiality": "high",
+   "why_it_matters": "Claude frontier models arrive in Foundry within days of Anthropic launch, making Azure a two-frontier-lab cloud; Mythos 5.2 is not on Google's public Vertex partner price list.",
+   "sources": [
+    {
+     "title": "Anthropic's Claude Fable 5.2 and Mythos 5.2 AI Models Are Now Available in Microsoft Foundry (Windows Report; snippet only)",
+     "url": "https://windowsreport.com/?p=1515323",
+     "date": "2026-11"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Gemini Enterprise Agent Platform release notes (Google Cloud)",
+     "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "availability": {
+    "technical": "catalog model claude-fable-5-2",
+    "commercial": "pay-as-you-go via Anthropic-hosted endpoint",
+    "production": "status of Mythos 5.2 access gating unverified"
+   },
+   "pre_ignite": true,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-003",
+   "date": "2026-11-17",
+   "title": "Claude Fable 5.2 rolling out in Copilot Cowork and Copilot Studio; manual OpenAI/Anthropic model choice in Copilot",
+   "service": "Microsoft Copilot / Copilot Studio",
+   "area": "copilot-m365",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "Everyday models (GPT-5.6, Sonnet 5) in licence; Opus 5 with limits; frontier models (Fable, Astra) billed in Copilot Credits at $0.01/credit",
+   "msft_claims": [
+    "Users can manually select OpenAI or Anthropic models subject to org policy (MSFT-CLAIM of availability)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Claude Opus 5.5 / Sonnet 5.5 selectable in Gemini Enterprise app",
+    "status": "GA",
+    "note": "GA 2026-10-15, pay-as-you-go (G4)"
+   },
+   "materiality": "high",
+   "why_it_matters": "Microsoft sells Anthropic's frontier model inside its flagship seat product, metered as 'advanced AI' in Copilot Credits.",
+   "sources": [
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Evolution of the Copilot pricing model (Nicole Herskowitz)",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/evolution-of-the-copilot-pricing-model/4559416",
+     "date": "2026-09-25"
+    },
+    {
+     "title": "Claude Fable 5.2 in Copilot Cowork and Copilot Studio (Windows Blog Japan; snippet)",
+     "url": "https://blogs.windows.com/japan/?p=47783",
+     "date": "2026-11"
+    }
+   ],
+   "availability": {
+    "technical": "rolling out to eligible users; admin control in M365 admin center",
+    "commercial": "credits metering",
+    "production": "rollout varies by region and org"
+   },
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-004",
+   "date": "2026-11-17",
+   "title": "MAI Code 2 coding model",
+   "service": "GitHub Copilot; Microsoft Foundry (coming soon)",
+   "area": "models",
+   "where": "keynote-nadella",
+   "status": "GA",
+   "delivery_commitment": "Foundry 'coming soon' (undated)",
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "~40% of GPT-6.1 Sol cost per task (promotional, Foundry); GitHub pricing via AI credits",
+   "msft_claims": [
+    "98% of GPT-6.1 Sol performance at 40% of price; 96% of Claude Opus 5.5 at 5% of price (4-benchmark average) (MSFT-CLAIM)",
+    "64% blind developer preference vs GPT-6 Sol for frontend (MSFT-CLAIM)",
+    "Not tuned for science research or long-horizon agentic work (Microsoft caveat)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini 4 models in Google Antigravity",
+    "status": "GA",
+    "note": "Google has no separate coding-specialist model; Antigravity uses Gemini 4 and Claude"
+   },
+   "materiality": "high",
+   "why_it_matters": "First-party coding model that Microsoft prices far below OpenAI/Anthropic; reduces GitHub Copilot's gross-margin dependence on partners.",
+   "sources": [
+    {
+     "title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+     "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {
+    "technical": "GA in GitHub Copilot",
+    "commercial": "Foundry price promotional only",
+    "production": "no independent benchmark found"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-005",
+   "date": "2026-11-17",
+   "title": "MAI Code 2 Flash",
+   "service": "GitHub Copilot; Microsoft Foundry",
+   "area": "models",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "~5 cents per task (promotional, Foundry); ~65% of GPT-6 Luna price, 20% of Claude Haiku 5.5",
+   "msft_claims": [
+    "Comparable to GPT-6 Luna and Claude Haiku 5.5 across three benchmarks (MSFT-CLAIM)",
+    "61% average pass rate (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "AT&T",
+     "stage": "production",
+     "evidence": "Tuned Code 2 Flash 50x cheaper (keynote recap, MSFT-CLAIM)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Cheap high-volume coding model; GA on GitHub, limited-access preview in Foundry.",
+   "sources": [
+    {
+     "title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+     "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {
+    "technical": "GA GitHub; Foundry limited-access preview",
+    "commercial": "promotional",
+    "production": "unclear"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-006",
+   "date": "2026-11-17",
+   "title": "Microsoft-Decision-1.1 decision/routing model GA",
+   "service": "Microsoft Foundry; OpenRouter; Vercel; used inside Copilot and Cowork",
+   "area": "models",
+   "where": "keynote-nadella",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published; hardware A100, H100/200, GB200/300",
+   "pricing": "from $0.042 per 1M input tokens (Global Standard); 'same competitive price' as v1",
+   "msft_claims": [
+    "AA Decision Index v2.1 score 68 (+6) (MSFT-CLAIM citing Artificial Analysis)",
+    ">4,000 customers in ~5 weeks since preview (MSFT-CLAIM)",
+    "50x faster and 79x cheaper than GPT-6.1 Sol (blog) vs '10x faster, 200x cheaper than large LLMs' (stage recap) (MSFT-CLAIM, inconsistent)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Epic",
+     "stage": "unclear",
+     "evidence": "named early adopter"
+    },
+    {
+     "name": "Equinor",
+     "stage": "unclear",
+     "evidence": "named early adopter"
+    },
+    {
+     "name": "Atos Group",
+     "stage": "unclear",
+     "evidence": "named early adopter"
+    },
+    {
+     "name": "Raiffeisen Bank International",
+     "stage": "unclear",
+     "evidence": "named early adopter"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gemma 4 26B A4B on Model-as-a-Service",
+    "status": "GA",
+    "note": "Decision-1.1 is built on this Google open model ($0.15/$0.60 on Google MaaS)"
+   },
+   "materiality": "high",
+   "why_it_matters": "Small, cheap model that decides which bigger model to call; built on Google's open Gemma 4 26B A4B and already powering Copilot routing.",
+   "sources": [
+    {
+     "title": "Microsoft-Decision-1.1 is now generally available (Achint Srivastava)",
+     "url": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+     "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {
+    "technical": "GA",
+    "commercial": "price published",
+    "production": "Microsoft calls it 'ready for enterprise production deployment'"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-007",
+   "date": "2026-11-17",
+   "title": "MAI Image 2.7 and MAI Image 2.7 Flash",
+   "service": "Microsoft Foundry",
+   "area": "models",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "~$35 per 1,000 images (2.7, 1024x1024); ~$10 per 1,000 images (Flash)",
+   "msft_claims": [
+    "#1 on Artificial Analysis image editing; #4 text-to-image (MSFT-CLAIM citing AA)",
+    "One-fifth the price of GPT Image 2.6 Sunburst (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Adobe",
+     "stage": "unclear",
+     "evidence": "keynote recap"
+    },
+    {
+     "name": "Sports Illustrated",
+     "stage": "unclear",
+     "evidence": "keynote recap"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Nano Banana 2.1 / Imagen 4 on Agent Platform",
+    "status": "GA",
+    "note": "Imagen 4 $0.02-$0.06 per image"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Competitive first-party image model at low list prices; used by Adobe and Sports Illustrated per keynote.",
+   "sources": [
+    {
+     "title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+     "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-008",
+   "date": "2026-11-17",
+   "title": "MAI Cyber 2 Flash security model",
+   "service": "Codename MDASH / Microsoft Perception",
+   "area": "models",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "output tokens 86% cheaper than MAI Cyber 1.1 Flash; absolute not published",
+   "msft_claims": [
+    "Beats GPT-6 Astra quality on CyberGym-E2E at <2% cost per task (MSFT-CLAIM)",
+    "MAI Cyber accounts for ~40% of MDASH scans (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini 4 Carbon cyber variant (Fairwind allowlist) / CodeMender",
+    "status": "PREVIEW",
+    "note": "CodeMender public preview 2026-07-21"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Microsoft trains its own cyber model for vulnerability discovery; only accessible inside MDASH.",
+   "sources": [
+    {
+     "title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+     "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-009",
+   "date": "2026-11-17",
+   "title": "MAI Realtime 1 speech-to-speech model",
+   "service": "MAI Labs",
+   "area": "models",
+   "where": "blog",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "from $0.01 per audio minute",
+   "msft_claims": [
+    "Outperforms GPT-Realtime 2.1 on external and Dynamics 365 benchmarks (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini 4 Live",
+    "status": "PREVIEW",
+    "note": "Gemini API only (~2026-12-02), not on Agent Platform"
+   },
+   "materiality": "medium",
+   "why_it_matters": "First MAI live speech-to-speech model, priced aggressively for contact-centre voice agents.",
+   "sources": [
+    {
+     "title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+     "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {
+    "technical": "try in MAI Labs; interest form",
+    "commercial": "list price stated",
+    "production": "no GA"
+   },
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-010",
+   "date": "2026-11-17",
+   "title": "Dragon Copilot Transcribe moves to MAI Transcribe 2",
+   "service": "Dragon Copilot (healthcare)",
+   "area": "models",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "Dragon Copilot pricing unchanged/not published; MAI Transcribe 2 ~$0.10 per audio hour introductory (secondary, L)",
+   "msft_claims": [
+    "Halves multilingual error rates (MSFT-CLAIM)",
+    "10M patient encounters/month; reaches a third of US physicians (MSFT-CLAIM)",
+    "5.2% WER across 60 languages on FLEURS (MSFT-CLAIM via secondary)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Epic",
+     "stage": "unclear",
+     "evidence": "keynote recap: Epic uses MAI models"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Chirp / MedGemma",
+    "status": "UNKNOWN",
+    "note": "not researched"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Replaces third-party speech with first-party model in Microsoft's highest-traction vertical AI product.",
+   "sources": [
+    {
+     "title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+     "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "MAI-Transcribe-2 powers Dragon Copilot (AIBase)",
+     "url": "https://www.aibase.com/news/32373",
+     "date": "2026-11"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-011",
+   "date": "2026-11-17",
+   "title": "MAI Licensed Weights and MAI Custom Models (via 'Frontier Company')",
+   "service": "Microsoft AI",
+   "area": "models",
+   "where": "keynote-nadella",
+   "status": "ANNOUNCED-UNDATED",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "AT&T MAI custom model for 5G analytics outperformed GPT-6.1 Sol at 1/50th the cost (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "AT&T",
+     "stage": "production",
+     "evidence": "custom model, MSFT-CLAIM"
+    },
+    {
+     "name": "DocuSign",
+     "stage": "unclear",
+     "evidence": "built custom models (keynote recap)"
+    },
+    {
+     "name": "Rakuten",
+     "stage": "unclear",
+     "evidence": "built custom models (keynote recap)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gemini via Google Distributed Cloud / Gemma open weights",
+    "status": "GA",
+    "note": "Google offers on-prem Gemini (GDC) and open Gemma, not licensed frontier Gemini weights"
+   },
+   "materiality": "high",
+   "why_it_matters": "Customers can tune a frontier MAI model on their own data and run the weights in their own Azure tenancy; a sovereignty/ownership pitch rivals cannot easily match with closed frontier models.",
+   "sources": [
+    {
+     "title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+     "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-012",
+   "date": "2026-11-17",
+   "title": "Meta models coming to Foundry (Muse Wonder, Muse Spark 1.3, Muse Ember)",
+   "service": "Microsoft Foundry Models",
+   "area": "models",
+   "where": "keynote-nadella",
+   "status": "ANNOUNCED-UNDATED",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "Nadella: Meta's latest models are all coming to Foundry (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Adds Meta's newest models to Foundry's catalogue alongside OpenAI and Anthropic.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-013",
+   "date": "2026-11-17",
+   "title": "fal video generation models (Kling, LTX, MiniMax) and Baseten serverless inference on Foundry",
+   "service": "Microsoft Foundry Models",
+   "area": "models",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Baseten: global or US Data Zone",
+   "pricing": "Baseten serverless pay-as-you-go; access by request",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Veo 3.1 / Gemini Omni 1.2 Flash",
+    "status": "GA",
+    "note": "first-party video models"
+   },
+   "materiality": "low",
+   "why_it_matters": "Broadens third-party catalogue (video gen; Baseten-hosted open models) without Microsoft hosting.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-014",
+   "date": "2026-11-17",
+   "title": "Microsoft Realtime Flash 1, Partner Voices and VASA-2 Photo Avatar for voice agents",
+   "service": "Microsoft Foundry (Voice Live)",
+   "area": "models",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "Voice Live Lite pricing",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "First-party low-cost voice model and avatar for Foundry voice agents.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-015",
+   "date": "2026-11-17",
+   "title": "Foundry continuous improvement: Insights, multi-turn evaluation, Agent Optimizer (GA)",
+   "service": "Microsoft Foundry (Observability/Evaluations)",
+   "area": "foundry",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "Agent Optimizer generates and ranks improved configs; never changes production automatically (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "Hector Flores (DEV Community via InfoQ): 'Self-modifying agents with no review gate are an incident waiting to happen'"
+   ],
+   "customers_named": [
+    {
+     "name": "Alaska Airlines",
+     "stage": "pilot",
+     "evidence": "keynote demo: accuracy 87%->94%->97%, ~$2.17M annual saving (MSFT-CLAIM)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gen AI evaluation service / Agent Observability on Agent Platform",
+    "status": "GA",
+    "note": "Agent Observability GA 2026-06-18"
+   },
+   "materiality": "high",
+   "why_it_matters": "Closes the build-evaluate-improve loop for production agents, including non-Microsoft frameworks (LangGraph, LangChain, CrewAI).",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {
+    "technical": "GA (Agent Optimizer GA since Oct 2026)",
+    "commercial": "pricing not published",
+    "production": "GA"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-016",
+   "date": "2026-11-17",
+   "title": "Foundry evaluation previews: human annotation, rubric/safety evaluators, Decision-1 as judge, audio evaluators, skill optimization",
+   "service": "Microsoft Foundry (Evaluations)",
+   "area": "foundry",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "Decision-1 as judge ~$0.12 per 1,000 evaluator calls",
+   "msft_claims": [
+    "Human annotation raised judge alignment from 65% to 81% on HelpSteer3 (MSFT-CLAIM)",
+    "Skill optimization +9.2 points average, up to 19.9 (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Lower-cost and more human-aligned evaluation for agents, including voice.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-017",
+   "date": "2026-11-17",
+   "title": "Programmed Training (SFT + RL on open-weight models), Managed Training (renamed managed fine-tuning), RL Environments",
+   "service": "Microsoft Foundry (Training)",
+   "area": "ml-platform",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "serverless GPUs billed per token processed (rate not published)",
+   "msft_claims": [
+    "'train models automatically' from production signals (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Platform supervised/RL tuning",
+    "status": "GA",
+    "note": "SFT for Gemini 3 GA (10-19); RL tuning for 3.5 Flash preview; Gemini 4 not tunable"
+   },
+   "materiality": "high",
+   "why_it_matters": "Tinker-style low-level training API lets customers post-train open-weight models (Qwen, gpt-oss, Meta Muse-Glimmer) serverlessly; underpins 'train models automatically' claim.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing the new Microsoft IQ (Yitzhak Kesselman)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {
+    "technical": "Programmed Training public preview; RL Environments private preview; Managed Training status not stated",
+    "commercial": "per-token rate not published",
+    "production": "preview"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-018",
+   "date": "2026-11-20",
+   "title": "Foundry Managed Compute GA (open models on dedicated GPUs)",
+   "service": "Microsoft Foundry",
+   "area": "foundry",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Global and US/EU Data Zone options",
+   "pricing": "hourly dedicated GPU (rates not captured)",
+   "msft_claims": [
+    "150+ models (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Model Garden self-deploy / Agent Platform endpoints",
+    "status": "GA",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Production hosting for 150+ open models with GPU quota separate from VM quota.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Microsoft Foundry dev blog November 2026 archive",
+     "url": "https://devblogs.microsoft.com/foundry/2026/11/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-019",
+   "date": "2026-11-17",
+   "title": "Model router 'Auto' mode, 45-model routing pool, Messages API for Claude; Azure AI Gateway GA as standalone",
+   "service": "Microsoft Foundry Models",
+   "area": "foundry",
+   "where": "keynote-nadella",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Auto available in all 32 model-router regions",
+   "pricing": "not published",
+   "msft_claims": [
+    "Router saves 'up to 65%' (MSFT-CLAIM)",
+    "Routing pool: 45 models from seven providers; 18 added since August (MSFT-CLAIM)",
+    "Covers top 50 models in an 11,000+ catalog (Book of News)"
+   ],
+   "independent_evidence": [
+    "InfoQ/Hector Flores: treat 65% as a ceiling, not a forecast"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Gateway / model routing in Agent Platform",
+    "status": "UNKNOWN",
+    "note": "no direct Google model-router equivalent verified"
+   },
+   "materiality": "high",
+   "why_it_matters": "Router plus Decision-1.1 is Microsoft's answer to model-cost anxiety; AI Gateway becomes the policy point for all model and MCP traffic.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {
+    "technical": "Auto preview; AI Gateway GA; auto selection inside AI Gateway preview",
+    "commercial": "not published",
+    "production": "router GA since 2025; Auto preview"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-020",
+   "date": "2026-11-18",
+   "title": "Foundry Agent Service: hosted agents enterprise networking (GA) + previews; Foundry on AKS",
+   "service": "Foundry Agent Service",
+   "area": "agents",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": "Foundry on AKS hosted agents public preview targeted early Dec 2026",
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "One production runtime for agents built with any framework (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Runtime (formerly Agent Engine)",
+    "status": "GA",
+    "note": "Agent Runtime GA; Agent Gateway cross-cloud for AKS/EKS limited preview 11-11"
+   },
+   "materiality": "high",
+   "why_it_matters": "Moves agents from pilot to production inside customer network boundaries and onto customer AKS clusters.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Microsoft Foundry dev blog November 2026 archive",
+     "url": "https://devblogs.microsoft.com/foundry/2026/11/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {
+    "technical": "hosted agents GA; private CA, egress policy, memory snapshots preview; AKS limited preview",
+    "commercial": "pricing not captured",
+    "production": "GA"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-021",
+   "date": "2026-11-18",
+   "title": "Foundry Toolboxes (versioned tool sets behind one MCP endpoint), A2A tool, tool policy, new catalog tools (Snowflake, MongoDB, Databricks)",
+   "service": "Foundry Agent Service",
+   "area": "agents",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Registry / MCP Toolbox for Databases",
+    "status": "GA",
+    "note": "Agent Registry GA 06-18"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Reusable governed MCP tool collections across an agent fleet; A2A GA for prompt agents.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Microsoft Foundry dev blog November 2026 archive",
+     "url": "https://devblogs.microsoft.com/foundry/2026/11/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {
+    "technical": "A2A tool GA for prompt agents; Skills through Shell, Work IQ/Fabric IQ tools, tool policy preview",
+    "commercial": "n/a",
+    "production": "mixed"
+   },
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-022",
+   "date": "2026-11-18",
+   "title": "Browser Automation Tool updates (action batching, Live View, session recording GA; VNet, BYO proxy, Web Bot Auth preview)",
+   "service": "Foundry Agent Service",
+   "area": "agents",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Computer use tool / sandboxes on Agent Platform",
+    "status": "GA",
+    "note": "computer-use GA 2026-10-30; sandboxes GA 09-09"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Managed cloud browsers for computer-use agents with enterprise controls.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Microsoft Foundry dev blog November 2026 archive",
+     "url": "https://devblogs.microsoft.com/foundry/2026/11/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-023",
+   "date": "2026-11-17",
+   "title": "Foundry voice agents GA (web, Teams Phone, Twilio, Genesys, SIP)",
+   "service": "Foundry Agent Service / Voice Live",
+   "area": "contact-center",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "Real-time speech-to-text in 50+ languages, ~100 ms in select regions (MSFT-CLAIM)",
+    "40+ industry templates"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Enterprise for Customer Experience",
+    "status": "UNKNOWN",
+    "note": "GA scope not verified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Production voice-agent channel integrations including Genesys and native SIP.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-024",
+   "date": "2026-11-17",
+   "title": "Foundry autonomous agents with Entra agent user accounts and Microsoft 365 accounts; external-agent registration GA",
+   "service": "Foundry Agent Service",
+   "area": "agents",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Hermes Enterprise on Foundry 'coming soon'",
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Agents get their own M365 identity and mailbox-like presence; requires tenant-admin approval and Frontier licensing.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    }
+   ],
+   "availability": {
+    "technical": "autonomous agents preview; external-agent registration GA (azure-ai-projects 2.11.0+)",
+    "commercial": "Frontier licensing",
+    "production": "preview"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-025",
+   "date": "2026-11-18",
+   "title": "Foundry Dev Pack and Foundry CLI (azd ai) GA",
+   "service": "Microsoft Foundry developer tools",
+   "area": "devtools",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Single install bundling CLI, Foundry Skill, VS Code toolkit and GitHub Copilot app plugin.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Microsoft Foundry dev blog November 2026 archive",
+     "url": "https://devblogs.microsoft.com/foundry/2026/11/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-026",
+   "date": "2026-11-17",
+   "title": "Foundry governance and FinOps: Fleet and Operations, agent controls, cost views and budgets (preview); guardrails custom rules (private preview)",
+   "service": "Microsoft Foundry",
+   "area": "foundry",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "Limit: budgets exclude tool charges, hosted-agent compute, provisioned throughput and full model-router coverage (Microsoft doc caveat)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Platform cost controls / budgets",
+    "status": "UNKNOWN",
+    "note": "not verified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Budget enforcement (HTTP 429 on overspend) addresses runaway agent cost, but only for GPT/o-series tokens for now.",
+   "sources": [
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-027",
+   "date": "2026-11-17",
+   "title": "Foundry Local on Azure Local GA",
+   "service": "Foundry Local",
+   "area": "foundry",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Distributed Cloud with Gemini",
+    "status": "GA",
+    "note": "air-gapped GDC runs Gemini"
+   },
+   "materiality": "low",
+   "why_it_matters": "On-prem/edge inference path for disconnected and sovereign scenarios.",
+   "sources": [
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-028",
+   "date": "2026-11-17",
+   "title": "Microsoft Copilot SDK 2.0 GA (renamed GitHub Copilot SDK; native Rust runtime)",
+   "service": "Microsoft Copilot SDK",
+   "area": "devtools",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "Warm session turn 5.25 s -> 55.3 ms (MSFT-CLAIM, single workload)",
+    "Six languages: TypeScript, Python, Go, .NET, Java, Rust"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Development Kit (ADK) / Antigravity SDK",
+    "status": "GA",
+    "note": "ADK 2.16.0"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Microsoft is turning the GitHub Copilot agent harness into a general SDK for any app; renamed 28 Oct, v2.0 adds multi-session Rust runtime.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "GitHub Copilot SDK is becoming Microsoft Copilot SDK (GitHub changelog)",
+     "url": "https://github.blog/changelog/2026-10-28-github-copilot-sdk-is-becoming-microsoft-copilot-sdk",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "Ignite 2026: Microsoft Copilot SDK 2.0 is Now Available (Thurrott)",
+     "url": "https://www.thurrott.com/dev/344006/ignite-2026-microsoft-copilot-sdk-2-0-is-now-available",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-029",
+   "date": "2026-11-17",
+   "title": "Microsoft IQ GA: enterprise context management platform (Work IQ + Fabric IQ + Foundry IQ + Web IQ + 350+ connectors)",
+   "service": "Microsoft IQ",
+   "area": "knowledge-work",
+   "where": "keynote-nadella",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "not published",
+   "pricing": "no new SKU or subscription",
+   "msft_claims": [
+    "350+ third-party connectors (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "Dynamics Communities headline: 'Microsoft Wants to Own the Context, Not Just the Copilot' (search snippet)"
+   ],
+   "customers_named": [
+    {
+     "name": "Publicis Groupe",
+     "stage": "unclear",
+     "evidence": "employees build custom AI skills in Microsoft IQ"
+    },
+    {
+     "name": "AEMO",
+     "stage": "production",
+     "evidence": "NEM-GEM built in <12 weeks (MSFT-CLAIM)"
+    },
+    {
+     "name": "Unilever",
+     "stage": "unclear",
+     "evidence": "agent decisions recorded in IQ (keynote recap)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gemini Enterprise data stores and connectors",
+    "status": "GA",
+    "note": "M365 data store 2026-11-19 (G4)"
+   },
+   "materiality": "high",
+   "why_it_matters": "Microsoft's claim to own the enterprise 'context layer' across its own and rival assistants; no new SKU lowers adoption friction.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+     "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing the new Microsoft IQ (Yitzhak Kesselman)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    }
+   ],
+   "availability": {
+    "technical": "GA",
+    "commercial": "included, no new SKU",
+    "production": "component services GA; business plugins Frontier"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-030",
+   "date": "2026-11-17",
+   "title": "Microsoft IQ business plugins (reusable context and skills for Copilot, GitHub Copilot, Foundry, ChatGPT and Claude)",
+   "service": "Microsoft IQ",
+   "area": "knowledge-work",
+   "where": "keynote-nadella",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Publicis Groupe",
+     "stage": "pilot",
+     "evidence": "custom AI skills tested on real client cases"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gemini Enterprise agent/skill sharing",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "high",
+   "why_it_matters": "Positions Microsoft's context layer as a supplier to rival assistants (ChatGPT, Claude), not only to Copilot.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing the new Microsoft IQ (Yitzhak Kesselman)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+     "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {
+    "technical": "Frontier",
+    "commercial": "not published",
+    "production": "no"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-031",
+   "date": "2026-11-17",
+   "title": "Work IQ expansion: business-app grounding, Retrieve, real-time meeting context, A2A, MCP policies, OpenAI and Anthropic plugins (GA); Memory, Office creation, Listen (preview)",
+   "service": "Work IQ",
+   "area": "knowledge-work",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "Conflict: Book of News says OpenAI and Anthropic integrations 'coming soon'; Microsoft IQ blog says GA"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Workspace Intelligence / Gemini Enterprise connectors",
+    "status": "UNKNOWN",
+    "note": "Workspace Intelligence GA scope unverified"
+   },
+   "materiality": "high",
+   "why_it_matters": "Work IQ APIs are Microsoft 365's data moat exposed to agents; OpenAI and Anthropic plugins make M365 context available inside ChatGPT and Claude.",
+   "sources": [
+    {
+     "title": "Introducing the new Microsoft IQ (Yitzhak Kesselman)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-032",
+   "date": "2026-11-17",
+   "title": "Foundry IQ: knowledge graphs and Microsoft-Retriever-1 (preview); SharePoint indexed source (GA); Foundry IQ Serverless",
+   "service": "Foundry IQ",
+   "area": "foundry",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Foundry IQ Serverless GA December 2026; Managed Foundry IQ to all projects December 2026",
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "Serverless: usage-based with free monthly allowances (rates not captured)",
+   "msft_claims": [
+    "Microsoft-Retriever-1: 32% fewer input tokens than BM25-only search (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Platform RAG Engine / Vertex AI Search",
+    "status": "GA",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Agentic RAG layer for unstructured data with a first-party retrieval model.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing the new Microsoft IQ (Yitzhak Kesselman)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-033",
+   "date": "2026-11-17",
+   "title": "Fabric IQ in Microsoft Copilot (GA); Fabric IQ in Excel, connectors for ChatGPT and Claude, ontologies in GitHub Copilot (preview)",
+   "service": "Fabric IQ",
+   "area": "data-fabric",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Fabric data agents in Microsoft Copilot GA 'coming soon'",
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Looker semantic layer / conversational analytics in Gemini Enterprise",
+    "status": "GA",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Brings governed semantic models to Copilot and rival assistants.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing the new Microsoft IQ (Yitzhak Kesselman)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-034",
+   "date": "2026-11-17",
+   "title": "Web IQ GA for all Azure customers (Auto, Auto Advanced, Places, Weather; Commerce private preview; health-aware ranking)",
+   "service": "Web IQ",
+   "area": "foundry",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "from $1 per 1,000 calls ('new, lower price')",
+   "msft_claims": [
+    "Places: 207.5M real-world entities; Commerce: >40B listings (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Grounding with Google Search",
+    "status": "GA",
+    "note": "pricing in google-portfolio/pricing research"
+   },
+   "materiality": "high",
+   "why_it_matters": "Bing-derived web grounding sold as an API at a lower price; direct competitor to Grounding with Google Search.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing the new Microsoft IQ (Yitzhak Kesselman)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Foundry | Ignite 2026 (Nick Brady)",
+     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+     "date": "2026-11-24"
+    }
+   ],
+   "availability": {
+    "technical": "GA, no waitlist",
+    "commercial": "price published",
+    "production": "GA"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-035",
+   "date": "2026-11-17",
+   "title": "The 'new Copilot': Home (Chat + Cowork) as the starting point",
+   "service": "Microsoft Copilot (formerly Microsoft 365 Copilot app)",
+   "area": "copilot-m365",
+   "where": "keynote-nadella",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "included in Microsoft 365 Copilot licence; Cowork consumption billed in Copilot Credits",
+   "msft_claims": [
+    "'nearly 80% of the Fortune 500 companies use Cowork' (MSFT-CLAIM)",
+    "Lilly: >5,000 people use Copilot Cowork monthly (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "The Register: 'Copilot is the new operating system for work' framing; trust 'missing in action'"
+   ],
+   "customers_named": [
+    {
+     "name": "Eli Lilly",
+     "stage": "production",
+     "evidence": ">5,000 monthly Cowork users"
+    },
+    {
+     "name": "Chevron",
+     "stage": "production",
+     "evidence": "drafted engineering design standards; ~$200k saving (MSFT-CLAIM)"
+    },
+    {
+     "name": "Volkswagen Group",
+     "stage": "production",
+     "evidence": ">330,000 employees with Copilot (2026-10-21)"
+    },
+    {
+     "name": "Estee Lauder Companies",
+     "stage": "production",
+     "evidence": ">14,000 people"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gemini Enterprise ('Gemini for business')",
+    "status": "GA",
+    "note": "~90% of Fortune 100 use Gemini Enterprise (GOOGLE-CLAIM)"
+   },
+   "materiality": "high",
+   "why_it_matters": "Copilot is repositioned as 'the new operating system for work', with apps becoming plugins; Cowork is the agentic workhorse.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+     "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Satya sorry for SaaS-y SNAFU - look over there, more AI! (The Register, Thomas Claburn)",
+     "url": "https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over-there,more-ai/5310594",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "The Microsoft 365 app transition to the Microsoft Copilot app (Microsoft Support)",
+     "url": "https://support.microsoft.com/office/22eac811-08d6-4df3-92dd-77f193e354a5",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-036",
+   "date": "2026-11-17",
+   "title": "Office in Copilot (full Word, Excel, PowerPoint with coauthoring inside the Copilot app)",
+   "service": "Microsoft Copilot",
+   "area": "copilot-m365",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "included in Copilot subscription, no metered billing",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Workspace with Gemini",
+    "status": "GA",
+    "note": ""
+   },
+   "materiality": "high",
+   "why_it_matters": "Inverts the model: Office apps now live inside Copilot rather than Copilot inside Office.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-037",
+   "date": "2026-11-17",
+   "title": "Autopilot: long-running autonomous agent with its own Entra Agent ID and named manager",
+   "service": "Microsoft Copilot",
+   "area": "copilot-m365",
+   "where": "keynote-nadella",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "metered in Copilot Credits; final pricing and packaging to be confirmed before broad availability",
+   "msft_claims": [
+    "Judson Althoff's ~2-hour session used ~10,000 credits (~$100) (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Microsoft (internal)",
+     "stage": "pilot",
+     "evidence": "keynote preparation demo"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gemini Enterprise long-running agents / Agent Inbox",
+    "status": "UNKNOWN",
+    "note": "Agent Inbox not verified"
+   },
+   "materiality": "high",
+   "why_it_matters": "Microsoft's first always-on autonomous worker agent in the seat product; demonstrated by Judson Althoff building his keynote.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+     "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What Copilot Credits, Autopilot and Agent 365 Mean for Licensing Costs (2-data)",
+     "url": "https://2-data.com/knowledge-hub/microsoft-ignite-2026-what-copilot-credits-autopilot-and-agent-365-mean-for-licensing-costs/",
+     "date": "2026-11"
+    }
+   ],
+   "availability": {
+    "technical": "rolling out to Frontier customers",
+    "commercial": "pricing not published",
+    "production": "no"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-038",
+   "date": "2026-11-17",
+   "title": "Copilot Workspaces (shared space for people and agents; evolved from Copilot Notebooks)",
+   "service": "Microsoft Copilot",
+   "area": "copilot-m365",
+   "where": "keynote-nadella",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Enterprise Projects / Gemini Notebook for business",
+    "status": "GA",
+    "note": "Projects 2026-09-04"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Team-level shared context with agents; builds on Copilot Notebooks rather than a new product.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+     "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-039",
+   "date": "2026-11-17",
+   "title": "Copilot Code: build apps, dashboards and widgets in natural language",
+   "service": "Microsoft Copilot",
+   "area": "copilot-m365",
+   "where": "keynote-nadella",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": "GA planned December 2026 ('in the coming weeks'); macOS local sandbox 'coming soon'",
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "metered in Copilot Credits",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Enterprise / Google AI Studio app building",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "high",
+   "why_it_matters": "Vibe-coding for knowledge workers inside the tenant; competes with low-code (Power Apps) and with third-party app builders.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {
+    "technical": "Frontier on Windows, web, iOS, Android",
+    "commercial": "credits",
+    "production": "no"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-040",
+   "date": "2026-11-17",
+   "title": "Copilot Managed Runtime GA (hosts Copilot-built apps in tenant; optional Fabric backend)",
+   "service": "Microsoft Copilot",
+   "area": "copilot-m365",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "cost management covers Managed Runtime (credits)",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Governed hosting for user-generated apps; prerequisite for Copilot Code at scale.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-041",
+   "date": "2026-11-17",
+   "title": "Today (Brief and Feed): command centre across mail, calendar, Teams, meetings, tasks",
+   "service": "Microsoft Copilot / Outlook",
+   "area": "copilot-m365",
+   "where": "book-of-news",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "Brief included with M365 Copilot licence; Feed requires Copilot Credits",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "AI Inbox in Gmail (Workspace Intelligence)",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Proactive daily prioritisation surface; Feed is metered.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-042",
+   "date": "2026-11-17",
+   "title": "Auto routing of model and reasoning effort in Copilot and Cowork (Decision-1.1); declarative agents in Cowork",
+   "service": "Microsoft Copilot",
+   "area": "copilot-m365",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "Auto recommendations GA; Auto in Cowork Frontier; declarative agents in Cowork private preview"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Cost control by default: heavy users can be switched to Auto at no extra cost instead of metered frontier models.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft-Decision-1.1 is now generally available (Achint Srivastava)",
+     "url": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Evolution of the Copilot pricing model (Nicole Herskowitz)",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/evolution-of-the-copilot-pricing-model/4559416",
+     "date": "2026-09-25"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-043",
+   "date": "2026-11-17",
+   "title": "Plugin catalog, unified plugin registry and industry skill sets (sales, service, finance, legal)",
+   "service": "Microsoft Copilot",
+   "area": "copilot-m365",
+   "where": "blog",
+   "status": "ANNOUNCED-UNDATED",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "44 sales, 13 service, 30 finance and 20+ legal skills (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Enterprise Agent Marketplace",
+    "status": "GA",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Packages Dynamics, Salesforce and industry know-how as Copilot skills.",
+   "sources": [
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-044",
+   "date": "2026-09-25",
+   "title": "Copilot pricing model: per-user licence for 'everyday AI' + usage-based Copilot Credits for 'advanced AI'",
+   "service": "Microsoft Copilot licensing",
+   "area": "copilot-m365",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "Copilot Credits $0.01 each, billed in arrears; pre-purchase discounts reported up to 20% (secondary); seat price unchanged (not restated)",
+   "msft_claims": [
+    "'no changes to the value you already have' for licensed users (MSFT-CLAIM)",
+    "GigaOm: Copilot 84% cheaper than Claude and 63% cheaper than ChatGPT for everyday users (MSFT-cited study)"
+   ],
+   "independent_evidence": [
+    "Tech Community commenters criticised lack of out-of-box usage visibility and UBB prompts to end users",
+    "FY27 Q1: customers consuming credits +75% q/q"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Enterprise pay-as-you-go / editions",
+    "status": "GA",
+    "note": "Gemini Enterprise PAYG is consumption-based (G4)"
+   },
+   "materiality": "high",
+   "why_it_matters": "Moves Copilot from flat seat to seat-plus-consumption; Ignite's new experiences (Cowork, Code, Autopilot, frontier models) are the metered tier.",
+   "sources": [
+    {
+     "title": "Evolution of the Copilot pricing model (Nicole Herskowitz)",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/evolution-of-the-copilot-pricing-model/4559416",
+     "date": "2026-09-25"
+    },
+    {
+     "title": "Copilot Credits licensing guidance (Microsoft)",
+     "url": "https://www.microsoft.com/licensing/guidance/Copilot-Credits",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What Copilot Credits, Autopilot and Agent 365 Mean for Licensing Costs (2-data)",
+     "url": "https://2-data.com/knowledge-hub/microsoft-ignite-2026-what-copilot-credits-autopilot-and-agent-365-mean-for-licensing-costs/",
+     "date": "2026-11"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {
+    "technical": "UBB off until admin creates spending policy",
+    "commercial": "credit rate published",
+    "production": "live; consumption layered from 1 Dec 2026 per partner recap (L)"
+   },
+   "pre_ignite": true,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-045",
+   "date": "2026-11-17",
+   "title": "Dynamics 365 Sales, Customer Service and ERP plugins in Copilot (Copilot as front door to Dynamics 365)",
+   "service": "Dynamics 365 / Microsoft Copilot",
+   "area": "dynamics-business-apps",
+   "where": "keynote-nadella",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "57+ business skills (CX Today); 100+ prebuilt skills (Spataro blog) (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "BlackRock",
+     "stage": "unclear",
+     "evidence": "quota attainment 73%->81% in two weeks; $59M pipeline (MSFT-CLAIM)"
+    },
+    {
+     "name": "Visa",
+     "stage": "pilot",
+     "evidence": "named Sales pilot"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gemini Enterprise connectors to Salesforce/ServiceNow",
+    "status": "GA",
+    "note": "Google has no first-party CRM/ERP"
+   },
+   "materiality": "high",
+   "why_it_matters": "Turns business apps into Copilot plugins; Nadella: 'Apps are just plugins to Copilot'.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Dynamics Moves Into Copilot, Salesforce Too (CX Today, Rob Scott)",
+     "url": "https://cxtoday.com/microsoft-ignite-2026-day-1-cci-copilotforce",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Satya sorry for SaaS-y SNAFU - look over there, more AI! (The Register, Thomas Claburn)",
+     "url": "https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over-there,more-ai/5310594",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-046",
+   "date": "2026-11-17",
+   "title": "Microsoft-Salesforce 'Copilotforce': Salesforce in Copilot (preview), Sales Cloud in Teams (pilot), Data 360-Fabric zero copy (GA)",
+   "service": "Microsoft Copilot / Teams / Fabric + Salesforce",
+   "area": "partners",
+   "where": "keynote-nadella",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "38+ prebuilt sales skills (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "CX Today: 'best argument yet for not replacing anything'"
+   ],
+   "customers_named": [
+    {
+     "name": "Accenture",
+     "stage": "pilot",
+     "evidence": "'customer zero' and design partner; 800k Teams users"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gemini Enterprise Salesforce connector / Salesforce-Google partnership",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "high",
+   "why_it_matters": "Brings a major rival CRM into Microsoft's work surface; reduces a reason to choose Agentforce/Slack-centred stacks.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+     "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Dynamics Moves Into Copilot, Salesforce Too (CX Today, Rob Scott)",
+     "url": "https://cxtoday.com/microsoft-ignite-2026-day-1-cci-copilotforce",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Satya sorry for SaaS-y SNAFU - look over there, more AI! (The Register, Thomas Claburn)",
+     "url": "https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over-there,more-ai/5310594",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-047",
+   "date": "2026-11-17",
+   "title": "Dynamics 365 Activate agentic migration (Salesforce CRM GA; SAP ECC discovery)",
+   "service": "Dynamics 365",
+   "area": "dynamics-business-apps",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "SAP ECC: 'rolling out over coming weeks' (Book of News) vs private preview (CX Today)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Agent-assisted migration off Salesforce and SAP ECC to Dynamics 365.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Dynamics Moves Into Copilot, Salesforce Too (CX Today, Rob Scott)",
+     "url": "https://cxtoday.com/microsoft-ignite-2026-day-1-cci-copilotforce",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-048",
+   "date": "2026-11-17",
+   "title": "Contact Center Intelligence GA (Microsoft voice/digital agents layered on existing CCaaS, incl. Genesys)",
+   "service": "Dynamics 365 Contact Center / Contact Center Intelligence",
+   "area": "contact-center",
+   "where": "session",
+   "status": "GA",
+   "delivery_commitment": "Agent Accounts public preview December 2026",
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "CX Today: accountability across Genesys flow, Microsoft model and integrator config is unclear",
+    "Avaya, Cisco and Five9 reported signed on day two (CX Today thread, secondary)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Enterprise for Customer Experience (formerly CES)",
+    "status": "UNKNOWN",
+    "note": "GA scope not verified"
+   },
+   "materiality": "high",
+   "why_it_matters": "Overlay strategy: sells Microsoft AI agents into contact centres without displacing Genesys/Five9/Avaya.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026: Dynamics Moves Into Copilot, Salesforce Too (CX Today, Rob Scott)",
+     "url": "https://cxtoday.com/microsoft-ignite-2026-day-1-cci-copilotforce",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-049",
+   "date": "2026-11-17",
+   "title": "Agent 365 Business Analytics (AI spend vs completed work)",
+   "service": "Agent 365",
+   "area": "agents",
+   "where": "keynote-nadella",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": "spend delegation and non-Microsoft agent cost visibility December 2026",
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "Microsoft services insights need >=1 M365 Copilot licence; non-Microsoft need Agent 365 licence ($15/user/month)",
+   "msft_claims": [
+    "50M+ agents managed through Agent 365 (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "AT&T",
+     "stage": "production",
+     "evidence": "60,000+ agents; cost forecasts demoed"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Agent Observability / Gemini Enterprise admin analytics",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "high",
+   "why_it_matters": "ROI measurement for agents is the CFO question; ties AI spend to outcomes across Microsoft and non-Microsoft agents.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+     "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {
+    "technical": "Frontier Public preview",
+    "commercial": "licence prerequisites stated",
+    "production": "no"
+   },
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-050",
+   "date": "2026-11-17",
+   "title": "Agent 365 Cost Management and FinOps for AI",
+   "service": "Agent 365",
+   "area": "agents",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "December 2026 expansion; forecasting/optimisation in Frontier",
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Budgets, policies and alerts on agent spend.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-051",
+   "date": "2026-11-17",
+   "title": "Agent 365 governance expansion: MCP servers/tools (AI Gateway, LiteLLM), plugins and skills governance (GA), local and shadow agents, Dynamic Agent Risk, action center",
+   "service": "Agent 365",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "action center private preview December 2026",
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "Gartner First Take (Mar 2026, via ledger-msft): Agent 365 not yet a complete governance solution"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Gateway / Agent Registry (+ cross-cloud limited preview)",
+    "status": "GA",
+    "note": "GA 2026-06-18; cross-cloud LP 11-11"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Extends the agent control plane to MCP tools and unsanctioned local agents; visibility into Anthropic, Databricks, OpenAI and Salesforce agents.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+     "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-052",
+   "date": "2026-05-01",
+   "title": "Agent 365 GA at $15/user/month; included in Microsoft 365 E7 ($99/user/month)",
+   "service": "Agent 365 / Microsoft 365 E7",
+   "area": "agents",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "Agent 365 $15/user/month standalone; E7 $99/user/month",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Enterprise editions",
+    "status": "GA",
+    "note": ""
+   },
+   "materiality": "high",
+   "why_it_matters": "Baseline licensing context for all Ignite 2026 Agent 365 features.",
+   "sources": [
+    {
+     "title": "Microsoft 365 E7 and Agent 365 are now generally available (Microsoft Tech Community)",
+     "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+     "date": "2026-05-01"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": true,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-053",
+   "date": "2026-11-17",
+   "title": "Entra Agent ID for discovered local agents (Claude Code, GitHub Copilot CLI) and Autopilot agents; Microsoft MCP Server for Enterprise GA; Entra MCP Firewall (preview)",
+   "service": "Microsoft Entra (owned by inventory-infra)",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Identity API (Agent Platform)",
+    "status": "UNKNOWN",
+    "note": "launched 06-18; status not captured"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Identity for third-party coding agents running on endpoints; sibling agent owns detail.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-054",
+   "date": "2026-11-17",
+   "title": "Defender runtime protection for local AI agents (Claude Code, GitHub Copilot CLI, Claude Desktop, VS Code; network-based for OpenClaw, Ollama, ChatGPT Desktop)",
+   "service": "Microsoft Defender (owned by inventory-infra)",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "requires Defender for Endpoint P2",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Endpoint security for third-party agents, including rivals' tools.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-055",
+   "date": "2026-11-17",
+   "title": "Microsoft Perception GA (specialist security agents on MAI Cyber models) and Codename MDASH agentic code security (preview)",
+   "service": "Microsoft Security (owned by inventory-infra)",
+   "area": "security-identity",
+   "where": "keynote-nadella",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "MDASH shipped fixes for >1,100 vulnerabilities in October, more than all of 2025 (MSFT-CLAIM)",
+    "Cost to find a high-quality vulnerability ~$300K -> <$5 (MSFT-CLAIM, stage)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "BNY",
+     "stage": "pilot",
+     "evidence": "exploring Project Perception"
+    }
+   ],
+   "google_equivalent": {
+    "name": "CodeMender / Google Security Operations agents",
+    "status": "PREVIEW",
+    "note": "CodeMender public preview 2026-07-21"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Formerly Project Perception; showcases MAI Cyber; MDASH >100 specialised agents in a four-stage pipeline.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+     "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Building Windows for the next era of work (Pavan Davuluri)",
+     "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-056",
+   "date": "2026-11-17",
+   "title": "AI Transparency Initiative (aligned with NIST agent standards; ~40 partners)",
+   "service": "Microsoft (corporate)",
+   "area": "other",
+   "where": "keynote-nadella",
+   "status": "ANNOUNCED-UNDATED",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "The Register: transparency pledge unproven; alignment with NIST 'remains to be seen'"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Trust positioning; Nadella: 'These nested black boxes are simply unacceptable.'",
+   "sources": [
+    {
+     "title": "Satya sorry for SaaS-y SNAFU - look over there, more AI! (The Register, Thomas Claburn)",
+     "url": "https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over-there,more-ai/5310594",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Nadella makes the case (RCPmag)",
+     "url": "https://rcpmag.com/articles/2026/11/17/microsoft-ignite-2026-nadella-makes-the-case.aspx",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-057",
+   "date": "2026-10-28",
+   "title": "GitHub Copilot Fusion GA (multi-model orchestration by effort tier) at GitHub Universe 2026",
+   "service": "GitHub Copilot",
+   "area": "coding-github",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "no orchestration fee; underlying models billed via AI credits; 30% model discount to 2026-11-30 (secondary)",
+   "msft_claims": [
+    "Fusion Max within 2 points of Claude Opus 5.5 Max on AA Coding Agent Index at half the cost and 40% less time (MSFT-CLAIM)",
+    "Nadella at Ignite: ranks above Claude Opus 5.5 on Terminal Bench at < half the cost (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Antigravity 'Orchestrator' multi-agent mode",
+    "status": "GA",
+    "note": "in AI Pro/Ultra plans (G6)"
+   },
+   "materiality": "high",
+   "why_it_matters": "Copilot stops being a model picker and becomes an orchestrator across OpenAI, Anthropic and MAI models; re-pitched by Nadella at Ignite.",
+   "sources": [
+    {
+     "title": "GitHub launches Copilot Fusion as agents start 40% of pull requests (The Next Web)",
+     "url": "https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "GitHub makes Copilot Fusion generally available at Universe 2026 (Unite.AI)",
+     "url": "https://www.unite.ai/github-makes-copilot-fusion-generally-available-at-universe-2026/",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "Project HydraFusion: Frontier quality via multi-model orchestration (GitHub blog)",
+     "url": "https://github.blog/2026/09/04/project-hydrafusion-frontier-quality-via-multi-model-orchestration/",
+     "date": "2026-09-04"
+    },
+    {
+     "title": "Satya sorry for SaaS-y SNAFU - look over there, more AI! (The Register, Thomas Claburn)",
+     "url": "https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over-there,more-ai/5310594",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {
+    "technical": "GA in VS Code, Copilot CLI, Copilot app, JetBrains",
+    "commercial": "AI credits",
+    "production": "GA"
+   },
+   "pre_ignite": true,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-058",
+   "date": "2026-10-28",
+   "title": "GitHub Universe packaging: Copilot for Enterprise (all features, pay for AI credits), GitHub Copilot app, automations, code review Max",
+   "service": "GitHub Copilot",
+   "area": "coding-github",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "Copilot Business $19/user/month with 1,900 AI credits (usage-based billing since 2026-06-01)",
+   "msft_claims": [
+    ">225M developers; >40% of PRs started by agents in September (MSFT-CLAIM/GitHub Octoverse)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Antigravity Standard/Plus",
+    "status": "GA",
+    "note": "from $30/seat/month with pooled credits"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Simplifies enterprise packaging around consumption; agents now start >40% of PRs.",
+   "sources": [
+    {
+     "title": "GitHub launches Copilot Fusion as agents start 40% of pull requests (The Next Web)",
+     "url": "https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "Usage-based billing for organizations and enterprises (GitHub Docs)",
+     "url": "https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-organizations-and-enterprises",
+     "date": "accessed 2026-12-05"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": true,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-059",
+   "date": "2026-11-17",
+   "title": "GitHub Copilot Fusion with local models on Hybrid Intelligence PCs (preview)",
+   "service": "GitHub Copilot / Windows",
+   "area": "coding-github",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "PCs with NVIDIA RTX Spark or AMD Ryzen AI Max/Max 400",
+   "pricing": "not published",
+   "msft_claims": [
+    "Several Fortune 500 companies piloting (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Adobe",
+     "stage": "pilot",
+     "evidence": "Hybrid Intelligence pilot"
+    },
+    {
+     "name": "PwC",
+     "stage": "pilot",
+     "evidence": "Hybrid Intelligence pilot"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Routes coding tasks to local MAI Code 1.1 Flash on high-end PCs to cut cloud inference cost.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026: Building Windows for the next era of work (Pavan Davuluri)",
+     "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026: Agents Are Still Coming to Windows 11 (Thurrott)",
+     "url": "https://www.thurrott.com/?p=343991",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-060",
+   "date": "2026-11-17",
+   "title": "GitHub Copilot modernization: rulebooks and BYOM (GA); app/database modernization and BizTalk-to-Logic Apps (preview), within Azure Catalyst",
+   "service": "GitHub Copilot / Azure Catalyst",
+   "area": "coding-github",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Cloud migration agents / Antigravity",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "Agentic migration and modernisation tied to Azure consumption.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+     "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-061",
+   "date": "2026-11-17",
+   "title": "Azure SRE Agent updates (customer-managed keys, Entra Agent ID, cross-agent communication)",
+   "service": "Azure SRE Agent",
+   "area": "observability",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Cloud Assist",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Operational agent hardening.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026 (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-062",
+   "date": "2026-11-17",
+   "title": "GitHub multi-agent scale demonstration (5,000 concurrent agents on one repository)",
+   "service": "GitHub",
+   "area": "coding-github",
+   "where": "keynote-nadella",
+   "status": "UNKNOWN",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "5,000 concurrent agents on one repo at 7,200 commits/s, 180x previous volume (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Signals platform readiness for agent-scale software factories.",
+   "sources": [
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "M"
+  },
+  {
+   "id": "IG-AI-063",
+   "date": "2026-11-17",
+   "title": "Hybrid Intelligence on Windows: developer preview and Copilot local context/actions/models on Copilot+ PCs",
+   "service": "Windows 11 / Copilot on Windows",
+   "area": "windows-devices",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Copilot local context/actions 'coming soon' on Copilot+ PCs; Windows Search handoff via Insider",
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "Thurrott: agents 'still coming' to Windows 11; seamless integration not before late 2027"
+   ],
+   "customers_named": [
+    {
+     "name": "Adobe, Autodesk, Dell, HP, Insight, NVIDIA, PwC",
+     "stage": "pilot",
+     "evidence": "Hybrid Intelligence pilot"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Gemini Nano on Chrome/Android",
+    "status": "UNKNOWN",
+    "note": "not researched"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Shifts some inference to the PC; local file actions and PC diagnostics in Copilot.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026: Building Windows for the next era of work (Pavan Davuluri)",
+     "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026: Agents Are Still Coming to Windows 11 (Thurrott)",
+     "url": "https://www.thurrott.com/?p=343991",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-064",
+   "date": "2026-11-17",
+   "title": "Microsoft Execution Containers: process containers (preview), learning/permissive modes (GA), local micro-VMs (experimental)",
+   "service": "Windows 11 (MXC)",
+   "area": "windows-devices",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "Adopted by OpenAI, Meta (tens of thousands of devices), and 20+ builders incl. Anthropic, Box, Perplexity, Replit (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Meta",
+     "stage": "production",
+     "evidence": "MXC on tens of thousands of Windows devices"
+    },
+    {
+     "name": "OpenAI",
+     "stage": "production",
+     "evidence": "MXC on by default in Codex"
+    }
+   ],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "OS-level agent sandboxing adopted by OpenAI Codex (default) and Meta; MXC itself GA since Oct 2026.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026: Building Windows for the next era of work (Pavan Davuluri)",
+     "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026: Agents Are Still Coming to Windows 11 (Thurrott)",
+     "url": "https://www.thurrott.com/?p=343991",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-065",
+   "date": "2026-11-17",
+   "title": "Windows 365 for Agents: Copilot Studio computer-use tool, Copilot Credits eligibility, persistent Cloud PCs (Frontier), Foundry MCP (early 2027)",
+   "service": "Windows 365 for Agents",
+   "area": "windows-devices",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Microsoft Copilot harness preview December 2026; Foundry W365 for Agents MCP preview early 2027",
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "eligible for Copilot Credits (rate not published)",
+   "msft_claims": [
+    "Microsoft business operations cut order processing time 60% (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Computer Use sandboxes on Agent Platform",
+    "status": "GA",
+    "note": "GA 2026-09-09"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Cloud PCs as governed compute for computer-use agents.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Building Windows for the next era of work (Pavan Davuluri)",
+     "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026: Agents Are Still Coming to Windows 11 (Thurrott)",
+     "url": "https://www.thurrott.com/?p=343991",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-066",
+   "date": "2026-11-17",
+   "title": "Windows 365 Cloud PCs running local AI models (up to 32 vCPU with GPU, Foundry Local)",
+   "service": "Windows 365",
+   "area": "windows-devices",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Local-model inference in Cloud PCs.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-067",
+   "date": "2026-11-17",
+   "title": "Edge for Business governed AI workflows (skills recorder, managed agent browsing preview; extension safety GA)",
+   "service": "Microsoft Edge for Business",
+   "area": "windows-devices",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [
+    "~85% of work happens in browsers (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Chrome Enterprise",
+    "status": "UNKNOWN",
+    "note": "not researched"
+   },
+   "materiality": "low",
+   "why_it_matters": "Browser as governed agent surface.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-068",
+   "date": "2026-11-17",
+   "title": "Foundry on Windows Server 2028 / Windows Server hybrid intelligence (early access)",
+   "service": "Windows Server 2028 (owned by inventory-infra)",
+   "area": "windows-devices",
+   "where": "book-of-news",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "On-prem AI inference for regulated workloads (AMD MI350P, NVIDIA GB300).",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: Building Windows for the next era of work (Pavan Davuluri)",
+     "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-069",
+   "date": "2026-11-17",
+   "title": "Web IQ health-aware ranking",
+   "service": "Web IQ",
+   "area": "other",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Healthcare-specific grounding with no new SKU.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": false,
+   "confidence": "H"
+  },
+  {
+   "id": "IG-AI-070",
+   "date": "2026-11-11",
+   "title": "Azure Content Understanding adds GPT-5.6, GPT-6 and GPT-6.1 model families",
+   "service": "Azure Content Understanding",
+   "area": "foundry",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not published",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "not checked",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Document/media extraction on newest OpenAI models.",
+   "sources": [
+    {
+     "title": "Microsoft Foundry dev blog November 2026 archive",
+     "url": "https://devblogs.microsoft.com/foundry/2026/11/",
+     "date": "2026-11-18"
+    }
+   ],
+   "availability": {},
+   "pre_ignite": true,
+   "confidence": "M"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F-001",
+   "topic": "Agent 365 adoption",
+   "claim": "More than 50 million agents managed through Agent 365 (Nadella keynote)",
+   "value": 50000000,
+   "unit": "agents",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+   "publisher": "Microsoft Azure Korea community, Junghun Lee",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": "also reported by RCPmag 2026-11-17"
+  },
+  {
+   "id": "F-002",
+   "topic": "Foundry catalog",
+   "claim": "More than 11,000 models in Microsoft Foundry; model router covers top 50",
+   "value": 11000,
+   "unit": "models",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft Ignite 2026 Book of News",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-003",
+   "topic": "Model router",
+   "claim": "Model router saves up to 65%",
+   "value": 65,
+   "unit": "percent",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+   "publisher": "Microsoft Azure Korea community, Junghun Lee",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": "ceiling, not forecast (InfoQ commentary)"
+  },
+  {
+   "id": "F-004",
+   "topic": "Decision-1.1 adoption",
+   "claim": ">4,000 customers in ~5 weeks since public preview",
+   "value": 4000,
+   "unit": "customers",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft-Decision-1.1 is now generally available (Achint Srivastava)",
+   "publisher": "Achint Srivastava",
+   "url": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-005",
+   "topic": "Decision-1.1 base model",
+   "claim": "Microsoft-Decision-1.1 is built on Gemma 4 26B A4B",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft-Decision-1.1 is now generally available (Achint Srivastava)",
+   "publisher": "Achint Srivastava",
+   "url": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": "Google open-weight model"
+  },
+  {
+   "id": "F-006",
+   "topic": "Cowork adoption",
+   "claim": "Nearly 80% of the Fortune 500 companies use Cowork",
+   "value": 80,
+   "unit": "percent of Fortune 500",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+   "publisher": "Jared Spataro",
+   "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-007",
+   "topic": "Lilly",
+   "claim": ">5,000 people at Lilly use Copilot Cowork monthly",
+   "value": 5000,
+   "unit": "monthly users",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+   "publisher": "Jared Spataro",
+   "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-008",
+   "topic": "Volkswagen",
+   "claim": "Volkswagen Group equipping >330,000 employees with Copilot",
+   "value": 330000,
+   "unit": "employees",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft empowers more than 330,000 Volkswagen Group employees with Copilot",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/2026/10/21/microsoft-empowers-more-than-330000-volkswagen-group-employees-with-copilot/",
+   "pub_date": "2026-10-21",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-009",
+   "topic": "Estee Lauder",
+   "claim": "Estee Lauder expanded Copilot to >14,000 people",
+   "value": 14000,
+   "unit": "employees",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft Ignite 2026: Empowering human ambition, intelligence and trust (Microsoft Source)",
+   "publisher": "Microsoft Source",
+   "url": "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-010",
+   "topic": "Foundry customers",
+   "claim": "Microsoft Foundry >120,000 customers; Foundry revenue more than tripled y/y (FY27 Q1 call, 2026-10-28)",
+   "value": 120000,
+   "unit": "customers",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft Q1 FY 2027: Copilot Consumption Expands the AI Business (Futurum)",
+   "publisher": "Futurum",
+   "url": "https://futurumgroup.com/insights/microsoft-q1-fy-2027-copilot-consumption-expands-the-ai-business/",
+   "pub_date": "2026-10-29",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-011",
+   "topic": "Copilot usage",
+   "claim": "Copilot daily users up ~50% q/q and >5x y/y; customers with >50,000 seats up >8x y/y (FY27 Q1)",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft Q1 FY 2027: Copilot Consumption Expands the AI Business (Futurum)",
+   "publisher": "Futurum",
+   "url": "https://futurumgroup.com/insights/microsoft-q1-fy-2027-copilot-consumption-expands-the-ai-business/",
+   "pub_date": "2026-10-29",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-012",
+   "topic": "Copilot seats",
+   "claim": "Microsoft did not disclose an updated paid Copilot seat count in FY27 Q1",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "Microsoft Q1 FY 2027: Copilot Consumption Expands the AI Business (Futurum)",
+   "publisher": "Futurum",
+   "url": "https://futurumgroup.com/insights/microsoft-q1-fy-2027-copilot-consumption-expands-the-ai-business/",
+   "pub_date": "2026-10-29",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-013",
+   "topic": "Copilot Credits",
+   "claim": "Customers consuming Copilot Credits via usage-based billing grew >75% in FY27 Q1",
+   "value": 75,
+   "unit": "percent q/q",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft Q1 FY 2027: Copilot Consumption Expands the AI Business (Futurum)",
+   "publisher": "Futurum",
+   "url": "https://futurumgroup.com/insights/microsoft-q1-fy-2027-copilot-consumption-expands-the-ai-business/",
+   "pub_date": "2026-10-29",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-014",
+   "topic": "Copilot Credits price",
+   "claim": "Copilot Credits list at $0.01 per credit",
+   "value": 0.01,
+   "unit": "USD per credit",
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "Copilot Credits licensing guidance (Microsoft)",
+   "publisher": "Microsoft",
+   "url": "https://www.microsoft.com/licensing/guidance/Copilot-Credits",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-015",
+   "topic": "Copilot Credits on stage",
+   "claim": "10,000 credits ~ $100; Judson Althoff's ~2-hour keynote build used ~10,000 credits; a Chevron session ~4,500 credits (~$45)",
+   "value": 100,
+   "unit": "USD per 10,000 credits",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+   "publisher": "Microsoft Azure Korea community, Junghun Lee",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-016",
+   "topic": "GitHub developers",
+   "claim": ">225M developers on GitHub (Octoverse 2026)",
+   "value": 225000000,
+   "unit": "developers",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "GitHub launches Copilot Fusion as agents start 40% of pull requests (The Next Web)",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents",
+   "pub_date": "2026-10-28",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-017",
+   "topic": "Agentic PRs",
+   "claim": ">40% of pull requests started with an agent draft in Sept 2026 (17% in March); 110M agent drafts in Sept",
+   "value": 40,
+   "unit": "percent of PRs",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "GitHub launches Copilot Fusion as agents start 40% of pull requests (The Next Web)",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents",
+   "pub_date": "2026-10-28",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-018",
+   "topic": "GitHub agent scale",
+   "claim": "5,000 concurrent agents on one repo at 7,200 commits per second",
+   "value": 5000,
+   "unit": "agents",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+   "publisher": "Microsoft Azure Korea community, Junghun Lee",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-019",
+   "topic": "Dragon Copilot",
+   "claim": "MAI Transcribe 2 in Dragon Copilot: 10M patient encounters/month; a third of US physicians; multilingual error rate halved",
+   "value": 10000000,
+   "unit": "encounters per month",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+   "publisher": "Microsoft AI",
+   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-020",
+   "topic": "AT&T",
+   "claim": "AT&T runs >60,000 agents; custom MAI 5G model beat GPT-6.1 Sol at 1/50 cost",
+   "value": 60000,
+   "unit": "agents",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+   "publisher": "Microsoft Azure Korea community, Junghun Lee",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-021",
+   "topic": "Alaska Airlines",
+   "claim": "Foundry optimise+train: accuracy 87%->94%->97%; ~227x cheaper than top model; ~$2.17M annual saving",
+   "value": 2170000,
+   "unit": "USD per year",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+   "publisher": "Microsoft Azure Korea community, Junghun Lee",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-022",
+   "topic": "BlackRock",
+   "claim": "Quota attainment 73%->81% in two weeks; $59M new pipeline (2.2x target)",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+   "publisher": "Microsoft Azure Korea community, Junghun Lee",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-023",
+   "topic": "Accenture",
+   "claim": "Accenture: 800,000+ Teams users; customer zero for Copilotforce",
+   "value": 800000,
+   "unit": "users",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea community, Junghun Lee)",
+   "publisher": "Microsoft Azure Korea community, Junghun Lee",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-024",
+   "topic": "M365 data",
+   "claim": "Microsoft 365 holds >19.5 EB; 90B emails, 15B Teams messages, 10B files added weekly",
+   "value": 19.5,
+   "unit": "exabytes",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+   "publisher": "Jared Spataro",
+   "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-025",
+   "topic": "AI spend",
+   "claim": "Corporate AI spend doubled in a year; >80% outside the enterprise IT budget",
+   "value": 80,
+   "unit": "percent outside IT budget",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+   "publisher": "Jared Spataro",
+   "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-026",
+   "topic": "Copilot vs rivals cost",
+   "claim": "GigaOm report cited: Copilot 84% cheaper than Claude and 63% cheaper than ChatGPT for everyday users (68%/35% advanced)",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work (Jared Spataro)",
+   "publisher": "Jared Spataro",
+   "url": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": "vendor-cited study; methodology not reviewed"
+  },
+  {
+   "id": "F-027",
+   "topic": "MAI Code 2",
+   "claim": "98% of GPT-6.1 Sol performance at 40% of price; 96% of Claude Opus 5.5 at 5% of price",
+   "value": 98,
+   "unit": "percent of GPT-6.1 Sol",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+   "publisher": "Microsoft AI",
+   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-028",
+   "topic": "Copilot Fusion",
+   "claim": "Fusion Max within 2 points of Claude Opus 5.5 Max on AA Coding Agent Index at half the cost",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "GitHub launches Copilot Fusion as agents start 40% of pull requests (The Next Web)",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/github-universe-copilot-fusion-octoverse-agents",
+   "pub_date": "2026-10-28",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-029",
+   "topic": "MDASH",
+   "claim": ">1,100 vulnerability fixes shipped in October 2026, more than all of 2025",
+   "value": 1100,
+   "unit": "vulnerabilities",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft Ignite 2026: Building Windows for the next era of work (Pavan Davuluri)",
+   "publisher": "Pavan Davuluri",
+   "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-030",
+   "topic": "Microsoft FY27 Q1",
+   "claim": "Revenue $92.3B (+19%); Microsoft Cloud $63.9B (+30%); capex $45.2B",
+   "value": 92.3,
+   "unit": "USD billions",
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "Microsoft revenue jumps as Azure and AI demand fuel growth (Redmondmag)",
+   "publisher": "Redmondmag",
+   "url": "https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx",
+   "pub_date": "2026-10-30",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-031",
+   "topic": "Event",
+   "claim": "Ignite 2026: 17-20 Nov 2026, San Francisco and online; keynote 17 Nov; Nadella apologised for prior week's M365 outage",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Satya sorry for SaaS-y SNAFU - look over there, more AI! (The Register, Thomas Claburn)",
+   "publisher": "The Register, Thomas Claburn",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over-there,more-ai/5310594",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-032",
+   "topic": "Copilot naming",
+   "claim": "Microsoft 365 Copilot app renamed Microsoft Copilot app (rollout from mid-Aug 2026); Microsoft 365 subscription not renamed",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "The Microsoft 365 app transition to the Microsoft Copilot app (Microsoft Support)",
+   "publisher": "Microsoft Support",
+   "url": "https://support.microsoft.com/office/22eac811-08d6-4df3-92dd-77f193e354a5",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-033",
+   "topic": "Agent 365 pricing",
+   "claim": "Agent 365 GA 2026-05-01 at $15/user/month; included in Microsoft 365 E7 at $99/user/month",
+   "value": 15,
+   "unit": "USD per user-month",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft 365 E7 and Agent 365 are now generally available (Microsoft Tech Community)",
+   "publisher": "Microsoft Tech Community",
+   "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+   "pub_date": "2026-05-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-034",
+   "topic": "Maia 200",
+   "claim": "Maia 200 in production running largest MAI models; up to 1.7x tokens per watt",
+   "value": 1.7,
+   "unit": "x tokens per watt",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Seven new world-class models at scalable price-performance (Microsoft AI)",
+   "publisher": "Microsoft AI",
+   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  }
+ ],
+ "prices": [
+  {
+   "id": "PR-AI-001",
+   "provider": "Microsoft",
+   "service": "Microsoft-Decision-1.1",
+   "sku": "Global Standard",
+   "unit": "per 1M input tokens",
+   "price_usd": 0.042,
+   "tier": "on-demand",
+   "region": "global",
+   "conditions": "'from' price",
+   "checked": "2026-12-05",
+   "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+   "label": "FACT",
+   "confidence": "M"
+  },
+  {
+   "id": "PR-AI-002",
+   "provider": "Microsoft",
+   "service": "MAI Image 2.7",
+   "sku": "1024x1024",
+   "unit": "per 1,000 images",
+   "price_usd": 35.0,
+   "tier": "on-demand",
+   "region": "global",
+   "conditions": "public preview, approximate",
+   "checked": "2026-12-05",
+   "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+   "label": "FACT",
+   "confidence": "M"
+  },
+  {
+   "id": "PR-AI-003",
+   "provider": "Microsoft",
+   "service": "MAI Image 2.7 Flash",
+   "sku": "standard",
+   "unit": "per 1,000 images",
+   "price_usd": 10.0,
+   "tier": "on-demand",
+   "region": "global",
+   "conditions": "public preview, approximate",
+   "checked": "2026-12-05",
+   "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+   "label": "FACT",
+   "confidence": "M"
+  },
+  {
+   "id": "PR-AI-004",
+   "provider": "Microsoft",
+   "service": "MAI Realtime 1",
+   "sku": "standard",
+   "unit": "per audio minute",
+   "price_usd": 0.01,
+   "tier": "on-demand",
+   "region": "global",
+   "conditions": "'from' price; MAI Labs",
+   "checked": "2026-12-05",
+   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+   "label": "FACT",
+   "confidence": "M"
+  },
+  {
+   "id": "PR-AI-005",
+   "provider": "Microsoft",
+   "service": "Web IQ",
+   "sku": "API",
+   "unit": "per 1,000 calls",
+   "price_usd": 1.0,
+   "tier": "on-demand",
+   "region": "global",
+   "conditions": "'from' price",
+   "checked": "2026-12-05",
+   "url": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-AI-006",
+   "provider": "Microsoft",
+   "service": "Copilot Credits",
+   "sku": "pay-as-you-go",
+   "unit": "per credit",
+   "price_usd": 0.01,
+   "tier": "on-demand",
+   "region": "global",
+   "conditions": "requires Copilot user licence; billed in arrears",
+   "checked": "2026-12-05",
+   "url": "https://www.microsoft.com/licensing/guidance/Copilot-Credits",
+   "label": "FACT",
+   "confidence": "M"
+  },
+  {
+   "id": "PR-AI-007",
+   "provider": "Microsoft",
+   "service": "Agent 365",
+   "sku": "standalone",
+   "unit": "per user-month",
+   "price_usd": 15.0,
+   "tier": "list-seat",
+   "region": "global",
+   "conditions": "annual; also included in M365 E7 ($99)",
+   "checked": "2026-12-05",
+   "url": "https://techcommunity.microsoft.com/blog/microsoft_365blog/microsoft-365-e7-and-agent-365-are-now-generally-available/4516295",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-AI-008",
+   "provider": "Anthropic",
+   "service": "Claude Fable 5.2 in Microsoft Foundry",
+   "sku": "Anthropic-hosted",
+   "unit": "per 1M input tokens",
+   "price_usd": 8.0,
+   "tier": "on-demand",
+   "region": "global",
+   "conditions": "output $40 per 1M; secondary source",
+   "checked": "2026-12-05",
+   "url": "https://windowsreport.com/?p=1515323",
+   "label": "FACT",
+   "confidence": "M"
+  },
+  {
+   "id": "PR-AI-009",
+   "provider": "Microsoft",
+   "service": "Foundry evaluation (Decision-1 as judge)",
+   "sku": "preview",
+   "unit": "per 1,000 evaluator calls",
+   "price_usd": 0.12,
+   "tier": "on-demand",
+   "region": "global",
+   "conditions": "approximate",
+   "checked": "2026-12-05",
+   "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+   "label": "FACT",
+   "confidence": "M"
+  },
+  {
+   "id": "PR-AI-010",
+   "provider": "Microsoft",
+   "service": "GitHub Copilot Business",
+   "sku": "Business",
+   "unit": "per user-month",
+   "price_usd": 19.0,
+   "tier": "list-seat",
+   "region": "global",
+   "conditions": "includes 1,900 AI credits/user/month; usage-based billing since 2026-06-01",
+   "checked": "2026-12-05",
+   "url": "https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-organizations-and-enterprises",
+   "label": "FACT",
+   "confidence": "M"
+  }
+ ],
+ "gaps": [
+  "GPT-6.2 (Astra/Sol): announced by Nadella and reported GA in 28 regions by InfoQ, but no Microsoft blog, price page or region list was found; Microsoft's own Foundry Ignite roundup does not list it.",
+  "Claude Mythos 5.2 availability/gating in Foundry rests on a Windows Report article that returned 403 (search snippet only).",
+  "No Ignite-window announcements found for OpenAI Sora, new o-series, gpt-oss releases, xAI Grok, Mistral, DeepSeek, Cohere or Phi; absence may reflect search budget, not absence of launches.",
+  "Microsoft Agent Framework (Semantic Kernel + AutoGen successor): no Ignite 2026 status found.",
+  "Researcher, Analyst, Agent Mode in Word/Excel/PowerPoint, Office Agent and Copilot Notebooks were not announced as separate items; their current status (possibly folded into Cowork/Office in Copilot/Workspaces) is unverified.",
+  "Copilot Studio: no official Ignite 2026 post found; MSDynamicsWorld coverage returned 403. Power Platform (Power Apps/Automate) Ignite items not captured.",
+  "Paid Microsoft 365 Copilot seat count: not disclosed in FY27 Q1 or at Ignite; GitHub Copilot paid user count not found.",
+  "Pricing not published for Autopilot, Copilot Workspaces, Copilot Code, Programmed Training, Managed Compute GPU rates, Foundry IQ Serverless and Windows 365 for Agents credit rates.",
+  "Keynote stage numbers come from a Microsoft community recap (microsoft.github.io/azurekorea) and press, not the official transcript or video; treated as MSFT-CLAIM at confidence M. The recap's venue reference ('Chase Field') appears erroneous.",
+  "Customer production status (Chevron, BlackRock, Unilever, AT&T, Lilly, etc.) is per Microsoft; no independent confirmation sought.",
+  "Windows: MCP on Windows, agent connectors, agent workspace, Recall and Edge Copilot Mode were not mentioned in the Ignite Windows post; status vs Ignite 2025 promises not verified here (ledger agent).",
+  "GitHub Universe 2026 (2026-10-28) official github.blog announcement not fetched; relied on The Next Web and Unite.AI.",
+  "Conflicts logged: Work IQ OpenAI/Anthropic plugins GA (MIQ blog) vs 'coming soon' (Book of News); Copilot Code GA 'coming weeks' vs 'December'; Decision-1.1 speed/cost multiples differ between blog and stage.",
+  "Independent benchmarks for MAI Code 2, MAI Image 2.7, MAI Cyber 2 Flash and Copilot Fusion were not found beyond Microsoft-cited Artificial Analysis rankings.",
+  "Contact Center Intelligence: no Microsoft primary post fetched; status from CX Today. Day-2 Avaya/Cisco/Five9 signings are secondary."
+ ]
+}

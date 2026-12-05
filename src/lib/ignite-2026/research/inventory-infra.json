@@ -1,0 +1,3445 @@
+{
+ "agent": "inventory-infra",
+ "as_of": "2026-12-05",
+ "notes": "Window: ~3 Nov 2026 to 5 Dec 2026 (Ignite 17-20 Nov 2026, San Francisco). Pre-window items (Maia 300, sovereignty package, in-country processing revision, AMD MI455X, Security Copilot in E5) are included only as status checks because Ignite restated or depended on them; each is flagged with where='pre-ignite'. Models, Foundry, M365 Copilot, Copilot Studio, GitHub Copilot and Windows AI belong to the sibling inventory-ai agent.",
+ "announcements": [
+  {
+   "id": "IG-INF-001",
+   "date": "2026-11-17",
+   "title": "Azure Cobalt 200 VMs generally available (Dpsv7/Dplsv7/Epsv7 families plus new Mpsv4 high-memory and Lpsv5 storage-optimised series)",
+   "service": "Azure Virtual Machines / Azure Cobalt 200",
+   "area": "silicon",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "14 regions at GA; 23 regions by end of 2026 per the launch blog (Book of News says 24)",
+   "novelty": "INCREMENTAL",
+   "regions": "Australia East, Canada Central, Central US, East US, East US 2, Indonesia Central, Italy North, Korea Central, South Central US, Spain Central, Sweden Central, UK South, West US 2, West US 3",
+   "pricing": "not published in announcement (refers to Azure pricing pages; not checked)",
+   "msft_claims": [
+    "Up to 50% better CPU performance than Cobalt 100 VMs (MSFT-CLAIM)",
+    "Web serving up to 1.5x, Java up to 1.6x, AI-agent tool execution up to 1.5x, database up to 1.9x vs Cobalt 100 (MSFT-CLAIM)",
+    "Azure Boost: up to 15% more network bandwidth, 20% more remote-storage IOPS, 10% more remote-storage throughput vs Cobalt 100 (MSFT-CLAIM)",
+    "On-chip accelerators cut Azure SQL backup times by up to 2.5x (MSFT-CLAIM)",
+    "'Leading price-performance general-purpose VMs' with no price published (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "Chip facts disclosed by Microsoft: 132 Arm Neoverse V3 cores, TSMC 3nm, 3 MB L2/core, 192 MB SLC, 12-channel DDR5, 3.2 GHz deterministic / 3.6 GHz opportunistic (FACT, spec disclosure)",
+    "No independent benchmark found in this research"
+   ],
+   "customers_named": [
+    {
+     "name": "Amadeus",
+     "stage": "production",
+     "evidence": "Flight-search throughput >30% higher than Cobalt 100 (customer quote in Microsoft blog)"
+    },
+    {
+     "name": "OpenAI",
+     "stage": "unclear",
+     "evidence": "'higher throughput and lower latency' vs Cobalt 100, no numbers"
+    },
+    {
+     "name": "Databricks",
+     "stage": "unclear",
+     "evidence": "faster serverless compute, no numbers"
+    },
+    {
+     "name": "Snowflake",
+     "stage": "unclear",
+     "evidence": "'real performance and efficiency gains', no numbers"
+    },
+    {
+     "name": "InMobi",
+     "stage": "unclear",
+     "evidence": "~50,000 NN inferences/s per 32-core machine"
+    },
+    {
+     "name": "Xbox, GitHub Actions (Microsoft internal)",
+     "stage": "production",
+     "evidence": "Microsoft-internal workloads cited"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Google Axion (Arm) C4A / N4A VMs",
+    "status": "GA",
+    "note": "Not re-verified in this research; Google agent covers"
+   },
+   "materiality": "high",
+   "why_it_matters": "Second-generation in-house Arm CPU reaches GA one year after preview, with Azure Boost offload. Positions Azure's CPU tier for agent tool-execution and orchestration, the CPU-heavy part of agent workloads. Commercially available but price/perf vs Axion and Graviton is not evidenced by any independent benchmark.",
+   "sources": [
+    {
+     "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era (Rani Borkar, Arun Kishan)",
+     "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability_detail": {
+    "technical": "GA VMs",
+    "commercial": "GA in 14 regions; prices on pricing pages (not checked)",
+    "production_readiness": "Named external customer production evidence only from Amadeus"
+   }
+  },
+  {
+   "id": "IG-INF-002",
+   "date": "2026-10-12",
+   "title": "Maia 300 (third-generation Maia) announced with multi-gigawatt Maia deployments from 2027; restated on stage at Ignite",
+   "service": "Azure Maia",
+   "area": "silicon",
+   "where": "pre-ignite",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "Production deployments begin in 2027; multi-gigawatt scale 'starting in 2027'",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not applicable (first-party inference system; no customer SKU announced)",
+   "msft_claims": [
+    "40% more tokens per megawatt than 'leading GPU-based systems' (MSFT-CLAIM; baseline unnamed)",
+    "96-accelerator rack delivers up to 7x the rack-scale token throughput of Maia 200 (MSFT-CLAIM)",
+    "Per chip: 8 HBM4 stacks, 18.0 TB/s peak memory bandwidth, 950 W TDP, TSMC N2P compute chiplets, enhanced MXFP4 (MSFT-CLAIM spec)",
+    "Rack: 96 accelerators, 167 kW, 27.6 TB HBM, 1.7 PB/s aggregate HBM bandwidth, Ethernet-based custom scale-up transport (MSFT-CLAIM spec)",
+    "Keynote: Maia 300 '40% more AI compute per unit of power' (MSFT-CLAIM, via Microsoft Korea recap)"
+   ],
+   "independent_evidence": [
+    "The Register (2026-10-13): figures are vendor claims, baseline GPU system and workload unnamed, 18 TB/s is a peak figure; notes tension with Microsoft's 2024 'AI Access Principles' criticism of Google's vertical integration (INDEPENDENT)",
+    "Jon Peddie Research restates the 7x / 40% claims without independent measurement (INDEPENDENT, restatement)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "TPU 8i / TPU 8i Max (inference)",
+    "status": "ANNOUNCED-DATED",
+    "note": "TPU 8t/8i announced 2026-04-22; Ironwood GA since 2025-11-06 (sibling re:Invent study)"
+   },
+   "materiality": "high",
+   "why_it_matters": "Microsoft now states an explicit goal to make Maia 'the primary inference system for Microsoft products and services' at multi-gigawatt scale. This is the clearest signal yet that Microsoft is copying Google's vertically integrated TPU-plus-models strategy for its own inference cost base. Still a 2027 roadmap item: no customer-facing availability.",
+   "sources": [
+    {
+     "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments (Scott Guthrie)",
+     "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+     "date": "2026-10-12"
+    },
+    {
+     "title": "Microsoft plans multi-gigawatt rollout of next-gen Azure Maia AI accelerator racks (The Register, Dan Robinson)",
+     "url": "https://www.theregister.com/a/5302802",
+     "date": "2026-10-13"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea blog, Junghun Lee; Korean)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Microsoft builds Maia 300 for inference (Jon Peddie Research)",
+     "url": "https://www.jonpeddie.com/news/microsoft-builds-maia-300-for-inference/",
+     "date": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-003",
+   "date": "2026-10-12",
+   "title": "Maia 200 in production serving Microsoft Copilot; GitHub Copilot and Microsoft Foundry serving on Maia 200 'by end of year'",
+   "service": "Azure Maia 200",
+   "area": "silicon",
+   "where": "pre-ignite",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "GitHub Copilot and Foundry workloads on Maia 200 by end of 2026",
+   "novelty": "INCREMENTAL",
+   "regions": "United States, Europe and Australia (no regions named)",
+   "pricing": "not applicable (no Maia VM SKU for customers)",
+   "msft_claims": [
+    "Up to 1.7x more tokens per watt for built-in AI features in Teams, Copilot and Cowork vs 'leading GPU infrastructure' (MSFT-CLAIM)",
+    "Runs OpenAI models, MAI models and open-source model families (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "French consultancy report (L confidence): at Ignite Microsoft described Maia 200 as in volume production, but direct Maia access for arbitrary customer workloads through Foundry is not GA and has no public date; Foundry availability may slip to 2027 (INDEPENDENT, unverified)"
+   ],
+   "customers_named": [
+    {
+     "name": "Microsoft Copilot (internal)",
+     "stage": "production",
+     "evidence": "Guthrie blog"
+    }
+   ],
+   "google_equivalent": {
+    "name": "TPU Ironwood serving Gemini",
+    "status": "GA",
+    "note": "Ironwood GA for customers since 2025-11-06 (sibling study); Google exposes its accelerator to customers, Microsoft does not"
+   },
+   "materiality": "high",
+   "why_it_matters": "Maia moved from showcase to production inference for first-party products. Delivery against the Foundry/GitHub end-2026 date could not be verified as of 2026-12-05. Unlike TPU, Maia is not sold as customer capacity, so it lowers Microsoft's own serving cost rather than adding a differentiated product for Azure customers.",
+   "sources": [
+    {
+     "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments (Scott Guthrie)",
+     "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+     "date": "2026-10-12"
+    },
+    {
+     "title": "From Silicon to Systems: Bending the Cost and Complexity Curves of AI (Azure Infrastructure Blog)",
+     "url": "https://techcommunity.microsoft.com/blog/azureinfrastructureblog/from-silicon-to-systems-bending-the-cost-and-complexity-curves-of-ai/4545207",
+     "date": "2026-08-12"
+    },
+    {
+     "title": "Microsoft Maia 200 mass production at Ignite 2026 (Ayi NEDJIMI Consultants, French)",
+     "url": "https://ayinedjimi-consultants.fr/news/microsoft-maia-200-mass-production-ignite-2026",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-004",
+   "date": "2026-11-19",
+   "title": "Expanded preview access to Azure VMs on NVIDIA Vera Rubin NVL72 (systems 'running in Azure data centers')",
+   "service": "Azure AI infrastructure (ND-series)",
+   "area": "compute",
+   "where": "press-release",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "Microsoft was first cloud to bring up Vera Rubin NVL72 for validation (MSFT-CLAIM / OTHER-CLAIM)",
+    "Fairwater sites in Wisconsin and Atlanta designed to take Vera Rubin NVL72 without retrofit (MSFT-CLAIM, Jan 2026)"
+   ],
+   "independent_evidence": [
+    "Let's Data Science summary: no pricing, regions or GA date stated (INDEPENDENT)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Compute Engine A5X (Vera Rubin NVL72 bare metal)",
+    "status": "PREVIEW",
+    "note": "Private preview from 2026-10-21, GA planned Nov 2026 per sibling study; Google appears roughly level or slightly ahead on Rubin access"
+   },
+   "materiality": "high",
+   "why_it_matters": "Rubin is the next unit of frontier training and inference capacity. Neither Microsoft nor NVIDIA disclosed SKU, regions, price or GA date, so this is access for selected customers only. The preview gating is inferred from 'expanding access ... preview' wording.",
+   "sources": [
+    {
+     "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs (NVIDIA blog, Dave Salvator)",
+     "url": "https://blogs.nvidia.com/?p=100047",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "NVIDIA and Microsoft Expand Azure Vera Rubin and Foundry Offerings (Let's Data Science)",
+     "url": "https://letsdatascience.com/news/nvidia-and-microsoft-expand-azure-vera-rubin-and-foundry-off-8f6764af",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Microsoft's strategic AI datacenter planning enables seamless, large-scale NVIDIA Rubin deployments (Azure Blog)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsofts-strategic-ai-datacenter-planning-enables-seamless-large-scale-nvidia-rubin-deployments/",
+     "date": "2026-01"
+    }
+   ],
+   "availability_detail": {
+    "technical": "Systems running; preview VMs",
+    "commercial": "No SKU, price or regions",
+    "production_readiness": "No customer evidence"
+   }
+  },
+  {
+   "id": "IG-INF-005",
+   "date": "2026-11-17",
+   "title": "Confidential AI on rack-scale GPUs: multi-GPU confidential computing on Vera Rubin NVL72 (VR72) preview; Confidential Bare Metal on Vera Rubin technology preview",
+   "service": "Azure confidential computing",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "Protects models that span more than one GPU while in use (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Confidential GPU VMs / TPU 8tx confidential inference",
+    "status": "UNKNOWN",
+    "note": "TPU 8tx (confidential inference) announced-undated 2026-11-09 per sibling study; not assessed further"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Confidential computing extended from single-GPU VMs to multi-GPU rack-scale systems matters for regulated and sovereign customers and for model owners protecting weights. The Book of News gives no access gating, so 'preview' is recorded as public preview with medium confidence.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs (NVIDIA blog, Dave Salvator)",
+     "url": "https://blogs.nvidia.com/?p=100047",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-006",
+   "date": "2026-11-17",
+   "title": "Confidential containers and data collaboration: Azure Confidential Enclaves with AKS Kata CoCo (preview); Azure Confidential Clean Room (preview); confidential VM node pools on Azure Container Linux (GA); AMD v6 confidential compute for PostgreSQL (GA)",
+   "service": "Azure confidential computing / AKS / PostgreSQL",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Clean Rooms were 'limited preview' in Oct 2026 sovereignty post",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "Multiparty analytics without exposing raw data (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Confidential GKE nodes / Confidential Space",
+    "status": "GA",
+    "note": "Not re-verified in this research"
+   },
+   "materiality": "low",
+   "why_it_matters": "Fills gaps in confidential coverage for containers and multiparty data. These capabilities were already broadly available on other clouds, so the move mostly closes a parity gap.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "Advancing digital sovereignty with greater control and choice (Douglas Phillips)",
+     "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
+     "date": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-007",
+   "date": "2026-07-20",
+   "title": "Status check: ND MI455X v7 VMs on AMD Helios racks (announced July 2026) - no GA or region disclosure by Ignite",
+   "service": "Azure AI infrastructure (ND MI455X v7)",
+   "area": "compute",
+   "where": "pre-ignite",
+   "status": "ANNOUNCED-UNDATED",
+   "delivery_commitment": "None stated (AMD: Helios volume deployment in H2 2026)",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "ND MI455X v7 'designed for the reasoning, search and agentic workloads behind modern AI services' (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "Trade press: no regions, pricing or GA date provided (INDEPENDENT)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "No AMD Instinct GPU offering identified on Google Cloud",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Microsoft is the main hyperscaler offering AMD as a second GPU source. Four months after the announcement there is still no public GA, so this supplier diversification has not yet reached customers. Ignite activity was limited to booth and session promotion.",
+   "sources": [
+    {
+     "title": "Microsoft expands Azure AI and HPC infrastructure with AMD",
+     "url": "https://blogs.microsoft.com/blog/2026/07/20/microsoft-expands-azure-ai-and-hpc-infrastructure-with-amd/",
+     "date": "2026-07-20"
+    },
+    {
+     "title": "Visit Azure and AMD at Microsoft Ignite and SC26 (Azure Infrastructure Blog)",
+     "url": "https://techcommunity.microsoft.com/blog/azureinfrastructureblog/visit-azure-and-amd-at-microsoft-ignite-and-sc26/4570345",
+     "date": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-008",
+   "date": "2026-11-17",
+   "title": "Windows Server 2028 preview: inference as a new server pillar (on-premises 'token factories'), AMD MI350P and NVIDIA GB300 Grace Blackwell Ultra Desktop Superchip support; hardened Server Core, post-quantum cryptography, native NVMe and NVMe-oF",
+   "service": "Windows Server 2028",
+   "area": "compute",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Security/performance/management in Windows Server Insider program; hybrid intelligence features in early access for a limited number of customers",
+   "novelty": "NET-NEW",
+   "regions": "on-premises",
+   "pricing": "not published",
+   "msft_claims": [
+    "Run AI inference alongside business-critical apps and data on-premises (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "MVP Darryl van der Peijl frames Windows Server as on-premises 'token factories' (INDEPENDENT commentary via InfoQ)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Distributed Cloud (connected / air-gapped) with Gemini",
+    "status": "GA",
+    "note": "Different form factor (managed appliance vs licensed OS); GC-054 in sibling study"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Microsoft is using the Windows Server installed base to put inference on customer hardware. Google has no comparable licensed OS, so this is a channel Google cannot match directly.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations (Jeremy Winter)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-009",
+   "date": "2026-11-17",
+   "title": "Deploy open-weight models and agents from Microsoft Foundry to customer-owned AKS clusters (connected Foundry-to-AKS path), choosing GPUs and regions by cost, latency and data residency",
+   "service": "Microsoft Foundry + Azure Kubernetes Service",
+   "area": "compute",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "customer-selected Azure regions",
+   "pricing": "not published (AKS + VM consumption)",
+   "msft_claims": [
+    "Microsoft is the largest public-cloud contributor to CNCF projects over three years (MSFT-CLAIM)",
+    "Open-source support for vLLM, Ray and Kubernetes (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Rockwell Automation",
+     "stage": "production",
+     "evidence": "Quote: 'one foundation for different AI workloads in production' (Microsoft blog)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Vertex AI Model Garden deploy to GKE / GKE Inference Gateway",
+    "status": "GA",
+    "note": "Not re-verified in this research"
+   },
+   "materiality": "high",
+   "why_it_matters": "Bridges the managed (Foundry) and self-managed (AKS) inference paths. Customers who want control over GPUs, residency or cost can keep Foundry tooling. Directly targets the GKE-based open-model serving pattern.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations (Jeremy Winter)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-010",
+   "date": "2026-11-17",
+   "title": "Agent Sandbox extension for AKS: VM-level isolation per session for agent-written code, pre-warmed pools, serverless option",
+   "service": "Azure Kubernetes Service",
+   "area": "compute",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "Agent Grid runtime starts within 1 second (MSFT-CLAIM, keynote via Microsoft Korea recap)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent sandboxes (code execution, Computer Use, Shell; VPC-SC, CMEK)",
+    "status": "GA",
+    "note": "GA 2026-09-09 per sibling study (GC-032)"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Secure execution of untrusted agent-generated code is now a baseline requirement. Google's managed sandboxes have been GA since September 2026, while Microsoft's AKS-hosted option is still in preview.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations (Jeremy Winter)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-011",
+   "date": "2026-11-17",
+   "title": "Agent Grid: authenticated, encrypted agent-to-agent/tool/model connections with identity-driven policy and default-deny network isolation",
+   "service": "Azure networking / AKS",
+   "area": "networking",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "Centralised policy for agent, model, tool and service interactions (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Gateway (+ Agent Gateway for GKE preview, cross-cloud private preview)",
+    "status": "GA",
+    "note": "Agent Gateway GA 2026-06-18; GKE variant preview 2026-11-12; cross-cloud (incl. AKS) private preview 2026-11-11 (sibling study)"
+   },
+   "materiality": "medium",
+   "why_it_matters": "A network and service-mesh layer for agent traffic. It is Microsoft's answer to agent gateways, but Google's Agent Gateway reached GA about five months earlier and already claims to govern agents running on AKS.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations (Jeremy Winter)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Gemini Enterprise Agent Platform release notes",
+     "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-012",
+   "date": "2026-11-17",
+   "title": "Flex nodes for AKS: extend AKS clusters to customer servers outside Azure",
+   "service": "Azure Kubernetes Service",
+   "area": "compute",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "outside Azure (customer servers)",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "GKE attached clusters / GKE Enterprise",
+    "status": "GA",
+    "note": "Not re-verified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Lets a single AKS control plane schedule onto on-premises or other-cloud servers, useful for GPU capacity customers already own.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations (Jeremy Winter)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-013",
+   "date": "2026-11-17",
+   "title": "AKS AI Manager: matches model needs to infrastructure and places deployments where GPU capacity exists",
+   "service": "Azure Kubernetes Service",
+   "area": "compute",
+   "where": "blog",
+   "status": "UNKNOWN",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "GKE Dynamic Workload Scheduler / custom compute classes",
+    "status": "GA",
+    "note": "DWS GA since 2024 (sibling study GC-009)"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Tacit acknowledgement that GPU capacity is fragmented and scarce: software that routes deployments to wherever GPUs are free. Availability status was not stated.",
+   "sources": [
+    {
+     "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations (Jeremy Winter)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-014",
+   "date": "2026-11-17",
+   "title": "AKS managed GPU node pools (drivers, device plugins, Azure Monitor GPU metrics) with NVIDIA GB200/GB300 support; mixed multi-instance GPU (MIG) preview",
+   "service": "Azure Kubernetes Service",
+   "area": "compute",
+   "where": "session",
+   "status": "GA",
+   "delivery_commitment": "Managed GPU support was already GA per the June and October 2026 AKS newsletters; Ignite added GB200/GB300 support, GPU metrics GA and mixed MIG (preview)",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "no extra charge stated",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "GKE GPU node auto-provisioning",
+    "status": "GA",
+    "note": "Not re-verified"
+   },
+   "materiality": "low",
+   "why_it_matters": "Operational parity item that reduces GPU toil. Not new at Ignite.",
+   "sources": [
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "AKS Newsletter - October 2026",
+     "url": "https://buttondown.com/aksnewsletter/archive/aks-newsletter-october-2026/",
+     "date": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-015",
+   "date": "2026-11-17",
+   "title": "Context caching for long-running agents, with cached context kept durable in the customer's Azure tenant",
+   "service": "Azure AI infrastructure",
+   "area": "compute",
+   "where": "blog",
+   "status": "UNKNOWN",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "Reuses processed prompt context for long-running agents (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini context caching / Memory Bank",
+    "status": "GA",
+    "note": "Memory Bank GA 2026-07-15 (sibling study GC-031)"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Durable, tenant-resident KV/context cache is a cost lever for agentic workloads and a residency selling point. The product name and status were not given.",
+   "sources": [
+    {
+     "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations (Jeremy Winter)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-016",
+   "date": "2026-11-19",
+   "title": "Azure Local edge AI expansion: Azure Local on arm64 (NVIDIA Jetson AGX Thor) public preview; RTX PRO 6000 Blackwell GPU support via hardware partners; Nemotron 3.5 and Cosmos models in Foundry Local on Azure Local",
+   "service": "Azure Local / Foundry Local",
+   "area": "sovereign",
+   "where": "press-release",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Cosmos models in Foundry Local 'coming'",
+   "novelty": "INCREMENTAL",
+   "regions": "customer premises / edge",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Distributed Cloud connected/air-gapped",
+    "status": "GA",
+    "note": "GC-054 in sibling study"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Pushes Microsoft's sovereign/edge stack toward physical-AI and factory-floor inference on NVIDIA edge silicon.",
+   "sources": [
+    {
+     "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs (NVIDIA blog, Dave Salvator)",
+     "url": "https://blogs.nvidia.com/?p=100047",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-017",
+   "date": "2026-11-17",
+   "title": "Windows Admin Center virtualization mode (vMode) GA at no extra cost: up to 1,000 Hyper-V hosts and 25,000 VMs",
+   "service": "Windows Admin Center / Hyper-V",
+   "area": "compute",
+   "where": "session",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "on-premises",
+   "pricing": "no extra cost",
+   "msft_claims": [
+    "Up to 1,000 Hyper-V hosts and 25,000 VMs (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "None directly comparable",
+    "status": "NONE",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Targets VMware-exit customers. Indirectly feeds Azure Arc/Azure Local adoption.",
+   "sources": [
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-018",
+   "date": "2026-11-17",
+   "title": "Azure Chaos Studio Workspaces and AKS extension generally available",
+   "service": "Azure Chaos Studio",
+   "area": "observability",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "No first-party managed chaos service identified",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Resilience tooling; relevant given the 12-13 Nov Microsoft 365 outage.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-019",
+   "date": "2026-11-17",
+   "title": "Azure HorizonDB generally available: fully managed PostgreSQL-compatible database with built-in vector indexing, multi-zone replication, Entra ID, private endpoints, managed identities, service- and customer-managed keys",
+   "service": "Azure HorizonDB",
+   "area": "database",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Customer-managed keys still preview per James Serra roundup (Book of News lists CMK among GA features: conflicting); backup retention 1-35 days and geo-redundant backup GA but not combinable with CMK yet",
+   "novelty": "NET-NEW",
+   "regions": "not published in announcement",
+   "pricing": "not published in announcement (pricing page not checked)",
+   "msft_claims": [
+    "Millisecond latency (MSFT-CLAIM)",
+    "HorizonDB '8x faster' (MSFT-CLAIM, keynote via Microsoft Korea recap; baseline not stated)"
+   ],
+   "independent_evidence": [
+    "James Serra (independent consultant, 2026-12-01) flags CMK still preview and backup/CMK incompatibility (INDEPENDENT)"
+   ],
+   "customers_named": [
+    {
+     "name": "London Stock Exchange Group (LSEG)",
+     "stage": "production",
+     "evidence": "Uses HorizonDB for API services and MCP layer (Microsoft database blog)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "AlloyDB / AlloyDB AI",
+    "status": "GA",
+    "note": "AlloyDB AI GA 2026-10-28 per sibling study (GC-043); AlloyDB GA since 2022"
+   },
+   "materiality": "high",
+   "why_it_matters": "Microsoft's first fully owned, cloud-native PostgreSQL engine, the direct answer to AlloyDB and Aurora, reaches GA one year after its Ignite 2025 preview. It gives Microsoft a credible operational database for agent workloads. Production maturity is still early: there is one named production customer and security features are partly in preview.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ],
+   "availability_detail": {
+    "technical": "GA",
+    "commercial": "GA; regions and price not in announcement",
+    "production_readiness": "One named production customer (LSEG); CMK partly preview"
+   }
+  },
+  {
+   "id": "IG-INF-020",
+   "date": "2026-11-17",
+   "title": "Azure HorizonDB AI features: built-in AI model management, AI Functions and AI Pipelines (SQL model calls), knowledge-graph (Apache AGE) capabilities, mirroring to Fabric; PostgreSQL database agent",
+   "service": "Azure HorizonDB",
+   "area": "database",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "PostgreSQL database agent in limited preview",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "AlloyDB AI (ai.* functions, vector, MCP Toolbox)",
+    "status": "GA",
+    "note": "Sibling study GC-043"
+   },
+   "materiality": "medium",
+   "why_it_matters": "In-database AI calls and mirroring into Fabric tie the operational database to Microsoft's analytics and agent stack. This matches AlloyDB AI capabilities that are already GA.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-021",
+   "date": "2026-11-17",
+   "title": "Microsoft Fabric HorizonDB: serverless PostgreSQL inside Fabric (provision in seconds, auto-pause after 5 idle minutes, translytical queries, mirroring, foreign tables, reverse ETL, backend for Fabric apps)",
+   "service": "Microsoft Fabric",
+   "area": "data-fabric",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published (Fabric capacity / Copilot Credits)",
+   "msft_claims": [
+    "Analytical queries 'an order of magnitude faster' than native PostgreSQL (MSFT-CLAIM; no figure)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "AlloyDB + BigQuery federation / Lakebase-style serverless Postgres",
+    "status": "UNKNOWN",
+    "note": "No exact Google analogue of a Postgres engine inside the analytics SaaS identified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Adds a third operational engine (after SQL database and Cosmos DB) inside Fabric. Microsoft is betting that apps and agents will be built next to the analytics estate, which competes with Databricks Lakebase as well as Google.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-022",
+   "date": "2026-11-17",
+   "title": "Database Hub in Fabric GA (single control plane across Azure, on-premises and Fabric databases); database agents for SQL and PostgreSQL (preview); Copilot in Database Hub and Activator alerts (preview)",
+   "service": "Microsoft Fabric / Azure databases",
+   "area": "database",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Database agents, Copilot in Database Hub, Activator alerts in preview",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Database Center (Google Cloud)",
+    "status": "UNKNOWN",
+    "note": "Not re-verified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Makes Fabric the management plane for Microsoft's whole database estate, including databases outside Fabric. This is a lock-in and upsell vector.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-023",
+   "date": "2026-11-17",
+   "title": "Azure Cosmos DB updates: semantic reranker GA, Azure Backup vault-based immutable backups GA, Rust SDK GA, Cosmos DB Shell (with MCP), automatic embedding generation (public preview), AI-assisted data modeler (preview), Agent Memory Toolkit, relational-to-Cosmos modernisation assistant (preview)",
+   "service": "Azure Cosmos DB",
+   "area": "database",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Auto-embeddings and data modeler in preview",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "Microsoft.Embedding-1 multimodal embedding model 'tops the ViDoRe leaderboard' at publication (MSFT-CLAIM, no score)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "London Stock Exchange Group (LSEG)",
+     "stage": "production",
+     "evidence": "Modernised Oracle databases of record (real-time pricing, instrument data) to Cosmos DB"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Firestore / Spanner vector search",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Turns Cosmos DB into an agent-memory and vector store. The Agent Memory Toolkit competes with managed agent memory services such as Google's Memory Bank.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-024",
+   "date": "2026-11-17",
+   "title": "Azure DocumentDB (MongoDB-compatible): DocumentDB enabled by Azure Arc and DocumentDB on Azure Local (public preview); fine-grained RBAC (preview); near-instant provisioning for M10-M30 and VS Code extension (GA)",
+   "service": "Azure DocumentDB",
+   "area": "database",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Azure, Arc-enabled Kubernetes, Azure Local",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Firestore with MongoDB compatibility",
+    "status": "UNKNOWN",
+    "note": "Not re-verified"
+   },
+   "materiality": "low",
+   "why_it_matters": "Brings the open-source DocumentDB engine to hybrid and sovereign deployments.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-025",
+   "date": "2026-11-17",
+   "title": "Azure Managed Redis: Redis 8 (JSON, search, time-series, vector in one version) and a configuration-review agent kit",
+   "service": "Azure Managed Redis",
+   "area": "database",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Book of News: preview; database blog: 'now available' (conflicting)",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "'Double the throughput' (MSFT-CLAIM, no baseline)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Memorystore for Redis / Valkey",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "low",
+   "why_it_matters": "Parity update.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-026",
+   "date": "2026-11-17",
+   "title": "Azure SQL updates: Azure SQL Database container for local development, free and needing no subscription (public preview, vector support and AI_GENERATE_EMBEDDINGS); local-to-cloud wizard to Hyperscale (preview); Managed Instance Next-gen GP zone redundancy and multi-database MI link (GA); Hyperscale cross-database queries (limited preview); extended backup immutability for MI (preview)",
+   "service": "Azure SQL",
+   "area": "database",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Container and wizard in public preview; cross-database queries in limited preview",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "Local container free; cloud usage billed separately",
+   "msft_claims": [
+    "Vector support in Azure SQL Hyperscale without a separate vector DB (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Cloud SQL for SQL Server",
+    "status": "GA",
+    "note": "Different strategy: Google hosts SQL Server rather than owning the engine"
+   },
+   "materiality": "low",
+   "why_it_matters": "A developer-funnel play: a free local SQL engine with vector support. Mainly protects Microsoft's large SQL Server base.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-027",
+   "date": "2026-11-17",
+   "title": "Azure Database for PostgreSQL: Cobalt 200 compute (GA), AMD v6 confidential compute (GA), immutable PITR and same-zone to zone-redundant HA conversion (GA); Oracle-to-PostgreSQL offline migration in DMS and AI-assisted Oracle app conversion (preview); DMS path to HorizonDB (preview); Burstable v2 (preview)",
+   "service": "Azure Database for PostgreSQL / Azure Database Migration Service",
+   "area": "database",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Migration paths in preview",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "UBS",
+     "stage": "unclear",
+     "evidence": "Cited on mainframe-archive modernisation with Azure Catalyst"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Database Migration Service Oracle-to-AlloyDB/PostgreSQL with Gemini conversion",
+    "status": "GA",
+    "note": "Not re-verified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Oracle-to-PostgreSQL conversion with GitHub Copilot is Microsoft's lever to pull Oracle estates onto HorizonDB/PostgreSQL. This contrasts with its parallel Oracle Database@Azure partnership.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-028",
+   "date": "2026-11-17",
+   "title": "Azure Databricks native storage in OneLake (GA in Fabric; preview in Azure Databricks)",
+   "service": "Microsoft Fabric OneLake / Azure Databricks",
+   "area": "data-fabric",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": "Preview on the Azure Databricks side",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "BigQuery / BigLake Iceberg interoperability with Databricks",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "high",
+   "why_it_matters": "Databricks can now use OneLake as its native storage. This reduces the risk that Databricks customers bypass Fabric and makes OneLake the default lake on Azure. It is a strategic counter to Databricks Unity Catalog's gravity.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-029",
+   "date": "2026-11-17",
+   "title": "OneLake Iceberg writes and credential vending GA (table-metadata API in preview); OneLake Table API descriptions and tags (preview)",
+   "service": "Microsoft Fabric OneLake",
+   "area": "data-fabric",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "BigLake Iceberg tables / BigQuery cross-cloud",
+    "status": "GA",
+    "note": "BigQuery cross-cloud to AWS, Azure, Salesforce GA 2026-11-25 (sibling GC-041)"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Open-table-format write support with credential vending lets external engines read and write OneLake directly. Microsoft is responding to buyers' demand for openness.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-030",
+   "date": "2026-11-17",
+   "title": "Salesforce Data 360 zero-copy federation with OneLake (query from Salesforce GA; sharing Salesforce data into OneLake and Data 360 shortcuts preview); 'Copilotforce' partnership",
+   "service": "Microsoft Fabric OneLake",
+   "area": "data-fabric",
+   "where": "press-release",
+   "status": "GA",
+   "delivery_commitment": "Sharing into OneLake in public preview (only Data Lake Objects supported)",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Salesforce",
+     "stage": "announced",
+     "evidence": "Partner announcement 2026-11-17"
+    }
+   ],
+   "google_equivalent": {
+    "name": "BigQuery cross-cloud connection to Salesforce Data 360",
+    "status": "GA",
+    "note": "GA 2026-11-25 per sibling study (GC-041); Google had a Salesforce zero-copy partnership earlier"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Zero-copy access to CRM data is a key input for agents. Google offers equivalent BigQuery-Salesforce connectivity.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-031",
+   "date": "2026-11-17",
+   "title": "Semantic views in OneLake (public preview) based on the Apache Ossie open semantic standard",
+   "service": "Microsoft Fabric OneLake",
+   "area": "data-fabric",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Looker semantic layer / BigQuery semantic",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Moves business semantics, the grounding context for data agents, into the lake on an open standard. This competes with Looker's semantic-layer positioning.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-032",
+   "date": "2026-11-17",
+   "title": "Fabric IQ data-layer updates: AI-assisted ontology creation (preview), Fabric IQ in Excel/ChatGPT/Claude (preview), Fabric IQ catalog discovery in Foundry (preview), data-agent context/feedback/observability (preview); Fabric IQ in Copilot Chat/Agent Builder (GA, rollout pending)",
+   "service": "Microsoft Fabric IQ (part of Microsoft IQ)",
+   "area": "data-fabric",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Copilot Chat GA with rollout pending; Cowork 'coming soon'",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "No new SKU for Microsoft IQ (per Book of News)",
+   "msft_claims": [
+    "Nearly 60,000 customers already use Microsoft IQ (MSFT-CLAIM)",
+    "350+ connectors (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Australian Energy Market Operator (AEMO)",
+     "stage": "unclear",
+     "evidence": "Uses Microsoft IQ (Ulag blog)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "BigQuery conversational analytics agents / Gemini Enterprise data agents",
+    "status": "GA",
+    "note": "Sibling GC-042"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Fabric IQ exposed to ChatGPT and Claude, not just Copilot, signals Microsoft positioning Fabric as neutral agent-grounding infrastructure. Microsoft IQ as a whole is covered by the sibling agent.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-033",
+   "date": "2026-11-17",
+   "title": "Fabric apps (Rayfin SDK/CLI) GA with OneLake governance (apps view, block/unblock, role/operation/field-level permissions); Rayfin Local open-sourced; Power BI custom data apps (preview)",
+   "service": "Microsoft Fabric",
+   "area": "data-fabric",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Power BI Desktop for Apps and Copilot integration in (Frontier) preview",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "Power BI custom data apps for Power BI Pro customers",
+   "msft_claims": [
+    "More than 100,000 apps built with Rayfin in five months of preview (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Thomson Reuters",
+     "stage": "production",
+     "evidence": "Runs Monthly Business Review as a Fabric app"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Looker extensions / AppSheet",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Turns Fabric into an app backend. This deepens Power BI-to-Fabric conversion, which is Microsoft's distribution advantage.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-034",
+   "date": "2026-11-17",
+   "title": "Fabric commercial changes: Copilot Credits as a usage-based Fabric billing option; Warehouse on-demand billing (preview); AI Flex Plan commercial offer",
+   "service": "Microsoft Fabric",
+   "area": "data-fabric",
+   "where": "blog",
+   "status": "ANNOUNCED-UNDATED",
+   "delivery_commitment": "Copilot Credits billing rollout details not specified",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published (rates not disclosed)",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "BigQuery on-demand / editions; Gemini Enterprise savings plans",
+    "status": "GA",
+    "note": "Sibling GC-057"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Fabric moves from pure capacity reservation toward consumption billing and a shared credit currency with Copilot. This lowers the entry barrier and blurs AI and data spend.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-035",
+   "date": "2026-11-17",
+   "title": "Purview data governance products to retire on 12 Nov 2027; governance consolidating into OneLake catalog/governance (Atlan partnership in early access)",
+   "service": "Microsoft Purview / Fabric OneLake catalog",
+   "area": "data-fabric",
+   "where": "blog",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "Retirement 2027-11-12; no automatic migration path announced",
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "global",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "James Serra notes it is an announcement, not an automatic migration path (INDEPENDENT)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Dataplex Universal Catalog",
+    "status": "GA",
+    "note": "Not re-verified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Microsoft is collapsing two governance catalogs into Fabric's, a strategic consolidation. It creates migration work for existing Purview data-governance customers.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-036",
+   "date": "2026-11-17",
+   "title": "Fabric data engineering, warehouse and Real-Time Intelligence updates: Project Osmos data-engineering agent (preview); scalar T-SQL UDFs GA; Python/regex/QUALIFY (preview); business events across Eventstream/Activator GA; Eventhouse OneLake security GA; Event Hubs shortcuts (preview); Smart Query Acceleration for shortcuts (preview); Dataflow Gen2 BigQuery and Amazon S3 destinations (preview)",
+   "service": "Microsoft Fabric",
+   "area": "data-fabric",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Warehouse server aliases Dec 2026; cache cooldown Jan 2027",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "BigQuery Data Engineering Agent",
+    "status": "GA",
+    "note": "Sibling GC-042"
+   },
+   "materiality": "low",
+   "why_it_matters": "Steady parity work. Writing to BigQuery and S3 from Dataflow Gen2 is a notable openness signal.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-037",
+   "date": "2026-11-17",
+   "title": "Azure Blob Storage Turbo tier (public preview): SSD-backed access tier inside standard LRS accounts for AI training, inference and analytics",
+   "service": "Azure Blob Storage",
+   "area": "storage",
+   "where": "azure-updates",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Eligible LRS accounts in selected regions, subject to regional capacity",
+   "novelty": "NET-NEW",
+   "regions": "selected regions (not listed)",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "WindowsForum summary: not a cache or separate account; interaction with tier-change rules for append/page blobs unclear (INDEPENDENT)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Cloud Storage Rapid Storage / Anywhere Cache",
+    "status": "UNKNOWN",
+    "note": "Not re-verified in this research"
+   },
+   "materiality": "medium",
+   "why_it_matters": "A high-throughput object tier targets the GPU-feeding bottleneck, competing with Google's Rapid Storage and AWS S3 Express. The preview is capacity-gated.",
+   "sources": [
+    {
+     "title": "AZ579031 - Public Preview: Azure Blob Storage turbo tier",
+     "url": "https://mc.merill.net/message/AZ579031",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Azure Blob Storage Turbo preview adds SSD performance for AI and analytics (WindowsForum)",
+     "url": "https://windowsforum.com/news/azure-blob-storage-turbo-preview-adds-ssd-performance-for-ai-and-analytics.452895/",
+     "date": "2026-11"
+    },
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-038",
+   "date": "2026-11-17",
+   "title": "Session-based authentication for Blob Storage and Data Lake Storage (public preview)",
+   "service": "Azure Storage",
+   "area": "storage",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "n/a",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Performance/security plumbing for high-request AI data paths.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite Announcements Nov 2026 (James Serra, via SQLServerCentral)",
+     "url": "https://www.sqlservercentral.com/?p=5107146",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-039",
+   "date": "2026-11-17",
+   "title": "Azure AI Gateway generally available as a standalone managed service (previously the AI Gateway tier of API Management) for routing users, apps and agents to models and MCP tools across providers",
+   "service": "Azure AI Gateway",
+   "area": "networking",
+   "where": "azure-updates",
+   "status": "GA",
+   "delivery_commitment": "Paid billing from 2027-01-01; Private Link and VNet integration still preview",
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "17 Azure regions at launch (preview had East US 2 and Sweden Central)",
+   "pricing": "Free 10,000 requests per gateway per month (scope inconsistent across Microsoft pages: per gateway vs per subscription); $500 per gateway per month beyond that per secondary source (unconfirmed); billing starts 2027-01-01",
+   "msft_claims": [],
+   "independent_evidence": [
+    "issoh.co.jp notes inconsistent free-tier scope in Microsoft's own announcements (INDEPENDENT)",
+    "Microsoft Learn overview still lists preview regions (doc lag)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Gateway / Apigee AI gateway, Model Armor inline",
+    "status": "GA",
+    "note": "Agent Gateway GA 2026-06-18; Model Armor GA 2026-06-24 (sibling GC-028, GC-033)"
+   },
+   "materiality": "high",
+   "why_it_matters": "A model- and MCP-agnostic control point for AI traffic: token quotas, routing, policy. Spinning it out of API Management lowers the entry price, and the Agent 365 integration makes it the enforcement point for agent governance. Google reached GA on an equivalent about five months earlier.",
+   "sources": [
+    {
+     "title": "AZ580080 - Generally Available: Azure AI Gateway (Azure update, mirrored by mc.merill.net)",
+     "url": "https://mc.merill.net/message/AZ580080",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Azure AI Gateway GA (InfoQ)",
+     "url": "https://infoq.com/news/2026/11/azure-ai-gateway-ga/",
+     "date": "2026-11"
+    },
+    {
+     "title": "Azure AI Gateway pricing and setup (issoh.co.jp, Japanese)",
+     "url": "https://www.issoh.co.jp/tech/details/20004/",
+     "date": "2026-11"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ],
+   "availability_detail": {
+    "technical": "GA",
+    "commercial": "GA in 17 regions; free until 2027-01-01; list price not confirmed from a primary page",
+    "production_readiness": "Private networking still preview"
+   }
+  },
+  {
+   "id": "IG-INF-040",
+   "date": "2026-11-17",
+   "title": "Microsoft Agent 365 integration with Azure API Management and Azure AI Gateway GA; Agent 365 MCP governance via Azure AI Gateway and LiteLLM (preview)",
+   "service": "Agent 365 / Azure API Management",
+   "area": "security-identity",
+   "where": "azure-updates",
+   "status": "GA",
+   "delivery_commitment": "MCP governance in preview",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "Agent 365 or Microsoft 365 E7 licence required for full governance",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Gateway + Agent Registry",
+    "status": "GA",
+    "note": "Sibling GC-033"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Puts runtime policy enforcement for agents and MCP tools at the gateway. Supporting LiteLLM concedes that customers route through non-Microsoft gateways.",
+   "sources": [
+    {
+     "title": "AZ580055 - Generally Available: Microsoft Agent 365 integration with Azure API Management and Azure AI Gateway",
+     "url": "https://mc.merill.net/message/AZ580055",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-041",
+   "date": "2026-11-17",
+   "title": "Entra Global Secure Access: agentic traffic acquisition GA; Entra MCP Firewall, local/unsanctioned agent controls and adaptive access (preview); Global Secure Access in Edge for Business (preview)",
+   "service": "Microsoft Entra (Global Secure Access)",
+   "area": "networking",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "MCP Firewall and related controls in preview",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published (Entra Suite licensing)",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Chrome Enterprise Premium / Secure Web Proxy + Model Armor",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Network-layer interception of agent and MCP traffic is new ground. An MCP firewall is a differentiated security control if it ships.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-042",
+   "date": "2026-11-17",
+   "title": "Microsoft Perception generally available (formerly Project Perception, July 2026): red/blue/green-team security agents coordinated by playbooks; Alert Triage, Attack Investigation, Detection Authoring, Threat Intelligence, Recon and Posture Prioritization agents GA",
+   "service": "Microsoft Perception (Microsoft Security)",
+   "area": "security-identity",
+   "where": "keynote-nadella",
+   "status": "GA",
+   "delivery_commitment": "Risk Reduction Agent public preview; Web App Pen Test Agent preview; SIEM/SOAR/ITSM integrations via MCP/APIs and AWS/Okta/Salesforce signals preview; secure-AI-agent playbooks private preview; AI Readiness Initiatives preview January 2027",
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published (cost dashboards and estimator provided; consumption basis not disclosed)",
+   "msft_claims": [
+    "Triage Agent covers about 80% of alerts in a typical Defender queue (MSFT-CLAIM)",
+    "Cost to find one high-quality vulnerability fell from ~$300,000 to under $5 (MSFT-CLAIM, keynote via Microsoft Korea recap)",
+    "Investigations start within 1 hour of a new alert (MSFT-CLAIM, keynote recap)",
+    "Median response time for standard alerts fell from 28 hours to under 8 minutes (MSFT-CLAIM attributed to Vasu Jakkal by Borncity; not confirmed elsewhere)"
+   ],
+   "independent_evidence": [
+    "Trade press (SecurityWeek, Petri, Windows Report) report the GA; no independent efficacy data found (INDEPENDENT)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Security Operations agentic defense (Threat Hunting, Detection Engineering agents) + Wiz + CodeMender",
+    "status": "PREVIEW",
+    "note": "SecOps agents preview 2026-04-22; Wiz GA in Google Cloud 2026-Q1; CodeMender preview 2026-07-21 (sibling GC-051..053)"
+   },
+   "materiality": "high",
+   "why_it_matters": "Microsoft's agentic SOC is GA, with a breadth of GA agents that Google SecOps had not matched in preview as of the sibling study. The relationship to Security Copilot (included in E5/E7 with SCU allotments) is not stated in the launch post, and pricing is undisclosed. Both points need clarification before any TCO comparison.",
+   "sources": [
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Security: July 2026 (Alym Rayani)",
+     "url": "https://www.microsoft.com/en-us/security/blog/?p=148838",
+     "date": "2026-07-30"
+    }
+   ],
+   "availability_detail": {
+    "technical": "GA",
+    "commercial": "Pricing not published",
+    "production_readiness": "No named customer outcomes in launch materials"
+   }
+  },
+  {
+   "id": "IG-INF-043",
+   "date": "2026-11-17",
+   "title": "Integrated Security Operations Center (ISOC) in Microsoft Defender: core GA; full Sentinel SIEM breadth and 90-day default Defender data retention in preview; E5/E7/Defender Suite customers get Sentinel SIEM features, 500+ connectors, reduced ingestion rates and built-in data lake",
+   "service": "Microsoft Defender / Microsoft Sentinel",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Existing Sentinel customers can opt in from 2026-11-17; Sentinel unsupported in Azure portal after 2027-03-31",
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "global",
+   "pricing": "Included for eligible E5/E7/Defender Suite customers; reduced ingestion rates (figures not published)",
+   "msft_claims": [
+    "More than 500 connectors (MSFT-CLAIM)",
+    "Sensors for 1.6 million customers producing ~165 trillion security records/signals per day (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Security Operations (Chronicle SIEM + SOAR)",
+    "status": "GA",
+    "note": "Not re-verified"
+   },
+   "materiality": "high",
+   "why_it_matters": "Bundling SIEM capability into E5/E7 is a pricing attack on standalone SIEM, including Google SecOps and Splunk. It also tightens the Microsoft 365 licence moat in security.",
+   "sources": [
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft sets new timeline for Sentinel transition to Defender portal (Help Net Security)",
+     "url": "https://www.helpnetsecurity.com/2026/01/30/microsoft-transitioning-sentinel-to-defender-timeline/",
+     "date": "2026-01-30"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-044",
+   "date": "2026-11-17",
+   "title": "Defender runtime protection for local AI agents GA on Windows: agent-native for Claude Code, GitHub Copilot CLI/app, Claude Desktop, VS Code Copilot/Claude extensions; network-based for OpenClaw, Ollama Desktop, ChatGPT desktop; audit or block",
+   "service": "Microsoft Defender for Endpoint",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Windows endpoints",
+   "pricing": "Requires Defender for Endpoint P2",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Chrome Enterprise / Google endpoint controls",
+    "status": "NONE",
+    "note": "No Google equivalent for third-party local coding agents identified"
+   },
+   "materiality": "high",
+   "why_it_matters": "First GA endpoint protection explicitly covering non-Microsoft local agents, including Anthropic and OpenAI clients. Microsoft is using its endpoint estate as a control point over competitors' agents.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-045",
+   "date": "2026-11-17",
+   "title": "Vulnerability shielding (preview): temporary compensating controls deployed to known-vulnerable systems during active attacks; zero-day and emerging threats experience (preview)",
+   "service": "Microsoft Defender / Perception",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [
+    "CVE volume: 96,000 vulnerabilities published in 2026, more than double 2024's ~40,000 (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Wiz / Security Command Center",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Addresses the time gap between disclosure and patch that AI-accelerated exploit development is widening.",
+   "sources": [
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-046",
+   "date": "2026-11-17",
+   "title": "Codename MDASH agentic code security: expanded preview (100+ agents, 5 GB repositories, runs in regulated clouds); MAI-Cyber-2 (preview) and MAI Cyber 1.1 Flash (sign-up)",
+   "service": "Microsoft Security / MAI models",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": "Eligible organisations only; sign-up does not guarantee access",
+   "novelty": "INCREMENTAL",
+   "regions": "includes regulated clouds",
+   "pricing": "not published",
+   "msft_claims": [
+    "Security update volume ~10x higher over 8 months; this month's release fixed over 1,000 vulnerabilities vs under 100 in March (MSFT-CLAIM, keynote recap)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "CodeMender",
+    "status": "PREVIEW",
+    "note": "Sibling GC-051, preview 2026-07-21"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Microsoft and Google both run AI vulnerability-finding at scale. Microsoft's claim of a 10x patch-volume increase is a signal of how widely it is used internally. The models are covered by the sibling agent.",
+   "sources": [
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea blog, Junghun Lee; Korean)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-047",
+   "date": "2026-11-17",
+   "title": "Entra Agent ID extended to discovered local agents (GitHub Copilot CLI, Claude Code first) and to Microsoft Autopilot agents (own agent user account); governable via Conditional Access",
+   "service": "Microsoft Entra Agent ID",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "Entra Suite / Agent 365 / E7 licensing",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Identity in Agent Registry / Agent Gateway",
+    "status": "GA",
+    "note": "Sibling GC-033"
+   },
+   "materiality": "high",
+   "why_it_matters": "Identity is the control plane for agents. Automatically issuing IDs to third-party local agents extends Entra's reach beyond Microsoft-built agents.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-048",
+   "date": "2026-11-17",
+   "title": "Agent 365 and Entra Suite discovery adds 35 local agent types (60 total), including Claude Code, OpenAI Codex, GitHub Copilot and third-party cloud agents on AWS and Google Cloud",
+   "service": "Agent 365 / Entra Suite",
+   "area": "security-identity",
+   "where": "blog",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "multicloud",
+   "pricing": "Agent 365 / E7 licensing",
+   "msft_claims": [
+    "Agent 365 manages over 50 million agents (MSFT-CLAIM, keynote recap)",
+    "Demo flagged 2,600 agents unused for 90 days, 189 ownerless agents, 26 unapproved AI tools (illustrative)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Gateway for cross-cloud (governs agents on EKS, AKS, OpenShift)",
+    "status": "PREVIEW",
+    "note": "Private preview 2026-11-11 (sibling GC-035)"
+   },
+   "materiality": "high",
+   "why_it_matters": "Both Microsoft and Google now claim to govern agents running on each other's clouds. Microsoft's discovery reaches into endpoints and SaaS via Defender, Entra and Intune, a breadth Google lacks.",
+   "sources": [
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea blog, Junghun Lee; Korean)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-049",
+   "date": "2026-11-17",
+   "title": "Agent 365 Dynamic Agent Risk (preview): fuses runtime, posture and blast-radius signals into low/medium/high agent risk across M365 admin center, Defender, Entra, Intune and Purview; partner signals from Check Point, Cyera, Darktrace, Zenity via Sentinel",
+   "service": "Agent 365",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "Agent 365 or Microsoft 365 E7 required for full governance",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Check Point, Cyera, Darktrace, Zenity",
+     "stage": "announced",
+     "evidence": "Partner signal providers (planned flow)"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Wiz AI-SPM / Security Command Center AI protection",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Risk scoring for agents fed by an ecosystem of partner signals shows Microsoft extending the Sentinel and Defender graph to agents.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-050",
+   "date": "2026-11-17",
+   "title": "Agent 365 governance operations: plugin and skills governance / tools registry GA; management insights GA without Agent 365 licence for Microsoft agents; local/shadow-agent governance (preview); Action Center for inactive/ownerless agents (private preview December 2026)",
+   "service": "Agent 365",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Action Center private preview expected December 2026",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "Insights free for Microsoft-built agents; full governance needs Agent 365 or E7 ($99/user/month list, E7 GA 2026-05-01 per secondary source)",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Agent Registry",
+    "status": "GA",
+    "note": "Sibling GC-033"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Microsoft is giving away basic agent insights to seed governance adoption, and gating full control behind Agent 365 and E7. Agent 365 as a product is covered by the sibling agent.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "M365 E7 is here! (SHI blog)",
+     "url": "https://blog.shi.com/business-of-it/software-licensing/m365-e7/",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-051",
+   "date": "2026-11-17",
+   "title": "Intune local AI agent governance (preview): discovers agents via Agent 365, marks devices with unapproved agents non-compliant, blocks via Conditional Access, constrains agents with Microsoft Execution Containers",
+   "service": "Microsoft Intune",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "Windows endpoints",
+   "pricing": "Intune Suite included in E5 from 2026-07-01 (per July 2026 security blog)",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Chrome Enterprise / Endpoint Management",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Device management becomes an agent-containment layer, which only a desktop-OS owner can offer.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in Microsoft Security: July 2026 (Alym Rayani)",
+     "url": "https://www.microsoft.com/en-us/security/blog/?p=148838",
+     "date": "2026-07-30"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-052",
+   "date": "2026-11-17",
+   "title": "Microsoft Purview for AI: enhanced data classification (GA January 2027); grounding protection for Copilot based on sensitive information types and DLP that blocks referencing unlabeled sensitive files, including prompt attachments (preview January 2027); DLP for Windows local agents / data security for endpoint agents (preview)",
+   "service": "Microsoft Purview",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "Classification GA Jan 2027; grounding protection and expanded DLP previews Jan 2027",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Sensitive Data Protection + Model Armor",
+    "status": "GA",
+    "note": "Model Armor GA 2026-06-24 (sibling GC-028)"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Purview is the data-security layer that makes Copilot and agents deployable in regulated firms. Most Ignite Purview items are dated for January 2027, not shipped.",
+   "sources": [
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-053",
+   "date": "2026-11-17",
+   "title": "Microsoft MCP Server for Enterprise GA (permission-controlled agent access to Entra data); Entra Conditional Access policy plans, high-assurance credentials, Backup and Recovery Premium (30-day), Entra ID Governance dynamic permissions and CA dynamic controls (limited preview)",
+   "service": "Microsoft Entra",
+   "area": "security-identity",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Other items preview or limited preview",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Cloud MCP servers / IAM",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "low",
+   "why_it_matters": "Identity plumbing for agent access to directory data.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-054",
+   "date": "2026-11-17",
+   "title": "AI Transparency Initiative: 40+ organisations (Accenture, Adobe, KPMG, Mastercard, Volvo Cars among them) aligned with NIST's AI Agent Standards Initiative",
+   "service": "Microsoft Security / Responsible AI",
+   "area": "security-identity",
+   "where": "keynote-nadella",
+   "status": "ANNOUNCED-UNDATED",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "global",
+   "pricing": "n/a",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Accenture, Adobe, KPMG, Mastercard, Volvo Cars",
+     "stage": "announced",
+     "evidence": "Named collaborators"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Coalition for Secure AI (CoSAI), SAIF",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "low",
+   "why_it_matters": "A trust-positioning device, given extra weight by Nadella's framing after the Microsoft 365 outage.",
+   "sources": [
+    {
+     "title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+     "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea blog, Junghun Lee; Korean)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-055",
+   "date": "2026-04-20",
+   "title": "Status check: Security Copilot included in Microsoft 365 E5/E7 (allotment of 400 SCUs per month per 1,000 licensed users, capped at 10,000 SCUs per month)",
+   "service": "Microsoft Security Copilot",
+   "area": "security-identity",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": "Rollout start date conflicting (Dec 2025 blog: 'upcoming months' with 30-day notice; third party: 2026-04-20)",
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "global",
+   "pricing": "Included in E5/E7; usage beyond allotment billed (Sentinel data-lake compute/storage excluded from allotment)",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini in Security Operations (included in SecOps Enterprise/Enterprise Plus)",
+    "status": "UNKNOWN",
+    "note": "Not re-verified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Context for Perception pricing: Microsoft bundles agentic security into the E5 seat, which raises the bar for standalone AI-SOC products.",
+   "sources": [
+    {
+     "title": "MC1478465 - Security Copilot is now included as part of your Microsoft 365 E5/E7 plan",
+     "url": "https://mc.merill.net/message/MC1478465",
+     "date": "2026"
+    },
+    {
+     "title": "M365 E7 is here! (SHI blog)",
+     "url": "https://blog.shi.com/business-of-it/software-licensing/m365-e7/",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-056",
+   "date": "2026-11-17",
+   "title": "Foundry Local on Azure Local generally available (connected and fully disconnected), as part of Sovereign Private Cloud",
+   "service": "Foundry Local / Azure Local (Microsoft Sovereign Private Cloud)",
+   "area": "sovereign",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": "Announced 2026-10-20 to go GA 'at Ignite'; GA reported by InfoQ citing MVP newsletter (no official Ignite GA post retrieved)",
+   "novelty": "INCREMENTAL",
+   "regions": "customer premises",
+   "pricing": "not published (AI services priced separately from Azure Local)",
+   "msft_claims": [],
+   "independent_evidence": [
+    "InfoQ reports GA citing Azure Local Insider newsletter (INDEPENDENT, secondary)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Distributed Cloud air-gapped with Gemini/Gemma (IL6)",
+    "status": "GA",
+    "note": "Sibling GC-054; Google's GDC has served Gemini on-premises since 2025"
+   },
+   "materiality": "high",
+   "why_it_matters": "Disconnected model serving on customer hardware is the core sovereign-AI requirement in Europe and the public sector. Microsoft now has a GA answer to GDC air-gapped. The model choice on Foundry Local versus Gemini on GDC is the differentiator to examine.",
+   "sources": [
+    {
+     "title": "Advancing digital sovereignty with greater control and choice (Douglas Phillips)",
+     "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
+     "date": "2026-10-20"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "Microsoft brings GitHub Copilot, Foundry and databases into Sovereign Private Cloud (Visual Studio Magazine)",
+     "url": "https://visualstudiomagazine.com/articles/2026/10/28/microsoft-brings-github-copilot-foundry-and-databases-into-sovereign-private-cloud.aspx",
+     "date": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-057",
+   "date": "2026-11-17",
+   "title": "GitHub Enterprise Local GA: validated GitHub Enterprise Server appliance on Azure Local, with GitHub Copilot using locally hosted models, operable offline",
+   "service": "GitHub Enterprise Local (Sovereign Private Cloud)",
+   "area": "sovereign",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": "Microsoft Learn overview still labelled preview as of 2026-12-05 (doc lag)",
+   "novelty": "NET-NEW",
+   "regions": "customer premises",
+   "pricing": "Per-seat; GitHub Copilot and Foundry priced separately",
+   "msft_claims": [],
+   "independent_evidence": [
+    "byteiota and InfoQ report GA at Ignite (INDEPENDENT, secondary)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "None (no sovereign on-premises coding-assistant appliance identified for Google)",
+    "status": "NONE",
+    "note": ""
+   },
+   "materiality": "medium",
+   "why_it_matters": "A sovereign developer stack is something Google cannot offer without a GitHub equivalent. It strengthens Microsoft's public-sector and defence position.",
+   "sources": [
+    {
+     "title": "Advancing digital sovereignty with greater control and choice (Douglas Phillips)",
+     "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
+     "date": "2026-10-20"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "GitHub Enterprise Local overview (Microsoft Learn)",
+     "url": "https://learn.microsoft.com/azure/azure-sovereign-clouds/private/github-local/github-local-overview",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-058",
+   "date": "2026-11-17",
+   "title": "Sovereign Control Panel (public preview) in the Azure portal: assesses residency, encryption, network exposure and continuity per workload, without enforcing controls",
+   "service": "Microsoft Sovereign Cloud",
+   "area": "sovereign",
+   "where": "pre-ignite",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "Announced 2026-10-20 for public preview at Ignite",
+   "novelty": "NET-NEW",
+   "regions": "European regions only; service hosted in Sweden",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Assured Workloads / Sovereign Controls dashboard",
+    "status": "UNKNOWN",
+    "note": "Not re-verified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Gives EU buyers a visible compliance-posture view. It is assessment, not enforcement, so its practical value depends on the controls behind it.",
+   "sources": [
+    {
+     "title": "Advancing digital sovereignty with greater control and choice (Douglas Phillips)",
+     "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
+     "date": "2026-10-20"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-059",
+   "date": "2026-10-20",
+   "title": "Sovereign Public Cloud controls for EU/EFTA: Data Guardian (rolling out), Production Touch Ledger (phased), external key management with Azure Managed HSM (GA), sovereign business-continuity guidance",
+   "service": "Microsoft Sovereign Public Cloud",
+   "area": "sovereign",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": "Data Guardian and Production Touch Ledger rolling out, undated",
+   "novelty": "INCREMENTAL",
+   "regions": "EU and EFTA",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "Analysts note 'qualifying' and 'in-scope' wording needs legal review; changes do not alter whose law can reach Microsoft as operator (INDEPENDENT, per search summary of Futurum/TheNextWeb coverage; not fetched)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Cloud Data Boundary, Sovereign Controls by partners, Google Cloud Dedicated (S3NS)",
+    "status": "GA",
+    "note": "Sibling GC-055"
+   },
+   "materiality": "medium",
+   "why_it_matters": "The external-key and access-oversight controls are what EU regulators ask for. The underlying CLOUD Act exposure is unchanged, which is a gap common to all US hyperscalers.",
+   "sources": [
+    {
+     "title": "Advancing digital sovereignty with greater control and choice (Douglas Phillips)",
+     "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
+     "date": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-060",
+   "date": "2026-11-17",
+   "title": "Azure Local platform for Sovereign Private Cloud: multitenancy (preview), rehoming from Azure to local management in one script (preview), connected-to-disconnected transitions (preview); confidential VMs on Azure Local and SQL Server on Azure Local (GA); DocumentDB and Blob Storage on Azure Local (preview); Microsoft 365 Local (preview for approved customers)",
+   "service": "Azure Local / Azure Arc",
+   "area": "sovereign",
+   "where": "session",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "GA items announced 2026-10-20",
+   "novelty": "INCREMENTAL",
+   "regions": "customer premises",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "MVP Darryl van der Peijl: 'Until now, going from connected to disconnected meant a migration project' (INDEPENDENT)"
+   ],
+   "customers_named": [
+    {
+     "name": "Bleu (France), Delos Cloud (Germany)",
+     "stage": "announced",
+     "evidence": "National partner clouds named in 2026-10-20 post"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Google Distributed Cloud",
+    "status": "GA",
+    "note": "Sibling GC-054"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Microsoft is building a full on-premises cloud stack: compute, data, AI, developer tools and productivity. Customers can move between connected and disconnected modes. The breadth exceeds GDC, but many pieces are still in preview.",
+   "sources": [
+    {
+     "title": "Advancing digital sovereignty with greater control and choice (Douglas Phillips)",
+     "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
+     "date": "2026-10-20"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-061",
+   "date": "2026-04-03",
+   "title": "Status check: in-country data processing for Microsoft 365 Copilot re-scoped as 'local data inferencing' - Australia, India, UAE, UK, US by end of 2026; Canada 2027; Japan 2028; EU delivered regionally via EU Data Boundary; eight previously promised countries no longer listed",
+   "service": "Microsoft 365 Copilot data residency",
+   "area": "sovereign",
+   "where": "pre-ignite",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "AU, IN, UAE, UK, US by end of 2026; Canada 2027; Japan 2028",
+   "novelty": "INCREMENTAL",
+   "regions": "Australia, India, UAE, UK, US (planned); EU regional",
+   "pricing": "no added charge stated",
+   "msft_claims": [],
+   "independent_evidence": [
+    "Original 2025-11-04 commitment named 15 countries (incl. Germany, Italy, Malaysia, Poland, South Africa, Spain, Sweden, Switzerland in 2026; Japan by end-2025); April 2026 editor's note narrowed it (FACT from Microsoft page)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini ML processing in-region (US, EU multi-region; Canada, Japan, UK, Singapore for 3.8 Flash)",
+    "status": "GA",
+    "note": "Sibling GC-027"
+   },
+   "materiality": "high",
+   "why_it_matters": "A visible slip on a sovereignty promise. Japan moved from end-2025 to 2028, and per-country commitments for eight countries became EU-regional or unlisted. No Ignite 2026 update was found. This is an opening for Google's in-region processing in Japan, Canada and individual EU states.",
+   "sources": [
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries to strengthen sovereign controls for Microsoft 365 Copilot (with editor's note of 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-062",
+   "date": "2026-08-31",
+   "title": "Status check: Saudi Arabia East region (three availability zones, Eastern Province) scheduled to open to customers in November 2026",
+   "service": "Azure regions",
+   "area": "regions",
+   "where": "pre-ignite",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "November 2026 (go-live not confirmed by this research as of 2026-12-05)",
+   "novelty": "NET-NEW",
+   "regions": "Saudi Arabia East",
+   "pricing": "standard Azure regional pricing (not checked)",
+   "msft_claims": [
+    "IDC estimate of $44bn new revenues for the Saudi economy 2027-2030 (OTHER-CLAIM, IDC study commissioned context)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Cloud Dammam region (me-central2)",
+    "status": "GA",
+    "note": "Not re-verified"
+   },
+   "materiality": "low",
+   "why_it_matters": "Gulf sovereign-AI demand is a contested market. No public evidence of the November launch was found in this research.",
+   "sources": [
+    {
+     "title": "Microsoft announces that Saudi Arabia East datacenter region will be available in November 2026",
+     "url": "https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/",
+     "date": "2026-08-31"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-063",
+   "date": "2026-11-17",
+   "title": "Capacity framing at Ignite: 'more capacity added in the last 18 months than in Azure's first decade'; 'more regions than any other cloud provider'; >500 datacenters in 80 Azure regions (keynote)",
+   "service": "Azure infrastructure",
+   "area": "regions",
+   "where": "keynote-other-exec",
+   "status": "UNKNOWN",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "80 regions (MSFT-CLAIM)",
+   "pricing": "n/a",
+   "msft_claims": [
+    "More capacity in the last 18 months than in Azure's first decade (MSFT-CLAIM, no figure)",
+    "Over 500 datacenters, 80 Azure regions (MSFT-CLAIM, keynote via Microsoft Korea recap)"
+   ],
+   "independent_evidence": [
+    "Q1 FY27 earnings (2026-10-28): demand exceeded supply, some third-party GPU capacity deliveries delayed to H2 FY27 (reported by Neoteo and others)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Google Cloud regions / capacity",
+    "status": "UNKNOWN",
+    "note": "Not assessed here"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Microsoft stated scale without gigawatt, GPU or token figures at Ignite. It acknowledged capacity constraints three weeks earlier on its earnings call.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Ignite 2026 keynote recap (Microsoft Azure Korea blog, Junghun Lee; Korean)",
+     "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Microsoft reports Azure capacity delays as demand outpaces supply (Neoteo)",
+     "url": "https://www.neoteo.com/en/microsoft-reports-azure-capacity-delays-as-demand-outpaces-supply",
+     "date": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-064",
+   "date": "2026-11-17",
+   "title": "Azure Monitor health models GA (real-time health graph separating platform issues from application failures, ranking by business impact); Azure Monitor natural-language planning/deployment capabilities GA",
+   "service": "Azure Monitor",
+   "area": "observability",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Cloud Monitoring / Gemini Cloud Assist investigations",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Supplies the structured operational context that SRE agents need, a prerequisite for credible agentic operations.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-065",
+   "date": "2026-11-17",
+   "title": "Azure Copilot deployment agent GA (natural-language requirements to deployed workloads); Azure Copilot spaces and custom skills (preview)",
+   "service": "Azure Copilot",
+   "area": "observability",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Spaces and custom skills preview",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Cloud Assist",
+    "status": "UNKNOWN",
+    "note": "Not re-verified"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Agentic cloud operations parity item.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-066",
+   "date": "2026-11-17",
+   "title": "Azure SRE Agent enterprise controls (preview): customer-managed keys, Entra Agent ID and Agent 365 integration, cross-agent communication, Microsoft Teams integration, multicloud investigations",
+   "service": "Azure SRE Agent",
+   "area": "observability",
+   "where": "book-of-news",
+   "status": "PUBLIC-PREVIEW",
+   "delivery_commitment": "SRE Agent itself described as 'in production'",
+   "novelty": "INCREMENTAL",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Cloud Assist investigations",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Multicloud investigations extend Azure's ops agent to AWS and Google estates. The sibling agent covers the product in more depth.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance (InfoQ, Steef-Jan Wiggers)",
+     "url": "https://infoq.com/news/2026/11/microsoft-ignite-2026-recap",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-067",
+   "date": "2026-11-17",
+   "title": "Azure Workload Center for Oracle and SAP: monitoring and configuration validation (limited preview)",
+   "service": "Azure Workload Center",
+   "area": "observability",
+   "where": "book-of-news",
+   "status": "PRIVATE-PREVIEW",
+   "delivery_commitment": null,
+   "novelty": "NET-NEW",
+   "regions": "not disclosed",
+   "pricing": "not published",
+   "msft_claims": [],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Oracle, SAP",
+     "stage": "announced",
+     "evidence": "Partners"
+    }
+   ],
+   "google_equivalent": {
+    "name": "n/a",
+    "status": "UNKNOWN",
+    "note": ""
+   },
+   "materiality": "low",
+   "why_it_matters": "Enterprise-ERP operations lock-in.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+     "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "id": "IG-INF-068",
+   "date": "2026-11-17",
+   "title": "Azure Catalyst GA (formerly Azure Migrate; Catalyst agent formerly Azure Copilot migration agent): unified agentic modernisation across apps, data and infrastructure with GitHub Copilot modernisation",
+   "service": "Azure Catalyst",
+   "area": "other",
+   "where": "book-of-news",
+   "status": "GA",
+   "delivery_commitment": "Expanded modernisation extensions and BizTalk-to-Logic Apps migration in preview",
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "global",
+   "pricing": "not published",
+   "msft_claims": [
+    "1.4 million applications modernised (MSFT-CLAIM)",
+    "80% faster app modernisation for Microsoft Quantum and Xbox (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "no public evidence found"
+   ],
+   "customers_named": [
+    {
+     "name": "Levi Strauss",
+     "stage": "production",
+     "evidence": "Modernising enterprise systems; 'more than 1,000 agents'"
+    },
+    {
+     "name": "UBS",
+     "stage": "unclear",
+     "evidence": "Mainframe archive modernisation"
+    }
+   ],
+   "google_equivalent": {
+    "name": "Google Cloud Migration Center / Gemini-assisted migration",
+    "status": "UNKNOWN",
+    "note": "Not assessed"
+   },
+   "materiality": "medium",
+   "why_it_matters": "A rebrand plus agentic expansion of the migration funnel, which feeds Azure consumption and the Oracle-to-PostgreSQL conversion path.",
+   "sources": [
+    {
+     "title": "Microsoft Ignite 2026 Book of News",
+     "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations (Jeremy Winter)",
+     "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+     "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+     "date": "2026-11-17"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "F-INF-001",
+   "topic": "event",
+   "claim": "Microsoft Ignite 2026 ran 17-20 November 2026 in San Francisco and online; the Book of News is dated 17 November 2026. Nadella gave the opening keynote on 17 Nov.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft Ignite 2026 Book of News",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-002",
+   "topic": "capacity",
+   "claim": "Microsoft added 'more capacity in the last 18 months than in Azure's first decade' (no figure given).",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+   "publisher": "Microsoft",
+   "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-003",
+   "topic": "capacity",
+   "claim": "Over 500 datacenters and 80 Azure regions; 92% of servers and components reused or recycled (keynote).",
+   "value": 500,
+   "unit": "datacenters",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea blog, Junghun Lee; Korean)",
+   "publisher": "Microsoft (Azure Korea)",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": "Secondary Microsoft-affiliated recap in Korean; English transcript not retrieved"
+  },
+  {
+   "id": "F-INF-004",
+   "topic": "capacity",
+   "claim": "Microsoft added 24 datacenters across five continents in Q1 FY27; GB300 'dock-to-live' time fell ~20% quarter over quarter in largest regions (Nadella, earnings call).",
+   "value": 24,
+   "unit": "datacenters added in quarter",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft reports Azure capacity delays as demand outpaces supply (Neoteo)",
+   "publisher": "Neoteo",
+   "url": "https://www.neoteo.com/en/microsoft-reports-azure-capacity-delays-as-demand-outpaces-supply",
+   "pub_date": "2026-10-29",
+   "stale": false,
+   "note": "From earnings-call reporting; transcript not fetched"
+  },
+  {
+   "id": "F-INF-005",
+   "topic": "capacity",
+   "claim": "Customer demand continued to exceed available supply in Q1 FY27; some third-party GPU-as-a-service capacity deliveries were delayed to H2 FY27 (CFO Amy Hood).",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft reports Azure capacity delays as demand outpaces supply (Neoteo)",
+   "publisher": "Neoteo",
+   "url": "https://www.neoteo.com/en/microsoft-reports-azure-capacity-delays-as-demand-outpaces-supply",
+   "pub_date": "2026-10-29",
+   "stale": false,
+   "note": "Reported statement; transcript not fetched"
+  },
+  {
+   "id": "F-INF-006",
+   "topic": "financials",
+   "claim": "Azure revenue was $33,165M in Q1 FY27 (quarter ended 30 Sep 2026), up 48% (from $22,384M); first quarter Microsoft disclosed Azure in dollars.",
+   "value": 33165,
+   "unit": "USD million",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft FY27 Q1 earnings press release",
+   "publisher": "Microsoft Investor Relations",
+   "url": "https://www.microsoft.com/en-us/investor/earnings/FY-2027-Q1/press-release-webcast",
+   "pub_date": "2026-10-28",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-007",
+   "topic": "financials",
+   "claim": "Additions to property and equipment were $39,367M in Q1 FY27 vs $19,394M a year earlier (cash-flow statement); capex including finance leases reported by Reuters at $45.2B.",
+   "value": 39367,
+   "unit": "USD million",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft FY27 Q1 earnings press release",
+   "publisher": "Microsoft Investor Relations",
+   "url": "https://www.microsoft.com/en-us/investor/earnings/FY-2027-Q1/press-release-webcast",
+   "pub_date": "2026-10-28",
+   "stale": false,
+   "note": "$45.2B incl. finance leases is from secondary reporting (Reuters via search summary)"
+  },
+  {
+   "id": "F-INF-008",
+   "topic": "financials",
+   "claim": "Microsoft recast its segments in September 2026; 'Agents and Infra' revenue was $76.8B, +25%, in Q1 FY27.",
+   "value": 76.8,
+   "unit": "USD billion",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft FY27 Q1 earnings press release",
+   "publisher": "Microsoft Investor Relations",
+   "url": "https://www.microsoft.com/en-us/investor/earnings/FY-2027-Q1/press-release-webcast",
+   "pub_date": "2026-10-28",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-009",
+   "topic": "financials",
+   "claim": "Q2 FY27 guidance: Azure growth of 49-50% in constant currency; capex above $50B.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Azure grew 48% in fiscal Q1 2027 as capex doubled to $39 billion (24/7 Wall St.)",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/cards/microsoft-q1-2027-earnings-msft-01m6223bcjxyqzvby9cw8yzzqb",
+   "pub_date": "2026-10-29",
+   "stale": false,
+   "note": "Secondary reporting"
+  },
+  {
+   "id": "F-INF-010",
+   "topic": "silicon",
+   "claim": "Maia 200 serves Microsoft production workloads (Copilot) in the US, Europe and Australia, with up to 1.7x more tokens per watt than leading GPU infrastructure for built-in AI features; GitHub Copilot and Foundry to follow by end of 2026.",
+   "value": 1.7,
+   "unit": "x tokens/watt",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments (Scott Guthrie)",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+   "pub_date": "2026-10-12",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-011",
+   "topic": "silicon",
+   "claim": "Maia 300: TSMC N2P, 8 HBM4 stacks, 18.0 TB/s peak bandwidth, 950 W TDP; 96-accelerator rack at 167 kW with 27.6 TB HBM and 1.7 PB/s; up to 7x Maia 200 rack throughput; 40% more tokens per MW vs leading GPU systems; production deployments from 2027.",
+   "value": 40,
+   "unit": "% more tokens per MW",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments (Scott Guthrie)",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+   "pub_date": "2026-10-12",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-012",
+   "topic": "silicon",
+   "claim": "The Register: Maia 300 performance figures are vendor claims with an unnamed GPU baseline and peak (not sustained) bandwidth; notes shift from Microsoft's 2024 criticism of Google's vertical integration.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "H",
+   "source_title": "Microsoft plans multi-gigawatt rollout of next-gen Azure Maia AI accelerator racks (The Register, Dan Robinson)",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/a/5302802",
+   "pub_date": "2026-10-13",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-013",
+   "topic": "silicon",
+   "claim": "Cobalt 200: 132 Arm Neoverse V3 cores, TSMC 3nm, 3 MB L2 per core, 192 MB system-level cache, 12-channel DDR5 with default memory encryption, 3.2 GHz deterministic / 3.6 GHz opportunistic, integrated HSM and compression/crypto accelerators.",
+   "value": 132,
+   "unit": "cores",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era (Rani Borkar, Arun Kishan)",
+   "publisher": "Microsoft",
+   "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-014",
+   "topic": "silicon",
+   "claim": "Cobalt 200 region count conflict: launch blog says 14 regions now and 23 by end of 2026; Book of News says 24 regions by year-end.",
+   "value": 14,
+   "unit": "regions at GA",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era (Rani Borkar, Arun Kishan)",
+   "publisher": "Microsoft",
+   "url": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": "Book of News figure differs (24)"
+  },
+  {
+   "id": "F-INF-015",
+   "topic": "compute",
+   "claim": "Azure scaled to 10,240 NVIDIA GPUs (GB200 NVL72) on DeepSeek-V3 in MLPerf Training v6.1, the largest scale in the round; Azure GB300 NVL72 led cloud submissions on DeepSeek-R1 interactive throughput in MLPerf Inference v6.1 by >10% (per Signal65).",
+   "value": 10240,
+   "unit": "GPUs",
+   "label": "OTHER-CLAIM",
+   "confidence": "M",
+   "source_title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs (NVIDIA blog, Dave Salvator)",
+   "publisher": "NVIDIA",
+   "url": "https://blogs.nvidia.com/?p=100047",
+   "pub_date": "2026-11-19",
+   "stale": false,
+   "note": "MLCommons results pages not checked"
+  },
+  {
+   "id": "F-INF-016",
+   "topic": "networking",
+   "claim": "Microsoft's Multipath Reliable Connection (MRC) is designed for resilient training across systems exceeding 100,000 GPUs; Microsoft, NVIDIA and Meta contribute to 800 VDC power via OCP; Mt. Diablo disaggregated rack power.",
+   "value": 100000,
+   "unit": "GPUs (design target)",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "From Silicon to Systems: Bending the Cost and Complexity Curves of AI (Azure Infrastructure Blog)",
+   "publisher": "Microsoft",
+   "url": "https://techcommunity.microsoft.com/blog/azureinfrastructureblog/from-silicon-to-systems-bending-the-cost-and-complexity-curves-of-ai/4545207",
+   "pub_date": "2026-08-12",
+   "stale": false,
+   "note": "Published 2026-08-12, outside Ignite window"
+  },
+  {
+   "id": "F-INF-017",
+   "topic": "security",
+   "claim": "Microsoft and partner sources produce about 165 trillion security signals a day; Defender, Entra, Purview and Sentinel act as sensors for 1.6 million customers.",
+   "value": 165,
+   "unit": "trillion signals/day",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+   "publisher": "Microsoft",
+   "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": "1.6M customers figure from keynote recap (korea)"
+  },
+  {
+   "id": "F-INF-018",
+   "topic": "security",
+   "claim": "96,000 vulnerabilities published to CVE in 2026, more than double 2024's ~40,000; about 29 million internet-facing services still vulnerable two weeks after a PHP disclosure.",
+   "value": 96000,
+   "unit": "CVEs",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Security for the agentic era, powered by Microsoft Perception (Ales Holecek)",
+   "publisher": "Microsoft",
+   "url": "https://microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-019",
+   "topic": "security",
+   "claim": "Perception Triage Agent covers about 80% of alerts in a typical Defender queue.",
+   "value": 80,
+   "unit": "% of alerts",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft Ignite 2026 Book of News",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/events/ignite/2026/book-of-news/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-020",
+   "topic": "security",
+   "claim": "Security Copilot is included in Microsoft 365 E5/E7 with 400 SCUs per month per 1,000 licensed users, up to 10,000 SCUs per month.",
+   "value": 400,
+   "unit": "SCU per 1,000 users per month",
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "MC1478465 - Security Copilot is now included as part of your Microsoft 365 E5/E7 plan",
+   "publisher": "Microsoft Message Center (mirror)",
+   "url": "https://mc.merill.net/message/MC1478465",
+   "pub_date": "2026",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-021",
+   "topic": "security",
+   "claim": "Microsoft 365 E7 ('Frontier Suite': E5 + Microsoft 365 Copilot + Entra Suite + Agent 365) became GA 2026-05-01 at $99 per user per month list.",
+   "value": 99,
+   "unit": "USD per user-month",
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "M365 E7 is here! (SHI blog)",
+   "publisher": "SHI",
+   "url": "https://blog.shi.com/business-of-it/software-licensing/m365-e7/",
+   "pub_date": "2026",
+   "stale": false,
+   "note": "Reseller source; Microsoft pricing page not checked"
+  },
+  {
+   "id": "F-INF-022",
+   "topic": "security",
+   "claim": "Microsoft Sentinel will not be supported in the Azure portal after 31 March 2027 (moved from 1 July 2026); only the Defender portal thereafter.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft sets new timeline for Sentinel transition to Defender portal (Help Net Security)",
+   "publisher": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/01/30/microsoft-transitioning-sentinel-to-defender-timeline/",
+   "pub_date": "2026-01-30",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-023",
+   "topic": "security",
+   "claim": "Latest Secure Future Initiative progress report found is July 2026 (fourth report): three objectives at target state, three nearing completion, twelve with significant progress. No November 2026 report found.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Securing our future: July 2026 progress report on Microsoft's Secure Future Initiative",
+   "publisher": "Microsoft",
+   "url": "https://microsoft.com/en-us/security/blog/2026/07/10/securing-our-future-july-2026-progress-report-on-microsofts-secure-future-initiative",
+   "pub_date": "2026-07-10",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-024",
+   "topic": "reliability",
+   "claim": "Global Microsoft 365 outage from 2026-11-12 16:20 UTC to 2026-11-13 16:10 UTC (~24h) traced in the preliminary PIR to a latent bug in the networking gateway (deployed from July 2026), exposed by maintenance traffic shifts, Teams traffic moving to the Exchange Online gateway and North American peak demand; final report due 2026-11-20.",
+   "value": 24,
+   "unit": "hours (approx.)",
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "Microsoft 365 preliminary post-incident report (PDF, hosted by Next INpact)",
+   "publisher": "Microsoft (PIR, hosted by Next INpact)",
+   "url": "https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf",
+   "pub_date": "2026-11",
+   "stale": false,
+   "note": "Durations vary in press (12h to 36h); final PIR not retrieved"
+  },
+  {
+   "id": "F-INF-025",
+   "topic": "reliability",
+   "claim": "Nadella opened the Ignite keynote acknowledging the outage: 'a reminder of how critical digital infrastructure is as the dial tone for the world'.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "H",
+   "source_title": "Satya sorry for SaaS-y SNAFU - look over there, more AI! (The Register, Thomas Claburn)",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/17/satya-sorry-for-saas-y-snafu-look-over-there,more-ai/5310594",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-026",
+   "topic": "data",
+   "claim": "Microsoft Fabric had over 40,000 paid customers, up more than 60% year over year (FY26 Q4, July 2026); annual revenue run rate passed $2.0B with 31,000+ customers in FY26 Q2 (January 2026).",
+   "value": 40000,
+   "unit": "paid customers",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft FY26 Q4 earnings call transcript",
+   "publisher": "Microsoft",
+   "url": "https://microsoft.com/en-us/investor/earnings/FY-2026-Q4/Document/DownloadDocument/33/TranscriptFY26Q4.docx",
+   "pub_date": "2026-07",
+   "stale": false,
+   "note": "No updated Fabric customer figure found at Ignite 2026"
+  },
+  {
+   "id": "F-INF-027",
+   "topic": "data",
+   "claim": "More than 100,000 apps built with Rayfin (Fabric apps) in five months of preview.",
+   "value": 100000,
+   "unit": "apps",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents (Shireesh Thota)",
+   "publisher": "Microsoft",
+   "url": "https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-028",
+   "topic": "data",
+   "claim": "Nearly 60,000 customers already use Microsoft IQ; 350+ connectors.",
+   "value": 60000,
+   "unit": "customers",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft Ignite 2026: What's new in Azure, the platform purpose-built for AI (Arun Ulag)",
+   "publisher": "Microsoft",
+   "url": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-029",
+   "topic": "agents",
+   "claim": "Agent 365 manages over 50 million agents (keynote).",
+   "value": 50000000,
+   "unit": "agents",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Ignite 2026 keynote recap (Microsoft Azure Korea blog, Junghun Lee; Korean)",
+   "publisher": "Microsoft (Azure Korea)",
+   "url": "https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/",
+   "pub_date": "2026-11-18",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-030",
+   "topic": "modernisation",
+   "claim": "Azure Catalyst: 1.4 million applications modernised.",
+   "value": 1400000,
+   "unit": "applications",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations (Jeremy Winter)",
+   "publisher": "Microsoft",
+   "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-031",
+   "topic": "sovereign",
+   "claim": "April 2026 editor's note re-scoped Microsoft 365 Copilot in-country processing to 'local data inferencing': AU, IN, UAE, UK, US by end of 2026; Canada 2027; Japan 2028 (was end-2025); EU delivered regionally; Germany, Italy, Malaysia, Poland, South Africa, Spain, Sweden, Switzerland no longer listed.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft offers in-country data processing to 15 countries to strengthen sovereign controls for Microsoft 365 Copilot (with editor's note of 2026-04-03)",
+   "publisher": "Microsoft",
+   "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+   "pub_date": "2026-04-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-032",
+   "topic": "sovereign",
+   "claim": "Microsoft named 33 sovereign-cloud partners including national partner clouds Bleu (France) and Delos Cloud (Germany).",
+   "value": 33,
+   "unit": "partners",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Advancing digital sovereignty with greater control and choice (Douglas Phillips)",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2026/10/20/advancing-digital-sovereignty-with-greater-control-and-choice/",
+   "pub_date": "2026-10-20",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-INF-033",
+   "topic": "networking",
+   "claim": "Azure AI Gateway GA 2026-11-17 in 17 regions; billing from 2027-01-01; 10,000 free requests per gateway per month; $500 per gateway per month beyond free tier per secondary source.",
+   "value": 17,
+   "unit": "regions",
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "AZ580080 - Generally Available: Azure AI Gateway (Azure update, mirrored by mc.merill.net)",
+   "publisher": "Microsoft (Azure Updates mirror)",
+   "url": "https://mc.merill.net/message/AZ580080",
+   "pub_date": "2026-11-17",
+   "stale": false,
+   "note": "Price from issoh.co.jp, unconfirmed (L)"
+  },
+  {
+   "id": "F-INF-034",
+   "topic": "fairwater",
+   "claim": "No new Fairwater site, capacity figure or status announced at Ignite 2026 was found. Prior record: Atlanta Fairwater began operation in October 2025 and was networked with Wisconsin as an 'AI superfactory' (Nov 2025); Wisconsin reported live ahead of schedule in April 2026 with ~2 GW planned; Fairwater sites designed for Vera Rubin NVL72 (Jan 2026).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "From Wisconsin to Atlanta: Microsoft connects datacenters to build its first AI superfactory",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/features/ai/from-wisconsin-to-atlanta-microsoft-connects-datacenters-to-build-its-first-ai-superfactory/",
+   "pub_date": "2025-11-12",
+   "stale": true,
+   "note": "Historical context; Wisconsin go-live from Wccftech (April 2026)"
+  },
+  {
+   "id": "F-INF-035",
+   "topic": "regions",
+   "claim": "Saudi Arabia East (3 AZs) was scheduled to open in November 2026; East US 3 (Greater Atlanta) planned for early 2027.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft announces that Saudi Arabia East datacenter region will be available in November 2026",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/",
+   "pub_date": "2026-08-31",
+   "stale": false,
+   "note": "Go-live not confirmed by this research"
+  },
+  {
+   "id": "F-INF-036",
+   "topic": "partners",
+   "claim": "Microsoft AI uses NVIDIA Dynamo for RL rollout inference in post-training; Bing uses RTX PRO 6000 Blackwell GPUs.",
+   "value": null,
+   "unit": null,
+   "label": "OTHER-CLAIM",
+   "confidence": "M",
+   "source_title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs (NVIDIA blog, Dave Salvator)",
+   "publisher": "NVIDIA",
+   "url": "https://blogs.nvidia.com/?p=100047",
+   "pub_date": "2026-11-19",
+   "stale": false,
+   "note": ""
+  }
+ ],
+ "gaps": [
+  "No official English keynote transcript retrieved. Stage numbers (500+ datacenters, 80 regions, 1.6M security customers, 50M agents, Maia 300 '40% more compute per power', HorizonDB '8x faster') come from a Microsoft Korea recap (microsoft.github.io/azurekorea) and are labelled confidence M.",
+  "The Book of News has no dedicated networking, storage or sovereign sections. Those items were assembled from blogs, Azure Updates mirrors (mc.merill.net) and third-party roundups (James Serra, InfoQ).",
+  "No Fairwater announcement, gigawatt figure, GPU count or token-throughput figure was found for Ignite 2026. Absence is recorded, not interpreted.",
+  "Vera Rubin NVL72 on Azure: no SKU name, regions, pricing or GA date published. HPCwire copy returned 403; the NVIDIA blog was used instead.",
+  "ND MI455X v7 (AMD Helios): no GA, regions or pricing found as of 2026-12-05.",
+  "Maia 200 delivery of GitHub Copilot and Foundry workloads 'by end of 2026': no confirmation found.",
+  "Microsoft Perception pricing and its relationship to Security Copilot (E5/E7 SCU allotment) are not stated in the launch post. SecurityWeek and Petri returned 403.",
+  "Fabric hero blog for Ignite (community.fabric.microsoft.com) returned 403. Fabric items rely on the Book of News, the Ulag Azure blog and the James Serra roundup. No updated Fabric customer count was found at Ignite.",
+  "AI WAN: no Ignite 2026 announcement found. Azure Container Apps serverless GPUs: no Ignite 2026 item found in sources consulted (not searched specifically, for budget reasons). Azure AI Search: no standalone Ignite 2026 announcement found (Foundry IQ is covered by the sibling agent). Azure Managed Lustre: only a LinkedIn recap mentions in-place capacity/throughput growth, so it is not recorded.",
+  "Azure Databricks: only the OneLake native-storage item was found. Databricks' own Ignite announcements were not searched.",
+  "SQL Server: only SQL Server 2025 on Ubuntu 26.04 (preview) and SSMS 22.12.1 were found. No SQL Server vNext announcement was found.",
+  "No November 2026 Secure Future Initiative progress report was found. The latest is July 2026.",
+  "Azure Government / Top Secret: no Ignite-window AI availability announcement was found. The latest found is GPT-5.2 in Secret/Top Secret clouds (2026-01-15).",
+  "Saudi Arabia East region: the November 2026 go-live was not confirmed. No new datacenter investment announcement in the 3 Nov to 5 Dec window was found.",
+  "Microsoft 365 local data inferencing: no Ignite 2026 update to the April 2026 re-scoped timeline was found. Delivery for AU/IN/UAE/UK/US by end of 2026 is unverified.",
+  "The Q1 FY27 earnings call transcript was not fetched. Capacity-constraint statements and capex including finance leases come from secondary reports. Redmond Magazine returned 403.",
+  "The final Microsoft 365 outage PIR (due 2026-11-20) was not retrieved. Duration figures in the press range from 12 to 36 hours.",
+  "Pricing pages for Cobalt 200 VMs, HorizonDB, Blob Turbo and Fabric HorizonDB were not checked, for budget reasons. Azure AI Gateway list price is from a secondary Japanese source only.",
+  "Google equivalents are taken from the re:Invent study's google-portfolio research (2026-12-05) or marked 'not re-verified'. The Google agent owns verification.",
+  "Some status conflicts are unresolved: Cobalt 200 target regions (23 vs 24); HorizonDB customer-managed keys (GA in the Book of News vs preview per Serra); Redis 8 (preview vs 'now available'); Foundry Local and GitHub Enterprise Local GA (secondary confirmation only; Learn still shows preview)."
+ ]
+}
