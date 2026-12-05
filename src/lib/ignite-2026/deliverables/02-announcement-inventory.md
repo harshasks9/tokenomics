@@ -12,7 +12,7 @@ This document lists every announcement found for Microsoft Ignite 2026 (2026-11-
   - Copilot as the front door to Microsoft 365, Dynamics and Salesforce work, with Claude inside the seat;
   - Microsoft IQ and Agent 365 as the context and control layers, now reaching rival assistants and agents that run on Google Cloud;
   - one commercial commitment, the AI Flex Plan, across Copilot, Foundry, GitHub and Security Copilot.
-- Most of Microsoft's strongest moves are distribution and packaging strengths built on the Microsoft 365, Entra, Defender, Windows and GitHub installed base. Its clearest technology and contract leads are narrower: a financially backed latency SLA, endpoint protection for local coding agents, and same-day access to both OpenAI and Anthropic frontier models.
+- Most of Microsoft's strongest moves are distribution and packaging strengths built on the Microsoft 365, Entra, Defender, Windows and GitHub installed base. Its clearest technology and contract leads are narrower: a financially backed latency SLA for provisioned deployments (per-model targets and GPT-6.2 coverage not published), endpoint protection for local coding agents, and same-day access to both OpenAI and Anthropic frontier models.
 - Microsoft's own models are credible at low price points and unproven at the frontier. No MAI model has an Artificial Analysis index score, and Copilot's request router is built on Google's open Gemma 4 model.
 
 ## How to read this
@@ -53,7 +53,7 @@ The shared search quota ran out during research. The inventories record these sp
   - Foundry Local GA. InfoQ cites an MVP newsletter.
 - **Missing commercial details.**
   - No price for Autopilot beyond its base fee, Workspaces, Copilot Code, Programmed Training, Foundry IQ Serverless, Windows 365 for Agents credits or Microsoft Perception.
-  - Price pages were not checked for Cobalt 200, HorizonDB, Blob Turbo or Fabric HorizonDB.
+  - Price pages were not checked for HorizonDB, Blob Turbo or Fabric HorizonDB. Cobalt 200's price comes from the Azure Retail Prices API record in the silicon brief [18].
   - The Azure provisioned-throughput table has no GPT-6.2 row.
 - **Items not found or not covered.**
   - No Copilot Studio post. Power Platform was not captured.
@@ -240,7 +240,7 @@ The headline is a program in which the AI items are more often GA than the infra
   - Microsoft IQ, the most prominent new name of the event, adds no SKU. It groups four existing IQ services and a connector catalog.
   - Microsoft renamed three products on 2026-11-17 alone: Copilot Notebooks, managed fine-tuning and Project Perception. The delivery ledger counts about 19 AI-related renames in 36 months (ESTIMATE, M).
 - **Prices are often missing.**
-  - 60 of the 123 announcements have no published price in the research. 29 name a meter or license without a rate, such as "billed in Copilot Credits". 25 have a published price or explicit included terms. 9 are not sold.
+  - 59 of the 123 announcements have no published price in the research. 29 name a meter or license without a rate, such as "billed in Copilot Credits". 26 have a published price or explicit included terms. 9 are not sold.
   - Of the 28 items rated High relevance, 8 have no published price and 9 more name only a meter or license. Those 17 include Autopilot, the IQ business plugins, the model router, MAI Licensed Weights, Contact Center Intelligence, Microsoft Perception, the Salesforce integrations, Databricks storage in OneLake and the AI Flex Plan.
   - Reworked made the same point about consumption charges: they "could strain budgets" (INDEPENDENT) [5].
 - **The headline numbers are Microsoft's.** Every adoption figure on stage is MSFT-CLAIM: "nearly 80% of the Fortune 500 use Cowork", "50M+ agents" in Agent 365, ">4,000 customers" for Decision-1.1 and "millions of paid seats" for E7. The delivery ledger rates the Fortune 500 metric UNVERIFIABLE because its definition has changed each time it was used [6][3][5].
@@ -254,7 +254,7 @@ Some announcements are strong on their merits. Most of the strength is distribut
 | Copilot as one front door for Microsoft 365 work, with Word, Excel and PowerPoint inside it | Distribution and packaging | GA; included in the seat (FACT) [2][7] |
 | Claude and OpenAI frontier models in one contract, on Foundry and inside the Copilot seat | Distribution through partners | GPT-6.2 and Claude Fable 5.2 GA on Foundry (FACT, M) [8][9]; Claude in Cowork (FACT) [7] |
 | Agent identity, discovery and endpoint protection for rival agents, including Claude Code and agents on Google Cloud | Distribution through Entra, Defender and Intune, with real product work | Defender for local agents GA; discovery and identity in preview (FACT) [2][10] |
-| Financially backed latency SLA for provisioned and priority inference | Contract term | December 2026 SLA (FACT, H) [4] |
+| Financially backed latency SLA for provisioned and priority inference | Contract term | December 2026 SLA (FACT, M: per-model targets and GPT-6.2 coverage not published) [4] |
 | Same-day access to both OpenAI and Anthropic frontier models | Commercial relationships | Foundry carries both labs' newest models, as Bedrock does per the re:Invent study; Agent Platform carries Claude but no OpenAI proprietary models (FACT, H) [8][9][11] |
 | One commitment across Copilot, Foundry, GitHub and Security Copilot | Commercial packaging | AI Flex Plan in the Copilot Credits Guide (FACT) [12]; rates not published |
 | Low-price grounding and routing models | Technology and price | Web IQ from $1 per 1,000 calls; Decision-1.1 from $0.042 per 1M input tokens (FACT) [2][13] |
@@ -266,22 +266,22 @@ Some announcements are strong on their merits. Most of the strength is distribut
 |---|---|---|
 | GPT-6.2 status and price | AI inventory: no Microsoft blog; no Azure price found; an aggregator gives $2 / $10 for Astra (L). Pricing brief: Astra $8 / $40 and Sol $2 / $10 on the Azure pricing page | "GA per the keynote and InfoQ; priced on the Azure pricing page" (FACT, M) [8][16]. The aggregator figure matches Sol's price and is not used |
 | Work IQ OpenAI and Anthropic plugins | Microsoft IQ blog: GA. Book of News: "coming soon" | "GA claimed, unconfirmed". The record counts as GA on its other parts [17][2] |
-| Copilot Code timing | Book of News: GA "planned for December". Copilot blog: "in the coming weeks". AI inventory: Private preview | Announced (dated), December 2026 |
+| Copilot Code timing | Book of News: GA "planned for December". Copilot blog: "in the coming weeks". AI inventory: Private preview | Announced (dated), December 2026 [2][7] |
 | Decision-1.1 multiples | Blog: "50x faster and 79x cheaper than GPT-6.1 Sol". Stage recap: "10x faster, 200x cheaper than large LLMs" | Blog figures cited as MSFT-CLAIM; the inconsistency is noted; neither is independently measured [13][3] |
 | MAI Code 2 price claim | Microsoft: "96% of Opus 5.5 at 5% of the price". Independent audit: the 5% uses a 50% promotion ending 2027-05-17; at list price it is about 10% of Opus per task and about 81% of GPT-6.1 Sol | Both shown. Judgments use the list-price comparison [14][15] |
 | MAI Transcribe 2 price | AI inventory: about $0.10 per audio hour, introductory (secondary, L). Pricing brief: $0.54 per audio hour on the Azure Retail Prices API | $0.54 (FACT, M) [18]. The $0.10 figure is unconfirmed |
 | Cobalt 200 regions | Launch blog: 23 by end-2026. Book of News: 24 | 14 at GA, 23 targeted, citing the Cobalt blog [19] |
 | HorizonDB customer-managed keys | Book of News: GA. Independent roundup: still preview | "Conflicting reports" [2][20] |
-| Managed Redis 8 | Book of News: preview. Database blog: "now available" | Public preview |
+| Managed Redis 8 | Book of News: preview. Database blog: "now available" | Public preview [2][74] |
 | Foundry Local and GitHub Enterprise Local GA | Secondary sources report GA. No Microsoft GA post. Microsoft Learn still says preview for GitHub Enterprise Local | Counted GA with technical readiness "?" [16][21] |
-| Salesforce "Copilotforce" | AI inventory: Public preview, with the zero-copy part labeled GA. Infrastructure inventory: GA | Split. AI-046 is a preview and pilot. INF-030 is GA for the Data 360 query only. The partnership is not called GA |
-| SAP ECC discovery | Book of News: rolling out. CX Today: private preview | The record counts as GA on the Salesforce migration path; the SAP part is flagged |
-| Dynamics skills count | CX Today: 57+. Copilot blog: 100+ | Both MSFT-CLAIM; not used in any judgment |
+| Salesforce "Copilotforce" | AI inventory: Public preview, with the zero-copy part labeled GA. Infrastructure inventory: GA | Split. AI-046 is a preview and pilot. INF-030 is GA for the Data 360 query only. The partnership is not called GA [2][55][20][16] |
+| SAP ECC discovery | Book of News: rolling out. CX Today: private preview | The record counts as GA on the Salesforce migration path; the SAP part is flagged [2][55] |
+| Dynamics skills count | CX Today: 57+. Copilot blog: 100+ | Both MSFT-CLAIM; not used in any judgment [55][7] |
 | AI Gateway free tier | Microsoft pages disagree on whether 10,000 free requests apply per gateway or per subscription; $500 per gateway-month from one secondary source | Free until 2027-01-01 (FACT) [22]. Paid terms unconfirmed (L) [23] |
 | Google latency SLA | Pricing brief: no Google SLA captured. re:Invent Google portfolio: Gemini uptime SLA 99.5%; the provisioned-throughput latency SLO lists only Gemini 2.5 models | re:Invent finding used (FACT, H) [24] |
 | Gemini 4 Live | AI inventory: Preview on the Gemini API. re:Invent Google portfolio: launched 12-02/03 on the Gemini API; not listed on Agent Platform | Described as launched on the Gemini API and absent from Agent Platform [25] |
-| A5X (Vera Rubin) on Google Cloud | Infrastructure inventory: "GA planned November". re:Invent Google portfolio: Private preview since 10-21, reservation-only | Private preview, reservation-only |
-| Ironwood GA date | Infrastructure inventory and re:Invent Google portfolio: GA announced 2025-11-06. Study conventions: 2026-03-31 | Conventions followed. No judgment here depends on the date |
+| A5X (Vera Rubin) on Google Cloud | Infrastructure inventory: "GA planned November". re:Invent Google portfolio: Private preview since 10-21, reservation-only | Private preview, reservation-only [116][115] |
+| Ironwood GA date | Infrastructure inventory and re:Invent Google portfolio: GA announced 2025-11-06. Study conventions: 2026-03-31 | Conventions followed. No judgment here depends on the date [117][118] |
 | AI run-rate | Strategy brief: above $37B in March 2026; no figure in the July or October calls | No Ignite figure. The March figure is cited as MSFT-CLAIM [26] |
 
 ## Strategically material announcements
@@ -361,7 +361,7 @@ Items are ordered by competitive significance to Google. Related records are gro
 - **What would change this view.**
   - Independent evidence that Cowork use drives measured productivity. Six public-sector Copilot evaluations found modest self-reported time savings and no measured productivity result; all predate Cowork [35][36].
   - The Gemini agent reaching a published stage and price.
-  - Seat counts. Microsoft has not disclosed paid Copilot seats since July (above 30M, MSFT-CLAIM) [37]. That is opacity, not evidence of weakness.
+  - Seat counts. Microsoft has not disclosed paid Copilot seats since July (above 30M, MSFT-CLAIM, H that it was said) [37]. That is opacity, not evidence of weakness.
 
 Microsoft is strong here. Putting the Office apps inside the assistant, rather than the assistant inside the apps, is a real design change, and it ships GA with no extra meter.
 
@@ -419,13 +419,13 @@ Microsoft is strong here. Putting the Office apps inside the assistant, rather t
 - **Customer problem.** Agents multiply across vendors, clouds and laptops. Security teams need an inventory, an identity per agent, and controls on what each agent can reach.
 - **Economic buyer.** The CISO, with the CIO.
 - **Google opportunity at risk.** Agent Platform deals in regulated enterprises that run Entra and Defender.
-  - Agent Gateway and Agent Registry are GA (FACT) [44]. Agent Gateway for agents on EKS, AKS and OpenShift is in private preview since 11-11 (FACT) [32].
+  - Agent Gateway and Agent Registry are GA (FACT) [44]. Agent Gateway for agents on EKS, AKS and OpenShift is in Limited Preview (gated) since 2026-11-11 (FACT) [44].
   - Google's GA agent identity is narrow: 3-legged OAuth for A2A agents, GA 11-13 (FACT) [32].
   - Google has no Intune or Defender equivalent for endpoints. In most large enterprises Google is a federated service provider to Entra (FACT, M) [45].
 - **Changes the platform decision?** Yes, for governance. If the agents Google hosts are discovered, identified and risk-scored in Microsoft's console, Microsoft owns the control plane over Google's runtime.
 - **Type of advantage.** Distribution through Entra, Defender and Intune, plus real product work. Defender for local agents has no Google counterpart.
 - **More AI consumption on Microsoft?** Indirectly. Agent 365 is a seat, not a meter. It makes Microsoft the place where agent policy is set, which shapes where new agents are built.
-- **Google response urgent? Yes.** Microsoft now governs agents on Google Cloud in preview, while Google's cross-cloud gateway is private preview. This is the same fix as re:Invent PE-07 (Agent Gateway for EKS and AKS to GA) and PE-12 (govern Claude Code and Codex sessions through Agent Gateway). The Microsoft evidence adds Entra and Defender reach, which supports keeping both at P1 with an earlier date. [INPUT: Agent Gateway cross-cloud GA date, and whether Agent Platform agents can register in Entra Agent ID.]
+- **Google response urgent? Yes.** Microsoft's discovery of agents on Google Cloud is a public preview, and Google's cross-cloud gateway is in Limited Preview (gated): preview against preview. This is the same fix as re:Invent PE-07 (Agent Gateway for EKS and AKS to GA) and PE-12 (govern Claude Code and Codex sessions through Agent Gateway). The Microsoft evidence adds Entra and Defender reach, which supports keeping both at P1 with an earlier date. [INPUT: Agent Gateway cross-cloud GA date, and whether Agent Platform agents can register in Entra Agent ID.]
 - **What would change this view.**
   - Agent 365 discovery of Google Cloud agents staying a preview with few connectors.
   - Customers choosing per-cloud governance over a single console.
@@ -439,7 +439,7 @@ Microsoft is strong here. Protecting rival coding agents on Windows endpoints is
 
 **Status.**
 
-- The Copilot pricing model was announced on 2026-09-25: a per-user license for "everyday AI" and usage-based Copilot Credits for "advanced AI" (FACT) [30]. Usage-based billing is off until an admin sets a spending policy (FACT) [30].
+- The Copilot pricing model was announced on 2026-09-25: a per-user license for "everyday AI" and usage-based Copilot Credits for "advanced AI" (FACT) [30]. Usage-based billing is off until an admin sets a spending policy (FACT) [30]. The exception is Copilot Business sold through CSP, where usage billing is reportedly on by default from 2026-12-01 with a 4,000-credit cap (FACT, M, reported) [37][7].
 - Credits list at $0.01. Frontier models in Copilot Chat, Cowork, Copilot Code, Autopilot and Work IQ APIs need Credits on top of the seat (FACT) [31][12].
 - An Autopilot agent carries 100 Credits ($1) a month plus consumption (FACT) [12].
 - The AI Flex Plan is one commitment across Copilot Credits, Foundry, GitHub AI and Security Copilot (FACT) [12]. Fabric can now be billed in Credits; rates are not published (FACT) [46].
@@ -530,7 +530,8 @@ Microsoft is strong here. Protecting rival coding agents on Windows endpoints is
 **Status.** In force from the December 2026 SLA (FACT, H) [4].
 
 - For Provisioned Managed and Priority Processing deployments, at least 99% of minutes must meet the model's tokens-per-second target, with a 10% service credit.
-- It sits on a 99.9% availability SLA for Foundry Models and Foundry Agent Service.
+- It sits on a 99.9% availability SLA for Foundry Models sold by Azure and Foundry Agent Service. Claude on Foundry is billed through Azure Marketplace, so its coverage was not verified.
+- Per-model tokens-per-second targets and GPT-6.2 coverage are not published.
 
 **Readiness: – / Y / S.**
 
@@ -542,7 +543,7 @@ Microsoft is strong here. Protecting rival coding agents on Windows endpoints is
   - Google's Gemini uptime SLA is 99.5%, with 10, 25 and 50% credits (FACT, H) [24].
   - Its provisioned-throughput latency SLO names only Gemini 2.5 models, not Gemini 3 or 4 (FACT, H) [24].
 - **Changes the platform decision?** In committed deals, yes. Procurement teams can compare the two documents directly.
-- **Type of advantage.** Commercial. Microsoft is ahead on contractual latency terms (FACT, H).
+- **Type of advantage.** Commercial. Microsoft is ahead on contractual latency terms for provisioned deployments, but neither vendor has a verified latency term on its current flagship (FACT, M).
 - **More AI consumption on Microsoft?** Yes, in provisioned capacity, which is the stickiest consumption.
 - **Google response urgent? Yes.** This is the same fix as re:Invent PE-02 (extend the latency SLO to Gemini 4) within P0-1 (capacity, quota and reliability terms). The Microsoft evidence strengthens the case but does not change the priority.
 - **What would change this view.**
@@ -597,13 +598,13 @@ Microsoft is strong here. Protecting rival coding agents on Windows endpoints is
 - **Economic buyer.** The developer or platform lead building agents.
 - **Google opportunity at risk.** Grounding with Google Search, a Google differentiator.
   - Grounding with Google Search costs $14 per 1,000 after 5,000 free a month (FACT) [58].
-  - At list prices, Web IQ's lowest tier is about one-fourteenth of Google's (ESTIMATE, M: $1 against $14 per 1,000 calls; tier and quality not matched).
+  - Web IQ lists from $1 per 1,000 calls against $14 per 1,000 grounded prompts for Google after 5,000 free; units differ, and tier and quality are not matched (FACT, M for the comparison).
 - **Changes the platform decision?** Rarely on its own. It changes the cost line of grounded agents built on Foundry.
 - **Type of advantage.** Commercial.
 - **More AI consumption on Microsoft?** Slightly. Grounding is a small part of agent cost.
-- **Google response urgent? No.** "From $1" is the lowest tier. Microsoft's own Foundry Web Search tool still lists $14 per 1,000 calls (FACT) [59]. Web IQ's quality has not been measured. The response is a tier-matched price and quality check within normal pricing review.
+- **Google response urgent? No.** "From $1" is the lowest tier. Microsoft's own Foundry Web Search tool still lists $14 per 1,000 calls (FACT) [59]. Web IQ's quality has not been measured. The response is a like-for-like test of grounding cost and answer quality within 60 days, then a pricing decision (P1).
 - **What would change this view.**
-  - A tier-matched comparison showing Web IQ Auto equivalent to Grounding with Google Search at one-fourteenth of the price.
+  - A like-for-like comparison showing Web IQ Auto equal to Grounding with Google Search in answer quality at a much lower cost per grounded answer.
   - Developers switching grounding providers on price.
 
 ### 10. Microsoft Perception and the bundled SIEM
@@ -750,11 +751,12 @@ Microsoft is strong here. Protecting rival coding agents on Windows endpoints is
 - **Economic buyer.** The engineering leader.
 - **Google opportunity at risk.** Gemini usage inside GitHub, and Antigravity as Google's single coding product.
   - Antigravity has been GA in Gemini Enterprise since 10-20, with 2.4M weekly active users (GOOGLE-CLAIM) [32][71]. Code Assist is retired from sale (FACT) [72].
-  - Fusion decides which model handles each request. Whether Gemini is in the Fusion pool was not verified.
+  - GitHub Copilot lists Gemini 3.8 Flash and Gemini 4 Neon, Hydrogen, Carbon and Argon as GA (FACT, H for the listing; which plans include them was not verified) [114]. Displaced Code Assist users can keep using Gemini inside GitHub Copilot.
+  - Fusion decides which model handles each request. Whether Fusion routes to Gemini was not verified.
 - **Changes the platform decision?** For model consumption inside GitHub, yes: the router, not the developer, picks the model.
 - **Type of advantage.** Distribution. GitHub and VS Code are Microsoft-owned. Developer surveys show Claude Code used by 65.5% of AI-tool users against 58.7% for GitHub Copilot (INDEPENDENT) [73], so the distribution is not exclusive.
-- **More AI consumption on Microsoft?** Yes. Fusion can steer volume toward MAI Code 2 at Microsoft's margin.
-- **Google response urgent? Yes.** Gemini's share inside Fusion will follow coding quality and cost per task. This is the same fix as re:Invent P0-6 (agentic and coding model quality and efficiency). The Microsoft evidence supports it and does not change its priority. [INPUT: Gemini token volume served through GitHub Copilot, and whether Gemini is in the Fusion pool.]
+- **More AI consumption on Microsoft?** Yes. Fusion can steer volume toward MAI Code 2 at Microsoft's margin, and Gemini use inside GitHub Copilot still earns Microsoft seat and credit revenue.
+- **Google response urgent? Yes.** Gemini's share inside GitHub Copilot will follow coding quality and cost per task. This is the same fix as re:Invent P0-6 (agentic and coding model quality and efficiency). The Microsoft evidence supports it and does not change its priority. [INPUT: Gemini's terms, token share and revenue inside GitHub Copilot, and whether Fusion routes to Gemini.]
 - **What would change this view.**
   - An independent Fusion benchmark.
   - Developers moving to tools outside both hyperscalers, which surveys already show for Cursor and Claude Code.
@@ -830,12 +832,12 @@ Microsoft is strong here. Protecting rival coding agents on Windows endpoints is
 - **Customer problem.** Governments and regulated firms need AI and developer tools in disconnected or in-country sites.
 - **Economic buyer.** The public-sector CIO or the regulated firm's CISO.
 - **Google opportunity at risk.** Gemini on Google Distributed Cloud.
-  - Gemini on GDC air-gapped is GA and accredited to IL6 (FACT) [65].
+  - Gemini on GDC air-gapped is GA and accredited to IL6 (FACT) [65]. Which Gemini generation runs air-gapped was not confirmed.
   - The research found no Google sovereign, on-premises coding appliance.
-- **Changes the platform decision?** For disconnected coding, possibly. For on-premises frontier models, Google is ahead: GDC serves Gemini, while Foundry Local serves open models today.
+- **Changes the platform decision?** For disconnected coding, possibly. For sovereign and air-gapped AI on customer premises, Google is ahead: GDC serves Gemini, while Foundry Local serves open models today.
 - **Type of advantage.** Product.
 - **More AI consumption on Microsoft?** Modestly, through seats and Azure Local.
-- **Google response urgent? No.** Google leads on on-premises frontier models. The open fixes are already re:Invent CM-03 (publish GDC price ranges, lead times and an SLA) and GT-04 (sovereign play), both P1.
+- **Google response urgent? No.** Google leads on air-gapped AI on customer premises, though the model generation there was not confirmed. The open fixes are already re:Invent CM-03 (publish GDC price ranges, lead times and an SLA) and GT-04 (sovereign play), both P1.
 - **What would change this view.**
   - MAI Licensed Weights or OpenAI models running in Foundry Local disconnected.
   - A Microsoft GA post with prices.
@@ -875,16 +877,16 @@ Microsoft is strong here. Protecting rival coding agents on Windows endpoints is
 
 **Status.**
 
-- Cobalt 200 VMs are GA in 14 regions, with 23 targeted by end-2026 (FACT) [19].
+- Cobalt 200 VMs are GA in 14 regions, with 23 targeted by end-2026 (FACT) [19]. D4ps_v7 lists at $0.196 an hour against $0.14 for the v6 equivalent in eastus2, about 40% more (FACT, H) [18].
 - Maia 200 has been in production for Copilot, Teams, Cowork and MAI since January. It has no rentable SKU or price. Foundry and GitHub Copilot serving on Maia 200 "by end of year" is not verified (FACT, M) [78][79].
 - Maia 300 production deployments begin in 2027, at multi-gigawatt scale (MSFT-CLAIM) [78].
 - Vera Rubin NVL72 VMs are in an expanded preview, with no SKU, price or GA date (FACT) [80].
 
-**Readiness: Y / P / V** for Cobalt 200; **– / – / V** for Maia 200; **N / – / N** for Maia 300.
+**Readiness: Y / Y / V** for Cobalt 200; **– / – / V** for Maia 200; **N / – / N** for Maia 300.
 
 - Microsoft claims Cobalt 200 is "up to 50%" faster than Cobalt 100, Maia 200 gives "up to 1.7x more tokens per watt", and Maia 300 "40% more tokens per megawatt" than an unnamed GPU system (MSFT-CLAIM) [19][78].
 - The Register notes the baseline system and workload are unnamed (INDEPENDENT) [81].
-- No Maia result exists in any MLPerf round. In MLPerf Training v6.1, Google's Ironwood (8,192 chips) finished in 1.70 minutes and Azure's 10,240 GB200 GPUs in 2.36 minutes. That is about 42% fewer accelerator-minutes on Ironwood (FACT for results, H; ESTIMATE for the arithmetic, H) [50].
+- No Maia result exists in any MLPerf round. In MLPerf Training v6.1, Google's Ironwood (8,192 chips) finished in 1.70 minutes and Azure's 10,240 GB200 GPUs in 2.36 minutes. That is about 42% fewer accelerator-minutes on Ironwood (FACT for results, H; ESTIMATE for the ratio, M, which MLCommons does not endorse). NVIDIA's own 10,240 GB300 GPUs finished in 1.38 minutes, using about the same accelerator-minutes as Ironwood. Ironwood is on a par with NVIDIA's current generation and ahead of Azure's GB200 fleet [50].
 
 **The eight questions.**
 
@@ -909,7 +911,7 @@ Microsoft is strong here. Protecting rival coding agents on Windows endpoints is
 | AI-native startups | 5, 6, 7, 9 | Latency SLA and frontier model breadth favor Foundry in committed deals. Google's lower runtime price and Gemini 4 prices hold |
 | Digital natives | 6, 14, 18 | Routing and GitHub distribution favor Microsoft. Parity on runtime and evaluation |
 | Large enterprises | 1, 2, 3, 4, 8 | The strongest Microsoft position: one front door, one context layer, one control plane, one commitment |
-| Regulated industries | 3, 10, 17 | Microsoft leads on endpoint and identity governance. Google leads on on-premises frontier models |
+| Regulated industries | 3, 10, 17 | Microsoft leads on endpoint and identity governance. Google leads on air-gapped AI on customer premises |
 | Software companies and ISVs | 2, 8, 6 | IQ plugins and Copilot as a distribution channel pull ISVs toward Microsoft's surface |
 | Developers and engineering leaders | 13, 14, 15 | GitHub distribution is strong but not exclusive; MAI models are cheap but unproven |
 | CIOs, CTOs and CFOs | 1, 4, 7, 10 | Bundles and pooled commitments lower procurement friction for Microsoft; metered Credits create a predictability opening for Google only if Google's own billing is predictable |
@@ -971,13 +973,13 @@ Every de-duplicated record, grouped by area.
 | AI-031 | Work IQ: business-app grounding, Retrieve, A2A, MCP policies; OpenAI and Anthropic plugins (GA claimed, unconfirmed) | 11-17, Book of News | GA | Incremental | Y / P / S | Work IQ APIs consume Credits | Workspace Intelligence (Announced, undated) | High: Microsoft 365 data exposed to agents under Microsoft's controls | [17][2] |
 | AI-032 | Foundry IQ: knowledge graphs and Retriever-1 (preview); SharePoint source (GA); Serverless GA due December | 11-17, Book of News | Public preview | Incremental | P / P / N | Serverless usage-based; rates not captured | RAG Engine; Vertex AI Search (GA) | Medium | [2][52] |
 | AI-033 + INF-032 | Fabric IQ in Copilot (GA, rollout pending); ontologies and Excel, ChatGPT and Claude connectors (preview) | 11-17, Book of News | GA | Incremental | Y / Y / S | No new SKU | Conversational Analytics API (GA 06-23); Looker semantic layer | Medium | [2][20] |
-| AI-034 + AI-069 | Web IQ for all Azure customers: Auto, Places, Weather, health-aware ranking; Commerce (private) | 11-17, Book of News | GA | Incremental | Y / Y / S | From $1 per 1,000 calls | Grounding with Google Search, $14 per 1,000 after 5,000 free (GA) | High: list price about one-fourteenth of Google's | [2][17][58] |
+| AI-034 + AI-069 | Web IQ for all Azure customers: Auto, Places, Weather, health-aware ranking; Commerce (private) | 11-17, Book of News | GA | Incremental | Y / Y / S | From $1 per 1,000 calls | Grounding with Google Search, $14 per 1,000 grounded prompts after 5,000 free (GA) | High: lower entry price; units differ | [2][17][58] |
 
 ### Microsoft 365 Copilot
 
 | ID | Announcement | Date / venue | Status | Novelty | Readiness T / C / P | Price | Google equivalent (status) | Relevance | Src |
 |---|---|---|---|---|---|---|---|---|---|
-| AI-035 | The "new Copilot": Home with Chat and Cowork as the starting point for work | 11-17, keynote | GA | Incremental | Y / Y / V | In the $30 seat; Cowork usage in Credits | Gemini Enterprise (GA; Business from $21); Gemini agent (Announced, undated) | High: one front door for Microsoft 365 work | [6][7][1] |
+| AI-035 | The "new Copilot": Home with Chat and Cowork as the starting point for work | 11-17, keynote | GA | Incremental | Y / Y / V | In the $30 seat; Cowork usage in Credits | Gemini Enterprise (GA; Standard from $30, Business $21 for small firms); Gemini agent (Announced, undated) | High: one front door for Microsoft 365 work | [6][7][1] |
 | AI-036 | Office in Copilot: full Word, Excel and PowerPoint with coauthoring inside the Copilot app | 11-17, Book of News | GA | Incremental | Y / Y / S | Included; no metering | Workspace with Gemini (GA) | High: the app suite becomes part of the AI surface | [2][7] |
 | AI-003 | Claude Fable 5.2 in Cowork and Copilot Studio; manual OpenAI or Anthropic model choice | 11-17, blog | GA | Incremental | Y / Y / S | Frontier models billed in Credits | Claude Opus and Sonnet 5.5 in the Gemini Enterprise app (GA 10-15) | High: Claude sold inside the Microsoft 365 seat | [7][30][27] |
 | AI-042 | Auto routing of model and reasoning effort (Decision-1.1); Auto in Cowork (Frontier) | 11-17, Book of News | GA | Incremental | Y / Y / S | Included | Not verified | Medium: lowers Microsoft's cost to serve | [2][7][13] |
@@ -1005,7 +1007,7 @@ Every de-duplicated record, grouped by area.
 | ID | Announcement | Date / venue | Status | Novelty | Readiness T / C / P | Price | Google equivalent (status) | Relevance | Src |
 |---|---|---|---|---|---|---|---|---|---|
 | AI-052 | Agent 365 at $15 per user-month; included in E7 at $99 | 05-01, pre-window, restated | GA | Net-new | Y / Y / S | $15 standalone; E7 $99 | Agent Gateway and Agent Registry (GA 06-18) | High: a priced control plane for every agent | [42][29] |
-| INF-048 | Agent 365 and Entra discovery adds 35 agent types (60 in all), including agents on AWS and Google Cloud | 11-17, blog | Public preview | Incremental | P / P / N | Agent 365 or E7 | Agent Gateway cross-cloud for EKS, AKS, OpenShift (Private preview 11-11) | High: governs agents that run on Google Cloud | [10][3] |
+| INF-048 | Agent 365 and Entra discovery adds 35 agent types (60 in all), including agents on AWS and Google Cloud | 11-17, blog | Public preview | Incremental | P / P / N | Agent 365 or E7 | Agent Gateway cross-cloud for EKS, AKS, OpenShift (Limited Preview, gated, since 11-11) | High: governs agents that run on Google Cloud | [10][3] |
 | AI-051 + INF-050 | Governance: MCP tools, shadow and local agents (preview); plugin and skills governance, insights (GA); Action Center (December) | 11-17, Book of News | Public preview | Incremental | P / P / N | Insights free for Microsoft agents; full governance needs Agent 365 or E7 | Agent Registry (GA) | Medium | [2][7][91] |
 | AI-053 + INF-047 + INF-053 | Entra Agent ID for local agents (Claude Code, Copilot CLI) and Autopilot; MCP Server for Enterprise (GA); MCP Firewall (preview) | 11-17, Book of News | Public preview | Incremental | P / P / N | Entra Suite, Agent 365 or E7 | Agent Identity 3LO for A2A (GA 11-13); federation to Entra | High: identity for rival coding agents sits in Entra | [2][10][16] |
 | INF-040 | Agent 365 integration with API Management and AI Gateway (GA); MCP governance via LiteLLM (preview) | 11-17, Azure update | GA | Incremental | Y / P / S | Agent 365 or E7 | Agent Gateway with Model Armor (GA) | Medium | [54][2] |
@@ -1051,7 +1053,7 @@ Every de-duplicated record, grouped by area.
 
 | ID | Announcement | Date / venue | Status | Novelty | Readiness T / C / P | Price | Google equivalent (status) | Relevance | Src |
 |---|---|---|---|---|---|---|---|---|---|
-| INF-001 | Cobalt 200 VMs: 132 Neoverse V3 cores, 3nm; 14 regions, 23 targeted by end-2026 | 11-17, Book of News | GA | Incremental | Y / P / V | Not in the announcement; price pages not checked | Axion C4A and N4A (GA, not re-verified) | Medium: parity on Arm CPUs | [19][2] |
+| INF-001 | Cobalt 200 VMs: 132 Neoverse V3 cores, 3nm; 14 regions, 23 targeted by end-2026 | 11-17, Book of News | GA | Incremental | Y / Y / V | D4ps_v7 $0.196 per hour (Retail API) | Axion C4A and N4A (GA, not re-verified) | Medium: parity on Arm CPUs | [19][2][18] |
 | INF-002 | Maia 300: production from 2027, multi-gigawatt | 10-12, pre-window, restated | Announced (dated) | Net-new | N / – / N | No customer SKU | TPU 8t and 8i (announced 04-22; GA not verified); Ironwood (GA) | High: sets Microsoft's cost to serve from 2027 | [78][81][3] |
 | INF-003 | Maia 200 in production for Copilot; GitHub and Foundry serving "by end of year" | 10-12, pre-window, restated | Announced (dated) | Incremental | – / – / V | No customer SKU | Ironwood, rentable at $12.00 per chip-hour on demand (GA) | Medium: first-party only | [78][94][79] |
 | INF-004 | Vera Rubin NVL72 VMs: expanded preview; no SKU, price or GA date | 11-19, NVIDIA press | Private preview | Incremental | G / N / N | Not published | A5X (Private preview since 10-21; reservation) | Medium | [80][95] |
@@ -1202,7 +1204,7 @@ Each absence below was confirmed against the research files. "Not found" means n
 
 | Absence | What the research found | Why it matters to Google | Src |
 |---|---|---|---|
-| No paid Copilot seat count | The last figure was over 30M in July 2026. Microsoft withheld it on the October call and gave none at Ignite. It reported usage instead: daily users up about 50% quarter on quarter, and customers with more than 50,000 seats up more than 8x (MSFT-CLAIM). Seat share is about 6% (ESTIMATE, L: 30M set against Microsoft's earlier "about 3% at 15M" framing) | Read this as opacity, not failure. Usage and E7 adoption are growing on Microsoft's own figures. A Google pitch built on "Copilot is failing" would rest on missing data | [34][37] |
+| No paid Copilot seat count | The last figure was over 30M in July 2026. Microsoft withheld it on the October call and gave none at Ignite. It reported usage instead: daily users up about 50% quarter on quarter, and customers with more than 50,000 seats up more than 8x (MSFT-CLAIM). Seat share is about 6% (ESTIMATE, M: 30M set against Microsoft's earlier "about 3% at 15M" framing) | Read this as opacity, not failure. Usage and E7 adoption are growing on Microsoft's own figures. A Google pitch built on "Copilot is failing" would rest on missing data | [34][37] |
 | Windows agents "still coming" | Agents built into Windows 11, promised at Ignite 2025, did not ship. Thurrott expects seamless integration "late 2027 at the earliest" (INDEPENDENT). Ignite added containment pieces: MXC process containers in preview and micro-VMs as an experiment. MCP on Windows and Recall were not mentioned | Microsoft's endpoint work at Ignite was about securing other vendors' agents, not about its own agent experience on the desktop | [93][69] |
 | No Microsoft Agent Framework or Copilot Studio headline | Neither appears as a headline in the Book of News. The Copilot Studio refresh shipped in August, per the AI inventory (not re-verified). Agent Framework's status was not established | Microsoft's builder story moved to Foundry hosted agents and the Copilot SDK. Low-code agent building was not the focus | [2] |
 | No rentable Maia SKU | Maia 200 has served Microsoft's own workloads since January. No SKU, price, MLPerf, InferenceX or Artificial Analysis entry exists | Google's TPU cost-per-token argument is not challenged by Maia evidence today | [78][50] |
@@ -1210,10 +1212,10 @@ Each absence below was confirmed against the research files. "Not found" means n
 | No JAPAC announcement, and no in-country processing update | No JAPAC-specific item was found. Microsoft 365 Copilot in-country processing stays re-scoped: Australia, India, UAE, UK and US by end-2026, Canada in 2027, Japan in 2028, eight countries dropped | The regional gap remains open. The study's JAPAC document covers it | [84] |
 | No prices for Autopilot, Workspaces, Today or Copilot Code | Autopilot has a base of 100 Copilot Credits ($1) per agent-month plus use, with a final price still to come. The others are billed in Credits with no per-feature rate | Buyers cannot model the cost of the agentic experiences yet. Predictable published pricing is a Google opening only if Google publishes its own (re:Invent CM-04) | [12][2][7] |
 | No capacity figures | No gigawatt, GPU, token or Fairwater numbers were given. In October Microsoft said "customer demand continues to exceed available supply" (MSFT-CLAIM). Trade press reported Azure capacity delays | Capacity assurance remains a live argument for Google in large inference deals (re:Invent P0-1) | [34][100] |
-| No independent score for MAI models | No MAI model has an Artificial Analysis index score. There is one independent audit of MAI Code 2's price claim and one provisional Arena placement for MAI-Code-2.1 | Microsoft's own-model claims remain claims | [63][15][64] |
+| No independent score for MAI models | No MAI model has an Artificial Analysis index score. There is one independent audit of MAI Code 2's price claim and one provisional Arena placement for MAI-Code-2.1 (#13 on WebDev, above Gemini 4 Hydrogen) | Microsoft's own-model claims remain claims | [63][15][64] |
 | No GPT-6.2 provisioned-throughput price | The Azure provisioned-throughput table has no GPT-6.2 row | Buyers cannot yet price the new latency SLA on the newest OpenAI models through provisioned throughput (HYPOTHESIS, M) | [8] |
 | No Vera Rubin or MI455X SKU | Vera Rubin NVL72 is in expanded preview, with no SKU, price or GA date. ND MI455X v7 has no GA, region or price | Accelerator parity; no change for Google | [80][101][102] |
-| No November Secure Future Initiative report, and nothing new for Azure Government | Neither was found in the window (research gap). The latest Azure Government AI change found dates from January 2026 | Neither changes a current Google opportunity | – |
+| No November Secure Future Initiative report, and nothing new for Azure Government | Neither was found in the window (research gap). The latest Azure Government AI change found dates from January 2026 | Neither changes a current Google opportunity | Research gap |
 
 **Context for these absences.** Ignite opened four days after a Microsoft 365 outage of about 24 hours on 12–13 November. It affected Exchange Online, Outlook, Teams, SharePoint, Copilot and Defender (FACT, H) [112]. Nadella opened the keynote with an apology (FACT, H) [1]. On 11-24 Reuters reported that Microsoft had declared a "Code Red", with an internal target to resolve future worldwide failures within an hour. That is an internal target, not an SLA (INDEPENDENT) [113]. Google has had incidents too, but the research found none of comparable length in 2025–26. Reliability is a fair question for buyers to ask both vendors. It is not a theme for Google to lead with.
 
@@ -1225,7 +1227,7 @@ Each question lists what would answer it. Microsoft questions can be answered fr
 
 1. **Agentic experience prices.** What will Autopilot, Workspaces, Today and Copilot Code cost per agent or per task? Copilot Code GA is planned for December. Answered by an update to the Copilot Credits Guide or the Microsoft 365 Copilot price page [12][2].
 2. **AI Flex Plan terms.** What are the discount tiers, minimum commitment and term? Do Azure consumption commitments count toward it, and does it draw down for third-party models? [12]
-3. **Default usage billing through CSP.** The study's delivery ledger reports that usage-based billing became the default for Copilot Business sold through CSP on 2026-12-01, with a default cap of 4,000 credits. This research did not tie that claim to a Microsoft licensing page, so it is not used in the body. Answered by a Partner Center or licensing notice.
+3. **Default usage billing through CSP.** Trade press reports that usage-based billing became the default for Copilot Business sold through CSP on 2026-12-01, with a default cap of 4,000 credits (FACT, M, reported) [37]. No Microsoft licensing page was found that states it. Is the cap per tenant or per user? Answered by a Partner Center or licensing notice.
 4. **Plugin status.** The Microsoft IQ blog calls the Work IQ plugins for OpenAI and Anthropic assistants GA. The Book of News says "coming soon" [17][2]. When will the IQ business plugins leave the Frontier program?
 5. **Contact Center Intelligence.** CX Today is the only source [55]. A Microsoft primary source, a price and the list of CCaaS partners beyond Genesys are all missing.
 6. **Foundry Local and GitHub Enterprise Local.** Is either GA? Only secondary sources say so, and Microsoft Learn still says preview for GitHub Enterprise Local [16][21].
@@ -1233,10 +1235,10 @@ Each question lists what would answer it. Microsoft questions can be answered fr
 8. **AI Gateway paid terms.** What does the gateway cost after 2027-01-01? Do the 10,000 free requests apply per gateway or per subscription [22][23]?
 9. **Latency SLA scope.** Which models are covered, and what is each model's tokens-per-second target [4]?
 10. **MAI models.** What do independent benchmarks show, and what will MAI Code 2 cost after the promotion ends on 2027-05-17 [15][63]?
-11. **Copilot Fusion.** Are Gemini models in the pool that Fusion routes between [68][70]?
+11. **Copilot Fusion.** GitHub Copilot lists Gemini models as GA [114]. Does Fusion route to them, and which plans include them [68][70]?
 12. **Web IQ.** Which features does the $1 tier include, and how does its quality compare with Grounding with Google Search [2][58]?
 13. **Salesforce in Copilot.** When will the Copilot and Teams integrations with Salesforce reach GA [55][2]?
-14. **Data services.** Are HorizonDB customer-managed keys GA or still preview [2][20]? What do HorizonDB and Cobalt 200 cost? The research did not check those price pages.
+14. **Data services.** Are HorizonDB customer-managed keys GA or still preview [2][20]? What does HorizonDB cost? The research did not check that price page. Cobalt 200 is answered: D4ps_v7 lists at $0.196 an hour (FACT, H) [18].
 15. **Copilot without Microsoft 365.** Which SKU and price apply to Copilot bought without a Microsoft 365 prerequisite [28]?
 
 **Google**
@@ -1321,7 +1323,7 @@ Each question lists what would answer it. Microsoft questions can be answered fr
 69. Microsoft Ignite 2026: Building Windows for the next era of work — Windows Experience Blog, 2026-11-17. https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/
 70. Project HydraFusion: Frontier quality via multi-model orchestration — GitHub Blog, 2026-09-04. https://github.blog/2026/09/04/project-hydrafusion-frontier-quality-via-multi-model-orchestration/
 71. Q2 2026 earnings call: Remarks from our CEO — Google, 2026-07-22. https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/
-72. Gemini Code Assist sunset — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini/docs/codeassist/sunset
+72. Gemini Code Assist sunset — Google Cloud, 2026-12-03. https://docs.cloud.google.com/gemini/docs/codeassist/sunset
 73. Stack Overflow Developer Survey 2026, Technology — Stack Overflow, 2026-10-06. https://survey.stackoverflow.co/2026/technology
 74. What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents — Microsoft Tech Community, 2026-11-17. https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764
 75. AlloyDB for PostgreSQL release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/alloydb/docs/release-notes
@@ -1362,4 +1364,9 @@ Each question lists what would answer it. Microsoft questions can be answered fr
 110. Enabling the next phase of digital government in Australia — Microsoft Source Asia, 2026-02-26. https://news.microsoft.com/source/asia/2026/02/26/enabling-the-next-phase-of-digital-government-in-australia/
 111. GitHub makes Copilot Fusion generally available at Universe 2026 — Unite.AI, 2026-10 (day not recorded). https://www.unite.ai/github-makes-copilot-fusion-generally-available-at-universe-2026/
 112. Microsoft blames monster email outage on software defect introduced in July fix — The Register, 2026-11-16. https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026
-113. Microsoft declares "Code Red" after historic outage, internal memos show — Reuters, 2026-11-24. https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/
+113. Microsoft declares 'Code Red' after historic outage, internal memos show — Reuters via BNN Bloomberg, 2026-11-24. https://www.bnnbloomberg.ca/business/company-news/2026/11/24/microsoft-declares-code-red-after-historic-outage-internal-memos-show-reuters-exclusive/
+114. Supported AI models in GitHub Copilot — GitHub Docs, 2026-12-05 (accessed). https://docs.github.com/en/copilot/reference/ai-models/supported-models
+115. GPU machine types — Google Cloud docs, 2026-12-04. https://docs.cloud.google.com/compute/docs/gpus
+116. Google Cloud and NVIDIA Announce General Availability of NVIDIA Vera Rubin Infrastructure — NVIDIA, 2026-10-21. https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure/
+117. Announcing Ironwood TPUs General Availability and new Axion VMs for your AI workloads — Google Cloud, 2025-11-06. https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads
+118. Cloud TPU release notes — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/tpu/docs/release-notes
