@@ -6,10 +6,10 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 
 ## 1. What changed for customers at re:Invent 2026
 
-**Bedrock became the only hyperscaler catalog with both leading closed labs and a cheap first-party open-weight model.**
+**Bedrock added a cheap first-party open-weight model to a catalog with both leading closed labs.** Bedrock and Microsoft Foundry both carry Claude and OpenAI models. Google's Agent Platform carries Claude but not OpenAI's proprietary models (FACT, M) [118][3].
 - Claude ships on Bedrock, Vertex (now Gemini Enterprise Agent Platform) and Anthropic's own API on the same day, at identical list prices (FACT, H) [1][2][3].
-- OpenAI's GPT-6 family is on Bedrock. The re:Invent additions (GPT-6 Cyber, Sol and Luna) are limited to eligible customers (FACT, H) [4]. AWS is OpenAI's "exclusive third-party cloud distribution provider for OpenAI Frontier" (FACT, H) [5]. Vertex has no OpenAI proprietary models (FACT for absence, M) [3].
-- Amazon Ergo 1.0 is GA on Bedrock at $1/$3 per 1M tokens with open weights (FACT, H) [6]. It scores 38 on the Artificial Analysis index, rank 18 (INDEPENDENT, H) [7].
+- OpenAI's GPT-6 family is on Bedrock. The re:Invent Daybreak cyber models are limited to eligible customers (FACT, H) [4]; base GPT-6 Sol and Luna have ungated list prices and are probably GA (HYPOTHESIS, M) [2]. AWS is OpenAI's "exclusive third-party cloud distribution provider for OpenAI Frontier" (FACT, H) [5].
+- Amazon Ergo 1.0 is GA on Bedrock at $1/$3 per 1M tokens with open weights (FACT, H) [6]. It scores 38 on the Artificial Analysis index, rank 18 (INDEPENDENT; H for rank, M for the score) [7].
 
 **Agents were sold on trust, mostly in preview.** IAM agent identity, CloudTrail attribution, Greenlight automated-reasoning rules, Bedrock Gateway budgets and Continuum agent discovery are preview or gated preview, mostly without prices or Region lists (FACT, H) [8][9][10][11]. AI cost governance in AWS Billing is GA and free (FACT, H) [12].
 
@@ -21,12 +21,12 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 
 **Price direction diverged in the same week.**
 - Claude prices are flat or falling. Bedrock cut the Sonnet 5.5 cache-read price by 50% on 2026-10-07 (FACT, H) [22].
-- Gemini 4 Carbon and Argon doubled to $4/$20 on 2026-12-01. Gemini 3.6–3.8 Flash doubles to $1.50/$7.50 on 2027-01-01. Gemini 4 cache writes are charged from 2027-01-12. Gemini outputs over 32K tokens are billed even when the request fails, from 2026-11-13 (FACT, H) [23].
-- Ergo's headline price is low, but it is verbose. Artificial Analysis measures $1.67 per index task for Ergo against $0.41 for Claude Haiku 5.5, which scores about the same (37 against 38) (INDEPENDENT, H) [7].
+- Gemini 4 Carbon and Argon's launch promotion (50% credit-back, effectively $2/$10) ended on 2026-11-30, so early adopters' effective prices doubled on 2026-12-01. The list price stayed at $4/$20, the same as Opus 5.5. Gemini 3.6–3.8 Flash list prices double to $1.50/$7.50 on 2027-01-01, a genuine list increase. Gemini outputs over 32K tokens are billed even when the request fails, from 2026-11-13; this is the clearly customer-hostile change. Gemini 4 cache writes are charged from 2027-01-12, as Claude's already are (FACT, H) [23][1].
+- Ergo's headline price is low, but it is verbose. Artificial Analysis measures $1.67 per index task for Ergo against $0.41 for Claude Haiku 5.5, which scores about the same (37 against 38), though Ergo finishes tasks in half the time (7.8 against 15.5 minutes) (INDEPENDENT, M) [7]. By the same test, no Gemini 4 model is on AA's cost frontier either.
 
-**What did not change.** Developers still choose coding agents by model lab, and Claude Code leads every survey found (INDEPENDENT, H) [24][25]. Menlo, an Anthropic investor, puts enterprise LLM API spend at Anthropic 55%, OpenAI 31% and Google 9%, down from 21% (INDEPENDENT, M) [26]. Because Claude is the same model at the same price on both clouds, the cloud decision for Claude workloads turns on residency, batch pricing, quotas, commitments and the incumbent relationship.
+**What did not change.** Developers still choose coding agents by model lab, and Claude Code leads every survey found (INDEPENDENT, H) [24][25]. Menlo, an Anthropic investor, puts enterprise LLM API spend at Anthropic 55%, OpenAI 31% and Google 9%, down from 21% (INDEPENDENT, M) [26]. Its fieldwork ran 8–26 September 2026, before any Gemini 4 release, so it cannot separate model quality from enterprise availability. Because Claude is the same model at the same price on both clouds, the cloud decision for Claude workloads turns on residency, batch pricing, quotas, commitments and the incumbent relationship.
 
-**Net reading (HYPOTHESIS, M).** re:Invent strengthened AWS where the incumbent relationship decides: enterprise governance, regulated buyers, ISV distribution and most of APAC's public sector. It did little for the developer-led decision. Google's best-evidenced advantages are shipped on-prem Gemini, Claude batch at 50%, in-country Gemini in India and Singapore, model latency and knowledge-worker distribution. Its largest self-inflicted problem this quarter is pricing.
+**Net reading (HYPOTHESIS, M).** re:Invent strengthened AWS where the incumbent relationship decides: enterprise governance, regulated buyers, ISV distribution and most of APAC's public sector. It did little for the developer-led decision. Google's best-evidenced advantages are shipped on-prem Gemini, Claude batch at 50%, in-country Gemini in India and Singapore, real-time voice (Gemini 4 Live, on the Gemini API) and knowledge-worker distribution. Its largest self-inflicted problem this quarter is price and lifecycle predictability.
 
 ## 2. Segment implications
 
@@ -35,21 +35,21 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 | Segment | Google position vs AWS | What decides it | Highest-value Google move |
 |---|---|---|---|
 | AI-native startups | Behind but recoverable | Lab access, credits, quotas, price predictability | Price locks and quota floors for startup-program members (P1) |
-| Digital natives | At parity | Unit cost at scale, latency, existing estate | Latency SLA on Gemini 4 and enforced spend caps (P1) |
+| Digital natives | At parity | Unit cost at scale, latency, existing estate | A Gemini 4 latency SLO (part of P0-3) and enforced spend caps (P1) |
 | Large enterprises | Behind but recoverable | Incumbent agreement, governance, SI programs | Model lifecycle guarantees; GA references against AWS previews (P1) |
-| Regulated industries | Ahead today, potentially temporary (on-prem); behind on incumbency | Residency, on-prem, regulator acceptance | Publish GDC Gemini pricing and in-country Gemini 4 (P0 in JP and IN) |
+| Regulated industries | Ahead today, potentially temporary (on-prem); behind on incumbency | Residency, on-prem, regulator acceptance | Publish GDC Gemini pricing and in-country frontier processing (P1; Japan becomes P0 only if a 30-day review finds recorded deal blockers) |
 | Software companies and ISVs | Behind but recoverable | Where their customers buy; co-sell; marketplace drawdown | Marketplace and co-sell terms for agent ISVs (P1) |
 | Developers and engineering leaders | At parity (both secondary to the labs) | Model lab; tool stability | Stop product churn; govern third-party agents (P1) |
-| CIOs, CTOs, CFOs | CIO: behind but recoverable. CTO: at parity. CFO: behind but recoverable | Risk, architecture, cost predictability | Reverse or soften the Gemini price increases for committed customers (P0) |
+| CIOs, CTOs, CFOs | CIO: materially behind in AWS-primary regulated estates; behind but recoverable in multicloud and Workspace estates. CTO: at parity. CFO: behind but recoverable | Risk, architecture, cost predictability | A price and lifecycle predictability policy: end failed-output billing, no silent model substitution, 6 months' notice of changes (P0-2) |
 
 ### 2.1 AI-native startups
 
 **What they buy and how they decide.** Tokens from the best available model, credits, accelerator capacity and high rate limits. The founding team picks the lab first, then the channel that gives the most credits, the highest quota and the most predictable bill (HYPOTHESIS, M; consistent with Menlo's survey, which tracks spend by lab, not cloud; Menlo is an Anthropic investor [26]).
 
 **Announcements that matter.**
-- Ergo at $1/$3, open weights, about 147 tokens/s median measured on Bedrock against a 400 tokens/s claim (FACT; INDEPENDENT, M) [6][27].
-- OpenAI GPT-6 Cyber, Sol and Luna on Bedrock for eligible customers [4].
-- Claude Managed Agents for Bedrock (public preview, 14 Regions) [28]. Cost is disputed: AWS says no extra charge beyond tokens and AWS resources; Anthropic's pricing page lists $0.08 per session-hour, billed by AWS on Bedrock (FACT for both statements, conflict unresolved) [28][1].
+- Ergo at $1/$3, open weights (FACT, H) [6]. AWS claims more than 400 tokens/s. Artificial Analysis measured about 164 at launch and about 300 on 2026-12-05; OpenRouter's launch-week median was 147, rising to 188–209 (INDEPENDENT, M) [123][116][27].
+- OpenAI's Daybreak cyber models on Bedrock for eligible customers [4]; base GPT-6 Sol and Luna probably GA (HYPOTHESIS, M) [2].
+- Claude Managed Agents for Bedrock (public preview, 14 Regions) [28]. No extra charge during the preview; the $0.08 per session-hour is Anthropic's own-platform price and does not apply on Bedrock (FACT) [28][1].
 - Trainium3 UltraServer Capacity Blocks at $4.47 per chip-hour against Ironwood at $12.00 on demand and $5.40 on a 3-year commitment (FACT, H; not normalized for performance) [29][30].
 
 **Where AWS gained.** One bill for Anthropic and OpenAI. A low-priced first-party model to anchor cost conversations. Published default quotas that are high for Claude: Opus 5.5 at 30M tokens per minute cross-Region (FACT, H) [31].
@@ -58,16 +58,16 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 - Batch economics on the same model. Vertex sells 50% batch on every current Claude model, including Opus 5.5, Sonnet 5.5 and Haiku 5.5. Bedrock lists no batch tier for those three (FACT, H) [3][2]. One caveat: Vertex's Opus 5.5 global batch price is listed at $2.50/$12.50, above Anthropic's $2/$10, which looks like a page error (FACT, M).
 - Cheaper open-weight models: gpt-oss-120b costs 40% less and Qwen3 Coder 480B input 51% less on Vertex (FACT, M) [3][22].
 - Documented AI startup credits of up to $350K over two years (FACT, H) [32]. AWS credit tiers were not captured, so this is not a verified comparison.
-- Gemini 4 Argon and Hydrogen have the shortest first-answer times among top-10 models (34 s and 44 s, against 133–325 s for max-effort Anthropic and OpenAI settings) (INDEPENDENT, H) [7].
+- Gemini 4 Argon and Hydrogen have the shortest first-answer times among AA's top-10 models at their default High or Xhigh settings (34 s and 44 s, against 133–325 s for Anthropic and OpenAI at Max effort) (INDEPENDENT, M) [7]. This is not effort-matched: Ergo (16.7 s) and Claude Opus 5.5 at low effort (4.8–6.5 s) are faster [7]. From 2026-12-15, Argon requests on the Gemini API auto-route to Carbon (86.0 s) [52].
 
 **Where Google is behind.**
 - No OpenAI proprietary models. This is contractual, not technical.
-- Price predictability. Four Gemini price or billing increases landed or were scheduled within eight weeks [23]. For a startup whose gross margin is token cost, this is a direct cost of choosing Google.
-- Throughput access. Gemini 4 Neon is "available to verified enterprise customers in select regions" (FACT, H) [33]. Standard PayGo tiers for Pro-class Gemini start at 500K TPM and reach 10M TPM only above $50K of 30-day spend (FACT, H) [34]. Default Claude-on-Vertex quotas are not published (gap).
+- Price predictability. Effective Carbon and Argon prices doubled on 2026-12-01 when a launch promotion ended, and Flash 3.6–3.8 list prices double on 2027-01-01. Two new charges start: failed outputs over 32K tokens are billed from 2026-11-13, and Gemini 4 cache writes from 2027-01-12 [23]. The cache-write rate and the +10% regional premium match Claude's terms on Bedrock [1]. For a startup whose gross margin is token cost, the effective doubling and the Flash increase are a direct cost of choosing Google.
+- Throughput access. Gemini 4 Neon is "available to verified enterprise customers in select regions" (FACT, H) [33]. Standard PayGo tiers for Pro-class Gemini start at 500K TPM and reach 10M TPM only above $50K of 30-day spend (FACT, H) [34]. These are organization-level priority thresholds on the global endpoint, which Google says are "not a hard cap"; Bedrock publishes hard per-account defaults. The two do not reduce to one ratio. Default Claude-on-Vertex quotas are not published (gap).
 - Framework mindshare: strands-agents had about 3.3x the PyPI downloads of google-adk in the 30 days to 2026-12-05 (INDEPENDENT, H for counts, L as an adoption proxy) [35].
 
 **What Google should do.**
-1. Offer startup-program members a 12-month price lock on Gemini 4 Hydrogen and Gemini 3.8 Flash at current list (P1, Improve distribution). Trade-off: forgoes the margin the increases were meant to recover, and sets an expectation other segments will ask for.
+1. Offer startup-program members a 12-month price lock on Gemini 4 Hydrogen and Gemini 3.8 Flash at current list (P1, Improve distribution; the Flash level is decided in D2 under P0-2). Trade-off: forgoes the margin the increases were meant to recover, spends scarce capacity on low-margin tokens, and sets an expectation other segments will ask for.
 2. Publish a quota floor for startup-program members on Gemini 4 and on Claude-on-Vertex (P1, Improve distribution). Trade-off: commits scarce capacity while Google says it is supply constrained [36].
 3. Lead startup sales with "same Claude, half price in batch" (P1). Trade-off: grows partner-model consumption rather than Gemini, though it still fills Google capacity.
 
@@ -83,20 +83,19 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 
 **Where Google is better placed.**
 - Real-time voice. Gemini 4 Live is #4 on the Artificial Analysis speech-to-speech index with 0.39 s to first audio; Nova 2 Sonic is unranked (INDEPENDENT, M) [7]. Live-audio list prices are identical on both clouds ($3 in, $12 out per 1M tokens) (FACT, H) [23][22].
-- Latency of text models (see 2.1).
-- Guardrail cost: Model Armor is about 6x cheaper per character than a single Bedrock Guardrails content policy (ESTIMATE, M; units differ) [40][22].
+- Guardrail cost: Bedrock GuardrailChecks costs about $0.28 per 1M tokens per check at 4 characters per token, about 2.8x Model Armor's $0.10 (ESTIMATE; units differ; the older content-filter SKU is about 6x) [40][22].
 - Data activation without migration: BigQuery cross-cloud connections to AWS, Azure and Salesforce went GA on 2026-11-25 (FACT, H) [41].
 
 **Where Google is behind.**
-- Trust in spend controls. A 4 Dec Hacker News thread about a $76K bill after a Vertex budget alert fired about 10 hours late drew 578 points (INDEPENDENT, M; partly unverified) [42].
+- Trust in spend controls. A 4 Dec Hacker News thread about a $76K bill after a Vertex budget alert fired about 10 hours late drew 578 points (OTHER-CLAIM for the user's report, unverified) [42].
 - Billing for failed long outputs [23].
-- The provisioned-throughput latency SLA names only Gemini 2.5 models (FACT, H) [43].
+- Uptime commitment. Google's Gemini Online Inference SLA is 99.5% monthly uptime with 10/25/50% credits; Bedrock's is 99.9% per Region with 10/25/100% credits (FACT, H) [43][119]. Neither commits to latency for current frontier models: Google's provisioned-throughput latency SLO names only Gemini 2.5 models, and Bedrock has none (FACT, H) [43][119].
 - Incumbency: most digital natives that started before 2020 run on AWS (HYPOTHESIS, M).
 
 **What Google should do.**
-1. Extend the provisioned-throughput latency SLA to Gemini 4 Hydrogen and 3.8 Flash (P1, Build). Trade-off: SLA credits become a real liability while capacity is tight.
+1. Publish a Gemini 4 latency SLO (part of P0-3) and state the uptime gap against Bedrock in P0-1's reliability terms (Build). Trade-off: SLA credits become a real liability while capacity is tight.
 2. Prove real-time spend caps with a published enforcement latency (P1, Build). Trade-off: hard caps cut revenue at the moment customers are consuming most.
-3. Reverse failed-request billing for Gemini outputs over 32K tokens (P1). Trade-off: absorbs cost of wasted decode.
+3. End failed-request billing for Gemini outputs over 32K tokens now (part of P0-2). Trade-off: absorbs the cost of wasted decode.
 
 **What would change this view.** Independent latency and reliability data for Bedrock against Vertex at scale. Evidence that Bedrock Gateway's savings hold outside AWS's own tests.
 
@@ -114,12 +113,12 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 - AWS's own record in office software. Quick has had four prior names, and Amazon shut WorkDocs (INDEPENDENT) [49][50].
 
 **Where Google is behind.**
-- Enterprise model API spend (9% in Menlo's survey; Menlo is an Anthropic investor) [26].
+- Enterprise model API spend (9% in Menlo's survey, fielded before Gemini 4 shipped; Menlo is an Anthropic investor) [26].
 - Product and model churn of its own: Gemini Code Assist stopped selling on 2026-10-09; Gemini 4 Argon was deprecated on the Gemini API about 10 weeks after launch; Gemini 2.5 Pro was removed from Gemini Enterprise in Japan (FACT, H) [51][52][47].
 - No deterministic, automated-reasoning policy engine comparable to Greenlight is known at Google (FACT for absence in the research, M).
 
 **What Google should do.**
-1. Publish a minimum 12-month availability commitment for every GA Gemini model on Agent Platform (P1, Build). Trade-off: slows the retirement of older models and ties up serving capacity.
+1. Offer a long-term-support line: at least one GA Gemini model per tier supported for 24 months from GA at its GA price, with 6 months' overlap after its successor is GA in the same regions, at least 6 months' notice of retirement, and no automatic routing of a pinned model ID to a different model on any enterprise surface (P1, Build). Google already promises at least 12 months for GA models, but customers still face forced migrations every 12–16 months, and each one is a model-risk revalidation for a bank (FACT, H) [122]. The first step is P0-2: make the Gemini API's 2026-12-15 auto-route of Argon to Carbon opt-in or defer it [52]. Trade-off: higher serving cost and capacity tied to older models.
 2. Sell governance for agents on any cloud, using Agent Gateway cross-cloud (Limited Preview) and Model Armor (P1, Improve distribution). Trade-off: helps customers run agents on AWS.
 3. Lead with GA references against AWS previews, by name and by date (P1). Trade-off: invites scrutiny of Google's own preview items, such as TPU 8t and 8i.
 
@@ -137,6 +136,7 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 - Shipped on-prem frontier AI. Gemini on GDC air-gapped has been GA since 2025-08-28 and is accredited to DoD IL6; named early users include GovTech Singapore, HTX, CSIT and KDDI (FACT, H) [15][55]. AWS's Claude-on-prem offer has no published price, SLA or production customer.
 - Partner-operated sovereign clouds (Google Cloud Dedicated, for example S3NS in France) and Data Boundary across 25+ boundaries (GOOGLE-CLAIM that offered) [56].
 - In-country Gemini processing in India and Singapore, where Bedrock has no in-country Claude 5.5 model (FACT, H) [57][58].
+- Enterprise controls on the newest models. Gemini 4 Neon and Hydrogen ship with CMEK, VPC Service Controls and Access Transparency on online, batch and caching paths (FACT, H) [33].
 
 **Where Google is behind.**
 - On-prem is Gemini and Gemma only. No Claude or OpenAI on GDC was found.
@@ -144,8 +144,8 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 - Incumbency in regulated estates, most clearly Japan's Government Cloud (section 3.1).
 
 **What Google should do.**
-1. Publish GDC Gemini pricing and lead times and take the KDDI trial to GA (P0 in Japan, P1 elsewhere; Improve distribution). Trade-off: published prices anchor every sovereign negotiation.
-2. Offer pay-as-you-go in-country processing for one Gemini 4 model in Japan, India, Australia and Singapore (P0 in JP and IN; Build). Trade-off: fragments capacity into single-Region pools while Google is supply constrained.
+1. Publish GDC Gemini pricing and lead times and take the KDDI trial to GA (P1, Improve distribution). Trade-off: published prices anchor every sovereign negotiation.
+2. Offer pay-as-you-go in-country processing for a current frontier model in Japan, India, Australia and Singapore (P1, Build; for Japan's like-for-like answer and P0 gate, see 3.1). Trade-off: fragments capacity into single-Region pools while Google is supply constrained.
 3. Pursue Claude on GDC with Anthropic (P2, Partner). Trade-off: strengthens a model that competes with Gemini, and depends on Anthropic's terms.
 
 **What would change this view.** AI Factories with Claude reaching a named production customer, a price or a country list. A Google latency or throughput SLA for in-country Gemini.
@@ -193,8 +193,8 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 
 **CIO lens: risk, vendor consolidation, lifecycle.**
 - AWS offers one contract for Anthropic, OpenAI and Ergo, plus a governance stack (FACT for catalog; previews for governance). Its product history argues for lifecycle clauses: Q Business and Bedrock Agents Classic moved to maintenance in June 2026, within about three years of launch (FACT, H) [68].
-- Google offers GA knowledge-worker AI on Workspace and Gemini Enterprise, but has its own churn (2.3).
-- Position: Behind but recoverable. The deciding factor in most accounts is the incumbent agreement.
+- Google offers GA knowledge-worker AI on Workspace and Gemini Enterprise, but has its own churn (2.3). Gemini 4 Neon and Hydrogen ship with CMEK, VPC Service Controls and Access Transparency on online, batch and caching paths (FACT, H); ML processing is confined to the us or eu multi-regions [33].
+- Position: split by estate. AWS-primary regulated estates: Materially behind; Google competes for specific workloads as a second supplier. Multicloud and Workspace estates: Behind but recoverable. The incumbent agreement decides most accounts.
 
 **CTO lens: architecture, model choice, capacity, portability.**
 - Google leads on model preference rankings (LMArena text #1–3) and is tied for #2 on the Artificial Analysis index (INDEPENDENT, M–H) [69][7]. It has cross-cloud BigQuery (GA) and A2A.
@@ -203,11 +203,11 @@ This document turns the re:Invent 2026 evidence into consequences for customer s
 - Position: At parity.
 
 **CFO lens: predictability, commitments, cost control.**
-- AWS: free AI cost dashboard (GA), per-user budgets (gated preview), flat Claude prices, a 50% Sonnet 5.5 cache-read cut [12][10][22].
-- Google: four price or billing increases in eight weeks [23]; offsets are Claude batch at 50%, the Deferred tier at 50% and 3-year TPU commitments at 55% off [3][30].
+- AWS: free AI cost dashboard (GA), per-user budgets (gated preview), flat Claude prices, a 50% Sonnet 5.5 cache-read cut [12][10][22]. But Bedrock charges higher, provider-set prices for extended access to Legacy models, and allows 45-day Legacy periods for models launched from 2026-09-07 (FACT, M) [121]. That is the price rise a customer pinning a validated model meets.
+- Google: one launch promotion ended (Carbon and Argon), one list increase is scheduled (Flash 3.6–3.8) and two new charges start (failed long outputs; cache writes) (2.1) [23]. Offsets are Claude batch at 50%, the Deferred tier at 50% and 3-year TPU commitments at 55% off [3][30].
 - Worked example (ESTIMATE, method: list price × monthly tokens, global endpoints, 1B input and 200M output tokens a month): Gemini 3.8 Flash $1,500 in December and $3,000 from January; Gemini 4 Carbon $8,000, up from $4,000 under the promotion; Ergo $1,600; Claude Haiku 5.5 $200; Claude Sonnet 5.5 $4,000 [23][6][1].
 - Position: Behind but recoverable. This is the lens where Google lost most ground at re:Invent, and it is fully within Google's control.
-- Move: grandfather committed customers at pre-increase Gemini prices for the remaining term (P0, Improve distribution). Trade-off: lower revenue per token and a precedent for future increases.
+- Move: adopt a price and lifecycle predictability policy (P0-2). End failed-output billing now. No silent model substitution. Give at least 6 months' notice of any change to a current model's price or billing basis, and change prices only on new model versions. Decide the Flash level by 2026-12-28 on December data (D2): if Carbon and Argon volume and retention hold at list, proceed for uncommitted customers with 90 days' notice and migration credits to Hydrogen; if they fall materially, lock prices for committed customers. The increases may partly ration scarce capacity (HYPOTHESIS, M). Trade-off: less pricing freedom on current models, and holding prices spends scarce TPU capacity on low-margin tokens.
 
 ## 3. JAPAC
 
@@ -237,6 +237,7 @@ The overview table summarizes. Cell content is compressed; the subsections give 
 
 **Sovereignty.**
 - The AI Promotion Act is promotion-oriented soft law, fully in force since 2025-09-01 (FACT, H) [71].
+- Financial regulation. FSA supervision and FISC security guidelines govern how Japanese financial institutions use cloud and outsourced AI. This study did not research them or either provider's coverage for its newest AI services (research gap). For W6's Japanese financial institution they decide eligibility before cost.
 - Government Cloud is the decisive instrument. Five providers are certified: AWS, Azure, OCI, Google and SAKURA. SAKURA, the first domestic provider, was certified on 2026-03-27 (FACT, H) [72].
 - Municipal use: AWS 1,564, OCI 461, Google 8, Azure 0. About 85% of national systems ran on AWS on 2026-03-31. The Digital Agency has publicly flagged the concentration (INDEPENDENT, H) [73][74].
 - The Digital Agency's GENAI pilot runs domestic models (NTT DATA tsuzumi 2, Fujitsu Takane 32B, PFN PLaMo 2.0 Prime) on SAKURA Cloud for 180,000 staff, and it feeds next year's procurement. It names no AWS or Google model (FACT, H) [75].
@@ -263,14 +264,14 @@ The overview table summarizes. Cell content is compressed; the subsections give 
 
 **Where Google wins.** Sovereign on-prem Gemini through a domestic telco (trial). In-country Gemini Flash. Sakana. Gemini Enterprise's Japan location (allowlist) [85]. The Data Engineering Agent is GA in Tokyo (FACT, H) [41].
 
-**Where Google loses.** Government Cloud incumbency, where AWS's position decides the outcome. In-Japan Claude Opus 5.5. The largest financial-services reference of the week (MUFG). No Gemini 4 in Japan.
+**Where Google loses.** Government Cloud incumbency, where AWS's position decides the outcome. In-Japan Claude Opus 5.5. The week's largest financial-services reference, MUFG, is an AWS win; there is no public evidence that Google competed (AWS-CLAIM, H) [53]. No Gemini 4 in Japan.
 
 **Moves.**
-1. Offer pay-as-you-go Japan processing for Gemini 4 Hydrogen (P0, Build). Trade-off: Tokyo and Osaka capacity leaves the global pool, which lowers utilization.
-2. Take KDDI's Gemini-on-GDC to GA with published pricing and target ministries and prefectures that want an alternative to the concentration the Digital Agency flagged (P0, Partner). Trade-off: shares margin and the account relationship with KDDI.
+1. Offer frontier-class processing in Japan (P1, Build). The like-for-like answers are Claude processed in-country on Agent Platform (with Anthropic; see move 5) and Gemini 4 Carbon or Neon in Japan. Hydrogen alone is not like-for-like: it scores 54 on the AA index against Opus 5.5's 59 [7]. Promote to P0 only if a 30-day review finds [INPUT: Japanese regulated deals where in-country frontier processing was a recorded blocker]. Measure win rate over four quarters, which matches Japanese onboarding and model-validation cycles. Trade-off: Tokyo and Osaka capacity leaves the global pool, which lowers utilization.
+2. Take KDDI's Gemini-on-GDC to GA with published pricing and target ministries and prefectures that want an alternative to the concentration the Digital Agency flagged (P1, Partner). Trade-off: shares margin and the account relationship with KDDI.
 3. Host current versions of the GENAI domestic models (tsuzumi, Takane, PLaMo) on Agent Platform and GDC (P1, Partner). Trade-off: promotes non-Gemini models; SAKURA may still win the hosting.
 4. Deliberately concede municipal infrastructure migration and compete for the AI layer above AWS-hosted systems through cross-cloud BigQuery and Gemini Enterprise (Deliberately concede for infrastructure; P1 for the AI layer). Trade-off: accepts AWS as the system-of-record host for most of Japan's public sector.
-5. Ask Anthropic for a Japan regional endpoint for Claude on Vertex (P2, Partner). Trade-off: depends on Anthropic's priorities and grows partner-model share.
+5. Ask Anthropic for a Japan regional endpoint for Claude on Vertex (P1, Partner; one of the two answers in move 1). Trade-off: depends on Anthropic's priorities and grows partner-model share.
 
 ### 3.2 India
 
@@ -301,8 +302,8 @@ The overview table summarizes. Cell content is compressed; the subsections give 
 **Where Google loses.** Footprint and investment scale. Price: the PT requirement and the Flash increase work against Google in the most price-sensitive large market.
 
 **Moves.**
-1. Offer pay-as-you-go in-India processing for Gemini 3.8 Flash, with no PT minimum (P0, Build). Trade-off: capacity risk in two Regions with no TPUs.
-2. Hold current Flash prices for India BFSI customers on a 12-month commitment (P1). Trade-off: regional price discrimination, and arbitrage pressure from other markets.
+1. Offer pay-as-you-go in-India processing for Gemini 3.8 Flash, with no PT minimum (P1, Build). Trade-off: capacity risk in two Regions with no TPUs.
+2. Hold current Flash prices for India BFSI customers on a 12-month commitment, if the D2 decision on Flash prices allows it (P1). Trade-off: regional price discrimination, and arbitrage pressure from other markets.
 3. Replicate the Tech Mahindra "Client Zero" model with other Indian GSIs (P1, Improve distribution). Trade-off: partner margin and channel conflict with direct sales.
 4. Offer to host Sarvam or BharatGen models on Agent Platform (P2, Partner). Trade-off: IndiaAI subsidies favor domestic GPU clouds, so the win rate is uncertain.
 
@@ -342,7 +343,7 @@ The overview table summarizes. Cell content is compressed; the subsections give 
 - AWS: the regional hub (IBM–AWS CoE, LSEG World-Check deployment) [95][37]. AgentCore including Payments. Accelerators: Inf2 only (FACT, H) [76][79]. Bedrock in-Region inference is "limited model selection" and the newest Claude is global-only (FACT, H) [94][2].
 - Google: in-country processing for Gemini 3.5 Flash, 2.5 Flash and Gemini 4 Argon, with PT (FACT, H) [57]. Gemini Enterprise's `sg` location has the fullest Sensitive Data Protection support of the in-country locations, but no Claude (FACT, H) [85]. A4 B200 and A3 Mega GPUs (FACT, H) [78]. GovTech Singapore, HTX and CSIT were named early users of Gemini on GDC air-gapped (FACT, H) [15].
 - Claude on Vertex in Singapore: Haiku 5.5, Opus 4.5/4.6 and Sonnet 4.5/4.6 have priced regional SKUs (FACT, H) [3]. Google's residency page also checks Singapore for Opus 5.5 and Sonnet 5.5, but no regional price exists and Anthropic's pricing page says regional endpoints cover only Sonnet 4.6 and earlier [57][1]. Treat in-Singapore Opus and Sonnet 5.5 as unconfirmed.
-- Moves: (1) Resolve and publish the Claude 5.5 Singapore status (P0, Improve distribution). Trade-off: if it is not available, the correction weakens the current pitch. (2) Pitch the IMDA-style governance buyer with GDC air-gapped references (P1). Trade-off: public-sector references may not be usable commercially.
+- Moves: (1) Resolve and publish the Claude 5.5 Singapore status within 30 days (P1, Improve distribution). Trade-off: if it is not available, the correction weakens the current pitch. (2) Pitch the IMDA-style governance buyer with GDC air-gapped references (P1). Trade-off: public-sector references may not be usable commercially.
 
 **Indonesia. Net: Behind but recoverable (L–M).**
 - Both clouds have Jakarta Regions. Bedrock serves Nova Lite and Pro in-Region in Jakarta; AgentCore does not run there (FACT, H) [96][79]. AWS has P5, P5e, P5en and P6-B300 in Jakarta; Google lists none (FACT, H) [76][78].
@@ -374,7 +375,7 @@ The overview table summarizes. Cell content is compressed; the subsections give 
 - **Buying pattern.** Hyperscaler-led, with banks prominent. ANZ Bank appeared at re:Invent (AWS-CLAIM) [37].
 - **What re:Invent changed.** Greenlight and Quick Docs previews launched in Sydney; Graviton5 reached Sydney the week before (FACT, H) [21][91]. AWS reinforced its best-served APAC geography.
 - **Where Google wins.** Not evidenced in AI. **Where Google loses.** Australia is where AWS's newest-Claude residency advantage is clearest.
-- **Moves.** (1) In-country Gemini 4 Hydrogen in Sydney on pay-as-you-go (P0, Build). Trade-off: capacity diverted from the global pool. (2) Restore or clarify the Gemini Enterprise Australia location (P1). Trade-off: none material beyond operations cost. (3) Ask Anthropic for an Australia regional endpoint for Claude on Vertex (P2, Partner). Trade-off: depends on Anthropic.
+- **Moves.** (1) In-country Gemini 4 Hydrogen in Sydney on pay-as-you-go (P1, Build; promote to P0 only if [INPUT: Australian deals lost on residency] shows losses). Trade-off: capacity diverted from the global pool. (2) Restore or clarify the Gemini Enterprise Australia location (P1). Trade-off: none material beyond operations cost. (3) Ask Anthropic for an Australia regional endpoint for Claude on Vertex (P1, Partner). Trade-off: depends on Anthropic.
 
 **New Zealand. Net: Materially behind (H).**
 - AWS's NZ Region (2025) is a source for the `au.` profile for Sonnet 4.6 and Haiku 4.5, routing across Sydney, Melbourne and NZ; the 5.5 models are global-only from NZ (FACT, H) [103][88]. AgentCore does not run in NZ [79].
@@ -442,7 +443,7 @@ Conclusions:
 | AWS Context (re:Invent 2026) | GA 2026-12 (us-east-1, us-west-2, eu-west-1) | None at GA | New [115] |
 | Amazon Ergo (re:Invent 2026) | GA 2026-12-01 | Global routing only; no APAC geo | New [6] |
 | Google Gemini 4 Neon, Hydrogen | GA 2026-11 | Global, us, eu only | Open [33] |
-| Google Ironwood TPU | GA (date disputed: 2025-11-06 or 2026-03-31) | us-central1 zones only | Open [77] |
+| Google Ironwood TPU | GA 2026-03-31 (Google TPU release notes) | us-central1 zones only | Open [77][120] |
 | Google Auckland Region | Announced 2022-08 | No date | More than 4 years [104] |
 | Google Malaysia Region | Announced; "upcoming" | No date | Open [97] |
 | Google Bangkok Region | 2026-01-21 | Gemini not served in-region | Open [100] |
@@ -461,16 +462,16 @@ Conclusions (ESTIMATE from the ledger, M):
 | GPT-6.1 Terra (Bedrock only) | $1 / $5 | 51 | $0.96 | Not verified |
 | Gemini 4 Hydrogen | $1.50 / $7.50 | 54 | $3.16 | No |
 | Gemini 3.8 Flash, from 2027-01-01 | $1.50 / $7.50 (from $0.75 / $3.75) | Not on index | Not available | JP (PT) |
-| Gemini 4 Carbon, from 2026-12-01 | $4 / $20 (from $2 / $10) | 60 | $7.76 | No |
+| Gemini 4 Carbon (list; launch promotion ended 2026-11-30) | $4 / $20 (effectively $2 / $10 under the promotion) | 60 | $7.76 | No |
 | Claude Opus 5.5 | $4 / $20 | 59 | $10.04 | Bedrock JP, AU |
 
 Sources: [7][23][1][6][2]. AA figures are INDEPENDENT, H for rank and M for exact values.
 
 Conclusions:
-1. **The perception problem is real (HYPOTHESIS, M).** In the week AWS launched a $1/$3 model, Google doubled two Gemini 4 prices and scheduled a doubling of Flash. From 2027-01-01, Gemini 3.8 Flash costs the same as Gemini 4 Hydrogen and 2.5x Ergo's output price. In price-sensitive markets (India, Indonesia, Vietnam, the Philippines) the headline matters in procurement.
-2. **The cost-per-outcome problem is smaller than the headline (INDEPENDENT, H).** Ergo is verbose (#34 of 36 open models on output tokens), so it costs $1.67 per AA task against $0.41 for Haiku 5.5 at a similar score. Ergo is not on the AA cost Pareto frontier, and neither is any Google model.
-3. **Ergo is not an option for residency-bound APAC buyers.** It runs only on global or US-geo routing [6]. Measured Bedrock throughput was about 147 tokens/s median against a 400 tokens/s claim [27], and third-party hosts undercut Bedrock's price (Chutes $0.85/$2.65) [116].
-4. **Google's best answer in price-sensitive APAC is not Gemini at list price.** It is Haiku 5.5 on Vertex with 50% batch (Bedrock has no Haiku 5.5 batch), open-weight MaaS where Vertex is cheaper, and a Flash price hold for committed customers (HYPOTHESIS, M) [3][2].
+1. **The perception problem is real (HYPOTHESIS, M).** In the week AWS launched a $1/$3 model, Google ended a launch promotion that had halved two Gemini 4 prices, and Flash's list price doubles on 2027-01-01. From 2027-01-01, Gemini 3.8 Flash costs the same as Gemini 4 Hydrogen and 2.5x Ergo's output price. In price-sensitive markets (India, Indonesia, Vietnam, the Philippines) the headline matters in procurement.
+2. **The cost-per-outcome problem is smaller than the headline (INDEPENDENT, M).** Ergo is verbose (#34 of 36 open models on output tokens), so it costs $1.67 per AA task against $0.41 for Haiku 5.5 at a similar score, though it finishes in about half the time. Ergo is not on the AA cost Pareto frontier, and neither is any Google model.
+3. **Ergo is not an option for residency-bound APAC buyers.** It runs only on global or US-geo routing [6]. AWS claims more than 400 tokens/s; Artificial Analysis measured about 164 at launch and about 300 on 2026-12-05, and OpenRouter's launch-week median was 147, rising to 188–209 (INDEPENDENT, M) [123][116][27]. Third-party hosts undercut Bedrock's price (Chutes $0.85/$2.65) [116].
+4. **Google's best answer in price-sensitive APAC is not Gemini at list price.** It is Haiku 5.5 on Vertex with 50% batch (Bedrock has no Haiku 5.5 batch), open-weight MaaS where Vertex is cheaper, and, if December data show demand falling at list, a Flash price lock for committed customers decided in D2 (HYPOTHESIS, M) [3][2].
 5. **Bedrock's APAC surcharges create openings.** Open-weight models cost about 20% more in Tokyo, Mumbai and Jakarta, and about 3% more in Sydney (FACT, M) [22]. Claude prices are identical across APAC on Bedrock; only availability differs (FACT, H) [2].
 
 ### 4.4 Capacity
@@ -509,16 +510,18 @@ Conclusions:
 9. Local-currency billing for AI services on both clouds in JPY, INR, KRW, AUD and IDR (research gap).
 10. AWS Activate credit tiers and whether credits on either cloud cover Claude (research gap).
 11. Lead times and pricing for KDDI's Gemini-on-GDC and for AWS AI Factories with Claude in JAPAC countries (research gap) [INPUT: GDC JAPAC pipeline].
+12. FSA supervision and FISC guideline coverage, and ISMAP status, for Gemini 4, Agent Platform and Bedrock's newest models (research gap).
+13. Japanese characters per token on each model, which sets the real cost of Japanese workloads [INPUT: measured characters per token for the customer's Japanese documents].
 
 ## Sources
 
-1. Pricing — Claude API Docs — Anthropic, accessed 2026-12-05. https://platform.claude.com/docs/en/about-claude/pricing
-2. AWS Price List API, offer AmazonBedrockFoundationModels — AWS, accessed 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json
-3. Partner model pricing (Model Garden) — Google Cloud, accessed 2026-12-05. https://cloud.google.com/model-garden/partner-models/pricing
+1. Pricing — Claude API Docs — Anthropic, 2026-12-05 (accessed). https://platform.claude.com/docs/en/about-claude/pricing
+2. AWS Price List API, AmazonBedrockFoundationModels — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json
+3. Partner models pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/model-garden/partner-models/pricing
 4. Document history for the Amazon Bedrock User Guide — AWS, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html
 5. OpenAI and Amazon partnership — OpenAI, 2026-02-27. https://openai.com/index/amazon-partnership/
-6. Amazon Ergo-1.0 model card — Amazon Bedrock User Guide, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
-7. Artificial Analysis — LLM Leaderboard (Intelligence Index v5.0.2) — Artificial Analysis, accessed 2026-12-05. https://artificialanalysis.ai/leaderboards/models
+6. Amazon Ergo-1.0 model card — AWS Bedrock User Guide, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+7. LLM Leaderboard — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/leaderboards/models
 8. AWS IAM agent and workload identity (preview) — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/
 9. AWS Greenlight lets organizations trust AI agents with their most complex work — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents
 10. Amazon Bedrock Gateway and smart routing are now available in gated preview — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/
@@ -531,101 +534,107 @@ Conclusions:
 17. Quick Docs (Preview) — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/
 18. Shared Kiro Crew — About Amazon, 2026-11-30. https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise
 19. AWS Quick and Kiro integration and a shared license — AWS What's New, 2026-11-30. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/
-20. AWS Global Infrastructure: Regions and Availability Zones — AWS, accessed 2026-12-05. https://aws.amazon.com/about-aws/global-infrastructure/regions_az/
+20. AWS Global Infrastructure: Regions and Availability Zones — AWS, 2026-12-05. https://aws.amazon.com/about-aws/global-infrastructure/regions_az/
 21. AWS What's New feed (Greenlight, Ops Agent, Ergo, Quick Docs, Connect) — AWS, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/recent/feed/
-22. Amazon Bedrock pricing — AWS, accessed 2026-12-05. https://aws.amazon.com/bedrock/pricing/
-23. Agent Platform pricing: Gemini and Google models — Google Cloud, accessed 2026-12-05. https://cloud.google.com/vertex-ai/generative-ai/pricing
+22. Amazon Bedrock pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/bedrock/pricing/
+23. Agent Platform pricing: Gemini and Google models — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/vertex-ai/generative-ai/pricing
 24. Stack Overflow 2026 survey: the AI coding agents devs use — Agentic Weekly, 2026-11-09. https://www.agenticweeklyhq.com/posts/stack-overflow-2026-survey-ai-coding-agents-what-developers-use
 25. JetBrains Developer Ecosystem 2026 coding-agent adoption — Gigazine, 2026-08-24. https://gigazine.net/gsc_news/en/20260824-ai-coding-agent-adoption-trends/
-26. 2026: The State of Enterprise AI (Menlo is an Anthropic investor) — Menlo Ventures, 2026-11-03. https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
-27. Amazon Ergo 1.0 Review: Benchmarks, Pricing and Our Tests vs Claude Opus 5.5 — AI/ML API blog, 2026-12-01. https://aimlapi.com/blog/amazon-ergo-review
+26. 2026: The State of Enterprise AI — Menlo Ventures (an Anthropic investor), 2026-11-03. https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
+27. Amazon Ergo 1.0 Review: Benchmarks, Pricing and Our Tests vs Claude Opus 5.5 — AI/ML API (reseller), 2026-12-01 (updated 2026-12-03). https://aimlapi.com/blog/amazon-ergo-review
 28. Claude Managed Agents for Amazon Bedrock now available in preview — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/
-29. Amazon EC2 Capacity Blocks for ML pricing — AWS, accessed 2026-12-05. https://aws.amazon.com/ec2/capacityblocks/pricing/
-30. Cloud TPU pricing — Google Cloud, accessed 2026-12-05. https://cloud.google.com/tpu/pricing
-31. Amazon Bedrock endpoints and quotas — AWS, accessed 2026-12-05. https://docs.aws.amazon.com/general/latest/gr/bedrock.html
-32. Google for Startups Cloud Program — AI — Google Cloud, accessed 2026-12-05. https://cloud.google.com/startup/ai
-33. Gemini 4 Neon — Google Cloud Docs, 2026-12-04. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon
-34. Standard PayGo — Google Cloud Docs, accessed 2026-12-05. https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota
-35. pypistats.org recent downloads API (strands-agents) — pypistats, accessed 2026-12-05. https://pypistats.org/api/packages/strands-agents/recent
+29. Amazon EC2 Capacity Blocks for ML pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/capacityblocks/pricing/
+30. Cloud TPU pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/tpu/pricing
+31. Amazon Bedrock endpoints and quotas — AWS, 2026-12-05 (accessed). https://docs.aws.amazon.com/general/latest/gr/bedrock.html
+32. Google for Startups Cloud Program — AI — Google Cloud, 2026-12-05. https://cloud.google.com/startup/ai
+33. Gemini 4 Neon — Google Cloud docs, 2026-12-04. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon
+34. Standard PayGo — Google Cloud, 2026-12-05. https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota
+35. pypistats: strands-agents — pypistats.org, 2026-12-05 (accessed). https://pypistats.org/api/packages/strands-agents/recent
 36. Alphabet (GOOGL) Q3 2026 Earnings Call Transcript — The Motley Fool, 2026-10-29. https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/
 37. 2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches — About Amazon, 2026-12-03. https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates
 38. Introducing Amazon Ergo — About Amazon, 2026-12-01. https://www.aboutamazon.com/amazon-ergo
-39. DailiTech migrates LINE MAN Wongnai's services for 10 million users to the AWS Thailand Region — AWS press release, 2026-12-04. https://press.aboutamazon.com/aws/2026/12/dailitech-migrates-line-man-wongnais-services-for-10-million-users-to-the-aws-thailand-region
-40. Security Command Center pricing (Model Armor) — Google Cloud, accessed 2026-12-05. https://cloud.google.com/security-command-center/pricing
-41. BigQuery release notes — Google Cloud Docs, accessed 2026-12-05. https://docs.cloud.google.com/bigquery/docs/release-notes
+39. DailiTech migrates LINE MAN Wongnai's services for 10 million users to the AWS Thailand Region — Amazon press release, 2026-12-04. https://press.aboutamazon.com/aws/2026/12/dailitech-migrates-line-man-wongnais-services-for-10-million-users-to-the-aws-thailand-region
+40. Security Command Center pricing (Model Armor section) — Google Cloud, 2026-12-05. https://cloud.google.com/security-command-center/pricing
+41. BigQuery release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/bigquery/docs/release-notes
 42. Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) — Hacker News, 2026-12-04. https://news.ycombinator.com/item?id=50760520
-43. Gemini Online Inference API on Gemini Enterprise Agent Platform SLA — Google Cloud, 2026-06-30. https://cloud.google.com/vertex-ai/generative-ai/sla
+43. Gemini Online Inference API SLA — Google Cloud, 2026-06-30. https://cloud.google.com/vertex-ai/generative-ai/sla
 44. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01 (updated 2026-12-02). https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
 45. AWS Forward Deployed Engineering Competency for Services Partners — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/
 46. AWS Security Hub extends unified security management to Google Cloud Platform — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-gcp/
-47. Gemini Enterprise release notes — Google Cloud Docs, accessed 2026-12-05. https://docs.cloud.google.com/gemini/enterprise/docs/release-notes
+47. Gemini Enterprise release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini/enterprise/docs/release-notes
 48. Welcome to Gemini at Work 2026: Introducing the Gemini agent — Google Cloud blog, 2026-10-08. https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026
 49. Amazon wants you to forget it killed its last office suite so you'll try its new office suite — The Register, 2026-11-30. https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451
-50. AWS's application graveyard — The Register, 2026-04-29. https://www.theregister.com/2026/04/29/aws_whats_next_application_graveyard_corey_quinn/
-51. Gemini Code Assist sunset — Google Cloud Docs, 2026-12-03. https://docs.cloud.google.com/gemini/docs/codeassist/sunset
-52. Models (Gemini API) — Google, accessed 2026-12-05. https://aistudio.google.com/docs/models
-53. MUFG works with AWS to drive transformation toward an AI-native financial group — AWS press release, 2026-12-01. https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption
+50. AWS's application graveyard (What's Next with AWS) — The Register, 2026-04-29. https://www.theregister.com/2026/04/29/aws_whats_next_application_graveyard_corey_quinn/
+51. Gemini Code Assist sunset — Google Cloud docs, 2026-12-03. https://docs.cloud.google.com/gemini/docs/codeassist/sunset
+52. Models (Gemini API) — Google, 2026-12-05 (accessed). https://aistudio.google.com/docs/models
+53. MUFG works with AWS to drive transformation toward an AI-native financial group — Amazon press release, 2026-12-01. https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption
 54. AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data — The Register, 2026-12-02. https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063
-55. Google Distributed Cloud — Google Cloud, accessed 2026-12-05. https://cloud.google.com/distributed-cloud
-56. Sovereign cloud — Google Cloud, accessed 2026-12-05. https://cloud.google.com/sovereign-cloud
-57. Data residency — Google Cloud Docs, accessed 2026-12-05. https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency
-58. Claude Opus 5.5 model card — Amazon Bedrock User Guide, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html
-59. Release notes for Amazon Bedrock AgentCore — AWS, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html
-60. Understanding listing fees for AWS Marketplace sellers — AWS Docs, accessed 2026-12-05. https://docs.aws.amazon.com/marketplace/latest/userguide/listing-fees.html
-61. A2A Protocol — A2A Project (Linux Foundation), accessed 2026-12-05. https://a2a-protocol.org/latest/
-62. Agent Payments Protocol — AP2, accessed 2026-12-05. https://ap2-protocol.org/
-63. Claude Sonnet 5.5 model card — Amazon Bedrock User Guide, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html
-64. Bedrock Marketplace model compatibility list — Amazon Bedrock User Guide, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-marketplace-model-reference.html
-65. Amazon Q Developer product page (IDE plugin end of support) — AWS, accessed 2026-12-05. https://aws.amazon.com/q/developer/
-66. Visual Studio Marketplace item page (Amazon Q for VS Code) — Microsoft, accessed 2026-12-05. https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode
-67. Google Antigravity — Pricing — Google, accessed 2026-12-05. https://antigravity.google/pricing
+55. Google Distributed Cloud — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/distributed-cloud
+56. Sovereign cloud — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/sovereign-cloud
+57. Data residency — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency
+58. Claude Opus 5.5 model card — AWS Bedrock User Guide, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html
+59. Release notes for Amazon Bedrock AgentCore — AWS, 2026-12-05. https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html
+60. Understanding listing fees for AWS Marketplace sellers — AWS Docs, 2026-12-05 (accessed). https://docs.aws.amazon.com/marketplace/latest/userguide/listing-fees.html
+61. A2A Protocol — Linux Foundation, 2026-12-05 (accessed). https://a2a-protocol.org/latest/
+62. Agent Payments Protocol — AP2, 2026-12-05 (accessed). https://ap2-protocol.org/
+63. Claude Sonnet 5.5 model card (Amazon Bedrock User Guide) — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html
+64. Bedrock Marketplace model compatibility list — Amazon Bedrock User Guide, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-marketplace-model-reference.html
+65. Amazon Q Developer — AWS, 2026-12-05 (accessed). https://aws.amazon.com/q/developer/
+66. Visual Studio Marketplace item pages (Amazon Q, Kiro for VS Code and others) — Microsoft, 2026-12-05 (accessed). https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode
+67. Google Antigravity — Pricing — Google, 2026-12-05 (accessed). https://antigravity.google/pricing
 68. AWS Service Availability Updates (June 2026) — AWS What's New, 2026-06-30. https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/
-69. Pydantic AI Model Registry — LMArena text results — Pydantic, 2026-12-04. https://pydantic.dev/models/benchmarks/lmarena/
-70. EC2 on-demand pricing JSON (publication 2026-12-03) — AWS, accessed 2026-12-05. https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json
-71. AI法 (Act on the Promotion of Research and Development and Utilization of AI-Related Technologies) — Cabinet Office Japan, accessed 2026-12-05. https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html
+69. LMArena text results — Pydantic AI Model Registry, 2026-12-04. https://pydantic.dev/models/benchmarks/lmarena/
+70. EC2 on-demand pricing JSON (publication 2026-12-03) — AWS, 2026-12-03. https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20(N.%20Virginia)/Linux/index.json
+71. AI法 (Act on the Promotion of Research and Development and Utilization of AI-Related Technologies) — Cabinet Office Japan, 2026-12-05 (accessed). https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html
 72. さくらのクラウド ガバメントクラウド正式採択 — Impress Internet Watch, 2026-03. https://internet.watch.impress.co.jp/docs/news/2097089.html
 73. 政府クラウド、AWSが8割超を独占 — ITmedia Business, 2026-06-17. https://www.itmedia.co.jp/business/articles/2606/17/news021.html
-74. Government cloud provider counts (column) — issoh, accessed 2026-12-05. https://www.issoh.co.jp/md/column/16643
+74. Government cloud provider counts (column) — issoh, 2026-12-05 (accessed). https://www.issoh.co.jp/md/column/16643
 75. Government AI "GENAI" starts trial use of Domestic Foundation Models on a Domestic Cloud Platform — Digital Agency, 2026-07-10. https://www.digital.go.jp/en/news/7eef939d-1c58-4229-b210-7b5adc9af590
-76. Amazon EC2 instance types by Region — AWS Docs, accessed 2026-12-05. https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-regions.html
-77. TPU regions and zones — Google Cloud Docs, 2026-12-02. https://docs.cloud.google.com/tpu/docs/regions-zones
-78. GPU regions and zones — Google Cloud Docs, accessed 2026-12-05. https://docs.cloud.google.com/compute/docs/gpus/gpu-regions-zones
-79. Amazon Bedrock AgentCore supported Regions — AWS Docs, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html
+76. Amazon EC2 instance types by Region — AWS docs, 2026-12-05 (accessed). https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-regions.html
+77. TPU regions and zones — Google Cloud docs, 2026-12-02. https://docs.cloud.google.com/tpu/docs/regions-zones
+78. GPU regions and zones — Google Cloud Docs, 2026-12-05 (accessed). https://docs.cloud.google.com/compute/docs/gpus/gpu-regions-zones
+79. Amazon Bedrock AgentCore supported Regions — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html
 80. Google Invests in Sakana AI to Boost Gemini's Presence in Japan — Bloomberg, 2026-01-23. https://www.bloomberg.com/news/articles/2026-01-23/google-invests-in-sakana-ai-to-boost-gemini-s-presence-in-japan
 81. KDDI news release (Gemini on Google Distributed Cloud trial) — KDDI, 2026. https://newsroom.kddi.com/english/news/detail/kddi_nr-1103_4634.html
 82. KDDI news release (Osaka Sakai data center) — KDDI, 2026-01. https://newsroom.kddi.com/english/news/detail/kddi_nr-916_4323.html
 83. Google Cloud Press Corner index (NTT DATA Gemini for Healthcare) — Google Cloud, 2026-11-10. https://www.googlecloudpresscorner.com/
 84. Second-generation AWS Outposts racks now supported in the AWS Asia Pacific (Osaka) Region — AWS What's New, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-outposts-racks-osaka/
-85. Gemini Enterprise data residency and ML regional processing — Google Cloud Docs, accessed 2026-12-05. https://docs.cloud.google.com/gemini/enterprise/docs/locations
-86. Amazon India investment ($13B AWS, $48B 2026–2030) — About Amazon, accessed 2026-12-05. https://www.aboutamazon.com/md/news/company-news/amazon-india-investment
+85. Gemini Enterprise locations — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini/enterprise/docs/locations
+86. Amazon India investment ($13B AWS, $48B 2026–2030) — About Amazon, 2026-12-05 (accessed). https://www.aboutamazon.com/md/news/company-news/amazon-india-investment
 87. Amazon to invest $35B in India by 2030 (mentions Google's $15B India AI hub) — SiliconANGLE, 2025-12-10. https://siliconangle.com/2025/12/10/amazon-invest-35b-india-2030-focus-ai-logistics/
-88. Claude Haiku 4.5 model card — Amazon Bedrock User Guide, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-4-5.html
+88. Claude Haiku 4.5 model card — Amazon Bedrock User Guide, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-haiku-4-5.html
 89. Tech Mahindra and Google Cloud Expand Strategic Partnership to Scale Agentic AI Across Global Enterprises — Google Cloud Press Corner, 2026-12-03. https://www.googlecloudpresscorner.com/2026-12-03-Tech-Mahindra-and-Google-Cloud-Expand-Strategic-Partnership-to-Scale-Agentic-AI-Across-Global-Enterprises
-90. AWS Price List API, offer AWSDataTransfer — AWS, accessed 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/region_index.json
+90. AWS Price List API, offer AWSDataTransfer — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/region_index.json
 91. Amazon EC2 M9g instances now available in additional regions — AWS What's New, 2026-11-25. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9g-instances-additional-regions/
 92. Amazon EC2 M9gd instances are now available in Asia Pacific (Seoul) — AWS What's New, 2026-11-25. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m9gd-asiapacific-seoul/
 93. SK, AWS break ground for AI data center in Ulsan — Korea Times, 2025-08-29. https://www.koreatimes.co.kr/business/tech-science/20250829/sk-aws-break-ground-for-ai-data-center-in-ulsan
-94. Inference profiles with limited model selection — Amazon Bedrock User Guide, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles-limited-model-selection.html
-95. IBM and AWS Launch APAC Center of Excellence to help enterprises scale AI and modernize core systems — AWS press release, 2026-12-03. https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems
-96. Regional availability by models — Amazon Bedrock User Guide, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html
+94. Inference profiles with limited model selection — AWS, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles-limited-model-selection.html
+95. IBM and AWS Launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems — Amazon press release, 2026-12-03. https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems
+96. Regional availability by models — Amazon Bedrock User Guide, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html
 97. Google Announces Digital Infrastructure Expansion, Local Jobs, Water Replenishment and Clean Energy Initiatives with US$15 Billion Malaysia Investment — Google Cloud Press Corner, 2026-11-04. https://www.googlecloudpresscorner.com/2026-11-04-Google-Announces-Digital-Infrastructure-Expansion-Local-Jobs-Water-Replenishment-and-Clean-Energy-Initiatives-with-US-15-Billion-Malaysia-Investment
 98. Google Elmina data centre is now live — SoyaCincau, 2026-11-04. https://soyacincau.com/2026/11/04/google-elmina-data-centre-live-puncak-alam-serendah-port-dickson/amp/
 99. CLICX builds Thailand's first virtual bank end-to-end on AWS — AWS press release, 2026-12-04. https://press.aboutamazon.com/aws/2026/12/clicx-builds-thailands-first-virtual-bank-end-to-end-on-aws-to-extend-financial-inclusion-to-gig-economy-and-informal-workers-through-secure-and-accessible-services
 100. Google Cloud Launches New Cloud Region in Thailand — Google Cloud Press Corner, 2026-01-21. https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy
 101. New AWS Local Zone in Hanoi, Vietnam — AWS What's New, 2026-06-19. https://aws.amazon.com/about-aws/whats-new/2026/06/aws-local-zones-hanoi-vietnam/
-102. AWS Local Zones locations — AWS, accessed 2026-12-05. https://aws.amazon.com/about-aws/global-infrastructure/localzones/locations/
-103. Claude Sonnet 4.6 model card — Amazon Bedrock User Guide, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4-6.html
+102. AWS Local Zones locations — AWS, 2026-12-05 (accessed). https://aws.amazon.com/about-aws/global-infrastructure/localzones/locations/
+103. Claude Sonnet 4.6 model card — Amazon Bedrock User Guide, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-4-6.html
 104. Bringing our first cloud region to Aotearoa New Zealand — Google NZ blog, 2022-08-09. https://blog.google/intl/en-nz/company-news/2022_08_bringing-our-first-cloud-region-to-nz/
 105. Google Cloud locations — Google Cloud, 2026-03-27. https://cloud.google.com/about/locations
-106. Amazon Web Services in China — Amazon Web Services (China), accessed 2026-12-05. https://www.amazonaws.cn/en/about-aws/china/
-107. Supported countries and regions — Anthropic, accessed 2026-12-05. https://www.anthropic.com/supported-countries
-108. AWS Regions table — AWS Docs, accessed 2026-12-05. https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
-109. Available regions for Gemini API and Google AI Studio — Google, accessed 2026-12-05. https://aistudio.google.com/docs/available-regions
-110. Models at a glance — Amazon Bedrock User Guide, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html
+106. Amazon Web Services in China — Amazon Web Services (China), 2026-12-05 (accessed). https://www.amazonaws.cn/en/about-aws/china/
+107. Supported countries and regions — Anthropic, 2026-12-05 (accessed). https://www.anthropic.com/supported-countries
+108. AWS Regions — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+109. Available regions for Gemini API and Google AI Studio — Google, 2026-12-05 (accessed). https://aistudio.google.com/docs/available-regions
+110. Models at a glance — Amazon Bedrock User Guide, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html
 111. Amazon Bedrock AgentCore is now generally available — AWS What's New, 2025-10-13. https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available
 112. Amazon Aurora DSQL is now generally available — AWS What's New, 2025-05-27. https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-aurora-dsql-generally-available/
 113. Announcing up to 45% price reduction for Amazon EC2 NVIDIA GPU-accelerated instances — AWS What's New, 2025-06-05. https://aws.amazon.com/about-aws/whats-new/2025/06/pricing-usage-model-ec2-instances-nvidia-gpus/
 114. Amazon Bedrock Custom Model Import now generally available — AWS What's New, 2024-10-21. https://aws.amazon.com/about-aws/whats-new/2024/10/amazon-bedrock-custom-model-import
-115. AWS re:Invent 2026: Key announcements from Matt Garman's keynote — tbreak, 2026-12-01. https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/
-116. OpenRouter — Amazon Ergo 1.0 providers — OpenRouter, accessed 2026-12-05. https://openrouter.ai/amazon/ergo-1.0
+115. AWS re:Invent 2026: Key announcements from Matt Garman's keynote — tbreak, 2026-12-01 (updated 2026-12-03). https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/
+116. Amazon Ergo 1.0 providers — OpenRouter, 2026-12-05 (accessed). https://openrouter.ai/amazon/ergo-1.0
 117. Amazon Q3 Earnings Call Full Transcript (AI-assisted translation) — iTiger, 2026-10-29. https://www.itiger.com/news/1163291845
+118. Microsoft, NVIDIA and Anthropic announce strategic partnerships — Microsoft, 2025-11-18. https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/
+119. Amazon Bedrock Service Level Agreement — AWS, 2023-10-04 (fetched 2026-12-05). https://aws.amazon.com/bedrock/sla/
+120. Cloud TPU release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/tpu/docs/release-notes
+121. Model lifecycle (Legacy) - Amazon Bedrock — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+122. Model versions and lifecycle — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+123. Amazon Ergo model page — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/models/amazon-ergo

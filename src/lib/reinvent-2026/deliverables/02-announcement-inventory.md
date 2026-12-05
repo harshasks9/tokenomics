@@ -229,14 +229,14 @@ The headline is a GA-heavy program, but the GA share is not even across areas.
 
 | Topic | What the files say | Resolution in this document |
 |---|---|---|
-| Claude Managed Agents price | AWS What's New: no additional charge beyond Claude tokens and AWS resources. Anthropic pricing page: $0.08 per session-hour plus tokens, and AWS bills CMA usage on Bedrock | Unresolved. Both shown with labels. Budget for a possible session-hour charge until AWS publishes a rate |
+| Claude Managed Agents price | Pricing brief: $0.08 per session-hour, billed by AWS. AWS What's New: no additional charge beyond Claude tokens and AWS resources [11]. Anthropic's pricing page applies $0.08 to its own platform and says its rates do not apply on Bedrock [12] | No extra charge on Bedrock during the preview. The pricing brief misread Anthropic's page. The GA price is unknown |
 | AI Factories with Claude | AI inventory: Announced (undated); the What's New link in AWS's briefing returned 404. Infrastructure inventory: GA, from a What's New entry found through the API whose wording is "now deliver", with no price, SLA or Region list. JAPAC: dated 12-01 | Announced (undated), dated 12-02. No price, SLA, country list or production customer found |
 | OpenAI models in AI Factories | AWS says OpenAI models can run on premises. iTWire calls it an intention | Announced (undated); readiness N / N / N |
 | OpenAI model status on Bedrock | Doc history (12-01) lists Daybreak Blue GPT-6 Sol and GPT-6 Luna for eligible customers. The Price List shows ungated list prices for GPT-6 Sol and Luna. The ledger shows GPT-6.2 Astra and Sol GA on 11-17 | GPT-6.2 GA (X-01). The Daybreak security variants are gated (Private preview). Base GPT-6 Sol and Luna are likely GA (HYPOTHESIS, M) |
 | Marketplace for agents | AI inventory: not verified (blog unreadable). Infrastructure inventory: GA from What's New posts dated 11-19 | GA for agent mode, Data as a Service and Express Checkout. Budget-bounded autonomous buying is not verified |
 | IBM APAC Center of Excellence | Infrastructure inventory: GA. JAPAC: Announced (undated) | Counted as launched (GA); it is a five-year collaboration |
 | Gemini on Google Distributed Cloud | Google portfolio: GDC air-gapped with Gemini GA. JAPAC: Preview | Both hold. GDC air-gapped is GA. The KDDI-hosted Japan offering is in trial |
-| Ergo throughput | Conventions: about 147 tokens/s. Independent brief: OpenRouter median 147 at launch, rising to 188–209; Artificial Analysis 164 at launch and 300 on 12-05. AWS claims 400+ | All figures shown with dates and sources |
+| Ergo throughput | Independent brief: OpenRouter median 147 at launch, rising to 188–209; Artificial Analysis 164 at launch and 300 on 12-05. AWS claims 400+ | Both series shown with dates and sources, as the conventions now require |
 | Kiro Crew status | Inventory says GA; AWS's wording is "starting today", with no label | Counted as GA and flagged |
 | AWS AI revenue | No AI run-rate was given at re:Invent. AWS's last figure is more than $25B, from Q2 2026 earnings | No re:Invent figure. The Q2 figure is cited as AWS-CLAIM [2][3] |
 
@@ -307,8 +307,8 @@ Items are ordered by competitive significance. Related records are grouped when 
 - **Economic buyer.** The CIO and the platform team that owns the Bedrock contract. For GPT-6 Cyber, the CISO.
 - **Google opportunity at risk.** Multi-model platform deals in which Agent Platform offers Gemini, Claude and open models.
   - Agent Platform carries no OpenAI proprietary models (FACT) [9].
-  - Menlo Ventures, an Anthropic investor, puts Anthropic at 55% and OpenAI at 31% of enterprise LLM API spend, and Google at 9% (INDEPENDENT, M) [10].
-  - AWS can now sell both of the two largest. Google can sell one of them.
+  - Menlo Ventures, an Anthropic investor, puts Anthropic at 55% and OpenAI at 31% of enterprise LLM API spend, and Google at 9% (INDEPENDENT, M) [10]. The fieldwork ran 8–26 September 2026, before any Gemini 4 release.
+  - AWS can now sell both of the two largest, as Microsoft Foundry already does. Google can sell one of them.
 - **Changes the platform decision?** Yes, where a buyer requires OpenAI models in its primary cloud. It removes the main reason an AWS-first enterprise added Azure for AI.
 - **Type of advantage.** Product (catalog breadth) and distribution (one contract, one bill).
 - **More AI consumption on AWS?** Yes. OpenAI token spend can now draw down AWS commitments. AWS says OpenAI models grew faster on Bedrock than any other provider's within six months (AWS-CLAIM) [6].
@@ -327,10 +327,10 @@ Items are ordered by competitive significance. Related records are grouped when 
 **Readiness: P / P / N.**
 
 - Technical: public preview.
-- Commercial: the price is in conflict.
-  - AWS says there is no additional charge beyond Claude token prices and the AWS resources used (AWS-CLAIM) [11].
-  - Anthropic's pricing page lists Claude Managed Agents at $0.08 per session-hour plus tokens. It also says AWS bills CMA usage on Bedrock (FACT, for Anthropic's page) [12].
-  - The conflict is unresolved. Treat "no extra charge" as AWS's statement for the preview.
+- Commercial: no extra charge during the preview.
+  - AWS says there is no additional charge beyond Claude token prices and the AWS resources used (FACT) [11].
+  - The $0.08 per session-hour on Anthropic's pricing page is Anthropic's own-platform price. The page says those rates do not apply on Bedrock (FACT) [12].
+  - The GA price is unknown.
 - Production: none named.
 
 **The eight questions.**
@@ -344,7 +344,7 @@ Items are ordered by competitive significance. Related records are grouped when 
 - **Changes the platform decision?** In part. For Claude-first enterprises, AWS now offers the model and Anthropic's own runtime under one contract. Google offers the model with Google's runtime. The difference matters to teams that want Anthropic's harness behavior.
 - **Type of advantage.** Product, through partnership. It also helps AWS's perception as Anthropic's home cloud.
 - **More AI consumption on AWS?** Yes. It moves the agent runtime, tool execution and storage into AWS accounts, not only tokens.
-- **Google response urgent? Yes.** Claude has the largest share of enterprise LLM API spend in Menlo's survey (INDEPENDENT, M; Menlo is an Anthropic investor) [10]. If Anthropic's harness is managed only on AWS, Google keeps the Claude tokens but loses the runtime layer above them. [INPUT: Anthropic's plans, if any, for Claude Managed Agents on Agent Platform.]
+- **Google response urgent? Yes.** Claude has the largest share of enterprise LLM API spend in Menlo's survey (INDEPENDENT, M; Menlo is an Anthropic investor; fielded in September 2026) [10]. If Anthropic's harness is managed only on AWS, Google keeps the Claude tokens but loses the runtime layer above them. [INPUT: Anthropic's plans, if any, for Claude Managed Agents on Agent Platform.]
 - **What would change this view.**
   - Claude Managed Agents offered on Agent Platform.
   - A published AWS price at GA.
@@ -396,15 +396,15 @@ Items are ordered by competitive significance. Related records are grouped when 
 **Evidence.**
 
 - **Quality.**
-  - Artificial Analysis scores Ergo 38, rank 18 overall. That is #2 of 36 open-weight models, behind Kimi K3.1 Pro at 47. Gemini 4 Neon scores 62 (INDEPENDENT) [24][25].
+  - Artificial Analysis scores Ergo 38, rank 18 overall. That is #2 of 36 open-weight models, behind Kimi K3.1 Pro at 47. Gemini 4 Neon scores 62 (INDEPENDENT; H for rank, M for exact values) [24][25].
   - On AWS's own coding benchmark Ergo scores 65.4, against 85.3 for Claude Opus 5.5 (AWS-CLAIM) [26].
 - **Speed.**
   - AWS claims more than 400 tokens/s (AWS-CLAIM) [26].
   - OpenRouter measured a median of 147 tokens/s at launch, rising to 188–209 tokens/s over three days (INDEPENDENT, M) [27][28].
-  - Artificial Analysis measured 164 tokens/s at launch and 300 on 12-05 (INDEPENDENT) [29].
+  - Artificial Analysis measured 164 tokens/s at launch and 300 on 12-05 (INDEPENDENT, M) [29].
 - **Reliability.** Structured-output error rates were 35–51% (INDEPENDENT, M) [27].
 - **AWS's cost claim.** The "3.5x faster at one-tenth the cost of Opus 5.5" claim rests on one task (INDEPENDENT) [27].
-- **Verbosity.** Ergo is very verbose: #34 of 36 for output tokens used (INDEPENDENT) [29].
+- **Verbosity.** Ergo is very verbose: #34 of 36 for output tokens used (INDEPENDENT, M) [29].
 
 **The eight questions.**
 
@@ -413,7 +413,7 @@ Items are ordered by competitive significance. Related records are grouped when 
 - **Google opportunity at risk.** Price-sensitive agent workloads.
   - Google's low-price answer there is Gemini 4 Hydrogen, GA at $1.50 / $7.50 (FACT) [30][31].
   - For open-weight deals, Google offers Gemma 4, which is far smaller (FACT) [31].
-  - Per token, Ergo is cheaper than Hydrogen. Per task it may not be, because of its verbosity. The research did not capture Hydrogen's cost per task for a like-for-like comparison.
+  - Per task, Ergo costs $1.67 at a score of 38; Hydrogen costs $3.16 at 54 (INDEPENDENT, M) [24]. The scores differ too much for a like-for-like comparison. Neither model is on Artificial Analysis's cost frontier: Claude Haiku 5.5 scores 37 at $0.41 per task [24].
 - **Changes the platform decision?** No, not on its own. It is a cost tier inside Bedrock, not a reason to choose AWS.
 - **Type of advantage.** Perception first: The Register's verdict was "Amazon is back in the LLM race" (INDEPENDENT) [32]. Price second.
 - **More AI consumption on AWS?** Modestly. It adds a first-party margin layer on Trainium. Because the weights are open, Ergo also runs elsewhere, including on Google Cloud.
@@ -443,7 +443,7 @@ AWS deserves credit here. Ergo is the strongest open-weight model of US origin o
 
 - **AWS's cost claim.** Trainium3 UltraServers deliver more than 2x the tokens per dollar of GB300 on InferenceX (AWS-CLAIM) [33].
 - **SemiAnalysis.** Trainium3 with vLLM beats GB300 on cost per token at total cost of ownership across most of the curve, with a weaker time to first token. AWS engineering supported the study (INDEPENDENT, M) [36].
-- **No MLPerf.** AWS has never submitted Trainium to MLPerf (FACT) [37].
+- **No MLPerf, on either side.** Neither vendor has MLPerf results for its current chip. AWS has never submitted Trainium; Google's last TPU submissions were Trillium in 2025, and Ironwood and TPU 8 have none (FACT, H) [37]. Both vendors took part in the SemiAnalysis studies of their chips.
 - **Trainium4 targets.**
   - AWS now targets 10x MXFP4, 5x MXFP8 and 9x BF16 compute versus Trainium3, and 5x the memory bandwidth (AWS-CLAIM) [38].
   - No absolute specifications were published (INDEPENDENT) [38].
@@ -456,7 +456,7 @@ AWS deserves credit here. Ergo is the strongest open-weight model of US origin o
 - **Economic buyer.** AI labs and AI-native companies with large inference bills. Bedrock is also a large internal buyer.
 - **Google opportunity at risk.** TPU's position as the proven non-NVIDIA accelerator at scale, and TPU capacity deals with labs and AI-native companies.
   - Ironwood is GA at $12.00 per chip-hour on demand and $5.40 on a three-year commitment in us-central1 (FACT) [41].
-  - Ironwood's GA date is disputed. Google announced GA on 2025-11-06 [42]; an independent tracker gives 2026-03-31 [43].
+  - Ironwood reached GA on 2026-03-31, according to Google's Cloud TPU release notes [43]. Google's 2025-11-06 post said it would be "generally available in the coming weeks" [42].
   - TPU 8t and 8i were announced on 2026-04-22 for GA later in 2026. GA was not verified by 12-05 (FACT) [44].
 - **Changes the platform decision?** For labs and AI-native companies, yes, because they choose on silicon economics. For most enterprises, no, because they use Trainium indirectly through Bedrock.
 - **Type of advantage.** Product (cost) and perception: a credible second non-NVIDIA stack.
@@ -467,7 +467,7 @@ AWS deserves credit here. Ergo is the strongest open-weight model of US origin o
   - One response is for Google to publish comparable cost-per-token data. The trade-off is exposure to selective counter-benchmarks.
 - **What would change this view.**
   - An independent benchmark run without vendor support.
-  - MLPerf submissions.
+  - MLPerf submissions from either vendor.
   - Trainium4 tape-out and absolute specifications.
   - TPU 8 GA with a price.
 
@@ -914,7 +914,7 @@ Every de-duplicated record, grouped by area.
 
 | ID | Announcement | Date / venue | Status | Novelty | Readiness T / C / P | Price | Google equivalent (status) | Relevance | Src |
 |---|---|---|---|---|---|---|---|---|---|
-| AI-014 | Claude Managed Agents for Bedrock (Anthropic's harness, run by AWS), 14 Regions | 12-01, What's New | Public preview | Net-new | P / P / N | Conflict: AWS says no charge beyond tokens and resources; Anthropic lists $0.08 per session-hour | Claude on Agent Platform (GA) plus Agent Runtime (GA); no managed Claude harness verified | High: Anthropic's own runtime inside the AWS boundary | [11][12] |
+| AI-014 | Claude Managed Agents for Bedrock (Anthropic's harness, run by AWS), 14 Regions | 12-01, What's New | Public preview | Net-new | P / P / N | No extra charge in preview; Anthropic's $0.08 per session-hour applies only on its own platform | Claude on Agent Platform (GA) plus Agent Runtime (GA); no managed Claude harness verified | High: Anthropic's own runtime inside the AWS boundary | [11][12] |
 | X-02 (cross-check) | Bedrock Managed Agents for OpenAI (cross-check only) | 12-01, OpenAI blog | Public preview | Incremental | P / ? / N | Not captured | None | Medium: OpenAI's agent runtime also lands on AWS first | [7] |
 | AI-020 + INF-058 | IAM agent and workload identity (SPIFFE, short-lived credentials) | 12-01, CEO keynote | Public preview | Net-new | P / P / N | Not published (EKS integration no extra charge) | Agent Identity API (launched 06-18; stage not captured) | High: agent identity inside the IAM estate buyers already run | [55] |
 | AI-021 + INF-059 | Agent credentials: IAM Credential Broker, STS GetScopedCredentials, Sign-In EMA, Credential Daemon | 11-17 to 12-01, pre:Invent | Public preview | Net-new | P / P / N | Not published | Not verified | Medium: Broker issues tokens for Azure and GCP too | [56] |
@@ -973,7 +973,7 @@ Every de-duplicated record, grouped by area.
 |---|---|---|---|---|---|---|---|---|---|
 | AI-003 + INF-001 | Trainium3SR SRAM decode chip with Trainium3; Ergo Turbo at about 2,200 tok/s (claimed) | 12-01, CEO keynote | Private preview | Net-new | G / N / N | Not published | No shipped equivalent; TPU 8i announced, GA unverified | High: opens a tokens-per-second contest | [34][45] |
 | INF-002 | Trainium4 targets raised to 10x MXFP4 vs Trainium3; UltraServers in H2 2027 | 12-01, CEO keynote; 12-03, Tech Innovations | Announced (dated) | Incremental | N / N / N | Not published | TPU 8t and 8i (announced 04-22 for 2026 GA; unverified) | High: anchors the 5 GW and 2 GW lab commitments | [34][38] |
-| INF-003 | Trainium3 positioning: majority of Bedrock usage; over 2x tokens per dollar vs GB300 | 12-01, CEO keynote | GA | Incremental | Y / P / V | Trn3 UltraServer block $4.47 per chip-hour | Ironwood (GA, date disputed): $12 on demand, $5.40 3-yr | High: cost claim partly backed by AWS-assisted SemiAnalysis study | [33][35][36] |
+| INF-003 | Trainium3 positioning: majority of Bedrock usage; over 2x tokens per dollar vs GB300 | 12-01, CEO keynote | GA | Incremental | Y / P / V | Trn3 UltraServer block $4.47 per chip-hour | Ironwood (GA 2026-03-31): $12 on demand, $5.40 3-yr | High: cost claim partly backed by AWS-assisted SemiAnalysis study | [33][35][36] |
 | INF-006 | Nitro v7 (1.6 Tbps per card) with EFAv5 | 12-01, CEO keynote | GA | Net-new | Y / – / N | n/a (embedded in instances) | Virgo network (announced Next '26; not re-verified) | Medium: scale-out fabric for P7 and Trainium | [34] |
 | INF-021 | Lab capacity restated: OpenAI 2 GW Trainium from 2027; Claude on over 1M Trainium2 | 12-01, CEO keynote | Announced (dated) | Rebrand/repackage | – / – / – | n/a | Anthropic: up to 1M TPUs, plus about 3.5 GW via Broadcom from 2027 | Medium: no new volume announced | [34] |
 
@@ -1149,7 +1149,7 @@ Every de-duplicated record, grouped by area.
 - **No new compute-volume deal** with a lab.
 - **No Bedrock in the European Sovereign Cloud.** This year's sovereign additions are CloudFront, Outposts, Prometheus and Transcribe [180].
 - **No SageMaker headline and no Amazon Q news.**
-- **No MLPerf submission** for Trainium (FACT) [37].
+- **No MLPerf submission** for Trainium. Google has none for Ironwood or TPU 8 either (FACT) [37].
 - **Missing silicon details.** No absolute Trainium4 specifications, no Trainium3SR specification or price, and no P7 on-demand price.
 - **No EU or in-country Bedrock route for Ergo** (FACT) [22].
 - **A2A support** beyond the AgentCore Runtime is still "coming soon" (FACT) [196].
@@ -1159,7 +1159,7 @@ Every de-duplicated record, grouped by area.
 ## Open questions
 
 1. **Claude Managed Agents pricing.**
-   - Will AWS charge a session-hour fee at GA, as Anthropic's page implies?
+   - What will AWS charge at GA? The preview has no extra charge, and Anthropic's $0.08 per session-hour applies only on its own platform.
    - Does the Bedrock version keep parity with Anthropic's own platform, for example built-in web search?
 2. **AI Factories.**
    - Is Claude on premises orderable now?
@@ -1199,100 +1199,100 @@ Every de-duplicated record, grouped by area.
 2. Amazon (AMZN) Q2 2026 Earnings Call Transcript — The Motley Fool, 2026-07-30. https://www.fool.com/earnings/call-transcripts/2026/08/07/amazon-amzn-q2-2026-earnings-call-transcript/
 3. Andy Jassy on AWS revenue growth, Q2 2026 — About Amazon, 2026-07-30. https://www.aboutamazon.com/md/news/company-news/amazon-ceo-andy-jassy-aws-revenue-growth-q2-2026-earnings
 4. OpenAI GPT-6.2 Astra and GPT-6.2 Sol are now generally available on Amazon Bedrock — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/
-5. Document history for the Amazon Bedrock User Guide — AWS documentation, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html
+5. Document history for the Amazon Bedrock User Guide — AWS, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html
 6. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01 (updated 2026-12-02). https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
 7. OpenAI and AWS expand partnership at re:Invent — OpenAI, 2026-12-01. https://openai.com/index/openai-aws-reinvent-2026/
-8. Price List API, offer AmazonBedrockFoundationModels — AWS, accessed 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json
-9. Partner models pricing (Model Garden) — Google Cloud, accessed 2026-12-05. https://cloud.google.com/model-garden/partner-models/pricing
-10. 2026: The State of Enterprise AI — Menlo Ventures, 2026-11-03. https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
+8. AWS Price List API, AmazonBedrockFoundationModels — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json
+9. Partner models pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/model-garden/partner-models/pricing
+10. 2026: The State of Enterprise AI — Menlo Ventures (an Anthropic investor), 2026-11-03. https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
 11. Claude Managed Agents for Amazon Bedrock now available in preview — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/
-12. Pricing — Anthropic (Claude API Docs), accessed 2026-12-05. https://platform.claude.com/docs/en/about-claude/pricing
-13. Gemini Enterprise Agent Platform release notes — Google Cloud documentation, accessed 2026-12-05. https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
-14. AWS and Anthropic extend partnership: Claude on-premises via AI Factories — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
+12. Pricing — Claude API Docs — Anthropic, 2026-12-05 (accessed). https://platform.claude.com/docs/en/about-claude/pricing
+13. Gemini Enterprise Agent Platform release notes — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
+14. AWS and Anthropic extend partnership (Claude on-premises via AI Factories, Managed Agents) — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
 15. 2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches — About Amazon, 2026-12-03. https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates
-16. AWS AI Factories now bring Anthropic and OpenAI models to customers' own data centers — AWS What's New, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
-17. AWS re:Invent 2026 day 3: Claude goes on-premises, Aurora learns to branch — iTWire, 2026-12-03. https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data
+16. AWS AI Factories now bring Anthropic and OpenAI models on-premises — AWS What's New, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
+17. AWS re:Invent 2026 day 3: Claude goes on-premises, Aurora learns to branch, and Swami Sivasubramanian says agents are built on data — iTWire, 2026-12-03. https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data
 18. AWS re:Invent 2026 wrap: AI agents get a home, a budget, a rulebook and a security guard — iTWire, 2026-12-04. https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard
-19. Google Distributed Cloud — Google Cloud, accessed 2026-12-05. https://cloud.google.com/distributed-cloud
+19. Google Distributed Cloud — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/distributed-cloud
 20. Claude available on-premises, not just cloud — DigitalToday, 2026-12-02. https://www.digitaltoday.co.kr/en/view/133441/claude-available-on-premises-not-just-cloud-aws-anthropic-alliance
 21. AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data — The Register, 2026-12-02. https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063
-22. Amazon Ergo-1.0 model card — AWS documentation (Bedrock User Guide), 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
-23. Amazon-FMR/Ergo model card — Hugging Face, 2026-12-01. https://huggingface.co/Amazon-FMR/Ergo
-24. LLM Leaderboard (Intelligence Index v5.0.2, cost and time per task) — Artificial Analysis, accessed 2026-12-05. https://artificialanalysis.ai/leaderboards/models
+22. Amazon Ergo-1.0 model card — AWS Bedrock User Guide, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+23. Amazon-FMR/Ergo — Hugging Face, 2026-12-01. https://huggingface.co/Amazon-FMR/Ergo
+24. LLM Leaderboard — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/leaderboards/models
 25. Amazon Ergo Becomes Top US Open Model On Artificial Analysis Intelligence Index — OfficeChai, 2026-12-02. https://officechai.com/ai/amazon-ergo-becomes-top-us-open-model-on-artificial-analysis-intelligence-index/
 26. Introducing Amazon Ergo — About Amazon, 2026-12-01. https://www.aboutamazon.com/amazon-ergo
-27. Amazon Ergo 1.0 Review: Benchmarks, Pricing and Our Tests vs Claude Opus 5.5 — AI/ML API blog (reseller), 2026-12-01, updated 2026-12-03. https://aimlapi.com/blog/amazon-ergo-review
+27. Amazon Ergo 1.0 Review: Benchmarks, Pricing and Our Tests vs Claude Opus 5.5 — AI/ML API (reseller), 2026-12-01 (updated 2026-12-03). https://aimlapi.com/blog/amazon-ergo-review
 28. Amazon Ergo: A fast, cost-effective open-weights model (discussion thread) — Hacker News, 2026-12-01. https://news.ycombinator.com/item?id=50718402
-29. Amazon Ergo model page — Artificial Analysis, accessed 2026-12-05. https://artificialanalysis.ai/models/amazon-ergo
-30. Agent Platform pricing (Google models) — Google Cloud, accessed 2026-12-05. https://cloud.google.com/vertex-ai/generative-ai/pricing
-31. Google models (Agent Platform) — Google Cloud documentation, 2026-12-04. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models
+29. Amazon Ergo model page — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/models/amazon-ergo
+30. Agent Platform pricing: Gemini and Google models — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/vertex-ai/generative-ai/pricing
+31. Google models (Agent Platform) — Google Cloud docs, 2026-12-04. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models
 32. Amazon is back in the LLM race with open-weights Ergo — The Register, 2026-12-02. https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855
-33. AWS Trainium product page — AWS, accessed 2026-12-05. https://aws.amazon.com/ai/machine-learning/trainium/
+33. AWS Trainium product page — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ai/machine-learning/trainium/
 34. Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip
-35. Amazon EC2 Capacity Blocks for ML pricing — AWS, accessed 2026-12-05. https://aws.amazon.com/ec2/capacityblocks/pricing/
+35. Amazon EC2 Capacity Blocks for ML pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/capacityblocks/pricing/
 36. AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive — SemiAnalysis, 2026-11-27. https://newsletter.semianalysis.com/p/trainium3-inferencex
-37. MLCommons result repositories on GitHub (training and inference results) — MLCommons, accessed 2026-12-05. https://github.com/mlcommons/training_results_v5.0
-38. AWS Trainium4 re:Invent update: what the figures mean — Neoteo, accessed 2026-12-05. https://www.neoteo.com/en/awss-trainium4-figures-vary-by-precision-format
+37. MLCommons result repositories on GitHub (training and inference results) — MLCommons, 2026-12-05 (accessed). https://github.com/mlcommons/training_results_v5.0
+38. AWS Trainium4 re:Invent update: what the figures mean — Neoteo, 2026-12-05 (accessed). https://www.neoteo.com/en/awss-trainium4-figures-vary-by-precision-format
 39. The Everything Store Now Sells Annapurna Silicon — SemiAnalysis, 2026-12-04. https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna
-40. Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman and Sam Altman — The Singju Post, 2026-12-01. https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/
-41. Cloud TPU pricing — Google Cloud, accessed 2026-12-05. https://cloud.google.com/tpu/pricing
+40. Transcript: AWS re:Invent 2026 CEO Keynote ft. Matt Garman & Sam Altman — The Singju Post, 2026-12-01. https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/
+41. Cloud TPU pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/tpu/pricing
 42. Announcing Ironwood TPUs General Availability and new Axion VMs — Google Cloud blog, 2025-11-06. https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads
-43. Google TPU pricing vs Nvidia GPUs, and TPU 8tx and 8i Max — Vitna, read 2026-11-22. https://vitna.ai/posts/google-tpu-pricing
+43. Cloud TPU release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/tpu/docs/release-notes
 44. Our eighth generation TPUs: two chips for the agentic era — Google, 2026-04-22. https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/
 45. Analysis: Amazon Trainium3SR Brings Fast Decode In-House, Months After Cerebras Deal — i10x, 2026-12-02. https://i10x.ai/news/analysis-amazon-trainium3sr-sram-decode-chip-cerebras
 46. Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/
-47. Amazon EC2 P7 instances — AWS, accessed 2026-12-05. https://aws.amazon.com/ec2/instance-types/p7/
-48. Google Cloud and NVIDIA Announce General Availability of NVIDIA Vera Rubin Infrastructure — NVIDIA blog, 2026-10-21. https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure/
-49. GPU machine types — Google Cloud documentation, 2026-12-04. https://docs.cloud.google.com/compute/docs/gpus
+47. Amazon EC2 P7 instances — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/instance-types/p7/
+48. Google Cloud and NVIDIA Announce General Availability of NVIDIA Vera Rubin Infrastructure — NVIDIA, 2026-10-21. https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure/
+49. GPU machine types — Google Cloud docs, 2026-12-04. https://docs.cloud.google.com/compute/docs/gpus
 50. AI cost governance in AWS Billing and Cost Management — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/
 51. Amazon Bedrock Gateway and smart routing are now available in gated preview — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/
 52. New cost controls and smart routing in Amazon Bedrock — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs
 53. Welcome to Gemini at Work 2026: Introducing the Gemini agent — Google Cloud blog, 2026-10-08. https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026
-54. Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) — Hacker News, about 2026-12-04. https://news.ycombinator.com/item?id=50760520
+54. Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) — Hacker News, 2026-12-04. https://news.ycombinator.com/item?id=50760520
 55. AWS IAM agent and workload identity (preview) — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/
 56. AWS announces the public preview of AWS IAM Credential Broker — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/
 57. AWS Greenlight lets organizations trust AI agents with their most complex work — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents
-58. AWS re:Invent takeaways: Provable security could unlock enterprise agents — SiliconANGLE, 2026-12-04. https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/
+58. AWS re:Invent takeaways: provable security could unlock agents — SiliconANGLE, 2026-12-04. https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/
 59. AWS presents a new way to rein in rogue agents — The Register, 2026-12-01. https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531
 60. AWS Security Hub extends unified security management to Google Cloud Platform — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-gcp/
 61. AWS Systems Manager Automation now automates operational tasks in Azure and Google Cloud — AWS What's New, 2026-11-23. https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-multicloud-automation/
 62. AWS Continuum for agents (gated preview) — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/
 63. 7 highlights and announcements from Google Cloud Next '26 — Google, 2026-04-24. https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-26-recap/
 64. AWS Continuum now provides end-to-end security for AI agents and software at machine speed — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents
-65. AWS re:Invent 2026: Key announcements from Matt Garman's keynote — tbreak, 2026-12-01, updated 2026-12-03. https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/
+65. AWS re:Invent 2026: Key announcements from Matt Garman's keynote — tbreak, 2026-12-01 (updated 2026-12-03). https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/
 66. AWS Context is now generally available — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/
 67. AWS Context now generally available with free graph creation — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation
-68. BigQuery release notes — Google Cloud documentation, accessed 2026-12-05. https://docs.cloud.google.com/bigquery/docs/release-notes
+68. BigQuery release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/bigquery/docs/release-notes
 69. Amazon Athena powered by DuckDB, now available in preview — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb
 70. Amazon Redshift Serverless now lets you run SQL within seconds with no setup — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/
 71. Quick Docs (Preview) — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/
 72. AWS Quick's new AI-native productivity tools transform how work gets done — About Amazon, 2026-11-30. https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work
 73. AWS Quick and Kiro integration and a shared license — AWS What's New, 2026-11-30. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/
-74. Google Workspace pricing (prices not machine-readable) — Google Workspace, accessed 2026-12-05. https://workspace.google.com/pricing
-75. Gemini Enterprise editions — Google Cloud documentation, 2026-12-03. https://docs.cloud.google.com/gemini/enterprise/docs/editions
+74. Google Workspace pricing (prices not machine-readable) — Google Workspace, 2026-12-05 (accessed). https://workspace.google.com/pricing
+75. Gemini Enterprise editions — Google Cloud, 2026-12-03. https://docs.cloud.google.com/gemini/enterprise/docs/editions
 76. Amazon wants you to forget it killed its last office suite so you'll try its new office suite — The Register, 2026-11-30. https://www.theregister.com/saas/2026/11/30/amazon-wants-you-to-forget-it-killed-its-last-office-suite-so-youll-try-its-new-office-suite/5313451
 77. Shared Kiro Crew: one AI agent workspace for your whole team — Kiro blog (AWS), 2026-11-30. https://kiro.dev/blog/crew-for-teams/
 78. Shared Kiro Crew — About Amazon, 2026-11-30. https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise
-79. Visual Studio Marketplace item pages (Amazon Q, Kiro for VS Code and others) — Visual Studio Marketplace, accessed 2026-12-05. https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode
-80. Google Antigravity pricing — Google, accessed 2026-12-05. https://antigravity.google/pricing
-81. Gemini Code Assist sunset — Google Cloud documentation, 2026-12-03. https://docs.cloud.google.com/gemini/docs/codeassist/sunset
-82. AI tooling for software engineers in 2026 — The Pragmatic Engineer, 2026 (survey Jan-Feb 2026). https://newsletter.pragmaticengineer.com/p/ai-tooling-2026
+79. Visual Studio Marketplace item pages (Amazon Q, Kiro for VS Code and others) — Microsoft, 2026-12-05 (accessed). https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.amazon-q-vscode
+80. Google Antigravity — Pricing — Google, 2026-12-05 (accessed). https://antigravity.google/pricing
+81. Gemini Code Assist sunset — Google Cloud docs, 2026-12-03. https://docs.cloud.google.com/gemini/docs/codeassist/sunset
+82. AI tooling for software engineers in 2026 — The Pragmatic Engineer, 2026. https://newsletter.pragmaticengineer.com/p/ai-tooling-2026
 83. JetBrains Developer Ecosystem 2026 coding-agent adoption — Gigazine, 2026-08-24. https://gigazine.net/gsc_news/en/20260824-ai-coding-agent-adoption-trends/
-84. pypistats.org recent downloads API (strands-agents and other packages) — pypistats.org, accessed 2026-12-05. https://pypistats.org/api/packages/strands-agents/recent
+84. pypistats: strands-agents — pypistats.org, 2026-12-05 (accessed). https://pypistats.org/api/packages/strands-agents/recent
 85. Amazon Bedrock AgentCore payments supports agentic e-commerce — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/
-86. Release notes for Amazon Bedrock AgentCore — AWS documentation, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html
-87. Agent Payments Protocol — AP2 project, accessed 2026-12-05. https://ap2-protocol.org/
+86. Release notes for Amazon Bedrock AgentCore — AWS, 2026-12-05. https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html
+87. Agent Payments Protocol — AP2, 2026-12-05 (accessed). https://ap2-protocol.org/
 88. AWS Marketplace agent mode now helps you assess, buy, and deploy solutions — AWS What's New, 2026-11-19. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace/aws-marketplace-agent-mode-expansion
 89. AWS Marketplace helps humans and agents buy, deploy, and transact (body not retrievable) — AWS Marketplace blog, 2026-11-30. https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/
 90. AWS Forward Deployed Engineering Competency for Services Partners — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/
-91. Understanding listing fees for AWS Marketplace sellers — AWS documentation, accessed 2026-12-05. https://docs.aws.amazon.com/marketplace/latest/userguide/listing-fees.html
+91. Understanding listing fees for AWS Marketplace sellers — AWS Docs, 2026-12-05 (accessed). https://docs.aws.amazon.com/marketplace/latest/userguide/listing-fees.html
 92. Cognition launches Devin in AWS Transform to help enterprises modernize more software at scale — Amazon press release, 2026-12-02. https://press.aboutamazon.com/aws/2026/12/cognition-launches-devin-in-aws-transform-to-help-enterprises-modernize-more-software-at-scale
-93. Gemini Enterprise release notes — Google Cloud documentation, accessed 2026-12-05. https://docs.cloud.google.com/gemini/enterprise/docs/release-notes
+93. Gemini Enterprise release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini/enterprise/docs/release-notes
 94. Amazon Connect Customer chat with your data (manager assist) GA — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/
 95. Amazon Connect Customer attributes evaluation scores to self-service AI agents — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-attributes-evaluation-scores-self-service-ai-agents/
 96. Amazon Connect Customer new agentic AI capabilities — About Amazon, 2026-11-30. https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities
-97. Amazon Connect pricing — AWS, accessed 2026-12-05. https://aws.amazon.com/connect/pricing/
-98. MUFG works with AWS ... AI-native financial group — Amazon press release, 2026-12-01. https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption
+97. Amazon Connect pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/connect/pricing/
+98. MUFG works with AWS to drive transformation toward an AI-native financial group — Amazon press release, 2026-12-01. https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption
 99. Amazon Ergo is now available in Kiro — Kiro (AWS), 2026-12-01. https://kiro.dev/blog/ergo/
 100. New ways to build with Claude on AWS — Anthropic, 2026-12-02. https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws
 101. Amazon EKS supports IAM for agents (preview) — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/
@@ -1300,7 +1300,7 @@ Every de-duplicated record, grouped by area.
 103. Strands Box — Strands Agents (AWS), 2026-11-05. https://strandsagents.com/box/
 104. Simplified external tool integration for AgentCore harness (public preview) — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/
 105. Amazon Bedrock AgentCore adds cost visibility — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/
-106. Kiro changelog — Kiro (AWS), 2026-12-04. https://kiro.dev/changelog/
+106. Kiro changelog — Kiro, 2026-12-04. https://kiro.dev/changelog/
 107. Introducing Kiro for VS Code — Kiro (AWS), 2026-11-20. https://kiro.dev/blog/kiro-for-vs-code/
 108. Kiro blog index — Kiro (AWS), 2026-12-05. https://kiro.dev/blog/
 109. Benchmarking coding agents on the work developers bring to Kiro (KiroBench) — Kiro (AWS), 2026-11-25. https://kiro.dev/blog/kirobench/
@@ -1335,7 +1335,7 @@ Every de-duplicated record, grouped by area.
 138. AWS Network Firewall introduces automated Internet firewall (Preview) — AWS What's New, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-automated-internet/
 139. Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision — AWS What's New, 2026-11-30. https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes
 140. Amazon EBS now supports multi-Availability Zone volumes — AWS What's New, 2026-11-30. https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes
-141. Amazon S3 Vectors now supports hybrid search combining vector and full text — AWS What's New, 2026-11-16. https://aws.amazon.com/about-aws/whats-new/2026/11/s3-vectors-hybrid-search/
+141. Amazon S3 Vectors now supports hybrid search — AWS What's New, 2026-11-16. https://aws.amazon.com/about-aws/whats-new/2026/11/s3-vectors-hybrid-search/
 142. Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/
 143. Amazon S3 increases the read request rate for general purpose buckets by up to 2x — AWS What's New, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-increases-read-request-rate/
 144. Amazon S3 Files now supports mounting from agents outside your VPC — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/
@@ -1358,7 +1358,7 @@ Every de-duplicated record, grouped by area.
 161. AWS Glue 6.1 delivers up to 40% lower costs — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/
 162. Amazon EMR 8.2 is now available — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-8.2/
 163. AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/
-164. Price List API, offer SecAgent — AWS, accessed 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/SecAgent/current/region_index.json
+164. Price List API, offer SecAgent — AWS, 2026-12-05 (accessed). https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/SecAgent/current/region_index.json
 165. Introducing AWS Continuum for threats (Gated Preview) — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/
 166. AWS is making a higher standard of security possible — AWS blog, 2026-12-01. https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
 167. AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere — AWS What's New, 2026-11-25. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/
@@ -1366,7 +1366,7 @@ Every de-duplicated record, grouped by area.
 169. AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints — AWS What's New, 2026-11-23. https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/
 170. AWS Security Hub now detects when vulnerable software is running on Amazon EC2 instances — AWS What's New, 2026-11-16. https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-detects-vulnerable-software/
 171. AWS Ops Agent (formerly AWS DevOps Agent) supports constellations — AWS What's New, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/
-172. Price List API, offer DevOpsAgent — AWS, accessed 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/DevOpsAgent/current/region_index.json
+172. Price List API, offer DevOpsAgent — AWS, 2026-12-05 (accessed). https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/DevOpsAgent/current/region_index.json
 173. AWS Ops Agent code change risk analysis is now generally available — AWS What's New, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/
 174. AWS Ops Agent for FinOps (preview), formerly AWS FinOps Agent — AWS What's New, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/
 175. Amazon CloudWatch Omni: agent experiments, agent cost and SLOs — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/
@@ -1376,18 +1376,18 @@ Every de-duplicated record, grouped by area.
 179. Reintroducing AWS Amplify for web apps that go live in under a minute — AWS What's New, 2026-11-30. https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/
 180. Amazon CloudFront is now available in the AWS European Sovereign Cloud — AWS What's New, 2026-11-23. https://aws.amazon.com/about-aws/whats-new/2026/11/cloudfront-european-sovereign-cloud
 181. Announcing the general availability of a new AWS Local Zone in Bogota, Colombia — AWS What's New, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-local-zone-bogota-colombia/
-182. AWS Regions — AWS documentation, accessed 2026-12-05. https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
-183. DailiTech migrates LINE MAN Wongnai to AWS Thailand Region — Amazon press release, 2026-12-04. https://press.aboutamazon.com/aws/2026/12/dailitech-migrates-line-man-wongnais-services-for-10-million-users-to-the-aws-thailand-region
+182. AWS Regions — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-regions.html
+183. DailiTech migrates LINE MAN Wongnai's services for 10 million users to the AWS Thailand Region — Amazon press release, 2026-12-04. https://press.aboutamazon.com/aws/2026/12/dailitech-migrates-line-man-wongnais-services-for-10-million-users-to-the-aws-thailand-region
 184. IBM and AWS Launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems — Amazon press release, 2026-12-03. https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems
 185. Amazon launches Discovery Labs to find new materials faster — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research
-186. AWS re:Invent 2026 Tech Innovations Keynote — Cloudelligent, accessed 2026-12-05. https://cloudelligent.com/blog/ai-agent-infrastructure-reinvent-2026-keynote
+186. AWS re:Invent 2026 Tech Innovations Keynote — Cloudelligent, 2026-12-05 (accessed). https://cloudelligent.com/blog/ai-agent-infrastructure-reinvent-2026-keynote
 187. Amazon Braket adds PAUSED device status — AWS What's New, 2026-11-18. https://aws.amazon.com/about-aws/whats-new/2026/11/braket-new-device-state/
-188. AWS frontier agents (product page) — AWS, accessed 2026-12-05. https://aws.amazon.com/ai/frontier-agents
-189. Amazon Bedrock Agents Classic maintenance mode — AWS documentation, accessed 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html
-190. Amazon Q Developer IDE plugins end of support — AWS documentation, accessed 2026-12-05. https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html
-191. Amazon Q Business availability change (migration to Amazon Quick) — AWS documentation, accessed 2026-12-05. https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html
-192. Amazon partnership — OpenAI, 2026-02. https://openai.com/index/amazon-partnership/
+188. AWS frontier agents (product page) — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ai/frontier-agents
+189. Amazon Bedrock Agents Classic maintenance mode — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html
+190. Amazon Q Developer IDE plugins end of support — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html
+191. Amazon Q Business availability change (migration to Amazon Quick) — AWS documentation, 2026-12-05. https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html
+192. OpenAI and Amazon partnership — OpenAI, 2026-02-27. https://openai.com/index/amazon-partnership/
 193. Anthropic and Amazon expand collaboration for up to 5 GW of new compute — Anthropic, 2026-04-20. https://www.anthropic.com/news/anthropic-amazon-compute
 194. Nova 2.5 Sonic model card — AWS documentation (Bedrock User Guide), 2026-10-05. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.html
-195. Amazon Bedrock Model Catalog 2026 (notes Nova 2 Pro preview-only) — hidekazu-konishi.com, accessed 2026-12-05. https://hidekazu-konishi.com/entry/amazon_bedrock_model_catalog_2026.html
-196. Amazon Bedrock AgentCore FAQs (A2A 'broader support coming soon') — AWS, accessed 2026-12-05. https://aws.amazon.com/bedrock/agentcore/faqs/
+195. Amazon Bedrock Model Catalog 2026 (notes Nova 2 Pro preview-only) — hidekazu-konishi.com, 2026-12-05 (accessed). https://hidekazu-konishi.com/entry/amazon_bedrock_model_catalog_2026.html
+196. Amazon Bedrock AgentCore FAQs (A2A 'broader support coming soon') — AWS, 2026-12-05 (accessed). https://aws.amazon.com/bedrock/agentcore/faqs/

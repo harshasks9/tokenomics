@@ -249,7 +249,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - AWS activates Project Rainier: one of the world's largest AI compute clusters — About Amazon, 2025-10-29. https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster
 - AWS and Anthropic extend partnership (Claude on-premises via AI Factories, Managed Agents) — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
 - AWS and OpenAI announce multi-year strategic partnership — About Amazon, 2025-11-03. https://www.aboutamazon.com/news/aws/aws-open-ai-workloads-compute-infrastructure
-- AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
+- AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01 (updated 2026-12-02). https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
 - AWS Context now generally available with free graph creation — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation
 - AWS Continuum now provides end-to-end security for AI agents and software at machine speed — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents
 - AWS goes all in on DuckDB to power analytics for the agentic era — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries
@@ -282,7 +282,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - AWS Trainium2 Instances Now Generally Available — Amazon press release, 2024-12-03. https://press.aboutamazon.com/2024/12/aws-trainium2-instances-now-generally-available
 - AWS Unveils Next Generation AWS-Designed Chips (Graviton4, Trainium2) — Amazon press release, 2023-11-28. https://press.aboutamazon.com/2023/11/aws-unveils-next-generation-aws-designed-chips
 - Cognition launches Devin in AWS Transform to help enterprises modernize more software at scale — Amazon press release, 2026-12-02. https://press.aboutamazon.com/aws/2026/12/cognition-launches-devin-in-aws-transform-to-help-enterprises-modernize-more-software-at-scale
-- DailiTech migrates LINE MAN Wongnai to AWS Thailand Region — Amazon press release, 2026-12-04. https://press.aboutamazon.com/aws/2026/12/dailitech-migrates-line-man-wongnais-services-for-10-million-users-to-the-aws-thailand-region
+- DailiTech migrates LINE MAN Wongnai's services for 10 million users to the AWS Thailand Region — Amazon press release, 2026-12-04. https://press.aboutamazon.com/aws/2026/12/dailitech-migrates-line-man-wongnais-services-for-10-million-users-to-the-aws-thailand-region
 - IBM and AWS Launch APAC Center of Excellence to Help Enterprises Scale AI and Modernize Core Systems — Amazon press release, 2026-12-03. https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-apac-center-of-excellence-to-help-enterprises-scale-ai-and-modernize-core-systems
 - Introducing Amazon Nova, a new generation of foundation models — Amazon press release, 2024-12-03. https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models
 - MUFG works with AWS to drive transformation toward an AI-native financial group — Amazon press release, 2026-12-01. https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption
@@ -412,7 +412,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - AWS Price List API, offer Kiro — AWS Price List API, 2026-12-05 (accessed). https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/Kiro/current/region_index.json
 - AWS Price List API, offer NovaAct — AWS Price List API, 2026-12-05 (accessed). https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/NovaAct/current/region_index.json
 - AWS Price List API, offer transcribe — AWS Price List API, 2026-12-05 (accessed). https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/region_index.json
-- AgentCore payments supports agentic e-commerce — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/
+- Amazon Bedrock AgentCore payments supports agentic e-commerce — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/
 - AI cost governance in AWS Billing and Cost Management — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/
 - Amazon Athena powered by DuckDB, now available in preview — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb
 - Amazon Aurora DSQL is now generally available — AWS What's New, 2025-05-27. https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-aurora-dsql-generally-available/
@@ -550,7 +550,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - Boost generative AI application development with Agents for Amazon Bedrock — AWS What's New, 2023-11-28. https://aws.amazon.com/about-aws/whats-new/2023/11/boost-generative-ai-development-agents-bedrock
 - Claude Managed Agents for Amazon Bedrock now available in preview — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/
 - Custom Model Import for Amazon Bedrock (preview) — AWS What's New, 2024-04. https://aws.amazon.com/about-aws/whats-new/2024/04/custom-model-import-amazon-bedrock
-- EC2 P7-VeraRubin and P7-Rubin GA — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/
+- Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/
 - Enable generative AI applications to complete tasks in just a few clicks (Agents for Amazon Bedrock preview) — AWS What's New, 2023-07. https://aws.amazon.com/about-aws/whats-new/2023/07/enable-generative-ai-applications-complete-tasks
 - Introducing AI agents and tools in AWS Marketplace — AWS What's New, 2025-07-16. https://aws.amazon.com/about-aws/whats-new/2025/07/ai-agents-tools-aws-marketplace
 - Introducing Amazon EC2 Inf1 Instances, high performance and the lowest cost machine learning inference in the cloud — AWS What's New, 2019-12-03. https://aws.amazon.com/about-aws/whats-new/2019/12/introducing-amazon-ec2-inf1-instances-high-performance-and-the-lowest-cost-machine-learning-inference-in-the-cloud
@@ -568,7 +568,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - OpenAI GPT-5.6 Sol, Terra, and Luna now generally available on Amazon Bedrock — AWS What's New, 2026-07-09. https://aws.amazon.com/about-aws/whats-new/2026/07/openai-gpt-sol-terra/
 - OpenAI GPT-6.2 Astra and GPT-6.2 Sol are now generally available on Amazon Bedrock — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/
 - Quick Docs (Preview) — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/
-- Redshift Serverless express configuration — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/
+- Amazon Redshift Serverless now lets you run SQL within seconds with no setup — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/
 - Reintroducing AWS Amplify for web apps that go live in under a minute — AWS What's New, 2026-11-30. https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/
 - Second-generation AWS Outposts racks now supported in the AWS Asia Pacific (Osaka) Region — AWS What's New, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-outposts-racks-osaka/
 - Second-generation AWS Outposts racks now supported in the AWS European Sovereign Cloud (Germany) Region — AWS What's New, 2026-11-19. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-outposts-thf-european-sovereign/
@@ -680,8 +680,8 @@ Google, Google Cloud, Google DeepMind and Alphabet pages, documentation and pric
 - TPU regions and zones — Google Cloud docs, 2026-12-02. https://docs.cloud.google.com/tpu/docs/regions-zones
 - TPU7x (Ironwood) — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/tpu/docs/tpu7x
 - Meet TPU 8i Max and TPU 8tx… — Google Cloud on X, 2026-11-09. https://x.com/googlecloud/status/2119792125197836330
-- Google announces US$15B Malaysia investment — Google Cloud Press Corner, 2026-11-04. https://www.googlecloudpresscorner.com/2026-11-04-Google-Announces-Digital-Infrastructure-Expansion-Local-Jobs-Water-Replenishment-and-Clean-Energy-Initiatives-with-US-15-Billion-Malaysia-Investment
-- Google Cloud launches new cloud region in Thailand — Google Cloud Press Corner, 2026-01-21. https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy
+- Google Announces Digital Infrastructure Expansion, Local Jobs, Water Replenishment and Clean Energy Initiatives with US$15 Billion Malaysia Investment — Google Cloud Press Corner, 2026-11-04. https://www.googlecloudpresscorner.com/2026-11-04-Google-Announces-Digital-Infrastructure-Expansion-Local-Jobs-Water-Replenishment-and-Clean-Energy-Initiatives-with-US-15-Billion-Malaysia-Investment
+- Google Cloud Launches New Cloud Region in Thailand — Google Cloud Press Corner, 2026-01-21. https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy
 - Tech Mahindra and Google Cloud Expand Strategic Partnership to Scale Agentic AI Across Global Enterprises — Google Cloud Press Corner, 2026-12-03. https://www.googlecloudpresscorner.com/2026-12-03-Tech-Mahindra-and-Google-Cloud-Expand-Strategic-Partnership-to-Scale-Agentic-AI-Across-Global-Enterprises
 - Gemini 3 Pro model card PDF — Google DeepMind, (date not recorded). https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf
 - Gemini 4 Argon model card — Google DeepMind, 2026-10-13. https://deepmind.google/models/model-cards/gemini-4-argon/
@@ -820,7 +820,7 @@ News outlets, trade press, analyst and research firms (including Synergy, Menlo 
 - Google Workspace: Duet AI becomes Gemini — 9to5Google, 2024-02-21. https://9to5google.com/2024/02/21/google-workspace-gemini/
 - @IT: KDDI Sakai DC uses Google sovereign cloud — @IT (ITmedia), 2026-04-06. https://atmarkit.itmedia.co.jp/ait/articles/2604/06/news107.html
 - JetBrains survey: AI coding agents at work (68% daily) — @IT (ITmedia), 2026-09-21. https://atmarkit.itmedia.co.jp/ait/articles/2609/21/news019.html
-- Amazon Ergo 1.0 Review: Benchmarks, Pricing and Our Tests vs Claude Opus 5.5 — AI/ML API (reseller), 2026-12-01. https://aimlapi.com/blog/amazon-ergo-review
+- Amazon Ergo 1.0 Review: Benchmarks, Pricing and Our Tests vs Claude Opus 5.5 — AI/ML API (reseller), 2026-12-01 (updated 2026-12-03). https://aimlapi.com/blog/amazon-ergo-review
 - How 100 Enterprise CIOs Are Building and Buying Gen AI in 2025 — Andreessen Horowitz, 2025-06-10. https://a16z.com/ai-enterprise-2025/
 - Samsung Android XR smart glass pre-order — Android Authority, 2026. https://androidauthority.com/samsung-android-xr-smart-glass-pre-order-3734248
 - Google-backed agentic A2A protocol gets a new home — Axios, 2026-08-17. https://axios.com/2026/08/17/a2a-agentic-ai-foundation-open-ai-standards
@@ -871,7 +871,7 @@ News outlets, trade press, analyst and research firms (including Synergy, Menlo 
 - 政府クラウド、AWSが8割超を独占 — ITmedia Business, 2026-06-17. https://www.itmedia.co.jp/business/articles/2606/17/news021.html
 - AWS re:Invent 2026: All the news, updates, and announcements (live blog) — ITPro, 2026-12-02. https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote
 - AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks (ITPro, Ross Kelly) — ITPro, Ross Kelly, 2026-12-01. https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks
-- AWS re:Invent 2026 day 3: Claude goes on-premises, Aurora learns to branch — iTWire, 2026-12-03. https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data
+- AWS re:Invent 2026 day 3: Claude goes on-premises, Aurora learns to branch, and Swami Sivasubramanian says agents are built on data — iTWire, 2026-12-03. https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data
 - AWS re:Invent 2026 wrap: AI agents get a home, a budget, a rulebook and a security guard — iTWire, 2026-12-04. https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard
 - SK Group AI data center (launch 2027) — Korea Herald, 2025. https://www.koreaherald.com/article/10514856
 - SK, AWS break ground for AI data center in Ulsan — Korea Times, 2025-08-29. https://www.koreatimes.co.kr/business/tech-science/20250829/sk-aws-break-ground-for-ai-data-center-in-ulsan
@@ -906,7 +906,7 @@ News outlets, trade press, analyst and research firms (including Synergy, Menlo 
 - Cloud Market Growth Rate Surges to Well Over 50% per Year; Q3 Revenues Reach $168 Billion — Synergy Research Group, 2026-10-29. https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion
 - Q2 Cloud Market Passes $143 Billion — Synergy Research Group, 2026-07-30. https://www.srgresearch.com/articles/q2-cloud-market-passes-143-billion-highest-growth-rate-in-eight-years
 - AWS re:Invent 2024: Innovating and Integrating to Meet AI's Moment ('tens of thousands' of Bedrock customers) — TBR, 2024-12. https://tbri.com/special-reports/aws-reinvent-2024-innovating-and-integrating-to-meet-ais-moment/
-- AWS re:Invent 2026: Key announcements from Matt Garman's keynote — tbreak, 2026-12-03. https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/
+- AWS re:Invent 2026: Key announcements from Matt Garman's keynote — tbreak, 2026-12-01 (updated 2026-12-03). https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/
 - Tech Times - Amazon Unveils Trainium3SR — Tech Times, 2026-12-02. https://www.techtimes.com/articles/331998/20261202/amazon-unveils-trainium3sr-inference-chip-512-gb-sram-per-system-falls-short-ergo-model-weights.htm
 - Google TPU Lease: Meta Nears Deal for 75% of Blackstone-Backed Crux AI Capacity — Tech Times (citing Bloomberg), 2026-12-03. https://www.techtimes.com/articles/332116/20261203/google-tpu-lease-meta-nears-deal-75-blackstone-backed-crux-ai-capacity-not-yet-online.htm
 - Amazon previews 3 AI agents, including Kiro that can code on its own for days — TechCrunch, 2025-12-02. https://techcrunch.com/2025/12/02/amazon-previews-3-ai-agents-including-kiro-that-can-code-on-its-own-for-days/
