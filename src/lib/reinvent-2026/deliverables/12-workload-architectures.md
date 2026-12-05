@@ -20,8 +20,9 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 - **Draws:**
   - Coding agents on the same model (W2).
   - Contact center (W4). Google's pricing there is unverified.
-  - Pre-training on Trainium3 vs Ironwood at equal MFU (W7A).
-- **Independent evidence cuts against Google's same-model edge.** Artificial Analysis (AA) measured Google's Claude endpoint at 1.2x to 2.7x Bedrock's cost per task at identical list prices. AA attributes this mainly to cache treatment (INDEPENDENT, M) [67][68]. Applied as a sensitivity, it makes AWS 14% cheaper on W2 cloud cost and widens AWS's lead in W8.
+- **Too close to call on public evidence:** pre-training on Trainium3 vs Ironwood (W7A). AWS is 2.6% lower at equal 35% FP8 MFU, and no independent training MFU exists for either current chip.
+- **Every ratio is list against list.** For AWS-primary buyers, Bedrock spend draws down signed commitments (AWS-CLAIM). An AWS-only discount on cloud spend of 28% erases Google's W1 lead, 44% its W5 lead and 51% its W6 US lead; 0.6% erases W2's (summary table).
+- **Independent evidence on Google's same-model edge is unresolved.** Artificial Analysis (AA) measured Google's Claude endpoint at 1.17x Bedrock's cost per task at Opus 5.5 Max ($11.79 against $10.04) and 1.62x at Sonnet 5.5 Max ($14.47 against $8.91), in one five-day window. List and cache prices are identical, so the cause is unexplained (INDEPENDENT, M) [67][68]. In the same runs Bedrock had a 3.2% error rate at Opus Max against 0% on Google. The upper bound, if Google's endpoint got no cache hits, cuts W1 to 1.11x and W5 to 1.40x and widens W8 to 1.60x. AA's measured Opus ratio would make AWS 14% cheaper on W2 cloud cost.
 - **Bedrock Reserved is a capacity product, not a discount,** on our reading of its unit (ESTIMATE, M). It does not create a cost win for AWS.
 
 ## Method
@@ -30,8 +31,9 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 - **Prices.** Only verified list prices, cited by price ID from the research files.
   - Anything unverified is an assumption with a range; see the last section.
   - Regions are us-east-1, us-central1 or global endpoints unless residency applies. A month is 730 hours.
-  - No credits, commitments or private pricing are included unless stated.
-- **Excluded on both sides:** app hosting, databases, CDN, logging, KMS, telephony and payment-provider fees. They are comparable and mostly not captured.
+  - No credits, commitments or private pricing are included unless stated. Every ratio is list against list.
+  - For AWS-primary buyers, Bedrock spend draws down signed commitments, and AWS Marketplace purchases count toward them (AWS-CLAIM). Commitment and private-pricing terms were not captured on either cloud. The summary table gives the AWS-only discount on cloud spend that erases each Google lead. [INPUT: whether Bedrock third-party model spend is commitment-eligible and discount-eligible in target accounts]
+- **Excluded on both sides:** app hosting, databases, CDN, logging, KMS, telephony and payment-provider fees. They are comparable and mostly not captured. For an AWS-primary buyer, a first Google workload also needs vendor onboarding, a landing zone, identity federation and log export; W6 and W8 show that variant with [INPUT] cells.
 - **Tokens.** Input is split into cache reads, 5-minute cache writes and uncached input. Each part is billed at its own list price, and output separately.
 - **Success rates.**
   - Same-model cases use equal success rates, so any gap is platform-driven.
@@ -42,7 +44,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
   - **Security boundaries:** points where identity or policy is enforced between components run by different services or parties.
   - **Configuration steps:** discrete setup actions in a reference deployment.
   - **Preview or unverified dependencies:** critical-path components that are not GA, or whose status or price is unverified.
-- **Time to production.** Weeks for an experienced team from design to production traffic, excluding procurement (ESTIMATE).
+- **Time to production.** Weeks for an experienced team from design to production traffic, excluding procurement and third-party-risk onboarding (ESTIMATE). For an AWS-primary buyer that onboarding falls on the Google side only.
 
 ## W1. AI-native startup: seed to global inference
 
@@ -92,7 +94,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 | AWS runs offline jobs on Sonnet 4.6 batch (older model) | $76,905 | $62,602 | 1.23x |
 | No offline jobs | $46,905 | $42,602 | 1.10x |
 | 5M offline jobs (high end) | $146,905 | $92,602 | 1.59x |
-| Google Sonnet tokens at AA's measured provider premium (14.47 / 8.91) | $86,905 | $82,011 | 1.06x |
+| Upper bound if Google's endpoint gets no cache hits: interactive Sonnet 5.5 cache reads and writes billed as uncached input | $86,905 | $78,298 | 1.11x |
 
 **Bedrock Reserved check (ESTIMATE, M).**
 
@@ -120,8 +122,8 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 - **Quality.** The models are the same, so quality is identical by construction.
 - **Bedrock quotas.** Default cross-Region quotas are 10M TPM for Haiku 5.5 and 6M TPM for Sonnet 5.5, both adjustable (FACT) [17].
   - This scenario averages about 2.1M TPM on Haiku and peaks near 6.3M TPM at three times the average (ESTIMATE). That is within the default.
-- **Vertex quotas.** Claude-on-Vertex quotas were not captured from Google's quota page (gap) [19]. Google states that Standard PayGo "doesn't reserve dedicated capacity" (FACT) [20], and developers report 429 errors on Gemini (INDEPENDENT, M) [64]. Whether the same applies to Claude partner models was not captured.
-- **SLAs.** Google publishes 99.5% for Gemini online inference [22]. The Bedrock SLA was not captured.
+- **Vertex quotas.** Claude-on-Vertex quotas were not captured from Google's quota page (gap) [19]. Google states that Standard PayGo "doesn't reserve dedicated capacity" (FACT) [20], and developers report 429 errors on Gemini (INDEPENDENT, L–M) [64]. Whether the same applies to Claude partner models was not captured.
+- **SLAs.** Bedrock commits to 99.9% monthly uptime per Region, with service credits of 10%, 25% and 100% [71]. Google commits to 99.5% for Gemini online inference, with credits of 10%, 25% and 50% [22]. Neither commits to latency for current frontier models; Google's latency SLO names only Gemini 2.5 models.
 
 ### Lock-in
 
@@ -135,11 +137,12 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 - **Confidence:** high on prices, medium on volumes.
 - **Conditions for the win:** a material share of the work tolerates batch latency.
   - Without batch, the gap is 1.10x and comes entirely from safety metering.
-  - If AA's provider premium shows up in production, the gap falls to 1.06x.
+  - If Google's endpoint got no cache hits on interactive Sonnet 5.5, the upper bound of AA's measured gap, the gap would fall to 1.11x.
 - **What would flip it:**
   - The product needs GPT-6.2 Sol or Astra, which are Bedrock only.
   - The founders value guaranteed Reserved throughput over price.
   - Bedrock adds batch for Claude 5.5 models.
+  - An AWS-only discount of 28% or more, such as credits or a commitment the startup already holds (9% without batch).
 
 ## W2. Autonomous coding agents
 
@@ -197,8 +200,10 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 | Claude Managed Agents for Bedrock in place of a self-built harness: $0 extra in preview, GA price unknown | $45.19 | $45.17 | 1.00x |
 | Review time at 5 minutes | $17.41 | $17.39 | 1.00x |
 | Cache-hit share at 80%, cloud only | $4.79 | $4.77 | 1.00x |
-| Google tokens at AA's measured provider premium (11.79 / 10.04), cloud only | $3.52 | $4.10 | 0.86x |
+| Google tokens at AA's measured Opus 5.5 Max ratio (11.79 / 10.04; INDEPENDENT, M), cloud only | $3.52 | $4.10 | 0.86x |
 | Same, total including review | $45.19 | $45.77 | 0.99x |
+| Upper bound if Google's endpoint gets no cache hits, cloud only (far above AA's measured ratio at a 90% cache-hit share) | $3.52 | $14.74 | 0.24x |
+| Same, total including review | $45.19 | $56.40 | 0.80x |
 
 **Different-model case (ESTIMATE method).**
 
@@ -206,7 +211,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
   - Token cost per attempt = the Opus 5.5 token cost per attempt in this scenario x (the model's AA cost per task / Opus 5.5 Max's AA cost per task).
   - Platform cost scales with AA time per task.
   - The merge rate is held at 60%. The last column shows the merge rate each model needs to match Opus 5.5 on the same cloud.
-- **Sources:** AA figures are INDEPENDENT [56]. FMR-Bench is AWS-CLAIM [59].
+- **Sources:** AA figures are INDEPENDENT [56]. Amazon's FMR-Bench [59], DeepSWE and Ultra Long Horizon [72] scores are AWS-CLAIM.
 
 | Model (cloud) | AA index | AA cost per task | Cloud cost per attempt | Total per merged PR at 60% | Break-even merge rate |
 |---|---|---|---|---|---|
@@ -215,11 +220,11 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 | GPT-6.2 Astra (Bedrock only, GA) | 62 | $4.00 | $0.86 | $43.10 | 57.2% |
 | GPT-6.2 Sol (Bedrock only, GA) | 57 | $1.01 | $0.23 | $42.06 | 55.8% |
 | Amazon Ergo (Bedrock) | 38 | $1.67 | $0.36 | $42.27 | 56.1% |
-| Amazon Ergo with merge rate scaled by AWS FMR-Bench (65.4 / 85.3), giving 46.0% | 38 | $1.67 | $0.36 | $55.13 | 56.1% |
+| Amazon Ergo with merge rate scaled by AWS's own Ergo-to-Opus score ratios: DeepSWE 1.04, FMR-Bench 0.77, Ultra Long Horizon 0.34, giving 62.4%, 46.0% and 20.5% | 38 | $1.67 | $0.36 | $40.61, $55.13, $123.91 | 56.1% |
 | Gemini 4 Neon (Vertex only, GA, gated) | 62 | $6.44 | $1.37 | $43.95 | 58.4% |
 
 - **Cheapest per attempt.** The cheapest options per attempt are AWS-only models. Each must still merge within 2.8 to 4.2 points of Opus 5.5 to win.
-- **AA index is not a merge rate.** Ergo scores 38 on AA [57]. At AWS's own FMR-Bench ratio it costs 22% more per merged PR than Opus 5.5.
+- **AA index is not a merge rate.** Ergo scores 38 on AA [57]. AWS's own Ergo-to-Opus score ratios range from 1.04 (DeepSWE) to 0.34 (Ultra Long Horizon); none is independent. On those ratios, Ergo costs from about $41 to about $124 per merged PR. Merge rate is the deciding unknown for every model, not only Ergo.
 - **Neon access.** Gemini 4 Neon is limited to "verified enterprise customers in select regions", on the global, US and EU endpoints only (FACT, H) [65].
 
 ### Time to production
@@ -255,7 +260,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 
 - **Draw on platform at list price:** within 0.1% per merged PR.
 - **Confidence:** high.
-- **If AA's provider premium holds** in production, AWS is 14% cheaper on cloud cost and about 1% cheaper in total.
+- **If AA's measured Opus 5.5 Max ratio holds** in production (1.17x; INDEPENDENT, M), AWS is 14% cheaper on cloud cost and about 1% cheaper in total. An AWS-only discount of 0.6% on cloud spend, such as commitment drawdown, also tips it to AWS.
 - **Model choice is the lever.** AWS offers more low-cost frontier options, but each must hold its merge rate within 2.8 to 4.2 points of Opus 5.5.
 - **What would flip it:** measured merge rates per model on the customer's own repositories.
 
@@ -457,9 +462,9 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 | AWS runtime memory billed on active time only | $0.61 | $0.38 | 1.60x |
 | AWS screens user input only, one prompt-attack check | $0.60 | $0.38 | 1.56x |
 | AWS keeps shopper memory in its own store (AgentCore Memory lines removed; store not costed) | $0.55 | $0.38 | 1.43x |
-| All three AWS changes together | $0.385 | $0.383 | 1.01x |
+| All three AWS changes together. Not like-for-like: the replacement memory store is not costed, and AWS screens input only while Google screens input and output | $0.385 | $0.383 | 1.01x |
 | S3 Vectors at tier-1 query price | $0.70 | $0.38 | 1.83x |
-| Google Sonnet tokens at AA's measured provider premium | $0.68 | $0.54 | 1.27x |
+| Upper bound if Google's endpoint gets no cache hits on Sonnet 5.5 | $0.68 | $0.49 | 1.40x |
 
 ### Time to production
 
@@ -484,13 +489,14 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 
 ### Verdict
 
-- **Google wins, by a moderate margin:** AWS costs 1.79x per order at default metering.
+- **Google wins:** AWS costs 1.6x to 1.8x per order, depending on how AgentCore meters memory (ESTIMATE). A self-built memory store and input-only screening narrow the gap, but the parity row omits the cost of that store and screens less on AWS than on Google.
 - **Confidence:** medium. Whether AgentCore bills runtime memory over idle session time is an ESTIMATE.
-- **AWS can reach parity** with three engineering changes. The cost is building and running its own memory store.
+- **Google must raise its default quotas before launch** (90 Agent Runtime queries a minute; see above). AWS's defaults cover the load.
 - **AWS leads on payments readiness.**
-- **What would flip it:**
-  - AgentCore memory confirmed as active-only billing, plus input-only screening.
-  - AA's provider premium appearing in production.
+- **What would narrow or flip it:**
+  - AgentCore memory confirmed as active-only billing (1.60x), plus a self-built memory store and input-only screening.
+  - An AWS-only discount on cloud spend of 44% (37% if memory is billed on active time only).
+  - Google's endpoint getting no cache hits narrows it to 1.40x at most; it does not flip it.
 
 ## W6. Regulated enterprise running governed AI workflows (Japan base case)
 
@@ -525,6 +531,8 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 | Human rework, 80,000 cases | ASSUMPTION | $1,200,000 | ASSUMPTION | $1,200,000 |
 | **Total** | | **$1,287,388** | | **$1,229,518** |
 
+The Bedrock text-unit lines (Automated Reasoning and injection screening) convert tokens at the English rate of 4 characters per token. Japanese text has fewer characters per token, so both lines are an upper bound for AWS. At 1 character per token, AWS's cloud and AI cost falls by about $3,500 a month to $83,896, and the cost per STP case to $4.01 (ESTIMATE) [INPUT: measured characters per token for the customer's Japanese documents].
+
 ### Cost per successful outcome
 
 - **Outcome:** a case processed straight through.
@@ -537,6 +545,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
   - At 1,000 tokens a second per GSU (18 GSUs), Google's total is $1,256,248.
   - With a Single Zone price factor of 1.5, it is $1,242,883.
   - Both stay below AWS.
+- **First Google workload in an AWS-primary estate.** The rows above treat both clouds as already onboarded. For an AWS-primary bank, the Google side also carries a one-time onboarding cost (vendor risk assessment, contract, landing zone, identity federation, private connectivity, key management, log export, training), the run cost of a second landing zone and governance plane, and added weeks for procurement and third-party-risk onboarding. The workbook (W6 rows 82–84) holds these as [INPUT] cells: [INPUT: one-time onboarding cost; monthly run cost; median weeks from first engagement to production approval in AWS-primary regulated accounts]. Until they are filled, this comparison understates Google's cost and time.
 
 **US variant (same model, residency in the US).**
 
@@ -575,8 +584,9 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 
 - **AWS wins decisively on fit** when the workload needs a frontier model processed in Japan. Bedrock is the only option of the two.
 - **Confidence:** medium.
-- **On cost alone,** Google's compliant option is 5% cheaper per STP case only if Flash matches Opus's STP within one point. That margin is thin and unverifiable today.
-- **In the US with batch-eligible work,** Google halves token cost: 2.04x on cloud cost, 1.04x in total.
+- **Eligibility comes before cost.** FSA supervision and FISC security guidelines govern how Japanese financial institutions use cloud and outsourced AI. This study did not research them, or either provider's coverage of its newest AI services (research gap).
+- **On cost alone,** Google's compliant option is 5% cheaper per STP case only if Flash matches Opus's STP within one point. That margin is thin and unverifiable today. Bedrock's Japanese text units are an upper bound, and the first-workload costs on Google's side are not yet in the model.
+- **In the US with batch-eligible work,** Google halves token cost: 2.04x on cloud cost, 1.04x in total. An AWS-only discount of 51% on cloud spend erases it.
 - **What would flip it:**
   - Vertex committing Claude processing in Japan.
   - Bedrock adding batch for Claude 5.5 models.
@@ -595,7 +605,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 
 | Layer | AWS | Google |
 |---|---|---|
-| Accelerator | Trn3 UltraServer through EC2 Capacity Blocks, us-east-2 and the South Bend Local Zone, $4.47 per chip-hour [12] | Ironwood (TPU7x), us-central1, DWS Calendar mode at $8.40 per chip-hour [13]. GA on 2026-03-31 per Google's TPU release notes [51]; the 2025-11-06 announcement said "generally available in the coming weeks" [50] |
+| Accelerator | Trn3 UltraServer through EC2 Capacity Blocks, us-east-2 and the South Bend Local Zone, $4.47 per chip-hour [12] | Ironwood (TPU7x), us-central1, DWS Calendar mode at $8.40 per chip-hour [13]; slices above 2,048 chips via the account team [49]. GA on 2026-03-31 per Google's TPU release notes [51]; the 2025-11-06 announcement said "generally available in the coming weeks" [50] |
 | Software | Neuron SDK 2.34. The TorchNeuron native PyTorch backend is still Beta; JAX NeuronX [54] | JAX and Pathways. PyTorch/XLA deprecated and replaced by TorchTPU; GA status not stated [55] |
 | Orchestration | SageMaker HyperPod or EKS | GKE or Vertex training |
 | Fine-tuning GPUs | p5.48xlarge on-demand or Capacity Blocks [11][12] | a3-megagpu-8g on-demand or DWS Flex-start [14] |
@@ -612,19 +622,24 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 - **Part A.** The outcome is a run that completes and meets its eval target, with an 85% success rate on both (ESTIMATE).
   - $1.09M on AWS vs $1.12M on Google per successful run (AWS 0.97x).
   - Break-even: Trainium3 needs 34.1% MFU to match Ironwood DWS Calendar at 35%.
+  - Per FP8 petaflop-hour on reserved windows the prices are at parity: Trainium3 Capacity Blocks $1.77, Ironwood DWS Calendar $1.82 (ESTIMATE: $8.40 ÷ 4.614).
+  - A BF16 case cannot be built: Trainium3's dense BF16 peak is a research gap (Ironwood's is 2.307 PF).
 - **Part B.** The outcome is a fine-tuning job meeting its target, with an 85% success rate on both.
   - $1,554 on AWS vs $2,637 on Google per successful job. Google costs 1.70x.
 
 | Sensitivity | AWS | Google | AWS / Google |
 |---|---|---|---|
-| Part A: Ironwood DWS Flex-start ($6.00, PR-1420) | $929,138 | $681,157 | 1.36x |
+| Part A: Ironwood DWS Flex-start ($6.00, PR-1420); queued start, no Trainium3 equivalent | $929,138 | $681,157 | 1.36x |
 | Part A: Ironwood 1-year commitment ($8.40, PR-1422) | $929,138 | $953,619 | 0.97x |
-| Part A: Ironwood 3-year commitment ($5.40, PR-1423); needs continuous use | $929,138 | $613,041 | 1.52x |
+| Part A: Ironwood 3-year commitment ($5.40, PR-1423); needs continuous use; no published AWS counterpart | $929,138 | $613,041 | 1.52x |
 | Part A: Ironwood on-demand ($12.00, PR-1419) | $929,138 | $1,362,313 | 0.68x |
 | Part A: Trainium2 Capacity Block at the independent 30.5% MFU (DER-TRN2-CHIP) | $1,033,441 | $953,619 | 1.08x |
-| Part B: p5 Capacity Block (PR-1411) vs a3-mega DWS Flex-start (PR-GC-017-FLEX, $40.32) | $13,754 | $11,612 | 1.18x |
+| Part B: p5 Capacity Block (PR-1411) vs a3-mega DWS Flex-start (PR-GC-017-FLEX, $40.32); not like-for-like, Flex-start queues | $13,754 | $11,612 | 1.18x |
+| Part B: p5 Capacity Block vs a3-mega DWS Calendar (guaranteed start on both) at $44.00 per VM-hour | $13,754 | $12,672 | 1.09x |
+| Part B: same, at $64.21 per VM-hour | $13,754 | $18,492 | 0.74x |
 
-To match Ironwood's 3-year commitment, Trainium3 would need 53.0% MFU.
+- To match Ironwood's 3-year commitment, Trainium3 would need 53.0% MFU. That commitment needs continuous use: this run's chip-hours equal about 4.3 chips for three years. AWS publishes no Trainium Savings Plan or reserved rate.
+- The a3-mega DWS Calendar price was not captured cleanly. The research row is misaligned, and the price record confirms only on-demand, Flex-start ($40.32) and 3-year ($40.65) [14]. Re-capture before use.
 
 ### Time to production
 
@@ -643,12 +658,15 @@ To match Ironwood's 3-year commitment, Trainium3 would need 53.0% MFU.
 
 - **Independent MFU evidence:**
   - SemiAnalysis measured Trainium2 at 30.5% MFU compiled and 23.9% eager on 16 chips (INDEPENDENT, M) [53].
-  - It saw Trainium3 MXFP8 throttle on power, at 68.6% MFU in its test (INDEPENDENT, M) [52].
+  - It saw Trainium3 MXFP8 throttle on power in an inference study (INDEPENDENT, M) [52]. That is not a training MFU.
+  - There is no independent Ironwood training MFU either.
 - **Scale:**
-  - Ironwood pods reach 9,216 chips [49].
-  - A Trn3 UltraServer reaches 144 chips [48].
-  - Trn3 Capacity Blocks are sold in two locations only [12].
-- **Benchmark coverage.** AWS does not submit Trainium to MLPerf.
+  - Ironwood pods reach 9,216 chips [49]. A Trn3 UltraServer reaches 144 chips [48]. For large dense training the larger domain is a structural advantage for Google.
+- **Availability, on the same test for both:**
+  - Trn3 Capacity Blocks are sold in two locations only, us-east-2 and South Bend [12].
+  - Ironwood's documented zones are in us-central1 only, and slices above 2,048 chips go through the account team [49].
+  - Both managements say capacity is constrained. A listing is not obtainable capacity on either cloud.
+- **Benchmark coverage.** Neither vendor has MLPerf results for its current chip. AWS has never submitted Trainium; Google's last TPU submissions were Trillium in 2025, and Ironwood and TPU 8 have none (FACT, H) [73]. Both vendors took part in the SemiAnalysis studies of their chips.
 - **Trainium vs GPUs.** AWS claims more than 2x the tokens per dollar of GB300 (AWS-CLAIM). SemiAnalysis broadly supports this on one inference model, with AWS engineering support (INDEPENDENT, M) [52]. That is a GPU comparison. Against TPUs at list price, the economics are close.
 
 ### Lock-in
@@ -658,11 +676,10 @@ To match Ironwood's 3-year commitment, Trainium3 would need 53.0% MFU.
 
 ### Verdict
 
-- **Part A is a draw:** AWS is 2.6% lower at equal MFU. Confidence is medium.
-  - Google wins if start time can float (Flex-start, 1.36x) or with continuous use on 3-year commitments (1.52x).
-  - AWS wins only if Trainium3's realized MFU beats Ironwood's.
+- **Part A is too close to call on public evidence.** At equal 35% FP8 MFU, AWS is 2.6% lower. Trainium3 loses if its MFU falls below 34.1%. The only independent Trainium training MFU is 30.5% in BF16 on 16 Trn2 chips, and Trn3 MXFP8 throttles on power. There is no independent Ironwood training MFU either. Insufficient evidence, leaning Google on software maturity (ESTIMATE, L–M).
+  - Google is cheaper if start times can float (Flex-start) or if the customer will use the chips continuously for three years; the 3-year comparison has no published AWS counterpart.
 - **Part B is a decisive AWS win on-demand:** p5 list is 41% below a3-mega.
-  - With DWS Flex-start, Google is 16% below AWS Capacity Blocks.
+  - With a guaranteed start on both sides (p5 Capacity Blocks against a3-mega DWS Calendar), the result depends on a Calendar price the research did not capture cleanly: AWS 1.09x at $44.00, Google 1.34x at $64.21. Re-capture before use. Flex-start is a queued start and is not comparable with Capacity Blocks.
 - **Trainium's decisive economics are against GPUs, not against TPUs at list price.**
 
 ## W8. Activating an existing data estate through agents
@@ -707,11 +724,15 @@ To match Ironwood's 3-year commitment, Trainium3 would need 53.0% MFU.
 | Sensitivity (per accepted answer) | AWS | Google | Google / AWS |
 |---|---|---|---|
 | Base (option B) | $0.120 | $0.155 | 1.29x |
-| Option A: query in place via cross-cloud connections, 0.25 FTE | $0.120 | $0.131 | 1.09x |
+| Option A: query in place via cross-cloud connections, 0.25 FTE, no scanned data leaves AWS | $0.120 | $0.131 | 1.09x |
+| Option A with cross-cloud transfer: 1% of scanned bytes leave AWS at $0.05 to $0.09 per GB | $0.120 | $0.135 to $0.138 | 1.13x to 1.15x |
+| Option A with cross-cloud transfer: 10% of scanned bytes leave AWS at $0.05 to $0.09 per GB | $0.120 | $0.171 to $0.203 | 1.43x to 1.69x |
 | Mirror case: estate in BigQuery, AWS replicates a working set | $0.154 | $0.120 | 0.78x |
-| Google tokens at AA's measured provider premium | $0.120 | $0.198 | 1.66x |
+| Upper bound if Google's endpoint gets no cache hits on Sonnet 5.5 | $0.120 | $0.192 | 1.60x |
 
-The one-time initial replication egress for option B is up to $16,000. That is an upper bound, because the 10 to 150 TB tiers were not captured.
+- **Option A and egress.** BigQuery cross-cloud queries can move scanned data out of AWS, and AWS bills that egress. Google's release notes (2026-11-02) say Lakehouse cross-cloud caching "helps reduce cross-cloud egress costs" and is "disabled by default" [29]. The transfer rows use AWS internet egress rates (PR-1448 and PR-1442, first tier); they are an upper bound, because Interconnect prices were not captured (ESTIMATE) [INPUT: bytes egressed per cross-cloud query, and whether compute is pushed down into AWS]. "Inference is network-light" applies to model tokens, not to warehouse scans.
+- The one-time initial replication egress for option B is up to $16,000. That is an upper bound, because the 10 to 150 TB tiers were not captured.
+- **First Google workload in an AWS-primary estate.** As in W6, the workbook (W8 rows 73–75) adds [INPUT] cells for the one-time onboarding cost, the run cost of the second landing zone and the added weeks for procurement and third-party-risk onboarding. No values are invented.
 
 ### Time to production
 
@@ -741,31 +762,33 @@ The one-time initial replication egress for option B is up to $16,000. That is a
 - **AWS wins decisively when the estate is on AWS:** Google costs 1.29x per accepted answer.
 - **Beyond cost:** AWS has half the time to production and one governance plane.
 - **Confidence:** medium.
-- **What would flip it:**
-  - Option A narrows the gap to 1.09x.
+- **What would narrow or flip it:**
+  - Option A narrows the gap to 1.09x only if no scanned data leaves AWS. If 1% of scanned bytes cross clouds it is 1.13x to 1.15x; at 10% it is 1.43x to 1.69x (ESTIMATE, upper bound at AWS internet egress rates). AWS, not Google, sets that price.
   - The mirror case reverses it: AWS costs 1.29x when the estate is in BigQuery.
-  - AA's provider premium would widen AWS's lead.
+  - If Google's endpoint got no cache hits, AWS's lead would widen to 1.60x at most.
 
 ## Summary across the eight workloads
 
-| Workload | Winner | Margin (cost per outcome) | Confidence | Key swing assumption |
-|---|---|---|---|---|
-| W1 Startup inference | Google | AWS costs 1.39x | H on prices, M on volumes | Batch share: 1.10x with none. AA provider premium cuts the gap to 1.06x. Needing GPT-6.2 models flips it to AWS |
-| W2 Coding agents (same model) | Draw | 1.00x total, 1.01x cloud | H | Merge rate per model. AA provider premium makes AWS 14% cheaper on cloud cost |
-| W3 Knowledge workers | AWS, narrow | Google costs 1.31x | L | Agent-hours (break-even 11.2 per user). Unverified Plus price. A Workspace estate favors Google |
-| W4 Contact center | Draw | 1.00x | L | Containment ($199,000 a month per point). Google CX price range: 0.62x to 1.33x of AWS platform cost |
-| W5 Agentic commerce | Google | AWS costs 1.79x | M | AgentCore memory metering (ESTIMATE). Parity after three AWS workarounds. AWS leads on payments |
-| W6 Regulated, Japan | AWS, on fit | Google 5% cheaper only if Flash STP is within 1.0 point of Opus | M | Frontier model required in Japan. Unverified GSU throughput |
-| W6 Regulated, US variant | Google | AWS costs 1.04x total, 2.04x cloud | H on prices | Batch eligibility. Bedrock adding Claude 5.5 batch |
-| W7A Pre-training | Draw | AWS 0.97x | M | MFU (break-even 34.1%). Ironwood Flex-start 1.36x and 3-year 1.52x in Google's favor |
-| W7B Fine-tuning | AWS | Google costs 1.70x on-demand | H | DWS Flex-start flips it: AWS Capacity Blocks cost 1.18x |
-| W8 Data estate on AWS | AWS | Google costs 1.29x | M | Where the data lives. The mirror case reverses it |
+| Workload | Winner | Margin (cost per outcome) | AWS-only discount on cloud spend that erases Google's lead | Confidence | Key swing assumption |
+|---|---|---|---|---|---|
+| W1 Startup inference | Google | AWS costs 1.39x | 28% (9% without batch) | H on prices, M on volumes | Batch share: 1.10x with none. Upper bound if Google gets no cache hits: 1.11x. Needing GPT-6.2 models flips it to AWS |
+| W2 Coding agents (same model) | Draw | 1.00x total, 1.01x cloud | 0.6% | H | Merge rate per model. AA's measured Opus ratio makes AWS 14% cheaper on cloud cost |
+| W3 Knowledge workers | AWS, narrow | Google costs 1.31x | None needed | L | Agent-hours (break-even 11.2 per user). Unverified Plus price. A Workspace estate favors Google |
+| W4 Contact center | Draw | 1.00x | 2.7% | L | Containment ($199,000 a month per point). Google CX price range: 0.62x to 1.33x of AWS platform cost |
+| W5 Agentic commerce | Google | AWS costs 1.6x to 1.8x | 44% (37% on active-time memory) | M | AgentCore memory metering (ESTIMATE). The 1.01x parity row is not like-for-like. Google must raise Agent Runtime quotas. AWS leads on payments |
+| W6 Regulated, Japan | AWS, on fit | Google 5% cheaper only if Flash STP is within 1.0 point of Opus | 66% at equal STP | M | Frontier model required in Japan. FSA and FISC not researched. Unverified GSU throughput. Bedrock text units are an upper bound |
+| W6 Regulated, US variant | Google | AWS costs 1.04x total, 2.04x cloud | 51% (4% without batch) | H on prices | Batch eligibility. Bedrock adding Claude 5.5 batch |
+| W7A Pre-training | Too close to call | AWS 0.97x at equal MFU | None needed | L–M | MFU (break-even 34.1%; no independent training MFU for either chip). Reserved windows at price parity. Google is cheaper on Flex-start or a 3-year commitment, which has no published AWS counterpart |
+| W7B Fine-tuning | AWS | Google costs 1.70x on demand | None needed | H | Reserved-window comparison unresolved: Calendar price not captured cleanly (AWS 1.09x or Google 1.34x) |
+| W8 Data estate on AWS | AWS | Google costs 1.29x | None needed | M | Where the data lives. Option A is 1.09x only with no egress; 1.13x to 1.69x at 1% to 10% egressed. The mirror case reverses it |
+
+The discount column applies to AWS cloud and AI spend, because a cloud discount cannot reduce review, agent or rework time. It is the gap divided by AWS's cloud and AI cost (1 − 1/ratio where the ratio is cloud only). Margins and weeks exclude procurement and third-party-risk onboarding.
 
 **Reading across.**
 
 - **Google's cost wins** come from pricing structure: Claude batch, per-token safety metering and active-time agent metering.
 - **AWS's wins** come from fit: in-country frontier Claude, on-demand GPU list price, data gravity and model breadth.
-- **Several of Google's same-model cost edges are exposed** to AA's measured provider premium (INDEPENDENT, M). [INPUT: Vertex Claude cache-hit telemetry from production accounts] would settle it.
+- **Google's same-model cost edges are exposed in two ways.** AA's unexplained provider gap (INDEPENDENT, M) could narrow them; the upper bound, no cache hits on Google, leaves W1 at 1.11x and W5 at 1.40x. Commitment drawdown on AWS could erase them in AWS-primary accounts. [INPUT: Vertex Claude cache-hit telemetry from production accounts] and [INPUT: commitment terms in target accounts] would settle both.
 
 ## Service fragmentation (input to hypothesis E)
 
@@ -821,7 +844,7 @@ Everything here is an ASSUMPTION or ESTIMATE, not a verified price. Each has its
     - Bedrock Opus 5.5 cache prices in Tokyo: the US geo prices are applied (ESTIMATE, H). Tokyo input and output match US geo exactly.
     - AgentCore Runtime in Tokyo: the us-east-1 rate is applied.
 17. **AWS egress between 10 and 150 TB:** the first-tier rate is applied, which makes it an upper bound.
-18. **AWS Interconnect multicloud and BigQuery cross-cloud query pricing:** not captured. Cross-cloud query is priced as an on-demand scan.
+18. **AWS Interconnect multicloud and BigQuery cross-cloud query pricing:** not captured. Cross-cloud query is priced as an on-demand scan. The share of scanned bytes that leave AWS in option A is an input: base 1%, range 0% to 10%, priced at AWS internet egress of $0.05 to $0.09 per GB (upper bound).
 19. **Telephony on both sides and payment-provider fees:** excluded.
 20. **Claude Managed Agents on Bedrock:** $0 during preview (FACT) [31]. The GA price is unknown.
 21. **Human-effort inputs** [INPUT: customer data]:
@@ -831,7 +854,11 @@ Everything here is an ASSUMPTION or ESTIMATE, not a verified price. Each has its
     - Case rework: $15, range $5 to $40.
     - Data engineering: $20,000 per FTE-month, range $15,000 to $30,000.
 22. **AWS Activate credits:** not captured. Google's up to $350,000 is FACT [30].
-23. **Bedrock SLA and Claude-on-Vertex quotas:** not captured.
+23. **Claude-on-Vertex quotas:** not captured. The Bedrock SLA is now captured (99.9% monthly uptime per Region) [71].
+24. **AA provider gap:** modeled as zero Google cache hits, the upper bound if the gap comes from cache handling. Cache reads and writes are then billed at the uncached input price.
+25. **Japanese characters per token (W6):** base 4 (the English rate), low 1. The low end is a reviewer estimate, not a measurement.
+26. **a3-megagpu-8g DWS Calendar price:** $44.00 or $64.21 per VM-hour. The research row is misaligned; re-capture before use.
+27. **First Google workload in an AWS-primary estate (W6, W8):** onboarding cost, run cost and added weeks are [INPUT] cells, left blank on purpose.
 
 ## Sources
 
@@ -884,7 +911,7 @@ Everything here is an ASSUMPTION or ESTIMATE, not a verified price. Each has its
 47. AWS announces general availability of AWS Interconnect - multicloud connectivity with Microsoft Azure — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-announces-AWS-interconnect-multicloud-azure-ga/
 48. Amazon EC2 Trn3 UltraServers — AWS, 2026-12-05. https://aws.amazon.com/ec2/instance-types/trn3/
 49. TPU7x (Ironwood) — Google Cloud, 2026-12-05. https://docs.cloud.google.com/tpu/docs/tpu7x
-50. Ironwood TPUs and new Axion-based VMs for your AI workloads — Google Cloud blog, 2025-11-06. https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads
+50. Announcing Ironwood TPUs General Availability and new Axion VMs — Google Cloud blog, 2025-11-06. https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads
 51. Cloud TPU release notes — Google Cloud, 2026-12-05. https://docs.cloud.google.com/tpu/docs/release-notes
 52. AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive — SemiAnalysis, 2026-11-27. https://newsletter.semianalysis.com/p/trainium3-inferencex
 53. Amazon's Trainium Takes a Strike at the Training King — SemiAnalysis, 2026-10-23. https://newsletter.semianalysis.com/p/amazons-trainium-takes-a-strike-at
@@ -905,3 +932,6 @@ Everything here is an ASSUMPTION or ESTIMATE, not a verified price. Each has its
 68. Claude Sonnet 5.5 – providers — Artificial Analysis, 2026-12-05. https://artificialanalysis.ai/models/claude-sonnet-5-5/providers
 69. Agent Payments Protocol — AP2, 2026-12-05. https://ap2-protocol.org/
 70. AWS What's New feed (Greenlight, Ops Agent, Ergo, Quick Docs, Connect) — AWS, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/recent/feed/
+71. Amazon Bedrock Service Level Agreement — AWS, 2023-10-04 (fetched 2026-12-05). https://aws.amazon.com/bedrock/sla/
+72. Amazon Ergo 1.0 Review: Benchmarks, Pricing and Our Tests vs Claude Opus 5.5 — AI/ML API blog, 2026-12-01 (updated 2026-12-03). https://aimlapi.com/blog/amazon-ergo-review
+73. MLCommons result repositories (training v5.0 to v6.0, inference v5.0 to v6.0) — MLCommons on GitHub, 2026-12-05 (accessed). https://github.com/mlcommons/inference_results_v6.0/tree/main/closed

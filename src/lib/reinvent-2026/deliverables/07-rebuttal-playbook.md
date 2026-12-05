@@ -11,13 +11,13 @@ The short version:
 - Google has a strong answer to one claim (Ergo) and conditional answers to seven: Trainium economics, model choice, routing savings, agent governance, data, office work and sovereign AI. Each entry states its condition.
 - Google has no good answer today to six claims: Trainium's role inside Bedrock, capacity and quota headroom, self-serve Vera Rubin, Claude Managed Agents, AI spend governance, and marketplace and forward-deployed engineering. Within the agent-governance claim, it also has no answer to Greenlight's provable policy.
 - Adoption figures (R-15) and backlog (R-16) should not be argued with customers.
-- The most useful single message is not about AWS. It is a measurement discipline: compare cost per resolved task on the customer's own workload, with the discounts each cloud actually sells for the models the customer will actually use.
+- The most useful single message is not about AWS. It is a measurement discipline: compare cost per resolved task on the customer's own workload, net of the discounts and commitment drawdown the customer actually holds on each cloud, for the models the customer will actually use. Every ratio quoted here is list against list; in AWS-primary accounts a commitment can erase a Google lead (see the outcome rule).
 
 ### Two versions
 
 - **Internal leadership version.** For Google Cloud AI leadership, product management, pricing and competitive teams. It states where Google is behind, rates each rebuttal's strength and carries `[INPUT: …]` placeholders for Google-internal data that must be filled before the rebuttal is used in a deal review.
 - **Customer-facing version.** For account teams to adapt. It turns 8 of the 16 claims into evaluation questions a customer can run. It uses only public evidence, has no internal data and no `[INPUT]` items, and states facts about AWS without commentary. Claims Google cannot answer with public proof are left out and listed in a separate section for the internal reader.
-- **Trade-off.** The customer version is narrower than the internal one. Field teams lose talking points. In return, nothing in it fails in a bake-off or an analyst review.
+- **Trade-off.** The customer version is narrower than the internal one. Field teams lose talking points. In return, it should survive a bake-off or an analyst review, provided teams keep its stated conditions: the measured Claude cost-per-task gap (C-02), the metering assumptions behind agent costs (R-09), the absence of a Google deterministic policy engine (C-05) and AWS commitment drawdown (C-02).
 
 ### The outcome rule
 
@@ -25,8 +25,8 @@ Every rebuttal ends in a number the customer can measure on its own workload. A 
 
 | Metric | Definition | Where it is modeled |
 |---|---|---|
-| Cost per resolved task | All-in cloud cost (tokens, safety checks, agent runtime and memory, data movement) divided by tasks that pass the customer's acceptance test | `12-workload-architectures.md`, W1 to W8 |
-| Time to production | Weeks from signed contract to first production traffic on the customer's workload | `12-workload-architectures.md` |
+| Cost per resolved task | All-in cost (tokens, safety checks, agent runtime and memory, data movement), net of the discounts and commitment drawdown the customer actually holds on each cloud, plus one-time onboarding and the run cost of any second governance plane, divided by tasks that pass the acceptance test. [INPUT: whether Bedrock third-party model spend is commitment-eligible and discount-eligible in target accounts] | `12-workload-architectures.md`, W1 to W8 (list against list; the summary table gives the AWS-only discount that erases each Google lead) |
+| Time to production | Weeks from signed contract to first production traffic on the customer's workload. Procurement and third-party-risk onboarding come first and fall on the new vendor; measure them separately | `12-workload-architectures.md` |
 | Quota headroom | Tokens per minute available on day one without a support ticket, plus the time to approve an increase | Vendor quota pages |
 | 429 rate | Share of requests rejected for capacity at the customer's peak load | The customer's own load test |
 | Residency | Whether inference is processed in the required country, at what price premium, for which models | Vendor residency pages |
@@ -67,7 +67,7 @@ Several rebuttals compare a Google GA product with an AWS preview. Those rebutta
 
 | ID | AWS claim | Where made | Google position (matrix) | Rebuttal strength | Customer version |
 |---|---|---|---|---|---|
-| R-01 | Trainium3 gives more than 2x the tokens per dollar of GB300; Trainium4 targets 10x Trainium3 | CEO keynote; About Amazon | Tokens per dollar at parity; scale-up domain structurally ahead; next generation insufficient evidence | Conditional | C-01 |
+| R-01 | Trainium3 gives more than 2x the tokens per dollar of GB300; Trainium4 targets 10x Trainium3 | CEO keynote; About Amazon | Tokens per dollar at parity; scale-up domain structurally ahead for large dense training; reserved-window price at parity; next generation insufficient evidence | Conditional | C-01 |
 | R-02 | Trainium serves the majority of Bedrock usage | CEO keynote | Insufficient evidence; customer-visible price at parity | None today | Omitted |
 | R-03 | Capacity: power doubling by end-2027, 2M more GPUs, an AI chip every 14 seconds | Earnings calls; CEO keynote | Capacity insufficient evidence; quota headroom behind but recoverable | None today | Omitted |
 | R-04 | P7 (Vera Rubin) GA on day one | What's New, 12-01 | Behind but recoverable | None today | Omitted |
@@ -79,7 +79,7 @@ Several rebuttals compare a Google GA product with an AWS preview. Those rebutta
 | R-10 | AWS Context and DuckDB make AWS the data foundation for agents | Data & AI keynote | Warehouse AI and cross-cloud data ahead today; context layer insufficient evidence | Conditional | C-06 |
 | R-11 | Quick, Quick Docs and Kiro bring AI to every worker and developer | Developer and CEO keynotes | Agent suite at parity; office suite structurally ahead; coding agent ahead today | Conditional | C-07, narrowed |
 | R-12 | AI Factories bring Claude and OpenAI models on premises for sovereign AI | What's New, 12-02 | Ahead today, potentially temporary | Conditional | C-08 |
-| R-13 | AWS gives the best control of AI spend | What's New, 12-01 | Spend controls insufficient evidence; price predictability materially behind | None today | Omitted |
+| R-13 | AWS gives the best control of AI spend | What's New, 12-01 | Spend controls insufficient evidence; price predictability behind but recoverable | None today | Omitted |
 | R-14 | Marketplace and forward-deployed engineers get agents to production in 45–90 days | Partner keynote; What's New | Insufficient evidence | None today | Omitted |
 | R-15 | More than 300,000 Bedrock customers, and other adoption figures | CEO keynote; About Amazon | Not comparable | Weak | Omitted |
 | R-16 | AWS growth has re-accelerated, backed by a $578B backlog | Earnings | Backlog at parity | Internal context only | Omitted |
@@ -105,24 +105,24 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 **What is missing:**
 
 - The benchmark is against GPUs, not TPUs. The study's cost model finds Trainium's decisive economics are against GPUs, not against TPUs at list price (ESTIMATE, `12-workload-architectures.md` W7).
-- AWS does not submit Trainium to MLPerf (FACT) [9]. Google has not submitted Ironwood either, so this is not a Google point.
+- Neither vendor has MLPerf results for its current chip. AWS has never submitted Trainium; Google's last TPU submissions were Trillium in 2025, and Ironwood and TPU 8 have none (FACT, H) [9]. Both vendors took part in the SemiAnalysis studies of their chips. This is not a Google point.
 - Trainium4 is a relative target with no absolute specifications (FACT) [3].
-- Access is narrow: Trainium2 is rated LIMITED-AVAILABILITY and Trainium3 is "nearly fully subscribed" (`04-promise-delivery-ledger.md`) [4]. Native PyTorch support on Neuron is still in beta (FACT) [10].
+- Access is narrow on both clouds. Trainium2 is rated LIMITED-AVAILABILITY and Trainium3 is "nearly fully subscribed" (`04-promise-delivery-ledger.md`) [4]. Ironwood's zones are in us-central1 only, slices above 2,048 chips go through the account team, and Google says it is "supply constrained" (FACT [12]; GOOGLE-CLAIM, H [29]). Both clouds have current-generation custom silicon GA in US regions only. Native PyTorch support on Neuron is still in beta (FACT) [10].
 
 **Google's position:**
 
 - Inference tokens per dollar: **At parity.** Evidence on both sides is vendor-assisted [5][11].
-- Scale-up domain: **Structurally ahead.** An Ironwood pod is 9,216 chips; a Trainium3 UltraServer is 144, and the Trainium4 target of about 1,152 still leaves an 8x gap (FACT for Ironwood and Trainium3; ESTIMATE for Trainium4) [12][6].
-- Price per FP8 petaflop-hour: Ironwood $1.17 on a 3-year commitment against Trainium3 $1.77 in Capacity Blocks (ESTIMATE, `03-capability-matrix.md`).
+- Scale-up domain: **Structurally ahead for large dense training.** An Ironwood pod is 9,216 chips; a Trainium3 UltraServer is 144, and the Trainium4 target of about 1,152 still leaves an 8x gap (FACT for Ironwood and Trainium3; ESTIMATE for Trainium4) [12][6]. For mixture-of-experts serving the evidence is insufficient: per-chip bandwidth favors Trainium3 within 144 chips; beyond one rack, the larger TPU domain should favor Google.
+- Price per FP8 petaflop-hour on reserved windows: Trainium3 Capacity Blocks $1.77, Ironwood DWS Calendar $1.82 (ESTIMATE: $8.40 ÷ 4.614). Ironwood is cheaper on a 3-year commitment ($1.17), for which AWS publishes no Trainium rate.
 - Next generation: **Insufficient evidence.** TPU 8t and 8i were promised for "GA later this year" and are not on the price sheet as of 2026-12-05 (FACT) [13][8].
 - Developer stack: **Ahead today, potentially temporary.** Google archived PyTorch/XLA on 2026-11-15 in favor of TorchTPU, which is its own migration cost (FACT) [14].
 
 **Our rebuttal:**
 
 - Outcome to measure: accelerator cost per million output tokens at the customer's latency target, including P95 time to first token; for training, cost per run at the customer's measured MFU.
-- "2x GB300" is a GPU comparison. Against Ironwood at list price, pre-training is a draw at equal MFU (AWS 2.6% lower). Google is cheaper when start times can float (AWS costs 1.36x with Flex-start) or under 3-year commitments (AWS costs 1.52x). Trainium3 needs 53% MFU to match Ironwood on a 3-year commitment (ESTIMATE, M, `12-workload-architectures.md` W7A).
+- "2x GB300" is a GPU comparison. Against Ironwood on reserved windows, pre-training is too close to call on public evidence: AWS is 2.6% lower at equal 35% FP8 MFU, and Trainium3 loses below 34.1%. No independent training MFU exists for either current chip (ESTIMATE, L–M, `12-workload-architectures.md` W7A). Google is cheaper if start times can float (Flex-start) or if the customer will use the chips continuously for three years; the 3-year comparison has no published AWS counterpart.
 - For interactive agents, ask for time to first token at P95. That is where the independent study found Trainium3 weaker [5].
-- For the largest models, the size of the scale-up domain matters: 9,216 chips against 144.
+- For large dense training, the size of the scale-up domain matters: 9,216 chips against 144.
 - Ask both vendors for the chip-hours actually available to this customer, by region and start date.
 
 **Proof required:**
@@ -161,23 +161,23 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 
 - **Insufficient evidence** on internal serving, and not a customer-facing capability.
 - The outcome customers see, the list price of Claude, is **At parity**.
-- Measured Claude cost per task: **Behind but recoverable.** Artificial Analysis measured Google's Claude endpoint at 1.2x to 2.7x Bedrock's cost per task at identical list prices, mainly from cache treatment (INDEPENDENT, M) [22][23].
+- Measured Claude cost per task: **Insufficient evidence until reproduced.** Artificial Analysis measured Google's Claude endpoint at 1.17x Bedrock's cost per task at Opus 5.5 Max ($11.79 against $10.04) and 1.62x at Sonnet 5.5 Max ($14.47 against $8.91), and at 2.7x other providers at Opus low effort ($2.64 against $0.98), in one five-day window. List prices, cache prices included, are identical on all three channels, so the cause is unexplained; Artificial Analysis's harness or price table is a candidate. In the same runs Bedrock had a 3.2% error rate at Opus Max against 0% on Google (INDEPENDENT, M) [22][23].
 
 **Our rebuttal:**
 
 - Outcome to measure: cost per resolved task and latency on the model the customer uses.
-- Rebuttal strength is **none today**. The chip under an API matters to a customer only if it shows up in price, latency or quota. At list price it does not. In measured cost per task it currently favors Bedrock.
+- Rebuttal strength is **none today**. The chip under an API matters to a customer only if it shows up in price, latency or quota. At list price it does not. One unreproduced measurement of cost per task favors Bedrock.
 - Redirect to outcomes where Google's public evidence is better, such as batch-eligible Claude work (R-05).
 
 **Proof required:**
 
-- [INPUT: root cause of the Artificial Analysis cost-per-task premium on Google's Claude endpoint, and a fix date; accountable function: Cloud AI product management with the Anthropic partnership team]
+- [INPUT: reproduction of the Artificial Analysis measurement with Google's own harness on Opus and Sonnet at two effort levels, within 30 days; if it holds, the root cause and a fix date; accountable function: Cloud AI product management with the Anthropic partnership team]
 - [INPUT: share of Gemini and Claude traffic on Agent Platform served on TPUs, if Google chooses to disclose it]
 
 **When not to use this rebuttal:**
 
 - With customers, in any form. Do not argue chip internals.
-- Never claim Google serves Claude more cheaply or better while the measured premium stands.
+- Never claim Google serves Claude more cheaply or better while the measured gap is unresolved.
 
 ### R-03 Capacity: power doubling, 2M GPUs, an AI chip every 14 seconds
 
@@ -200,7 +200,7 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 **Google's position:**
 
 - Capacity supply: **Insufficient evidence.** Google's management also says it is supply constrained (GOOGLE-CLAIM) [29][30]. Alphabet capex guidance is $195–205B (FACT) [31].
-- Quota headroom: **Behind but recoverable.** Bedrock's default for Claude Opus 5.5 is 30M tokens per minute cross-region and 15M in-region [32]. Google's Standard PayGo limits for Pro-class Gemini models are 500K (Tier 1) to 10M (Tier 4, above $50K spend in 30 days), on the global endpoint only [33]. A new customer starts 15–60x lower (ESTIMATE: 30M ÷ 2M to 500K; different models, so indicative). Shared-pool 429 errors at low production volume are documented (INDEPENDENT, L–M) [34].
+- Quota headroom: **Behind but recoverable,** on the 429 evidence rather than a ratio. Bedrock publishes hard per-account defaults for Claude Opus 5.5 of 30M tokens per minute cross-region and 15M in-region (FACT) [32]. Google publishes organization-level priority thresholds for Pro-class Gemini of 500K (Tier 1) to 10M (Tier 4, above $50K spend in 30 days) tokens per minute by spend tier, on the global endpoint only, in burndown-adjusted tokens, and says they are "not a hard cap" (FACT) [33]. The mechanisms differ and do not reduce to one ratio; the indicative range is 3x to 60x lower depending on tier (ESTIMATE; different models). Neither is assured capacity, and the quota applied to a new account was not verified on either cloud. The evidence of a real problem is documented shared-pool 429 errors (INDEPENDENT, L–M) [34] and management's "supply constrained" (GOOGLE-CLAIM, H) [29].
 
 **Our rebuttal:**
 
@@ -237,7 +237,7 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 **Our rebuttal:**
 
 - Outcome to measure: time from request to first training job, and cost per GPU-hour over the full reservation term.
-- Rebuttal strength is **none today** on self-serve access. On fine-tuning, AWS wins at on-demand list (Google costs 1.70x), but with DWS Flex-start Google is 16% below AWS Capacity Blocks (ESTIMATE, `12-workload-architectures.md` W7B). Use the Flex-start point only where the customer's start time can float.
+- Rebuttal strength is **none today** on self-serve access. On fine-tuning, AWS wins at on-demand list (Google costs 1.70x). With a guaranteed start on both sides (p5 Capacity Blocks against a3-mega DWS Calendar), the result is unresolved: AWS 1.09x or Google 1.34x, depending on a Calendar price the research did not capture cleanly (ESTIMATE, `12-workload-architectures.md` W7B). DWS Flex-start is 16% below AWS Capacity Blocks but is a queued start, not comparable with a Capacity Block. Use it only where the customer's start time can float.
 
 **Proof required:**
 
@@ -257,7 +257,7 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 
 - GPT-5.6, GPT-6 Astra, GPT-6.2 Astra and GPT-6.2 Sol are GA on Bedrock (FACT) [41][42]. The Daybreak cyber models are limited to eligible customers (FACT); the base Sol and Luna models are probably GA (HYPOTHESIS) [42].
 - Claude Mythos 5.2 is on Bedrock and not on Google's public price list; Claude Fable 5.2 fast mode is GA on Google and not listed for AWS (FACT) [43][21][20].
-- Enterprise LLM API spend: Anthropic 55%, OpenAI 31%, Google 9%, down from 21% (OTHER-CLAIM; Menlo Ventures is an Anthropic investor) [44].
+- Enterprise LLM API spend: Anthropic 55%, OpenAI 31%, Google 9%, down from 21% (INDEPENDENT, M; Menlo Ventures is an Anthropic investor) [44]. The fieldwork ran 8–26 September 2026, before any Gemini 4 release, so it cannot separate model quality from enterprise availability and predates the Gemini price changes.
 
 **What is missing:**
 
@@ -269,26 +269,28 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 - OpenAI access: **Structurally disadvantaged.** The gap register recommends conceding it (GAP-12).
 - Claude catalog: **At parity.**
 - Batch pricing: **Ahead today, potentially temporary.** Agent Platform sells 50% batch on every current Claude model (FACT) [21].
-- Measured Claude cost per task: **Behind but recoverable** (R-02).
+- Measured Claude cost per task: **Insufficient evidence until reproduced** (R-02).
 - First-party models against Amazon's: **Structurally ahead** (R-06).
 
 **Our rebuttal:**
 
-- Outcome to measure: cost per resolved task on the models the customer will run, using the discounts each cloud actually sells for those models.
+- Outcome to measure: cost per resolved task on the models the customer will run, net of the discounts and commitment drawdown the customer actually holds on each cloud.
 - If the workload needs GPT-6.2, concede. Bedrock offers it and Agent Platform does not.
-- If the workload is Claude and Gemini with a batch-tolerant share, Google wins: AWS costs 1.39x per successful interaction in the startup inference model, and batch accounts for 82% of the gap (ESTIMATE, H on prices, M on volumes, `12-workload-architectures.md` W1). In a US regulated workflow with batch-eligible work, AWS costs 2.04x on cloud cost and 1.04x in total (W6 US variant).
+- If the workload is Claude and Gemini with a batch-tolerant share, Google wins at list: AWS costs 1.39x per successful interaction in the startup inference model, and batch accounts for 82% of the gap (ESTIMATE, H on prices, M on volumes, `12-workload-architectures.md` W1). An AWS-only discount of 28% erases it. In a US regulated workflow with batch-eligible work, AWS costs 2.04x on cloud cost and 1.04x in total (W6 US variant); a 51% AWS discount on cloud spend erases it.
 - Google offers Claude and Gemini side by side, with Gemini 4 models scoring 62 (Neon) on the Artificial Analysis index against Ergo's 38 (INDEPENDENT) [45].
 
 **Proof required:**
 
 - The customer's batch-tolerant share of traffic.
 - [INPUT: Claude 5.x Provisioned Throughput terms and prices on Agent Platform]
-- [INPUT: fix for the measured Claude cost-per-task premium (R-02)]
+- [INPUT: reproduction of the measured Claude cost-per-task gap (R-02)]
+- [INPUT: whether Bedrock third-party model spend is commitment-eligible and discount-eligible in target accounts]
 
 **When not to use this rebuttal:**
 
 - GPT-6.2 or the Daybreak models are required.
-- The workload is interactive. Without batch the W1 gap falls to 1.10x, and to 1.06x if Artificial Analysis's measured premium appears in production.
+- AWS-primary accounts with an unmet commitment, unless Google's offer is compared net of the commitment the customer must pay anyway.
+- The workload is interactive. Without batch the W1 gap falls to 1.10x, and the upper bound of Artificial Analysis's measured gap (no cache hits on Google's endpoint) would reverse it.
 - Japan, where frontier Claude processed in country is available only on Bedrock (`12-workload-architectures.md` W6).
 - Do not cite Menlo's share data without the investor disclosure, and do not use it to argue Google's models are preferred: Google's share is the smallest of the three.
 
@@ -299,13 +301,13 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 **What is true:**
 
 - Ergo is GA on Bedrock with open weights: 1.1T total and 55B active parameters, $1/$3 (FACT) [47][48].
-- It scores 38 on the Artificial Analysis index, rank 18 overall, #2 of 36 open models and the top US open-weight model (INDEPENDENT, H) [49].
+- It scores 38 on the Artificial Analysis index, rank 18 overall, #2 of 36 open models and the top US open-weight model (INDEPENDENT, H for rank) [49].
 
 **What is missing:**
 
-- Throughput: median 147 tokens per second at launch on OpenRouter, about 300 on Artificial Analysis by 12-05, against a 400+ claim (INDEPENDENT, M) [50][49].
+- Throughput: AWS claims more than 400 tokens per second. Artificial Analysis measured about 164 at launch and about 300 on 2026-12-05; OpenRouter's launch-week median was 147, rising to 188–209 (INDEPENDENT, M) [49][50].
 - Structured-output error rates of 35–51% reported (INDEPENDENT, M; the reviewer is a reseller) [51].
-- Cost per task: Ergo is verbose and costs $1.67 per Artificial Analysis task, against $0.41 for Claude Haiku 5.5 at a similar score, 38 against 37 (INDEPENDENT, H) [49].
+- Cost per task: Ergo is verbose and costs $1.67 per Artificial Analysis task, against $0.41 for Claude Haiku 5.5 at a similar score, 38 against 37, though it finishes tasks in about half the time (7.8 against 15.5 minutes) (INDEPENDENT, M) [49]. By the same test no Gemini 4 model is on Artificial Analysis's cost frontier either [45].
 - Turbo is in limited preview with no price (FACT) [1]. One analysis estimates it saves 2–24% of task time (ESTIMATE) [28].
 - Ergo runs only on global or US-geo routing, so it does not serve residency-bound buyers (FACT) [47]. A third-party host sells it at $0.85/$2.65 (FACT) [50].
 
@@ -313,12 +315,12 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 
 - First-party models against Amazon's: **Structurally ahead.** Gemini 4 Neon scores 62 against Ergo's 38 (INDEPENDENT) [45].
 - Large open-weight model: **Behind but recoverable,** and the gap register recommends conceding it (GAP-23). Google's largest open model on Agent Platform is Gemma 4 26B [52].
-- Latency: **Ahead today, potentially temporary.**
+- Latency: **Insufficient evidence.** Artificial Analysis first-token figures are not effort-matched, and on that basis Ergo (16.7 s to first token) is faster than Gemini 4 models at their default settings (INDEPENDENT, M) [49][45]. No Gemini 4 latency SLO is published.
 
 **Our rebuttal:**
 
 - Outcome to measure: cost per resolved task at the required quality and latency, including retries from structured-output failures.
-- Ergo's price per token is low; its cost per task is not. Haiku 5.5 completes Artificial Analysis tasks at a quarter of Ergo's cost at a similar score. Haiku 5.5 is on both clouds, but only Agent Platform sells it with 50% batch (FACT) [21][20].
+- Ergo's price per token is low; its cost per task is not. Haiku 5.5 completes Artificial Analysis tasks at a quarter of Ergo's cost at a similar score. Haiku 5.5 is on both clouds, but only Agent Platform sells it with 50% batch (FACT) [21][20]. Ergo finishes in about half Haiku's time, so this point holds where cost matters more than task time.
 - Where quality matters more than price, Gemini 4 scores well above Ergo on the same index.
 - Turbo's speed claim should be measured as task completion time, not tokens per second.
 
@@ -425,13 +427,13 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 - Agent plumbing: **At parity.** Agent Runtime $0.085 per vCPU-hour against AgentCore $0.0895; Google allows runs of up to 7 days against AWS's 8-hour sessions, and AWS has higher default concurrency (5,000 sessions against 90 queries per minute) (FACT) [66][63][67][68]. Agent Gateway, Registry and Observability have been GA since 2026-06-18; Model Armor inline on Agent Gateway since 2026-06-24 (FACT) [57].
 - Agent identity: **Insufficient evidence.** Google's Agent Identity API launched 2026-06-18; its stage was not captured [57].
 - Deterministic policy: **Behind but recoverable.** Google's semantic governance policies have been in public preview since 2026-06-29; Google has no formal-methods equivalent of automated reasoning (FACT) [57].
-- Guardrail price: **Ahead today, potentially temporary.** Model Armor bills per token; Bedrock Guardrails bills per text unit, about 6x more at comparable volume (ESTIMATE, `03-capability-matrix.md`) [69][20].
+- Guardrail price: **Ahead today, potentially temporary.** Bedrock GuardrailChecks costs about $0.28 per 1M tokens per check at 4 characters per token, about 2.8x Model Armor's $0.10 (ESTIMATE; units differ; the older content-filter SKU is about 6x) [69][20].
 - Multicloud security: **Ahead today, potentially temporary** (Wiz) [70].
 
 **Our rebuttal:**
 
 - Outcome to measure: cost per completed agent transaction (runtime, memory, safety screening), and the weeks needed to pass the customer's security review with GA controls.
-- On GA plumbing and cost, Google is ahead. In the agentic commerce model, AWS costs 1.79x per order at default metering, driven by memory, safety screening and runtime (ESTIMATE, M, `12-workload-architectures.md` W5). AWS can reach parity with three engineering changes, at the cost of building its own memory store.
+- On GA plumbing the platforms are at parity. On cost, lead with metering transparency, not the ratio. In the agentic commerce model, AWS costs 1.6x to 1.8x per order at default metering, depending on how AgentCore meters memory (ESTIMATE, M, `12-workload-architectures.md` W5). A self-built memory store and input-only screening narrow the gap, but that case omits the store's cost and screens less on AWS than on Google. Google's default Agent Runtime quota (90 queries a minute) must be raised before that load can run. The result does not generalize: coding agents are a draw (W2).
 - On provable policy, **no rebuttal today**. Ask for Greenlight's GA date, price and a production reference, and compare stage with stage.
 
 **Proof required:**
@@ -443,6 +445,7 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 **When not to use this rebuttal:**
 
 - The buyer's deciding criterion is provable policy (regulated finance, insurance underwriting). Google has nothing equivalent in GA or preview.
+- AWS-primary accounts with an unmet commitment, unless Google's offer is compared net of the commitment the customer must pay anyway. An AWS-only discount of 44% erases the W5 gap.
 - Do not call AWS's reach into Google Cloud a threat or overreach. Google does the same through BigQuery cross-cloud connections, cross-cloud Agent Gateway for EKS and AKS, and Wiz on AWS.
 - Do not claim Google is "more secure". Agent Studio App Builder needed two SSRF fixes in 2026, the second requiring customers to regenerate apps (FACT) [57].
 - Do not use agent framework adoption: Strands has 38.7M downloads in 30 days against ADK's 11.6M (INDEPENDENT, M) [71][72].
@@ -472,8 +475,8 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 **Our rebuttal:**
 
 - Outcome to measure: cost per accepted answer and time to production for agents over the customer's data, including data movement.
-- The answer depends on where the data lives. If the estate is on AWS, AWS wins: Google costs 1.29x per accepted answer and takes about twice as long to reach production, 16 weeks against 8 (ESTIMATE, M, `12-workload-architectures.md` W8). Querying AWS data in place from BigQuery narrows the gap to 1.09x. If the estate is in BigQuery, the result reverses and AWS costs 1.29x.
-- Google can query data inside AWS today; AWS does not query data inside Google Cloud.
+- The answer depends on where the data lives. If the estate is on AWS, AWS wins: Google costs 1.29x per accepted answer and takes about twice as long to reach production, 16 weeks against 8, excluding procurement and third-party-risk onboarding (ESTIMATE, M, `12-workload-architectures.md` W8). Querying AWS data in place from BigQuery narrows the gap to 1.09x only if no scanned data leaves AWS; at 1% egressed it is 1.13x to 1.15x, at 10% 1.43x to 1.69x (ESTIMATE, upper bound at AWS internet egress rates). If the estate is in BigQuery, the result reverses and AWS costs 1.29x.
+- Google can query data inside AWS today; AWS does not query data inside Google Cloud. AWS, not Google, prices the egress those queries can incur.
 
 **Proof required:**
 
@@ -546,14 +549,14 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 
 **Google's position:**
 
-- Sovereign, on-premises and air-gapped AI: **Ahead today, potentially temporary.** Gemini on Google Distributed Cloud air-gapped has been GA since 2025-08-28 and is accredited to DoD IL6 (FACT) [95][96]. Google Cloud Dedicated is partner-operated, for example by S3NS, and supports up to 12 months disconnected (FACT) [97].
+- Sovereign, on-premises and air-gapped AI: **Ahead today, potentially temporary.** Gemini on Google Distributed Cloud air-gapped has been GA since 2025-08-28 and is accredited to DoD IL6 (FACT) [95][96]. Google Cloud Dedicated is partner-operated, for example by S3NS (FACT), and is designed to run up to 12 months disconnected (GOOGLE-CLAIM) [97]. Google's GDC Gemini prices, lead times and SLA are not published either (CM-03 in `09-action-plan.md`).
 - If AI Factories deliver on a 3–6 month lead time, AWS closes the gap by mid-2027 (ESTIMATE, `03-capability-matrix.md`).
 - Japan public sector: **Materially behind.** AWS serves more than 80% of Japan's government cloud, 1,564 municipalities against Google's 8 (INDEPENDENT) [98].
 
 **Our rebuttal:**
 
 - Outcome to measure: date of first production inference on the customer's site, accreditation level, model availability and total price.
-- If Gemini is acceptable, Google has shipped for more than a year with an IL6 accreditation; AI Factories have no published price, SLA or country list.
+- If Gemini is acceptable, Google has shipped for more than a year with an IL6 accreditation. IL6 is a US defense accreditation and says little to a bank's regulator. AI Factories have no published price, SLA or country list, and neither does Gemini on GDC: compare dated, priced quotes from both vendors.
 - If the customer names Claude or OpenAI on premises, Google has no answer today.
 
 **Proof required:**
@@ -577,8 +580,8 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 
 **Google's position:**
 
-- Spend controls: **Insufficient evidence.** Spend caps went GA on 2026-10-30 according to Hacker News commenters (INDEPENDENT, M) [100], and "real-time spend caps" were announced at Gemini at Work (GOOGLE-CLAIM) [101]. A reported Agent Platform budget alert arrived about 10 hours late on a $76K bill (INDEPENDENT, M) [100].
-- Price predictability: **Materially behind.** Gemini 4 Carbon and Argon went to $4/$20 on 2026-12-01 when introductory prices ended; Gemini 3.6–3.8 Flash doubles on 2027-01-01; Gemini 4 cache writes are billed from 2027-01-12; Gemini 4 output above 32K tokens is billed even when the request fails (FACT) [52][102]. Claude prices on Bedrock held or fell over the same period (FACT, `03-capability-matrix.md`).
+- Spend controls: **Insufficient evidence.** Hacker News commenters date spend-caps GA to 2026-10-30 (OTHER-CLAIM; GA date unverified) [100], and "real-time spend caps" were announced at Gemini at Work (GOOGLE-CLAIM) [101]. A user reports an Agent Platform budget alert that arrived about 10 hours late on a $76K bill (OTHER-CLAIM) [100].
+- Price predictability: **Behind but recoverable.** The remedy is a published policy, fully within Google's control. The Gemini 4 Carbon and Argon launch promotion (50% credit-back, effectively $2/$10) ended on 2026-11-30, so early adopters' effective prices doubled to the $4/$20 list on 2026-12-01, the same as Opus 5.5; this is the end of a promotion, not a list increase. Gemini 3.6–3.8 Flash list price doubles to $1.50/$7.50 on 2027-01-01, a genuine list increase. Gemini 4 cache writes are billed from 2027-01-12, at the 1.25x Claude already charges. Gemini output above 32K tokens has been billed even when the request fails since 2026-11-13, the clearly customer-hostile change (FACT) [52][102]. Claude prices on Bedrock held or fell over the same period (FACT, `03-capability-matrix.md`).
 
 **Our rebuttal:**
 
@@ -625,9 +628,9 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 - More than 300,000 active Bedrock customers as of October 2026, more than 2.5x a year earlier (AWS-CLAIM) [54][2].
 - AgentCore has "tens of thousands" of customers; Kiro monthly users grew about 9x; more than 140M tasks were delegated to Quick (AWS-CLAIM) [58][81][73].
 - Fortune 500 Bedrock spend grew about 7x and tokens about 17x year on year in Q3 2026 (AWS-CLAIM) [27].
-- MUFG named AWS one of its primary AI providers (FACT) [107].
+- MUFG named AWS one of its primary AI providers (AWS-CLAIM, H; FACT that AWS announced it) [107].
 
-**What is true:** AWS said it. The MUFG announcement is a named, public customer commitment.
+**What is true:** AWS said it. The MUFG announcement is a named, public customer commitment and an AWS win. Nothing public shows that Google competed, so it is not a documented Google loss.
 
 **What is missing:**
 
@@ -656,14 +659,18 @@ Each entry follows the same seven parts. "Outcome to measure" is always the firs
 - Amazon's trailing-twelve-month free cash flow is −$42.4B (FACT) [27].
 - The study estimates frontier labs hold about 41% of AWS's backlog (ESTIMATE, range 30–45%, `11-aws-strategy.md`).
 
-**Google's position:** backlog **At parity**: Google Cloud reported $561B with revenue of $30.7B, up 103%, and TPU system sales a meaningful contributor (FACT) [31]. Synergy puts Google's share at 16% (INDEPENDENT) [110].
+**Google's position:**
+
+- Backlog **At parity**: Google Cloud reported $561B, up from $155B a year earlier, with revenue of $30.7B, up 103% (FACT) [31]. Synergy puts Google's share at 16% (INDEPENDENT) [110].
+- TPU system sales are not disclosed. Extending the sequential trend before Q2 2026 gives a ceiling of $4.2–5.9B of Q3 2026 revenue (14–19%), or 27–38% of the year-on-year increase (ESTIMATE, L) [29][31]. That hardware revenue is recognized on delivery, mostly in 2027. It is evidence of TPU demand, not of Agent Platform consumption.
+- Google's backlog is also concentrated: it includes Anthropic TPU commitments, part of them conditional on Anthropic's commercial success. By the same quarter-jump method, lab and TPU hardware deals are up to about 55% of it (ESTIMATE, L, upper bound) [29][30]. Anthropic is a shared concentration risk for both clouds.
 
 **Our rebuttal:**
 
 - Outcome to measure: none for customers. Customers do not buy cloud on backlog. Internally, the relevant measure is Google's win rate in competitive AI evaluations.
 - Use this context for investor and leadership framing only.
 
-**Proof required:** [INPUT: competitive win and loss rates in AI evaluations against AWS, by segment]
+**Proof required:** [INPUT: competitive win and loss rates in AI evaluations against AWS, by segment]; [INPUT: TPU system revenue and gross margin by quarter]
 
 **When not to use this rebuttal:**
 
@@ -680,15 +687,16 @@ This section is written for customers. Account teams may adapt the wording but m
 - **What to measure:** cost per million tokens at P95 time to first token; model FLOPs utilization on your own model; chip-hours available by region and start date.
 - **What Google can demonstrate today:**
   - Public Ironwood prices: $12.00 per chip-hour on demand, $6.00 with DWS Flex-start, $8.40 on a 1-year commitment and $5.40 on a 3-year commitment [8].
-  - Ironwood pods of up to 9,216 chips in one scale-up domain [12].
+  - Ironwood pods of up to 9,216 chips in one scale-up domain; slices above 2,048 chips are arranged through the account team [12].
   - A paid proof of concept on your model, so the comparison uses your utilization rather than a vendor's benchmark.
 
 ### C-02 Model choice and the discounts that apply to it
 
-- **Evaluation question:** Which models will we run, and what will each cost per resolved task with the discounts each cloud actually sells for those models?
-- **What to measure:** cost per resolved task by model; the share of your work that can wait for batch processing; reserved or provisioned capacity terms for the model versions you will use.
+- **Evaluation question:** Which models will we run, and what will each cost per resolved task, net of the discounts and commitments we actually hold on each cloud?
+- **What to measure:** cost per resolved task by model, run with your own prompts and your own cache pattern on both clouds; the share of your work that can wait for batch processing; reserved or provisioned capacity terms for the model versions you will use.
 - **What Google can demonstrate today:**
   - Claude list prices are the same on Google Cloud, AWS and Anthropic's own API [19][21][20].
+  - Independent measurement has found Claude cost per task higher on Google's endpoint than on Bedrock in some configurations; the cause is unexplained [22][23]. Run your own prompts with your own cache pattern on both.
   - Agent Platform sells 50% batch pricing on every current Claude model, and 50% Batch, Flex and Deferred tiers on Gemini [21][52]. AWS's public price page lists no batch tier for Claude 5.5 models [20].
   - Gemini 4 and Claude are available side by side.
   - If your workload requires OpenAI's GPT-6.2 models, Bedrock offers them and Google Cloud does not.
@@ -698,8 +706,8 @@ This section is written for customers. Account teams may adapt the wording but m
 - **Evaluation question:** What does a completed task cost, including retries, not just a million tokens?
 - **What to measure:** tokens consumed per task, task success rate, structured-output validity and measured throughput on your prompts.
 - **What Google can demonstrate today:**
-  - Artificial Analysis publishes cost per task for most models. On its index, Ergo scores 38 at $1.67 per task, and Claude Haiku 5.5 scores 37 at $0.41 per task [49].
-  - Gemini 4 Neon scores 62 on the same index [45].
+  - Artificial Analysis publishes cost per task for most models. On its index, Ergo scores 38 at $1.67 per task, and Claude Haiku 5.5 scores 37 at $0.41 per task; Ergo finishes tasks in about half the time [49].
+  - Gemini 4 Neon scores 62 on the same index [45]. Apply the same cost-per-task test to every model you shortlist, Gemini included.
   - Agent Platform offers Haiku 5.5 with 50% batch pricing [21].
 
 ### C-04 Routing savings
@@ -718,13 +726,14 @@ This section is written for customers. Account teams may adapt the wording but m
   - Agent Gateway, Agent Registry and Agent Observability GA since 2026-06-18; Model Armor inline on Agent Gateway GA since 2026-06-24 [57].
   - Published prices for Agent Runtime ($0.085 per vCPU-hour, idle time not billed) and Model Armor [66][69].
   - Wiz for security posture across clouds [70]. Cross-cloud Agent Gateway for EKS and AKS is in limited preview [57].
+  - If your risk team requires deterministic, provable policy enforcement, ask both vendors for its GA date; Google has none in GA or preview.
 
 ### C-06 Agents over your data
 
 - **Evaluation question:** Where does our data live, and what does it cost in money and weeks to put agents on it?
 - **What to measure:** cost per accepted answer, time to production and data-movement cost.
 - **What Google can demonstrate today:**
-  - BigQuery cross-cloud connections that query data in AWS, Azure and Salesforce in place, GA since 2026-11-25 [78].
+  - BigQuery cross-cloud connections that query data in AWS, Azure and Salesforce without replicating it, GA since 2026-11-25 [78]. Scanned data may still leave AWS and incur AWS egress; ask both vendors for the transfer volume on your queries, and note that Lakehouse caching (GA, off by default) reduces it [78].
   - BigQuery AI functions and the Data Engineering Agent, GA [78].
   - If your estate is mostly on AWS, the native AWS path may reach production sooner. Test both on the same data.
 
@@ -742,8 +751,8 @@ This section is written for customers. Account teams may adapt the wording but m
 - **What to measure:** date of first production inference on your site; accreditation level; model availability; total price including hardware and support.
 - **What Google can demonstrate today:**
   - Gemini on Google Distributed Cloud air-gapped, GA since 2025-08-28 and accredited to DoD IL6 [95][96].
-  - Partner-operated sovereign options such as S3NS, with up to 12 months of disconnected operation [97].
-  - If you require Claude or OpenAI models on premises, ask each vendor for a dated, priced offer.
+  - Partner-operated sovereign options such as S3NS, designed for up to 12 months of disconnected operation; ask for a reference [97].
+  - Google's on-premises Gemini prices, lead times and SLA are not published either. Compare dated, priced quotes from both vendors, whichever models you require.
 
 ## Omitted from the customer version
 
@@ -751,14 +760,14 @@ For the internal reader. These claims are left out because Google cannot prove i
 
 | Claim | Why omitted | What would make it usable |
 |---|---|---|
-| R-02 Trainium serving Bedrock | Not customer-visible; measured Claude cost per task favors Bedrock | A fix for the measured premium, verified by Artificial Analysis |
-| R-03 Capacity and scale | Google's day-one quota headroom is 15–60x lower; both managements say they are constrained | Published Provisioned Throughput terms and a 429 rate Google is willing to disclose |
+| R-02 Trainium serving Bedrock | Not customer-visible; one unreproduced measurement of Claude cost per task favors Bedrock | Google's own reproduction of the measurement and, if it holds, a fix verified by Artificial Analysis |
+| R-03 Capacity and scale | Google's priority thresholds for Pro-class Gemini sit an indicative 3x to 60x below Bedrock's hard Opus default, depending on spend tier (different models and mechanisms); documented 429s; both managements say they are constrained | Published Provisioned Throughput terms and a 429 rate Google is willing to disclose |
 | R-04 P7 Vera Rubin | AWS sells it from a price page; Google's A5X is reservation-only | A published A5X price |
 | R-05, OpenAI part | Structurally disadvantaged; conceded | None planned |
 | R-08 Claude Managed Agents | Google's status unknown; its own harness is in preview | Claude Managed Agents on Agent Platform, or Managed Agents API GA with a price |
 | R-09, Greenlight and identity part | No formal-methods equivalent; Agent Identity stage unknown | GA deterministic policy enforcement and a stated Agent Identity stage |
 | R-11, Microsoft 365 and coding part | AWS wins narrowly on Microsoft 365 estates; both coding tools trail lab-built ones | Published Gemini Enterprise prices; independent survey gains for Antigravity |
-| R-13 AI spend governance | Unverified enforcement; price rises make the topic unfavorable | Measured cap latency and a published 2027 price roadmap |
+| R-13 AI spend governance | Unverified enforcement; recent price changes (a promotion ending, a Flash list increase, failed-output billing) make the topic unfavorable | Measured cap latency and a published 2027 price roadmap |
 | R-14 Marketplace and forward-deployed engineering | No public comparison | Published fees, burn-down rules and partner time-to-production data |
 | R-15 Adoption claims | Google's metrics are equally undefined | Defined, comparable metrics from both sides |
 | R-16 Backlog and growth | Not a customer outcome | Not applicable |
@@ -773,13 +782,13 @@ The rule behind the table: hold AWS to a public proof standard (GA date, regions
 |---|---|---|---|
 | "AWS kills products" | Google's retirement record is no better | Gemini Code Assist stopped selling 2026-10-09; Project Mariner shut after 16.7 months; Gemini 4 Argon deprecated on the Gemini API about 10 weeks after launch; Vertex AI renamed in 2026 [89][111]. Ledger: 6 of 34 Google entries and 11 of 50 AWS entries repositioned or retired | Ask both vendors for written lifecycle and data-export commitments |
 | "AWS announcements are mostly previews" | Google keeps frontier models in preview or gated | Gemini 3.1 Pro in preview since 2026-02-19; Gemini 4 Neon limited to verified customers in select regions; TPU 8 "GA later this year" unverified; semantic governance and Managed Agents API in preview [112][113][57] | Compare stage with stage, product by product |
-| "Google is cheaper and more predictable on price" | Google raised prices; Claude prices on Bedrock held or fell | Gemini 4 Carbon and Argon to $4/$20; Gemini 3.6–3.8 Flash doubling 2027-01-01; cache writes billed from 2027-01-12; failed long outputs billed [52] | Cost per resolved task with the discounts that apply, measured on the day |
-| "AWS is capacity constrained" | Both managements say so, and Google's day-one quotas are lower | Google says it is supply constrained; Pro-class PayGo starts at 500K tokens per minute against 30M for Opus on Bedrock; documented 429s [33][32][34] | Contractual capacity: Provisioned Throughput with stated tokens per minute |
+| "Google is cheaper and more predictable on price" | Google changed effective and list prices; Claude prices on Bedrock held or fell | Gemini 4 Carbon and Argon launch promotion (effectively $2/$10) ended 2026-11-30, so early adopters now pay the $4/$20 list, the end of a promotion rather than a list increase; Gemini 3.6–3.8 Flash list price doubles 2027-01-01; cache writes billed from 2027-01-12; failed long outputs billed since 2026-11-13 [52][102] | Cost per resolved task net of the discounts and commitments that apply, measured on the day |
+| "AWS is capacity constrained" | Both managements say so, and Google's published thresholds are lower | Google says it is supply constrained; Pro-class PayGo priority thresholds run from 500K (Tier 1) to 10M (Tier 4) tokens per minute and are "not a hard cap", against a hard 30M default for Opus on Bedrock (different models and mechanisms); documented 429s [33][32][34] | Contractual capacity: Provisioned Throughput with stated tokens per minute |
 | "AWS's adoption numbers are undefined" | Google's are too | "About 90% of the Fortune 100"; Antigravity 1.5M weekly users | Ask for references in the customer's industry |
-| "AWS depends on Anthropic" | Google hosts Claude and supplies Anthropic with TPUs | Up to 1M TPUs for Anthropic; Claude on Agent Platform; Google's enterprise API spend share is 9% (Menlo, an Anthropic investor) | Offer Claude and Gemini side by side, with batch |
+| "AWS depends on Anthropic" | Google hosts Claude and supplies Anthropic with TPUs | Up to 1M TPUs for Anthropic; Claude on Agent Platform; Google's enterprise API spend share is 9% (INDEPENDENT, M; Menlo, an Anthropic investor; fieldwork 8–26 September 2026, before any Gemini 4 release) [44]. Google's own backlog includes Anthropic TPU commitments, part of them conditional on Anthropic's commercial success | Offer Claude and Gemini side by side, with batch |
 | "Gemini is the best model" | Independent agentic and coding indices put Gemini behind | Neon 62 against Fable 65 on Artificial Analysis; Agent Index 1313.3 against 1435.3 [45][114]; Alphabet's CEO said coding and agentic coding is an area where Google needs to improve [115] | Cite the specific benchmark that matches the customer's task |
 | "Gemini is #1 on LMArena" | Gemini 4 holds LMArena text #1–3 today [116], but preference rankings move weekly and do not measure agentic work | Google itself described Neon as "#3 overall" on Artificial Analysis in November [117] | Cost per resolved task on the customer's evaluation set |
-| "Trainium isn't on MLPerf" | Neither vendor submits its current chip | Ironwood has no MLPerf submission either [9] | Customer-run benchmark at matched latency |
+| "Trainium isn't on MLPerf" | Neither vendor has MLPerf results for its current chip | AWS has never submitted Trainium; Google's last TPU submissions were Trillium in 2025, and Ironwood and TPU 8 have none [9]. Both vendors took part in the SemiAnalysis studies of their chips | Customer-run benchmark at matched latency |
 | "AWS lags in APAC" | Google's newest models are not in APAC either | Neon on global, US and EU endpoints only; Ironwood public zones in us-central1 [113][8]; Bedrock has in-country frontier Claude in Japan and Australia | Name the exact region and model the customer needs, then check both |
 | "Ergo is a failure" | It is the top US open-weight model; Google concedes that segment | No large Google open-weight model | Cost per completed task (C-03) |
 | "Fewer services, simpler stack" | The study's architectures need more Google services, not fewer | 46 Google services against 43 for AWS; 33 security boundaries against 28 (`12-workload-architectures.md`) | Time to production on the customer's workload |
