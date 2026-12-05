@@ -44,7 +44,7 @@ The eleven candidates in the mandate (C1–C11) and nine added from the evidence
 | C3 | Agent execution and recurring consumption | Agent Runtime bills active time only and runs operations up to 7 days (FACT, H) [5][6]. Model Armor is about 6x cheaper per character than Bedrock Guardrails (ESTIMATE, M; 05-E) | The agent layer is at parity on service count (05-E, Not supported, M). Runtime and governance are about 5% of an agentic bill (ESTIMATE; 05-B). AgentCore has been GA since 2025-10-13 [7]. Agent Runtime defaults to 90 queries per minute per project and region (FACT, H) [8] | Rejected as a standalone bet. The metering edges are used inside BET-2 and BET-5. The quota fix is an action (PE-06) |
 | C4 | Capture the SDLC through models and coding harnesses | Antigravity appears in independent surveys and Kiro does not (INDEPENDENT, L–M; 03). Antigravity paid plans include Gemini 4 and Claude [9] | Lab-built tools take 70% of $34.0B of coding-app spend (INDEPENDENT, M) [2]. 65.5% of AI coding-tool users use Claude Code, per a secondary report of the Stack Overflow 2026 survey (INDEPENDENT, M) [10]. Gemini trails on agentic coding (GAP-01). Code Assist stopped selling on 2026-10-09 [11] | Rejected for this planning cycle. The competitor is the labs, not AWS. The revisit trigger is in section 5 |
 | C5 | Turn knowledge workers into agent builders | Workspace is rated Structurally ahead of Quick, whose Docs are in preview and whose Sheets and Slides are due in January 2027 (FACT, H) [12]. Workflow Builder has been GA since 2026-09-03, and Claude has been selectable in Gemini Enterprise since 2026-10-15 [13]. 05-G: Workspace is the one distribution asset AWS cannot match | W3: at list prices, Google costs 1.31x per accepted task in a Microsoft 365 estate (ESTIMATE, L). Adoption claims on both sides are vendor-reported. Microsoft 365 is the main rival in many accounts | Selected as BET-1 |
-| C6 | Activate enterprise data without wholesale migration | BigQuery cross-cloud connections to AWS, Azure and Salesforce have been GA since 2026-11-25 (FACT, H) [14]. Data activation needs fewer services, copies and governance planes on Google (05-E, Partly supported at the data layer, M) | W8: Google costs 1.29x per accepted answer when the estate is on AWS, and takes twice as long to reach production (ESTIMATE, M). AWS Context is free and GA in three Regions [15] | Selected as BET-2, combined with C11 |
+| C6 | Activate enterprise data without wholesale migration | BigQuery cross-cloud connections to AWS, Azure and Salesforce have been GA since 2026-11-25 (FACT, H) [14]. Data activation needs fewer services, copies and governance planes on Google (05-E, Partly supported at the data layer, M) | W8: when the estate is on AWS and Google replicates the data, Google costs 1.29x per accepted answer and takes about 16 weeks to production against AWS's 8. Querying in place narrows this to 1.09x and about 11 weeks (ESTIMATE, M). AWS Context is free and GA in three Regions [15] | Selected as BET-2, combined with C11 |
 | C7 | Acquire AI-native startups through VCs and developer ecosystems | W1: with batch, AWS costs 1.39x per successful interaction (ESTIMATE; H on prices, M on volumes). Up to $350K of credits for AI startups (FACT, H) [16] | The segment is a reset that changes hands each contract cycle (05-F). Credits are easy to copy. Bedrock's default Claude quotas are 15–60x higher than Google's entry tier (GAP-03). Four Gemini price increases in eight weeks hit startup gross margins (GAP-04). GPT-6.2 is only on Bedrock | Rejected as a bet. Run it as a P1 go-to-market program (GT-05) once the P0 fixes land |
 | C8 | Multimodal and real-time voice intelligence | Gemini 4 Live ranks #4 on Artificial Analysis's speech-to-speech index, the best hyperscaler model, with 0.39 s to first audio. Nova 2 Sonic is unranked (INDEPENDENT, M) [17]. AWS has no first-party image or video model since Nova Canvas and Reel reached end of life (03) | Gemini 4 Live is not on Agent Platform (FACT, M) [18]. Google's contact-center product status and price are unverified. Connect is the incumbent: MUFG plans 2,500 seats (AWS-CLAIM) [19]. GPT-Live-1 Astra (#5) could reach Bedrock in one release | Selected as BET-5 |
 | C9 | Personal agents interacting with enterprise agents | The Gemini app has "1B users" (GOOGLE-CLAIM) [20]. A2A v1.0 is hosted by the Linux Foundation [21]; AP2 was donated to the FIDO Alliance [22] | Consumer assets do not move Cloud AI deals today (05-G). Project Mariner shut on 2026-05-04 (ledger PD-G-013). AgentCore payments is GA [23]. Amazon's consumer businesses were outside this study's evidence | Deferred as a P2 option. The market is early and no revenue mechanism is evidenced |
@@ -221,7 +221,7 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
   - Stop "fewer services" claims at the agent layer. The evidence does not support them (05-E).
 - **Key trade-off and risk.**
   - **Trade-off.** Google leaves storage revenue with AWS and invests engineering in governing workloads on a rival cloud.
-  - **Risk.** W8: when the estate is already on AWS, AWS is cheaper at list (Google costs 1.29x) and twice as fast to production. The bet wins first in multicloud estates, where no single cloud's native path covers all the data. It wins in AWS-only estates only if pricing closes the gap.
+  - **Risk.** W8: when the estate is already on AWS, AWS is cheaper at list and faster to production. Google costs 1.29x and takes about 16 weeks against AWS's 8 if it replicates the data, or 1.09x and about 11 weeks if it queries in place (ESTIMATE, M). The bet wins first in multicloud estates, where no single cloud's native path covers all the data. It wins in AWS-only estates only if pricing closes the gap.
 
 ## BET-3. TPU beyond Google Cloud
 
@@ -234,18 +234,18 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
 - **Why Google.**
   - The scale-up domain is rated Structurally ahead: Ironwood pods of 9,216 chips are GA, against 144-chip Trn3 UltraServers (FACT, H) [43][44].
   - The software path is mature: JAX is native, and vLLM and SGLang run on TPU. It is also in transition, with PyTorch/XLA replaced by TorchTPU (03).
-  - Anthropic has contracted up to 1M TPUs, more than 1 GW in 2026, and about 3.5 GW more through Broadcom from 2027 (FACT, H) [45][51].
-  - On list price per peak FP8 petaflop-hour, Ironwood on a 3-year commitment costs $1.17, against $1.77 for a Trn3 Capacity Block (ESTIMATE, M; peak, not delivered, performance) [52][53].
+  - Anthropic has contracted up to 1M TPUs, more than 1 GW in 2026, and about 3.5 GW more through Broadcom from 2027 (FACT, H) [51][45][52].
+  - On list price per peak FP8 petaflop-hour, Ironwood on a 3-year commitment costs $1.17, against $1.77 for a Trn3 Capacity Block (ESTIMATE, M; peak, not delivered, performance) [53][54].
 - **Why AWS would find it hard to replicate.**
   - AWS's margin engine is owned capacity: it claims "about 3,500 basis points" better operating margins than on rented capacity (AWS-CLAIM) [31]. Selling silicon to others cannibalizes that model.
-  - Trainium2 is rated LIMITED-AVAILABILITY and Trainium3 is "nearly fully subscribed" (AWS-CLAIM) [54]. TorchNeuron is still Beta (03).
+  - Trainium2 is rated LIMITED-AVAILABILITY and Trainium3 is "nearly fully subscribed" (AWS-CLAIM) [55]. TorchNeuron is still Beta (03).
   - Trainium4 is designed for a scale-up domain of more than 1,000 chips (AWS-CLAIM). On AWS's figures that would cut Google's scale-up ratio from 64x to about 8x (ESTIMATE; 03). It is a roadmap item, not a shipping product.
 - **Structural advantage exploited.**
   - 05-D (Partly supported, M): co-design is durable for Google's training loop, and Google is ahead on pod scale and developer access.
   - 05-C (Partly supported, M): being Anthropic's supplier is a hedge, because Google earns on Claude's growth whoever wins the model race.
   - In W7A, Trainium's decisive economics are against GPUs, not against TPUs at list price (ESTIMATE, M).
 - **Capability to fix first.**
-  - GAP-09, TPU 8 GA on the promised date. TPU 8t and 8i were due "later this year" and are not on the price sheet with 26 days left [55][52]. A second slip in a row undercuts the delivery argument in exactly these deals.
+  - GAP-09, TPU 8 GA on the promised date. TPU 8t and 8i were due "later this year" and are not on the price sheet with 26 days left [56][53]. A second slip in a row undercuts the delivery argument in exactly these deals.
   - GAP-19, anchor-lab committed capacity: sign a second anchor.
   - GAP-03, capacity. External sales compete with Cloud quotas, so EX-01 must set the split.
   - GAP-20, custom accelerators in APAC.
@@ -262,11 +262,11 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
   - An independent benchmark without vendor support shows Trainium3 or Trainium4 below TPU on cost per token at a matched model during 2027.
   - Anthropic moves incremental capacity away from TPU as the Broadcom ramp begins in 2027.
 - **What Google should stop doing to fund it.**
-  - Stop making undated silicon announcements. TPU 8tx and 8i Max were announced on 2026-11-09 without dates (FACT, M; 04).
-  - Stop holding TPU capacity for parallel short-lived model versions. Gemini 3.6, 3.7 and 3.8 Flash run side by side, and 3.6 and 3.7 retire after 5–6 months [56].
+  - Stop making undated silicon announcements. TPU 8tx and 8i Max were announced on 2026-11-09 without dates (FACT, M) [57].
+  - Stop holding TPU capacity for parallel short-lived model versions. Gemini 3.6, 3.7 and 3.8 Flash run side by side, and 3.6 and 3.7 retire after 5–6 months [58].
 - **Key trade-off and risk.**
   - **Trade-off.** Google arms rivals, Anthropic and possibly Meta, with its best silicon, and diverts capacity from Cloud customers and Gemini. Anchor deals carry lower margins than cloud rental (HYPOTHESIS, M) and concentrate customer risk.
-  - **Risk.** AWS's external Trainium sales and NVIDIA's next generation may compress the window. FP4 GPUs still win at most operating points in independent inference tests [57].
+  - **Risk.** AWS's external Trainium sales and NVIDIA's next generation may compress the window. FP4 GPUs still win at most operating points in independent inference tests [59].
 
 ## BET-4. Sovereign and on-premises frontier AI
 
@@ -278,9 +278,9 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
   - The capability matrix expects AWS to close the gap by mid-2027 if AI Factories meets its lead time (03).
 - **Why Google.**
   - Gemini on Google Distributed Cloud air-gapped has been GA since 2025-08-28 and is accredited to DoD IL6. Named early users include GovTech Singapore, HTX, CSIT and KDDI (FACT, H) [26].
-  - Google Cloud Dedicated (partner-operated, for example S3NS) is designed to run up to 12 months disconnected (GOOGLE-CLAIM that it is offered) [58].
+  - Google Cloud Dedicated (partner-operated, for example S3NS) is designed to run up to 12 months disconnected (GOOGLE-CLAIM that it is offered) [60].
   - The ledger records that Google delivered Gemini on Google Distributed Cloud ahead of its stated date (PD-G-020).
-  - KDDI offers Gemini on Google Distributed Cloud from its Osaka-Sakai data center as a trial (OTHER-CLAIM, M) [59].
+  - KDDI offers Gemini on Google Distributed Cloud from its Osaka-Sakai data center as a trial (OTHER-CLAIM, M) [61].
 - **Why AWS would find it hard to replicate.**
   - AWS's roadmap control at the model layer is "None" (05-C). To ship frontier AI on premises, AWS needs Anthropic and OpenAI to place model weights in customers' buildings and to keep them updated there.
   - Google needs only its own decision.
@@ -290,7 +290,7 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
   - 05-D: Gemini runs on Google infrastructure, including Google Distributed Cloud.
   - The opposing force is 05-F (Partly supported; durable in the public sector). AWS's incumbency means this bet targets the AI layer, not infrastructure migration.
 - **Capability to fix first.**
-  - GAP-10, in-country availability of the newest models. Gemini 4 Neon and Hydrogen process only in the US and EU multi-regions; elsewhere, in-region processing needs Single Zone Provisioned Throughput (FACT, H) [60][61].
+  - GAP-10, in-country availability of the newest models. Gemini 4 Neon and Hydrogen process only in the US and EU multi-regions; elsewhere, in-region processing needs Single Zone Provisioned Throughput (FACT, H) [62][63].
   - GAP-13, Japan and APAC public sector, through partners.
   - GAP-05, lifecycle. On-premises buyers need long support windows, which Google's 12–16-month model retirements do not offer.
   - GAP-15, deterministic policy enforcement.
@@ -305,7 +305,7 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
   - No new named Gemini-on-Google-Distributed-Cloud production customer, and no published price or lead time, by 2027-06-30.
   - Deal reviews show regulated buyers choosing Claude on premises over Gemini on model grounds. [INPUT: win/loss]
 - **What Google should stop doing to fund it.**
-  - Stop pursuing municipal infrastructure migration in Japan's Government Cloud. AWS has 1,564 municipalities to Google's 8 (INDEPENDENT, H) [62]. Redirect that effort to the AI layer, through partners.
+  - Stop pursuing municipal infrastructure migration in Japan's Government Cloud. AWS has 1,564 municipalities to Google's 8 (INDEPENDENT, H) [64]. Redirect that effort to the AI layer, through partners.
   - Stop pricing Google Distributed Cloud AI bespoke for each deal. Publish ranges.
 - **Key trade-off and risk.**
   - **Trade-off.** The business is hardware-heavy and lumpy, and margins are shared with partners. Published prices anchor every sovereign negotiation.
@@ -317,12 +317,12 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
 
 - **Why now.**
   - Gemini 4 Live launched on about 2026-12-02. It ranks #4 on Artificial Analysis's speech-to-speech index (84.7) and has the lowest time to first audio among the top 15 (0.39 s) (INDEPENDENT, M) [17].
-  - Amazon Connect added agentic capabilities on 2026-11-30 [63].
+  - Amazon Connect added agentic capabilities on 2026-11-30 [65].
   - The lead is open to closure. GPT-Live-1 Astra scores 83.3 (#5) [17], and OpenAI's models reach Bedrock through the AWS partnership [40].
 - **Why Google.**
   - Google owns a speech model at the frontier. Amazon's Nova 2 Sonic is unranked on that index because it has no full-duplex results (INDEPENDENT, M) [17].
   - Google also has a GA generative media line, while AWS's first-party image and video models have reached end of life (FACT, H) [4].
-  - Real-time speech list prices are identical on both clouds: Nova 2 Sonic and Gemini 3.8 Live both charge $3 input and $12 output per 1M audio tokens (FACT, H) [4][64]. Quality and latency therefore decide.
+  - Real-time speech list prices are identical on both clouds: Nova 2 Sonic and Gemini 3.8 Live both charge $3 input and $12 output per 1M audio tokens (FACT, H) [4][66]. Quality and latency therefore decide.
 - **Why AWS would find it hard to replicate.**
   - AWS has no first-party speech model in the top tier, so it depends on a third party to close the gap.
   - It can close the model gap in one release, which is why defensibility is only M.
@@ -334,7 +334,7 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
 - **Capability to fix first.**
   - GAP-06. Gemini 4 Live is on the Gemini API only, not on Agent Platform [18]. Enterprise customers need GA terms, an SLA and regional endpoints.
   - GAP-03, quotas for concurrent sessions. Agent Runtime's defaults need raising for consumer-scale traffic (W5).
-  - GAP-04. Gemini 3.8 Flash TTS preview prices double on 2027-01-01 (FACT, H) [65].
+  - GAP-04. Gemini 3.8 Flash TTS preview prices double on 2027-01-01 (FACT, H) [67].
   - A readiness item: [INPUT: GA status, price and reference customers for Gemini Enterprise for Customer Experience]. W4 shows Google's unverified contact-center price moving its platform cost between 0.62x and 1.33x of AWS's.
 - **How it monetizes.**
   - Audio and text tokens.
@@ -360,8 +360,8 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
 
 - **Why now.**
   - The next price-setting moment is fixed. Gemini 3.6–3.8 Flash doubles on 2027-01-01, and Gemini 4 cache writes are billed from 2027-01-12 (FACT, H) [4].
-  - AWS launched Ergo at $1 input and $3 output per 1M tokens. AWS claims Trainium3 delivers more than 2x the tokens per dollar of GB300 (AWS-CLAIM), and SemiAnalysis, working with AWS engineers, found Trainium3 cheaper per token at TCO across most of the curve (INDEPENDENT, M) [66].
-  - Google says TPU 8i delivers "80% better perf/$" for inference (GOOGLE-CLAIM) [55]. If that holds at GA, it is the lever.
+  - AWS launched Ergo at $1 input and $3 output per 1M tokens. AWS claims Trainium3 delivers more than 2x the tokens per dollar of GB300 (AWS-CLAIM), and SemiAnalysis, working with AWS engineers, found Trainium3 cheaper per token at TCO across most of the curve (INDEPENDENT, M) [68].
+  - Google says TPU 8i delivers "80% better perf/$" for inference (GOOGLE-CLAIM) [56]. If that holds at GA, it is the lever.
 - **Why Google.**
   - Google sets Gemini's price and owns the chip it runs on.
   - Gemini 4 Argon and Hydrogen have the shortest first-answer-token times among the top-10 models on Artificial Analysis (INDEPENDENT, M) [3].
@@ -391,7 +391,7 @@ Each section answers the questions in mandate §10. Gap IDs are from `06-gap-reg
 - **What Google should stop doing to fund it.**
   - Stop introductory-then-double pricing. Carbon and Argon launched at $2/$10 and doubled to $4/$20 [4]. The promotional credit-back budget funds stable prices instead.
   - Stop shipping verbose default reasoning budgets.
-  - Stop keeping Pro-class previews open for 9 months or more: Gemini 3.1 Pro has been in preview since 2026-02-19 [56].
+  - Stop keeping Pro-class previews open for 9 months or more: Gemini 3.1 Pro has been in preview since 2026-02-19 [58].
 - **Key trade-off and risk.**
   - **Trade-off.** Revenue per token falls, and capacity is committed to volume at lower prices while Google says it is "supply constrained" [30].
   - **Risk.** The price floor may be set by Claude Haiku-class models, which Google also hosts, and by Chinese open-weight models, which take 89% of enterprise open-source spend (INDEPENDENT, M) [2]. Neither is AWS.
@@ -454,7 +454,7 @@ PE-07 and CM-06 cross-cloud readiness --> BET-2 at scale
 
 | Candidate | Why rejected or deferred | What Google does instead | What would reopen it |
 |---|---|---|---|
-| C4 Capture the SDLC through Google's own models and coding harnesses | The competitors are the labs. They take 70% of $34.0B of coding-app spend (INDEPENDENT, M) [2], and Claude Code reaches 65.5% of AI coding-tool users [10]. Gemini trails on independent agent indices (GAP-01). Google has just forced users off Code Assist and the Gemini CLI [11] | Keep Antigravity as a multi-model harness that includes Claude [9]. Govern Claude Code and Codex sessions through Agent Gateway and Model Armor (PE-12). Pursue the model fix (EX-02) | Gemini leads the Arena Agent Index and the Artificial Analysis index for two consecutive quarters. Google claims Neon is #1 on the AA Coding Agent Index (58.6) (GOOGLE-CLAIM, 2026-11-18) [67]; independent confirmation would count. Or [INPUT: Antigravity weekly active developers] grows while lab-tool share falls |
+| C4 Capture the SDLC through Google's own models and coding harnesses | The competitors are the labs. They take 70% of $34.0B of coding-app spend (INDEPENDENT, M) [2], and Claude Code reaches 65.5% of AI coding-tool users [10]. Gemini trails on independent agent indices (GAP-01). Google has just forced users off Code Assist and the Gemini CLI [11] | Keep Antigravity as a multi-model harness that includes Claude [9]. Govern Claude Code and Codex sessions through Agent Gateway and Model Armor (PE-12). Pursue the model fix (EX-02) | Gemini leads the Arena Agent Index and the Artificial Analysis index for two consecutive quarters. Google claims Neon is #1 on the AA Coding Agent Index (58.6) (GOOGLE-CLAIM, 2026-11-18) [69]; independent confirmation would count. Or [INPUT: Antigravity weekly active developers] grows while lab-tool share falls |
 | C7 Startup acquisition through VCs and developers | A transient segment (05-F). Credits are easy to copy. Google's W1 advantage rests on Claude batch, which AWS can add at any time. Quotas and price changes work against Google today | A P1 program (GT-05): price locks and quota floors for startup-program members, "same Claude, half price in batch", and a clean path from AI Studio into Agent Platform billing | The P0 quota and price fixes land, and [INPUT: startup cohort retention onto paid Agent Platform] rises above baseline |
 | C3 Agent execution as a revenue bet | The agent layer is at parity (05-E). The runtime and governance layer is about 5% of an agentic bill (05-B). AgentCore has been GA longer and in more Regions [7] | Use Google's metering edges inside BET-2 and BET-5. Raise Agent Runtime quotas (PE-06) | The runtime and harness share of agentic spend rises materially, or lab-run harnesses become the default path on Bedrock |
 | C9 Personal agents interacting with enterprise agents | An early market. Consumer assets do not move Cloud AI deals today (05-G). Mariner shut (PD-G-013). AP2 is pre-1.0 [22]. Amazon's consumer businesses were not assessed | P2 option: a managed AP2 option with payment partners (PE-14). Keep A2A and AP2 moving in standards bodies | AP2 reaches 1.0, and measurable agent-commerce volume appears on either cloud |
@@ -529,20 +529,22 @@ Where a gap must close for regulated deals, such as deterministic policy enforce
 48. Google Workspace price increase 2025 — 9to5Google, 2025-01-15. https://9to5google.com/2025/01/15/google-workspace-price-increase-2025/
 49. Standard PayGo — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/standard-paygo
 50. Google TPU Lease: Meta Nears Deal for 75% of Blackstone-Backed Crux AI Capacity — Tech Times (citing Bloomberg), 2026-12-03. https://www.techtimes.com/articles/332116/20261203/google-tpu-lease-meta-nears-deal-75-blackstone-backed-crux-ai-capacity-not-yet-online.htm
-51. Broadcom Inc. Form 8-K — SEC EDGAR, 2026-04-06. https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm
-52. Cloud TPU pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/tpu/pricing
-53. Amazon EC2 Capacity Blocks for ML pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/capacityblocks/pricing/
-54. Amazon (AMZN) Q1 2026 Earnings Call Transcript — The Motley Fool, 2026-04-29. https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/
-55. Our eighth generation TPUs: two chips for the agentic era — Google, 2026-04-22. https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/
-56. Model versions and lifecycle — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
-57. The Iron(wood) Throne: Google's TPU Stakes Its Claim on Inference — SemiAnalysis, 2026-11-05. https://newsletter.semianalysis.com/p/tpu-strikes-the-king
-58. Sovereign cloud — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/sovereign-cloud
-59. KDDI news release (Gemini on Google Distributed Cloud trial) — KDDI, 2026. https://newsroom.kddi.com/english/news/detail/kddi_nr-1103_4634.html
-60. Gemini 4 Neon — Google Cloud docs, 2026-12-04. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon
-61. Data residency — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency
-62. 政府クラウド、AWSが8割超を独占 — ITmedia Business, 2026-06-17. https://www.itmedia.co.jp/business/articles/2606/17/news021.html
-63. Amazon Connect Customer new agentic AI capabilities — About Amazon, 2026-11-30. https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities
-64. Amazon Bedrock pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/bedrock/pricing/
-65. Text-to-Speech pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/text-to-speech/pricing
-66. AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive — SemiAnalysis, 2026-11-27. https://newsletter.semianalysis.com/p/trainium3-inferencex
-67. Introducing Gemini 4 Neon — Google, 2026-11-18 (updated 2026-11-23). https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+51. Expanding our use of Google Cloud TPUs and services — Anthropic, 2025-10-23. https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services
+52. Broadcom Inc. Form 8-K — SEC EDGAR, 2026-04-06. https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm
+53. Cloud TPU pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/tpu/pricing
+54. Amazon EC2 Capacity Blocks for ML pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/capacityblocks/pricing/
+55. Amazon (AMZN) Q1 2026 Earnings Call Transcript — The Motley Fool, 2026-04-29. https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/
+56. Our eighth generation TPUs: two chips for the agentic era — Google, 2026-04-22. https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/
+57. Google Marks First 4-TPU Year with 8tx and 8i Max — TrendForce, 2026-11-10. https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/
+58. Model versions and lifecycle — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+59. The Iron(wood) Throne: Google's TPU Stakes Its Claim on Inference — SemiAnalysis, 2026-11-05. https://newsletter.semianalysis.com/p/tpu-strikes-the-king
+60. Sovereign cloud — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/sovereign-cloud
+61. KDDI news release (Gemini on Google Distributed Cloud trial) — KDDI, 2026. https://newsroom.kddi.com/english/news/detail/kddi_nr-1103_4634.html
+62. Gemini 4 Neon — Google Cloud docs, 2026-12-04. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon
+63. Data residency — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency
+64. 政府クラウド、AWSが8割超を独占 — ITmedia Business, 2026-06-17. https://www.itmedia.co.jp/business/articles/2606/17/news021.html
+65. Amazon Connect Customer new agentic AI capabilities — About Amazon, 2026-11-30. https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities
+66. Amazon Bedrock pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/bedrock/pricing/
+67. Text-to-Speech pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/text-to-speech/pricing
+68. AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive — SemiAnalysis, 2026-11-27. https://newsletter.semianalysis.com/p/trainium3-inferencex
+69. Introducing Gemini 4 Neon — Google, 2026-11-18 (updated 2026-11-23). https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
