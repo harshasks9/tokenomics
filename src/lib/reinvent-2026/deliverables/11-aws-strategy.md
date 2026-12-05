@@ -375,7 +375,7 @@ Ranking rule: capital and contracts at stake, multiplied by how hard the bet wou
 11. OpenAI and Amazon partnership — OpenAI, 2026-02-27. https://openai.com/index/amazon-partnership/
 12. AWS and OpenAI announce multi-year strategic partnership — About Amazon, 2025-11-03. https://www.aboutamazon.com/news/aws/aws-open-ai-workloads-compute-infrastructure
 13. The next chapter of the Microsoft–OpenAI partnership — OpenAI, 2025-10-28. https://openai.com/index/next-chapter-of-microsoft-openai-partnership/
-14. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
+14. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01 (updated 2026-12-02). https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
 15. Document history for the Amazon Bedrock User Guide — AWS, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html
 16. Introducing Amazon Ergo — Amazon, 2026-12-01. https://www.aboutamazon.com/amazon-ergo
 17. Amazon Ergo-1.0 model card (Amazon Bedrock User Guide) — AWS, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html

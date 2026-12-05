@@ -1200,7 +1200,7 @@ Every de-duplicated record, grouped by area.
 3. Andy Jassy on AWS revenue growth, Q2 2026 — About Amazon, 2026-07-30. https://www.aboutamazon.com/md/news/company-news/amazon-ceo-andy-jassy-aws-revenue-growth-q2-2026-earnings
 4. OpenAI GPT-6.2 Astra and GPT-6.2 Sol are now generally available on Amazon Bedrock — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/
 5. Document history for the Amazon Bedrock User Guide — AWS documentation, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/doc-history.html
-6. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
+6. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01 (updated 2026-12-02). https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
 7. OpenAI and AWS expand partnership at re:Invent — OpenAI, 2026-12-01. https://openai.com/index/openai-aws-reinvent-2026/
 8. Price List API, offer AmazonBedrockFoundationModels — AWS, accessed 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json
 9. Partner models pricing (Model Garden) — Google Cloud, accessed 2026-12-05. https://cloud.google.com/model-garden/partner-models/pricing

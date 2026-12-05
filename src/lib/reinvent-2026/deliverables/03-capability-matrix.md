@@ -345,7 +345,7 @@ Counts of capabilities by Google position. Each capability counts once.
 57. Amazon Ergo 1.0 Review: Benchmarks, Pricing and Our Tests vs Claude Opus 5.5 — AI/ML API blog (a reseller), 2026-12-01. https://aimlapi.com/blog/amazon-ergo-review
 58. Partner models pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/model-garden/partner-models/pricing
 59. Gemini 4 Neon — Google Cloud docs, 2026-12-04. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon
-60. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
+60. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01 (updated 2026-12-02). https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
 61. Pricing — Claude API Docs — Anthropic, 2026-12-05 (accessed; re-checked for the Managed Agents conflict). https://platform.claude.com/docs/en/about-claude/pricing
 62. Claude Fable 5.2 and Mythos 5.2 — Anthropic, 2026-11-09. https://www.anthropic.com/news/claude-fable-and-mythos-5-2
 63. Claude Sonnet 5.5 providers — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/models/claude-sonnet-5-5/providers

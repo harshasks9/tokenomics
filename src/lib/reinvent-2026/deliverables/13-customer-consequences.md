@@ -555,7 +555,7 @@ Conclusions:
 41. BigQuery release notes — Google Cloud Docs, accessed 2026-12-05. https://docs.cloud.google.com/bigquery/docs/release-notes
 42. Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) — Hacker News, 2026-12-04. https://news.ycombinator.com/item?id=50760520
 43. Gemini Online Inference API on Gemini Enterprise Agent Platform SLA — Google Cloud, 2026-06-30. https://cloud.google.com/vertex-ai/generative-ai/sla
-44. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
+44. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01 (updated 2026-12-02). https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
 45. AWS Forward Deployed Engineering Competency for Services Partners — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/
 46. AWS Security Hub extends unified security management to Google Cloud Platform — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-gcp/
 47. Gemini Enterprise release notes — Google Cloud Docs, accessed 2026-12-05. https://docs.cloud.google.com/gemini/enterprise/docs/release-notes
