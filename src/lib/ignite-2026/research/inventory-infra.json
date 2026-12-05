@@ -114,8 +114,8 @@
    "customers_named": [],
    "google_equivalent": {
     "name": "TPU 8i / TPU 8i Max (inference)",
-    "status": "ANNOUNCED-DATED",
-    "note": "TPU 8t/8i announced 2026-04-22; Ironwood GA since 2025-11-06 (sibling re:Invent study)"
+    "status": "UNKNOWN",
+    "note": "Announced-dated (not GA); TPU 8t/8i announced 2026-04-22; Ironwood GA since 2025-11-06 (sibling re:Invent study)"
    },
    "materiality": "high",
    "why_it_matters": "Microsoft now states an explicit goal to make Maia 'the primary inference system for Microsoft products and services' at multi-gigawatt scale. This is the clearest signal yet that Microsoft is copying Google's vertically integrated TPU-plus-models strategy for its own inference cost base. Still a 2027 roadmap item: no customer-facing availability.",
