@@ -1,0 +1,3682 @@
+{
+  "agent": "ledger-aws",
+  "as_of": "2026-12-05",
+  "summary": {
+    "entries": 50,
+    "verdict_counts": {
+      "DELIVERED": 19,
+      "DELIVERED-LIMITED-ADOPTION": 2,
+      "DELAYED": 4,
+      "LIMITED-AVAILABILITY": 5,
+      "PARTIAL": 5,
+      "DEPRECATED-REPOSITIONED": 12,
+      "UNVERIFIABLE": 3
+    },
+    "slip_table": [
+      {
+        "item": "Trainium (Trn1)",
+        "announced_or_preview": "2020-12-01 announce (promised H2 2021); preview 2021-11-30",
+        "ga_or_delivery": "2022-10-10",
+        "months": "22.3 from announcement; 10.3 preview->GA",
+        "stated_promise": "H2 2021",
+        "note": "9-15 months past the promised window",
+        "sources": [
+          "https://techcrunch.com/2020/12/01/aws-launches-trainium-its-new-custom-ml-training-chip",
+          "https://aws.amazon.com/about-aws/whats-new/2022/10/ec2-trn1-instances-high-performance-cost-effective-deep-learning-training/"
+        ]
+      },
+      {
+        "item": "Aurora Serverless v2",
+        "announced_or_preview": "2020-12-01 preview",
+        "ga_or_delivery": "2022-04-21",
+        "months": "16.7",
+        "stated_promise": "none",
+        "note": "scale-to-zero only 2024-11-20",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2020/12/introducing-the-next-version-of-amazon-aurora-serverless-in-preview/",
+          "https://aws.amazon.com/about-aws/whats-new/2022/04/amazon-aurora-serverless-v2"
+        ]
+      },
+      {
+        "item": "Aurora MySQL zero-ETL",
+        "announced_or_preview": "2022-11-29 limited preview",
+        "ga_or_delivery": "2023-11-07",
+        "months": "11.3",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://techcrunch.com/2022/11/29/amazon-takes-a-step-towards-a-zero-etl-future-with-two-announcements-at-reinvent",
+          "https://aws.amazon.com/about-aws/whats-new/2023/11/aws-general-availability-amazon-aurora-mysql-zero-etl-integration-redshift/"
+        ]
+      },
+      {
+        "item": "Inf2",
+        "announced_or_preview": "2022-11-29 preview",
+        "ga_or_delivery": "2023-04-13",
+        "months": "4.5",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2022/11/aws-announces-amazon-ec2-inf2-instances-preview",
+          "https://aws.amazon.com/about-aws/whats-new/2023/04/amazon-ec2-inf2-instances-generative-ai-generally-available"
+        ]
+      },
+      {
+        "item": "Bedrock Agents",
+        "announced_or_preview": "2023-07 preview",
+        "ga_or_delivery": "2023-11-28",
+        "months": "~4",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2023/07/enable-generative-ai-applications-complete-tasks",
+          "https://aws.amazon.com/about-aws/whats-new/2023/11/boost-generative-ai-development-agents-bedrock"
+        ]
+      },
+      {
+        "item": "Trainium2 (Trn2)",
+        "announced_or_preview": "2023-11-28 announce",
+        "ga_or_delivery": "2024-12-03",
+        "months": "12.2",
+        "stated_promise": "'sometime next year' (2024)",
+        "note": "on time; Ohio only at GA",
+        "sources": [
+          "https://press.aboutamazon.com/2023/11/aws-unveils-next-generation-aws-designed-chips",
+          "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-ec2-trn2-instances-available"
+        ]
+      },
+      {
+        "item": "Amazon Q (Business/Developer)",
+        "announced_or_preview": "2023-11-28 preview",
+        "ga_or_delivery": "2024-04-30",
+        "months": "5.1",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://press.aboutamazon.com/2023/11/aws-announces-amazon-q-to-reimagine-the-future-of-work",
+          "https://aws.amazon.com/about-aws/whats-new/2024/04/amazon-q-developer-generally-available/"
+        ]
+      },
+      {
+        "item": "Custom Model Import",
+        "announced_or_preview": "2024-04 preview",
+        "ga_or_delivery": "2024-10-21",
+        "months": "~6",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2024/04/custom-model-import-amazon-bedrock",
+          "https://aws.amazon.com/about-aws/whats-new/2024/10/amazon-bedrock-custom-model-import"
+        ]
+      },
+      {
+        "item": "Multi-agent collaboration",
+        "announced_or_preview": "2024-12-03 preview",
+        "ga_or_delivery": "2025-03-10",
+        "months": "3.2",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-bedrock-multi-agent-collaboration",
+          "https://aws.amazon.com/about-aws/whats-new/2025/03/amazon-bedrock-multi-agent-collaboration"
+        ]
+      },
+      {
+        "item": "SageMaker Unified Studio",
+        "announced_or_preview": "2024-12-03 preview",
+        "ga_or_delivery": "2025-03-13",
+        "months": "3.3",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2024/12/next-generation-amazon-sagemaker",
+          "https://aws.amazon.com/about-aws/whats-new/2025/03/amazon-sagemaker-unified-studio-generally-available"
+        ]
+      },
+      {
+        "item": "Model Distillation",
+        "announced_or_preview": "2024-12-03 preview",
+        "ga_or_delivery": "2025-05-01",
+        "months": "4.9",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-bedrock-model-distillation-preview",
+          "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-bedrock-model-distillation-generally-available"
+        ]
+      },
+      {
+        "item": "Aurora DSQL",
+        "announced_or_preview": "2024-12-03 preview",
+        "ga_or_delivery": "2025-05-27",
+        "months": "5.8",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-aurora-dsql-generally-available/"
+        ]
+      },
+      {
+        "item": "Nova Premier",
+        "announced_or_preview": "2024-12-03 promise",
+        "ga_or_delivery": "2025-04-30",
+        "months": "+1 vs promise",
+        "stated_promise": "Q1 2025",
+        "note": "~30 days late",
+        "sources": [
+          "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+          "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-premier-complex-tasks-model-distillation"
+        ]
+      },
+      {
+        "item": "Nova speech-to-speech (Sonic)",
+        "announced_or_preview": "2024-12-03 promise",
+        "ga_or_delivery": "2025-04-08",
+        "months": "+0.3 vs promise",
+        "stated_promise": "Q1 2025",
+        "note": "8 days late",
+        "sources": [
+          "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+          "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-sonic-speech-to-speech-conversations-bedrock/"
+        ]
+      },
+      {
+        "item": "Nova any-to-any (Nova 2 Omni)",
+        "announced_or_preview": "2024-12-03 promise",
+        "ga_or_delivery": "preview 2025-12-02; no GA found",
+        "months": "+5 to preview; GA open 17+ months past promise",
+        "stated_promise": "mid-2025",
+        "note": "gated to Nova Forge",
+        "sources": [
+          "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+          "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-nova-2-omni-preview"
+        ]
+      },
+      {
+        "item": "Trainium3 (Trn3)",
+        "announced_or_preview": "2024-12-03 announce",
+        "ga_or_delivery": "2025-12-02 (GA label); volume 2026",
+        "months": "12.0",
+        "stated_promise": "late 2025",
+        "note": "on time for GA label",
+        "sources": [
+          "https://press.aboutamazon.com/2024/12/aws-trainium2-instances-now-generally-available",
+          "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers",
+          "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/"
+        ]
+      },
+      {
+        "item": "AgentCore",
+        "announced_or_preview": "2025-07-16 preview",
+        "ga_or_delivery": "2025-10-13",
+        "months": "2.9",
+        "stated_promise": "none",
+        "note": "APAC at GA",
+        "sources": [
+          "https://www.theregister.com/2025/07/17/aws_agentcore_ai/",
+          "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available"
+        ]
+      },
+      {
+        "item": "Kiro",
+        "announced_or_preview": "2025-07 preview",
+        "ga_or_delivery": "2025-11-17",
+        "months": "~4",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://siliconangle.com/2025/11/17/aws-launches-kiro-general-availability-team-features-cli-support/",
+          "https://kiro.dev/blog/general-availability/"
+        ]
+      },
+      {
+        "item": "Graviton5 (M9g)",
+        "announced_or_preview": "2025-12-04 preview",
+        "ga_or_delivery": "2026-06-10",
+        "months": "6.2",
+        "stated_promise": "C9g/R9g 'in 2026'",
+        "note": "",
+        "sources": [
+          "https://siliconangle.com/2025/12/04/aws-debuts-graviton5-powerful-efficient-custom-cpu-cloud-workloads/",
+          "https://www.aboutamazon.com/news/aws/aws-graviton-5-cpu-amazon-ec2"
+        ]
+      },
+      {
+        "item": "Nova 2 Pro",
+        "announced_or_preview": "2025-12-02 preview",
+        "ga_or_delivery": "no GA found",
+        "months": "12+ open",
+        "stated_promise": "none",
+        "note": "Forge-gated",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/12/nova-2-foundation-models-amazon-bedrock",
+          "https://hidekazu-konishi.com/entry/amazon_bedrock_model_catalog_2026.html"
+        ]
+      },
+      {
+        "item": "TorchNeuron (native PyTorch)",
+        "announced_or_preview": "2025-12-02 announce",
+        "ga_or_delivery": "public beta (Dec 2026)",
+        "months": "12+ open",
+        "stated_promise": "none",
+        "note": "",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/12/announcing-aws-neuron-2-27",
+          "https://awsdocs-neuron.readthedocs-hosted.com/en/latest/frameworks/torch/pytorch-native-overview.html"
+        ]
+      },
+      {
+        "item": "A2A across AgentCore",
+        "announced_or_preview": "2025-10-13 'coming soon'",
+        "ga_or_delivery": "Runtime only (Dec 2026)",
+        "months": "14+ open",
+        "stated_promise": "'coming soon'",
+        "note": "",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available",
+          "https://aws.amazon.com/bedrock/agentcore/faqs/"
+        ]
+      }
+    ],
+    "apac_table": [
+      {
+        "item": "AgentCore",
+        "ga": "2025-10-13",
+        "apac_status": "Mumbai, Singapore, Sydney, Tokyo at GA",
+        "months_to_apac": "0",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available"
+        ]
+      },
+      {
+        "item": "Aurora DSQL",
+        "ga": "2025-05-27",
+        "apac_status": "Tokyo, Osaka at GA",
+        "months_to_apac": "0",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-aurora-dsql-generally-available/"
+        ]
+      },
+      {
+        "item": "Trn2 instances",
+        "ga": "2024-12-03 (US East Ohio only)",
+        "apac_status": "Feb 2025 Capacity Blocks expansion still Ohio-only for Trn2; APAC Trn2 not confirmed in this review",
+        "months_to_apac": ">2 (unconfirmed)",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-ec2-trn2-instances-available",
+          "https://aws.amazon.com/about-aws/whats-new/2025/02/amazon-ec2-capacity-blocks-ml-new-regions"
+        ]
+      },
+      {
+        "item": "P5 at-scale On-Demand",
+        "ga": "P5 launch 2023 (US)",
+        "apac_status": "Mumbai, Tokyo, Jakarta at-scale On-Demand announced 2025-06-05",
+        "months_to_apac": "~23 (at-scale On-Demand; earlier limited availability not assessed)",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/06/pricing-usage-model-ec2-instances-nvidia-gpus/"
+        ]
+      },
+      {
+        "item": "Nova Sonic",
+        "ga": "2025-04-08 (us-east-1 only)",
+        "apac_status": "Tokyo listed in 2026 lifecycle table; date not found",
+        "months_to_apac": "unknown",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-sonic-speech-to-speech-conversations-bedrock/",
+          "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+        ]
+      },
+      {
+        "item": "Custom Model Import",
+        "ga": "2024-10-21 (us-east-1, us-west-2)",
+        "apac_status": "No APAC region in documentation (Frankfurt added)",
+        "months_to_apac": ">25 (not available)",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2024/10/amazon-bedrock-custom-model-import",
+          "https://docs.aws.amazon.com/bedrock/latest/userguide/model-customization-import-model.html"
+        ]
+      },
+      {
+        "item": "Nova Premier",
+        "ga": "2025-04-30 (3 US regions via CRI)",
+        "apac_status": "No APAC region found",
+        "months_to_apac": "unknown",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-premier-complex-tasks-model-distillation"
+        ]
+      },
+      {
+        "item": "AWS Context (re:Invent 2026)",
+        "ga": "2026-12 (us-east-1, us-west-2, eu-west-1)",
+        "apac_status": "No APAC at GA",
+        "months_to_apac": "n/a (new)",
+        "sources": [
+          "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/"
+        ]
+      }
+    ],
+    "deprecations_table": [
+      {
+        "service": "Amazon Honeycode (beta)",
+        "closed_or_announced": "announced 2023-08",
+        "end_of_support": "2024-02-29",
+        "migration_path": "Export data; AWS pointed to SageMaker Canvas, Amplify Studio, AppFabric",
+        "sources": [
+          "https://www.devclass.com/development/2023/08/30/muted-response-speaks-volumes-as-aws-scraps-low-code-honeycode/1631004"
+        ]
+      },
+      {
+        "service": "Amazon Elastic Inference",
+        "closed_or_announced": "new customers blocked 2023-04-15",
+        "end_of_support": "ended ~2024 (exact date unverified)",
+        "migration_path": "Inferentia (Inf1/Inf2), SageMaker Inference Recommender",
+        "sources": [
+          "https://dev.classmethod.jp/articles/amazon-elastic-inference-service-ended/"
+        ]
+      },
+      {
+        "service": "AWS Snowmobile",
+        "closed_or_announced": "removed from site ~Mar-Apr 2024",
+        "end_of_support": "retired",
+        "migration_path": "Snowball Edge, DataSync",
+        "sources": [
+          "https://www.cnbc.com/2024/04/17/aws-stops-selling-snowmobile-truck-for-cloud-migrations.html"
+        ]
+      },
+      {
+        "service": "S3 Select, CloudSearch, SimpleDB, Forecast, Data Pipeline",
+        "closed_or_announced": "closed to new customers Jul 2024 (no public notice)",
+        "end_of_support": "none published",
+        "migration_path": "service-specific",
+        "sources": [
+          "https://simonwillison.net/2024/Jul/31/jeff-barr/",
+          "https://www.infoq.com/news/2024/08/aws-discontinue-services/"
+        ]
+      },
+      {
+        "service": "AWS Cloud9",
+        "closed_or_announced": "closed 2024-07-25",
+        "end_of_support": "none published",
+        "migration_path": "IDE toolkits, CloudShell",
+        "sources": [
+          "https://docs.aws.amazon.com/cloud9/latest/user-guide/welcome.html"
+        ]
+      },
+      {
+        "service": "AWS CodeCommit",
+        "closed_or_announced": "closed Jun/Jul 2024",
+        "end_of_support": "REVERSED: GA again 2025-11-24",
+        "migration_path": "n/a",
+        "sources": [
+          "https://aws.amazon.com/blogs/devops/aws-codecommit-returns-to-general-availability"
+        ]
+      },
+      {
+        "service": "Amazon QLDB",
+        "closed_or_announced": "announced Jul 2024",
+        "end_of_support": "2025-07-31",
+        "migration_path": "Aurora PostgreSQL (no cryptographic verification)",
+        "sources": [
+          "https://www.infoq.com/news/2024/07/aws-kill-qldb"
+        ]
+      },
+      {
+        "service": "AWS IoT Analytics",
+        "closed_or_announced": "closed 2024-07-24",
+        "end_of_support": "2025-12-15",
+        "migration_path": "Kinesis Data Streams, S3 and others",
+        "sources": [
+          "https://docs.aws.amazon.com/iotanalytics/latest/userguide/iotanalytics-end-of-support.html"
+        ]
+      },
+      {
+        "service": "Amazon Lookout for Vision",
+        "closed_or_announced": "announced 2024-10-10",
+        "end_of_support": "2025-10-31",
+        "migration_path": "SageMaker / JumpStart, Bedrock",
+        "sources": [
+          "https://aws.amazon.com/lookout-for-vision/faqs"
+        ]
+      },
+      {
+        "service": "Amazon Lookout for Equipment",
+        "closed_or_announced": "closed Oct 2024",
+        "end_of_support": "2026-10-07",
+        "migration_path": "AWS IoT SiteWise",
+        "sources": [
+          "https://dev.classmethod.jp/articles/aws-service-lifecycle-summary-20251007/"
+        ]
+      },
+      {
+        "service": "Amazon Chime (meetings, Business Calling)",
+        "closed_or_announced": "closed 2025-02-19",
+        "end_of_support": "2026-02-20 (Chime SDK unaffected)",
+        "migration_path": "third-party collaboration tools",
+        "sources": [
+          "https://aws.amazon.com/blogs/messaging-and-targeting/update-on-support-for-amazon-chime"
+        ]
+      },
+      {
+        "service": "Amazon Pinpoint",
+        "closed_or_announced": "closed 2025-05-20",
+        "end_of_support": "2026-10-30",
+        "migration_path": "Amazon Connect, AWS End User Messaging, SES",
+        "sources": [
+          "https://docs.aws.amazon.com/pinpoint/latest/userguide/migrate.html"
+        ]
+      },
+      {
+        "service": "AWS IoT Events",
+        "closed_or_announced": "EOS announced 2025-05-20",
+        "end_of_support": "2026-05-20",
+        "migration_path": "see docs",
+        "sources": [
+          "https://docs.aws.amazon.com/iotevents/latest/developerguide/iotevents-end-of-support.html",
+          "https://aws.amazon.com/about-aws/whats-new/2025/05/aws-service-changes"
+        ]
+      },
+      {
+        "service": "Timestream for LiveAnalytics",
+        "closed_or_announced": "closed 2025-06-20",
+        "end_of_support": "none published",
+        "migration_path": "see docs",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/05/aws-service-changes"
+        ]
+      },
+      {
+        "service": "Inspector Classic, AWS IQ, Panorama, SimSpace Weaver, Connect Voice ID, DMS Fleet Advisor",
+        "closed_or_announced": "EOS announced 2025-05-20",
+        "end_of_support": "per service docs",
+        "migration_path": "service-specific",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/05/aws-service-changes"
+        ]
+      },
+      {
+        "service": "AWS App Mesh",
+        "closed_or_announced": "EOS notice in docs",
+        "end_of_support": "2026-09-30",
+        "migration_path": "Amazon ECS Service Connect",
+        "sources": [
+          "https://docs.aws.amazon.com/app-mesh/latest/userguide/what-is-app-mesh.html"
+        ]
+      },
+      {
+        "service": "AWS Proton",
+        "closed_or_announced": "already closed",
+        "end_of_support": "2026-10-07",
+        "migration_path": "options in migration guide; deployed infrastructure remains",
+        "sources": [
+          "https://dev.classmethod.jp/articles/aws-service-lifecycle-summary-20251007/"
+        ]
+      },
+      {
+        "service": "Amazon FinSpace",
+        "closed_or_announced": "closed 2025-10-07",
+        "end_of_support": "2026-10-07",
+        "migration_path": "none named",
+        "sources": [
+          "https://dev.classmethod.jp/articles/aws-service-lifecycle-summary-20251007/"
+        ]
+      },
+      {
+        "service": "AWS IoT Greengrass v1",
+        "closed_or_announced": "maintenance since 2023-06-30",
+        "end_of_support": "2026-06-01",
+        "migration_path": "Greengrass v2",
+        "sources": [
+          "https://dev.classmethod.jp/articles/aws-service-lifecycle-summary-20251007/"
+        ]
+      },
+      {
+        "service": "CodeCatalyst, CodeGuru Reviewer, Fraud Detector, Cloud Directory, S3 Object Lambda, Migration Hub, Application Discovery Service, Snowball Edge (current model), SSM Change Manager and Incident Manager, .NET modernization tools",
+        "closed_or_announced": "closed 2025-11-07 (maintenance)",
+        "end_of_support": "none published (Fraud Detector date unconfirmed)",
+        "migration_path": "GitHub/GitLab; Q Developer code review; SageMaker/AutoGluon/WAF; DynamoDB/Neptune; CloudFront+Lambda; AWS Transform; DataSync/Outposts; OpsCenter",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2025/10/aws-service-availability",
+          "https://dev.classmethod.jp/articles/aws-service-lifecycle-summary-20251007/"
+        ]
+      },
+      {
+        "service": "Amazon Glacier (standalone vault API)",
+        "closed_or_announced": "closed 2025-12-15",
+        "end_of_support": "none (S3 Glacier storage classes equivalent)",
+        "migration_path": "S3 Glacier Flexible Retrieval",
+        "sources": [
+          "https://dev.classmethod.jp/articles/aws-service-lifecycle-summary-20251007/"
+        ]
+      },
+      {
+        "service": "Bedrock: Nova Canvas, Nova Reel, Nova Sonic v1",
+        "closed_or_announced": "Legacy Mar 2026",
+        "end_of_support": "EOL 2026-09-14 / 2026-09-30",
+        "migration_path": "Nova 2 family",
+        "sources": [
+          "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+        ]
+      },
+      {
+        "service": "Amazon Q Developer IDE plugins and paid subscriptions",
+        "closed_or_announced": "new subscriptions blocked 2026-05-15",
+        "end_of_support": "2027-04-30",
+        "migration_path": "Kiro",
+        "sources": [
+          "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html",
+          "https://atmarkit.itmedia.co.jp/ait/articles/2607/03/news056.html"
+        ]
+      },
+      {
+        "service": "Kendra, Q Business, Bedrock Agents Classic, SageMaker A2I/Clarify/Debugger/GeoSpatial/Ground Truth/Model Monitor/Role Manager/Studio Lab, Simple AD, Cognito Sync, myApplications, others",
+        "closed_or_announced": "closed 2026-07-30 (maintenance)",
+        "end_of_support": "none published",
+        "migration_path": "Amazon Quick; AgentCore; SageMaker Unified Studio",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/"
+        ]
+      },
+      {
+        "service": "WorkSpaces PCoIP and Pool, AMS Advanced, re:Post Private, SageMaker Profiler",
+        "closed_or_announced": "entering sunset (Jun 2026)",
+        "end_of_support": "per service docs",
+        "migration_path": "service-specific",
+        "sources": [
+          "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/"
+        ]
+      }
+    ]
+  },
+  "ledger": [
+    {
+      "id": "PD-AWS-001",
+      "company": "AWS",
+      "theme": "silicon",
+      "promise": "AWS Inferentia / EC2 Inf1: 'up to 3x higher inference throughput and up to 40% lower cost per inference than G4' and 'lowest cost ML inference in the cloud' (AWS-CLAIM).",
+      "promise_date": "2019-12-03",
+      "promise_source": {
+        "title": "Introducing Amazon EC2 Inf1 Instances, high performance and the lowest cost machine learning inference in the cloud",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2019/12/introducing-amazon-ec2-inf1-instances-high-performance-and-the-lowest-cost-machine-learning-inference-in-the-cloud",
+        "date": "2019-12-03",
+        "stale": true
+      },
+      "promised_outcome": "Lowest-cost cloud inference on custom silicon.",
+      "timeline": "Available at launch (Dec 2019).",
+      "what_shipped": "Inf1 GA 2019-12-03 (us-east-1, us-west-2); regional expansion through 2020. AWS later restated the comparison as 'up to 30% higher throughput and up to 45% lower cost per inference vs G4' (Alexa case study, AWS-CLAIM). Elastic Inference (GPU-slice accelerator) closed to new customers 2023-04-15 and ended ~2024 in favour of Inferentia.",
+      "current_status": "Available; superseded by Inf2 for generative AI.",
+      "current_status_relies_on_stale_sources": true,
+      "adoption_evidence": "AWS says most Alexa inference moved to Inf1 (AWS-CLAIM, 2020). No independent adoption data found.",
+      "remaining_gap": "Headline throughput claim moderated from 3x to 30% in AWS's own later material; no independent benchmark located.",
+      "customer_consequence": "Models must be compiled with the Neuron SDK; savings depend on model fit.",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing Amazon EC2 Inf1 Instances, high performance and the lowest cost machine learning inference in the cloud",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2019/12/introducing-amazon-ec2-inf1-instances-high-performance-and-the-lowest-cost-machine-learning-inference-in-the-cloud",
+          "date": "2019-12-03",
+          "stale": true
+        },
+        {
+          "title": "Majority of Alexa now running on faster, more cost-effective Amazon EC2 Inf1 instances",
+          "publisher": "AWS News Blog",
+          "url": "https://aws.amazon.com/blogs/aws/majority-of-alexa-now-running-on-faster-more-cost-effective-amazon-ec2-inf1-instances/",
+          "date": "2020-11",
+          "stale": true
+        },
+        {
+          "title": "Amazon Elastic Inference service has ended (archive research)",
+          "publisher": "Classmethod DevelopersIO",
+          "url": "https://dev.classmethod.jp/articles/amazon-elastic-inference-service-ended/",
+          "date": "2024",
+          "stale": true
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-002",
+      "company": "AWS",
+      "theme": "silicon",
+      "promise": "Inferentia2 / Inf2: 'up to 4x higher throughput and up to 10x lower latency vs Inf1', built for large generative models (AWS-CLAIM).",
+      "promise_date": "2022-11-29",
+      "promise_source": {
+        "title": "AWS announces Amazon EC2 Inf2 instances (Preview)",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2022/11/aws-announces-amazon-ec2-inf2-instances-preview",
+        "date": "2022-11-29",
+        "stale": true
+      },
+      "promised_outcome": "Cost-effective large-model inference vs GPUs.",
+      "timeline": "Preview; no GA date stated.",
+      "what_shipped": "Inf2 GA 2023-04-13 (4.5 months after preview), four sizes, up to 12 Inferentia2 chips.",
+      "current_status": "Available (EC2, SageMaker; used inside Bedrock).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "A July 2025 internal Amazon document reported by Business Insider: Typhoon found Nvidia A100 gave ~3x the cost-performance of Inferentia2 for certain workloads; AI Singapore found GPU-based G6 beat Inf2 on cost-performance in several use cases (INDEPENDENT, via leaked document). Amazon cites Ricoh and Datadog as chip customers (AWS-CLAIM). Omdia puts AWS at ~2% of the AI-chip market.",
+      "remaining_gap": "Generational claim (vs Inf1) delivered; price-performance leadership vs GPUs not borne out for several named customers.",
+      "customer_consequence": "Savings are workload-specific; customers must benchmark before committing.",
+      "verdict": "DELIVERED-LIMITED-ADOPTION",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "AWS announces Amazon EC2 Inf2 instances (Preview)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2022/11/aws-announces-amazon-ec2-inf2-instances-preview",
+          "date": "2022-11-29",
+          "stale": true
+        },
+        {
+          "title": "Amazon EC2 Inf2 instances, optimized for generative AI, are now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/04/amazon-ec2-inf2-instances-generative-ai-generally-available",
+          "date": "2023-04-13",
+          "stale": true
+        },
+        {
+          "title": "Startups find Amazon's AI chips 'less competitive' than Nvidia GPUs, internal document shows (BI Japan translation of Business Insider report by Eugene Kim)",
+          "publisher": "Business Insider Japan",
+          "url": "https://www.businessinsider.jp/article/startups-amazon-ai-chips-less-competitive-nvidia-gpus-trainium-aws-2025-11/",
+          "date": "2025-11-10",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-003",
+      "company": "AWS",
+      "theme": "silicon",
+      "promise": "Trainium announced by Andy Jassy: available 'in the second half of 2021' as EC2 instances and in SageMaker; 'even more cost effective' than Habana Gaudi (AWS-CLAIM).",
+      "promise_date": "2020-12-01",
+      "promise_source": {
+        "title": "AWS launches Trainium, its new custom ML training chip",
+        "publisher": "TechCrunch",
+        "url": "https://techcrunch.com/2020/12/01/aws-launches-trainium-its-new-custom-ml-training-chip",
+        "date": "2020-12-01",
+        "stale": true
+      },
+      "promised_outcome": "Lowest-cost ML training chip.",
+      "timeline": "H2 2021.",
+      "what_shipped": "Trn1 preview 2021-11-30 (re:Invent 2021); Trn1 GA 2022-10-10 in us-east-1/us-west-2 with 'up to 50% cost-to-train savings vs comparable GPU instances' (AWS-CLAIM); Trn1n GA 2023-04-13.",
+      "current_status": "Available; superseded by Trn2/Trn3.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "Cohere (July 2025 internal document) said Trainium1 and 2 underperformed Nvidia H100 (INDEPENDENT via BI; note H100 is a later-generation part).",
+      "remaining_gap": "GA ~12-15 months after the promised H2-2021 window (~22 months after announcement).",
+      "customer_consequence": "Teams planning 2021 training on Trainium waited until late 2022.",
+      "verdict": "DELAYED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS launches Trainium, its new custom ML training chip",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2020/12/01/aws-launches-trainium-its-new-custom-ml-training-chip",
+          "date": "2020-12-01",
+          "stale": true
+        },
+        {
+          "title": "AWS introduces new Trn1 chips to speed up training of machine learning models",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2021/11/30/aws-introduces-new-trn1-chips-to-speed-up-training-of-machine-learning-models/",
+          "date": "2021-11-30",
+          "stale": true
+        },
+        {
+          "title": "Announcing Amazon EC2 Trn1 instances for high-performance, cost-effective deep learning training",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2022/10/ec2-trn1-instances-high-performance-cost-effective-deep-learning-training/",
+          "date": "2022-10-10",
+          "stale": true
+        },
+        {
+          "title": "Startups find Amazon's AI chips 'less competitive' than Nvidia GPUs, internal document shows (BI Japan translation of Business Insider report by Eugene Kim)",
+          "publisher": "Business Insider Japan",
+          "url": "https://www.businessinsider.jp/article/startups-amazon-ai-chips-less-competitive-nvidia-gpus-trainium-aws-2025-11/",
+          "date": "2025-11-10",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-004",
+      "company": "AWS",
+      "theme": "silicon",
+      "promise": "Trainium2: 'up to 4x faster training than first-generation Trainium', 2x energy efficiency, UltraClusters of up to 100,000 chips; availability 'sometime next year' (AWS-CLAIM).",
+      "promise_date": "2023-11-28",
+      "promise_source": {
+        "title": "AWS Unveils Next Generation AWS-Designed Chips (Graviton4, Trainium2)",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2023/11/aws-unveils-next-generation-aws-designed-chips",
+        "date": "2023-11-28",
+        "stale": true
+      },
+      "promised_outcome": "Frontier-scale training at lower cost than GPUs.",
+      "timeline": "2024.",
+      "what_shipped": "Trn2 GA 2024-12-03 (trn2.48xlarge, US East (Ohio) only, via EC2 Capacity Blocks); Trn2 UltraServers in preview; AWS claims 30-40% better price-performance than P5e/P5en (AWS-CLAIM). Feb 2025 Capacity Blocks expansion still listed Trn2 in Ohio only.",
+      "current_status": "Available but capacity committed: Jassy (Apr 2026) 'about 30% better price performance than comparable GPUs' and 'largely sold out' (AWS-CLAIM).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "Anthropic Project Rainier (~500k Trn2, see PD-AWS-008). Cohere and Stability AI reported Trn2 below H100 on performance/latency, 'extremely limited' access and frequent service disruptions (July 2025 internal document via BI).",
+      "remaining_gap": "Timeline met (by ~4 weeks); single region at GA; independent price-performance evidence not found; little spare capacity.",
+      "customer_consequence": "Most customers can access Trn2 only through reservations or indirectly via Bedrock.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS Unveils Next Generation AWS-Designed Chips (Graviton4, Trainium2)",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2023/11/aws-unveils-next-generation-aws-designed-chips",
+          "date": "2023-11-28",
+          "stale": true
+        },
+        {
+          "title": "Amazon EC2 Trn2 instances are generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-ec2-trn2-instances-available",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Amazon EC2 Capacity Blocks for ML is now available in several new regions",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/02/amazon-ec2-capacity-blocks-ml-new-regions",
+          "date": "2025-02",
+          "stale": true
+        },
+        {
+          "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+          "date": "2026-04-29",
+          "stale": false
+        },
+        {
+          "title": "Startups find Amazon's AI chips 'less competitive' than Nvidia GPUs, internal document shows (BI Japan translation of Business Insider report by Eugene Kim)",
+          "publisher": "Business Insider Japan",
+          "url": "https://www.businessinsider.jp/article/startups-amazon-ai-chips-less-competitive-nvidia-gpus-trainium-aws-2025-11/",
+          "date": "2025-11-10",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-005",
+      "company": "AWS",
+      "theme": "silicon",
+      "promise": "Trainium3 (3nm): 'first Trainium3-based instances are expected to be available in late 2025'; ~4x UltraServer performance vs Trn2 (AWS-CLAIM).",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "AWS Trainium2 Instances Now Generally Available (incl. 'first Trainium3-based instances are expected to be available in late 2025')",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2024/12/aws-trainium2-instances-now-generally-available",
+        "date": "2024-12-03",
+        "stale": true
+      },
+      "promised_outcome": "Next-generation training/inference chip on schedule.",
+      "timeline": "Late 2025.",
+      "what_shipped": "Trn3 UltraServers announced GA 2025-12-02 (up to 144 chips; 4.4x performance, 3.9x memory bandwidth, 4x perf/W vs Trn2 UltraServers, AWS-CLAIM). GA notice lists no regions or purchase model. Bloomberg: chip 'recently installed in a few data centers'.",
+      "current_status": "Jassy (Apr 2026): Trainium3 'just started shipping in 2026' and is 'nearly fully subscribed' (AWS-CLAIM). Bedrock serves Amazon Ergo on Trn3 (Dec 2026).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "AWS names Anthropic, Karakuri, Metagenomics, Neto.ai, Ricoh and Splash Music (AWS-CLAIM); OpenAI's ~2 GW commitment covers Trn3/Trn4 (OTHER-CLAIM).",
+      "remaining_gap": "GA label met the date, but volume availability followed in 2026; regions undisclosed at GA.",
+      "customer_consequence": "Customers without large commitments may not obtain Trn3 capacity in 2026.",
+      "verdict": "LIMITED-AVAILABILITY",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "AWS Trainium2 Instances Now Generally Available (incl. 'first Trainium3-based instances are expected to be available in late 2025')",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2024/12/aws-trainium2-instances-now-generally-available",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "AWS Trainium2 chips for building LLMs are now generally available, with Trainium3 coming in late 2025",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2024/12/03/aws-trainium2-chips-for-building-llms-are-now-generally-available-with-trainium3-coming-in-late-2025",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Announcing Amazon EC2 Trn3 UltraServers for faster, lower-cost generative AI training",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers",
+          "date": "2025-12-02",
+          "stale": false
+        },
+        {
+          "title": "Amazon Rushes Out Latest AI Chip to Take On Nvidia, Google (headline/snippet only; paywalled, not bypassed)",
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2025-12-02/amazon-rushes-latest-ai-chip-to-market-to-take-on-nvidia-google",
+          "date": "2025-12-02",
+          "stale": false
+        },
+        {
+          "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+          "date": "2026-04-29",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-006",
+      "company": "AWS",
+      "theme": "silicon / infra-price-performance",
+      "promise": "Graviton4: '30% faster than Graviton3, 40% faster for databases', R8g preview with GA 'in the coming months' (2023-11-28). Graviton5: M9g preview, '35% faster apps and ML inference, 30% faster databases' vs Graviton4 (2025-12-04) (AWS-CLAIM).",
+      "promise_date": "2023-11-28",
+      "promise_source": {
+        "title": "AWS Unveils Next Generation AWS-Designed Chips (Graviton4, Trainium2)",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2023/11/aws-unveils-next-generation-aws-designed-chips",
+        "date": "2023-11-28",
+        "stale": true
+      },
+      "promised_outcome": "Generational CPU price-performance gains.",
+      "timeline": "Graviton4 'coming months'; Graviton5 C9g/R9g 'in 2026'.",
+      "what_shipped": "Graviton4 R8g GA mid-2024 (date not re-verified); Graviton5 M9g/M9gd GA 2026-06-10 (~6 months after preview); re:Invent 2026 added Graviton5 C9gn (gated preview), I9g/I9ge (GA), X9g families and Graviton workers in AWS Glue.",
+      "current_status": "GA across multiple families.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "Phoronix measured a ~30% geomean uplift Graviton5 vs Graviton4 (16-vCPU m9g vs m8g) (INDEPENDENT); 2024 benchmarks found Graviton4 faster than predecessors and more cost-effective than x86 incumbents (INDEPENDENT). Graviton revenue commitments up >20x YoY (AWS-CLAIM, Q3 2026).",
+      "remaining_gap": "Arm porting still needed for some software; gains vary per workload.",
+      "customer_consequence": "Real, repeatable price-performance gains for recompiled and managed-service workloads.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS Unveils Next Generation AWS-Designed Chips (Graviton4, Trainium2)",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2023/11/aws-unveils-next-generation-aws-designed-chips",
+          "date": "2023-11-28",
+          "stale": true
+        },
+        {
+          "title": "AWS Graviton4 CPU benchmarked against AMD and Intel processors",
+          "publisher": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cpus/aws-graviton4-cpu-benchmarked-against-amd-and-intel-processors-faster-than-predecessors-and-more-cost-effective-than-incumbents",
+          "date": "2024-07",
+          "stale": true
+        },
+        {
+          "title": "AWS debuts Graviton5",
+          "publisher": "SiliconANGLE",
+          "url": "https://siliconangle.com/2025/12/04/aws-debuts-graviton5-powerful-efficient-custom-cpu-cloud-workloads/",
+          "date": "2025-12-04",
+          "stale": false
+        },
+        {
+          "title": "AWS Graviton5: most powerful and efficient CPU (updated: M9g/M9gd GA)",
+          "publisher": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-graviton-5-cpu-amazon-ec2",
+          "date": "2025-12-04 (updated 2026-06-10)",
+          "stale": false
+        },
+        {
+          "title": "Graviton5 CPU Benchmarks: 30% Geo Mean Improvement Over Graviton4",
+          "publisher": "Phoronix",
+          "url": "https://www.phoronix.com/review/aws-graviton5",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "AWS growth and AI demand: Q3 2026 earnings",
+          "publisher": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/company-news/aws-growth-ai-demand-q3-2026-earnings",
+          "date": "2026-10-30",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-007",
+      "company": "AWS",
+      "theme": "silicon",
+      "promise": "Neuron at re:Invent 2025: TorchNeuron, an 'open source native PyTorch backend for Trainium' working with TorchTitan and Hugging Face Transformers with minimal code changes; open-source vLLM plugin and NKI compiler.",
+      "promise_date": "2025-12-02",
+      "promise_source": {
+        "title": "Announcing AWS Neuron SDK 2.27.0 (TorchNeuron private beta, vLLM on Trn3)",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/announcing-aws-neuron-2-27",
+        "date": "2025-12",
+        "stale": false
+      },
+      "promised_outcome": "CUDA-like developer experience on Trainium.",
+      "timeline": "None stated.",
+      "what_shipped": "vLLM Neuron plugin (open source, standard 'vllm serve' on Trn2/Trn3) and NKI compiler (Apache-2.0) shipped. TorchNeuron: private beta in Neuron 2.27 (Dec 2025); public beta in 2026; still labelled public beta in Neuron 2.33 documentation (Dec 2026). PyTorch 2.9 is the last XLA-based torch-neuronx.",
+      "current_status": "Native PyTorch path in beta 12 months after announcement.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found of production TorchNeuron use.",
+      "remaining_gap": "Framework parity with CUDA incomplete; legacy XLA path being retired before the native path is GA.",
+      "customer_consequence": "Teams porting to Trainium face either a beta toolchain or a path being retired.",
+      "verdict": "PARTIAL",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Announcing AWS Neuron SDK 2.27.0 (TorchNeuron private beta, vLLM on Trn3)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/announcing-aws-neuron-2-27",
+          "date": "2025-12",
+          "stale": false
+        },
+        {
+          "title": "Native PyTorch (TorchNeuron) overview - public beta",
+          "publisher": "AWS Neuron documentation",
+          "url": "https://awsdocs-neuron.readthedocs-hosted.com/en/latest/frameworks/torch/pytorch-native-overview.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-008",
+      "company": "AWS",
+      "theme": "trainium-adoption",
+      "promise": "Project Rainier: an EC2 UltraCluster for Anthropic with hundreds of thousands of Trainium2 chips and >5x the compute Anthropic used for earlier models (announced re:Invent 2024).",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "AWS activates Project Rainier: one of the world's largest AI compute clusters",
+        "publisher": "About Amazon",
+        "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster",
+        "date": "2025-10-29",
+        "stale": false
+      },
+      "promised_outcome": "Frontier-model training on Trainium at scale.",
+      "timeline": "Not dated publicly.",
+      "what_shipped": "'Fully operational' 2025-10-29 with nearly 500,000 Trn2 chips across multiple US data centers; Amazon expected Claude on >1M Trn2 by end-2025 (AWS-CLAIM).",
+      "current_status": "Operational. Anthropic calls Amazon its 'primary training partner' (Oct 2025) while also contracting up to 1M Google TPUs (>1 GW in 2026) and using Nvidia GPUs.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "Anthropic confirms Rainier use (OTHER-CLAIM). Jassy (Apr 2026) cites 'multi-gigawatt training commitments' from Anthropic and OpenAI (AWS-CLAIM).",
+      "remaining_gap": "The >1M-chip year-end figure is not independently verified; anchor customer multi-sources.",
+      "customer_consequence": "Proves Trainium at frontier scale for one co-engineered customer; not evidence of general-market fit.",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "AWS activates Project Rainier: one of the world's largest AI compute clusters",
+          "publisher": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster",
+          "date": "2025-10-29",
+          "stale": false
+        },
+        {
+          "title": "AWS fires up Project Rainier, Trainium2 cluster for Anthropic",
+          "publisher": "Constellation Research",
+          "url": "https://www.constellationr.com/blog-news/insights/aws-fires-project-rainier-trainium2-cluster-anthropic",
+          "date": "2025-10-29",
+          "stale": false
+        },
+        {
+          "title": "Expanding our use of Google Cloud TPUs and services",
+          "publisher": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
+          "date": "2025-10-23",
+          "stale": false
+        },
+        {
+          "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+          "date": "2026-04-29",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-009",
+      "company": "AWS",
+      "theme": "trainium-adoption",
+      "promise": "Trainium/Inferentia positioned since 2020 as a lower-cost alternative to GPUs for customers generally ('most cost-effective' training; '30-40% better price performance' than current GPU instances) (AWS-CLAIM).",
+      "promise_date": "2020-12-01",
+      "promise_source": {
+        "title": "AWS launches Trainium, its new custom ML training chip",
+        "publisher": "TechCrunch",
+        "url": "https://techcrunch.com/2020/12/01/aws-launches-trainium-its-new-custom-ml-training-chip",
+        "date": "2020-12-01",
+        "stale": true
+      },
+      "promised_outcome": "Broad external adoption beyond AWS's own services.",
+      "timeline": "None stated.",
+      "what_shipped": "Chips and SDK available (PD-AWS-001..007).",
+      "current_status": "2024 internal document: Trainium usage among AWS's largest customers was ~0.5% of Nvidia GPU usage; July 2025 document: Cohere, Stability AI, Typhoon, AI Singapore preferred Nvidia (INDEPENDENT via BI). 2026 change: OpenAI committed ~2 GW of Trainium (Feb 2026); Jassy (Apr 2026) cites >$225B Trainium revenue commitments, a >$20B chip run-rate, Uber 'betting on Trainium' and Bedrock running most inference on Trainium (AWS-CLAIM).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "Concentrated: Anthropic, OpenAI, Amazon's own Bedrock; long tail of named smaller customers on AWS pages (AWS-CLAIM).",
+      "remaining_gap": "Little independent evidence of broad self-serve developer adoption; tooling (PD-AWS-007) and capacity (PD-AWS-045) still constrain it.",
+      "customer_consequence": "Most enterprises consume Trainium indirectly via Bedrock pricing rather than by programming it.",
+      "verdict": "DELIVERED-LIMITED-ADOPTION",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "AWS launches Trainium, its new custom ML training chip",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2020/12/01/aws-launches-trainium-its-new-custom-ml-training-chip",
+          "date": "2020-12-01",
+          "stale": true
+        },
+        {
+          "title": "Inside Amazon's struggle to crack Nvidia's AI chip dominance (syndicated Business Insider report; 0.5% adoption figure)",
+          "publisher": "Entrepreneur / Business Insider",
+          "url": "https://www.entrepreneur.com/business-news/inside-amazons-struggle-to-crack-nvidias-ai-chip-dominance/474792",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "Startups find Amazon's AI chips 'less competitive' than Nvidia GPUs, internal document shows (BI Japan translation of Business Insider report by Eugene Kim)",
+          "publisher": "Business Insider Japan",
+          "url": "https://www.businessinsider.jp/article/startups-amazon-ai-chips-less-competitive-nvidia-gpus-trainium-aws-2025-11/",
+          "date": "2025-11-10",
+          "stale": false
+        },
+        {
+          "title": "Amazon partnership ($50B investment, ~2 GW Trainium, Bedrock stateful runtime)",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/amazon-partnership/",
+          "date": "2026-02",
+          "stale": false
+        },
+        {
+          "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+          "date": "2026-04-29",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-010",
+      "company": "AWS",
+      "theme": "foundation-models",
+      "promise": "Amazon Titan foundation models offered in Amazon Bedrock alongside third-party models (Bedrock preview Apr 2023; Bedrock GA lists Amazon as a provider).",
+      "promise_date": "2023-09-28",
+      "promise_source": {
+        "title": "Amazon Bedrock is now generally available",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2023/09/amazon-bedrock-generally-available/",
+        "date": "2023-09-28",
+        "stale": true
+      },
+      "promised_outcome": "Competitive first-party models in Bedrock.",
+      "timeline": "Staggered 2023-2024.",
+      "what_shipped": "Titan Text, Embeddings, Image Generator and Multimodal Embeddings shipped 2023-2024.",
+      "current_status": "Superseded by Nova (Dec 2024). An earlier lifecycle-page version listed Titan Image Generator v2 as Legacy (2025-12-30) with EOL 2026-06-30 (secondary snippet); Titan embeddings status not re-verified.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Titan text models never positioned as frontier; replaced ~20 months after preview.",
+      "customer_consequence": "Customers tuned on Titan had to re-validate on Nova.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Amazon Bedrock is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/09/amazon-bedrock-generally-available/",
+          "date": "2023-09-28",
+          "stale": true
+        },
+        {
+          "title": "Introducing Amazon Nova, a new generation of foundation models",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Model lifecycle (Legacy) - Amazon Bedrock",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-011",
+      "company": "AWS",
+      "theme": "foundation-models",
+      "promise": "'Amazon Nova Premier will be available in the Q1 2025 timeframe.'",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "Introducing Amazon Nova, a new generation of foundation models",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+        "date": "2024-12-03",
+        "stale": true
+      },
+      "promised_outcome": "Most capable Nova model.",
+      "timeline": "Q1 2025.",
+      "what_shipped": "Nova Premier GA 2025-04-30, US East (N. Virginia, Ohio) and US West (Oregon) via cross-region inference; 1M-token context; positioned as distillation teacher.",
+      "current_status": "Available (US regions).",
+      "current_status_relies_on_stale_sources": true,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "~30 days late; US-only at launch.",
+      "customer_consequence": "Minor slip; non-US data-residency customers could not use it at launch.",
+      "verdict": "DELAYED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Introducing Amazon Nova, a new generation of foundation models",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Amazon Nova Premier, our most capable model for complex tasks and teacher for model distillation",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-premier-complex-tasks-model-distillation",
+          "date": "2025-04-30",
+          "stale": true
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-012",
+      "company": "AWS",
+      "theme": "foundation-models",
+      "promise": "'Amazon will introduce an Amazon Nova speech-to-speech model in the first quarter of 2025.'",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "Introducing Amazon Nova, a new generation of foundation models",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+        "date": "2024-12-03",
+        "stale": true
+      },
+      "promised_outcome": "Native speech-to-speech model.",
+      "timeline": "Q1 2025.",
+      "what_shipped": "Nova Sonic available 2025-04-08 in us-east-1 only, English (American/British voices). Succeeded by Nova 2 Sonic (Dec 2025).",
+      "current_status": "Nova Sonic v1 Legacy 2026-03-13, EOL 2026-09-14 (ap-northeast-1, eu-north-1, us-east-1).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "8 days after the stated quarter (treated as on time in this ledger); v1 lived ~17 months.",
+      "customer_consequence": "Voice-agent builders migrated to Nova 2 Sonic within 18 months.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Introducing Amazon Nova, a new generation of foundation models",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Amazon Nova Sonic speech-to-speech model available in Amazon Bedrock",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-sonic-speech-to-speech-conversations-bedrock/",
+          "date": "2025-04-08",
+          "stale": true
+        },
+        {
+          "title": "Model lifecycle (Legacy) - Amazon Bedrock",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-013",
+      "company": "AWS",
+      "theme": "foundation-models",
+      "promise": "Any-to-any (multimodal input and output) Nova model 'will be introduced mid-year 2025'.",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "Introducing Amazon Nova, a new generation of foundation models",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+        "date": "2024-12-03",
+        "stale": true
+      },
+      "promised_outcome": "Unified multimodal understanding and generation.",
+      "timeline": "Mid-2025.",
+      "what_shipped": "Nova 2 Omni announced in preview 2025-12-02; early access for Nova Forge customers only (others via account team).",
+      "current_status": "No GA announcement found as of 2026-12-05 (secondary sources only).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Preview ~5-6 months late and gated; GA status unverified 17 months after the promised date.",
+      "customer_consequence": "Not usable self-serve by most customers.",
+      "verdict": "DELAYED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing Amazon Nova, a new generation of foundation models",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Introducing Amazon Nova 2 Omni in Preview",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-nova-2-omni-preview",
+          "date": "2025-12-02",
+          "stale": false
+        },
+        {
+          "title": "Amazon Bedrock Model Catalog 2026 (third-party catalog noting Nova 2 Pro preview-only)",
+          "publisher": "hidekazu-konishi.com",
+          "url": "https://hidekazu-konishi.com/entry/amazon_bedrock_model_catalog_2026.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-014",
+      "company": "AWS",
+      "theme": "foundation-models",
+      "promise": "'In early 2025, Amazon will support context length of over 2M input tokens' for Nova.",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "Introducing Amazon Nova, a new generation of foundation models",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+        "date": "2024-12-03",
+        "stale": true
+      },
+      "promised_outcome": ">2M-token context.",
+      "timeline": "Early 2025.",
+      "what_shipped": "Nova Premier launched (Apr 2025) with a 1M-token context. No AWS announcement of >2M-token Nova context was located.",
+      "current_status": "Unknown.",
+      "current_status_relies_on_stale_sources": true,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Could not confirm delivery (search budget exhausted before a targeted check).",
+      "customer_consequence": "Long-context buyers should verify current limits on model cards.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "L",
+      "sources": [
+        {
+          "title": "Introducing Amazon Nova, a new generation of foundation models",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Amazon Nova Premier, our most capable model for complex tasks and teacher for model distillation",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-premier-complex-tasks-model-distillation",
+          "date": "2025-04-30",
+          "stale": true
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-015",
+      "company": "AWS",
+      "theme": "foundation-models",
+      "promise": "Nova generation 1: 'industry-leading price performance'; Micro/Lite/Pro 'at least 75 percent less expensive than the best performing models in their respective intelligence classes'; Pro 'equal or better on 17 of 20 benchmarks' vs GPT-4o; Canvas better than DALL-E 3 (AWS-CLAIM).",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "Introducing Amazon Nova, a new generation of foundation models",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+        "date": "2024-12-03",
+        "stale": true
+      },
+      "promised_outcome": "Competitive first-party model family.",
+      "timeline": "GA at launch (Micro/Lite/Pro/Canvas/Reel).",
+      "what_shipped": "Micro, Lite, Pro, Canvas, Reel GA Dec 2024; Premier and Sonic Apr 2025; Nova 2 (Lite GA; Pro/Omni preview) Dec 2025.",
+      "current_status": "Nova Canvas and Nova Reel Legacy 2026-03-30, EOL 2026-09-30 (~21 months after GA). Dec 2026: Amazon launched Ergo, an open-weight 1.1T-parameter MoE billed as its 'frontier' model; GeekWire reports Amazon no longer uses that label for Nova (secondary). AWS's own SWE benchmark: Ergo 65.4 vs 85.3/80.8 for the newest closed Anthropic/OpenAI models (AWS-CLAIM via recap).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public adoption data found for Nova.",
+      "remaining_gap": "Independent benchmark standing at launch vs later not assessed (gap). Frontier positioning not sustained across generations.",
+      "customer_consequence": "First-party model strategy shifted Titan -> Nova -> Nova 2 -> Ergo in ~44 months; image/video customers had to migrate by Sep 2026.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing Amazon Nova, a new generation of foundation models",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Model lifecycle (Legacy) - Amazon Bedrock",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "Amazon releases its first open-weight model, Ergo",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "date": "2026-12-01",
+          "stale": false
+        },
+        {
+          "title": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system (fetch blocked 403; search snippet only)",
+          "publisher": "GeekWire",
+          "url": "https://geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system",
+          "date": "2026-12-01",
+          "stale": false
+        },
+        {
+          "title": "AWS re:Invent 2026: Key announcements from Matt Garman's keynote",
+          "publisher": "tbreak",
+          "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+          "date": "2026-12-01 (updated 2026-12-03)",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-016",
+      "company": "AWS",
+      "theme": "foundation-models",
+      "promise": "Nova 2 Pro (preview): 'our most intelligent model for highly complex, multistep tasks'.",
+      "promise_date": "2025-12-02",
+      "promise_source": {
+        "title": "Announcing Amazon Nova 2 foundation models now available in Amazon Bedrock",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/nova-2-foundation-models-amazon-bedrock",
+        "date": "2025-12-02",
+        "stale": false
+      },
+      "promised_outcome": "Competitive frontier-class first-party model.",
+      "timeline": "None stated.",
+      "what_shipped": "Preview with early access for Nova Forge customers; others via account team.",
+      "current_status": "No GA announcement found; a third-party catalog (checked 2026-11-29) reports it still preview-only and absent from Bedrock model cards (secondary).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Gated preview 12 months after announcement.",
+      "customer_consequence": "Not available for general production use.",
+      "verdict": "LIMITED-AVAILABILITY",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Announcing Amazon Nova 2 foundation models now available in Amazon Bedrock",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/nova-2-foundation-models-amazon-bedrock",
+          "date": "2025-12-02",
+          "stale": false
+        },
+        {
+          "title": "Amazon Bedrock Model Catalog 2026 (third-party catalog noting Nova 2 Pro preview-only)",
+          "publisher": "hidekazu-konishi.com",
+          "url": "https://hidekazu-konishi.com/entry/amazon_bedrock_model_catalog_2026.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-017",
+      "company": "AWS",
+      "theme": "amazon-q",
+      "promise": "Amazon Q: 'a new type of generative AI-powered assistant that is specifically for work'; 40+ connectors; 'never uses business customers' content to train its underlying models' (preview).",
+      "promise_date": "2023-11-28",
+      "promise_source": {
+        "title": "AWS Announces Amazon Q to Reimagine the Future of Work",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2023/11/aws-announces-amazon-q-to-reimagine-the-future-of-work",
+        "date": "2023-11-28",
+        "stale": true
+      },
+      "promised_outcome": "Enterprise assistant across company data.",
+      "timeline": "Preview; GA not dated.",
+      "what_shipped": "Q Business GA 2024-04-30 (5 months). Days after launch Platformer reported internal 'severe hallucinations' and data-leak concerns in preview (Amazon denied leaks).",
+      "current_status": "Maintenance: closed to new customers from 2026-07-30 (bug fixes and security only); AWS recommends migrating to Amazon Quick via Bring-Your-Own-Index (max two Q Business indexes per region; Q Apps, Actions and guardrails do not transfer).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public customer count found.",
+      "remaining_gap": "Moved to maintenance ~27 months after GA.",
+      "customer_consequence": "Migration work: ACL remodelling for non-IDC identities, Q Apps rebuilt as Quick Flows, guardrails recreated.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS Announces Amazon Q to Reimagine the Future of Work",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2023/11/aws-announces-amazon-q-to-reimagine-the-future-of-work",
+          "date": "2023-11-28",
+          "stale": true
+        },
+        {
+          "title": "Amazon's Q has 'severe hallucinations' and leaks confidential data in public preview, employees warn",
+          "publisher": "Platformer",
+          "url": "https://platformer.news/amazons-q-has-severe-hallucinations",
+          "date": "2023-12-01",
+          "stale": true
+        },
+        {
+          "title": "Amazon Q Business, now generally available, helps boost workforce productivity with generative AI (body not retrievable by fetch)",
+          "publisher": "AWS News Blog",
+          "url": "https://aws.amazon.com/blogs/aws/amazon-q-business-now-generally-available-helps-boost-workforce-productivity-with-generative-ai/",
+          "date": "2024-04-30",
+          "stale": true
+        },
+        {
+          "title": "AWS Service Availability Updates (June 2026)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/",
+          "date": "2026-06-30",
+          "stale": false
+        },
+        {
+          "title": "Amazon Q Business availability change (migration to Amazon Quick)",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-018",
+      "company": "AWS",
+      "theme": "amazon-q",
+      "promise": "Amazon Q Developer GA (CodeWhisperer folded into Q Developer) as AWS's coding assistant.",
+      "promise_date": "2024-04-30",
+      "promise_source": {
+        "title": "AWS announces general availability of Amazon Q Developer",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2024/04/amazon-q-developer-generally-available/",
+        "date": "2024-04-30",
+        "stale": true
+      },
+      "promised_outcome": "Durable AWS coding assistant.",
+      "timeline": "GA at announcement.",
+      "what_shipped": "Q Developer IDE plugins, CLI, console/Slack/Teams experiences; superseded by Kiro (preview Jul 2025).",
+      "current_status": "IDE plugins and paid subscriptions: new accounts/subscriptions blocked 2026-05-15, end of support 2027-04-30; newer models Kiro-only; console and chat experiences not affected.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public seat counts found.",
+      "remaining_gap": "Third brand in ~3 years for AWS coding-assistant users (CodeWhisperer -> Q Developer -> Kiro).",
+      "customer_consequence": "Re-tooling and procurement change within a 12-month window.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS announces general availability of Amazon Q Developer",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/04/amazon-q-developer-generally-available/",
+          "date": "2024-04-30",
+          "stale": true
+        },
+        {
+          "title": "Amazon Q Developer IDE plugins end of support",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "Amazon Q Developer end of support announcement (body not retrievable; dates via ITmedia and AWS Japan blog)",
+          "publisher": "AWS DevOps Blog",
+          "url": "https://aws.amazon.com/blogs/devops/amazon-q-developer-end-of-support-announcement/",
+          "date": "2026-04-30",
+          "stale": false
+        },
+        {
+          "title": "AWS announces end of support for Amazon Q Developer; migration to Kiro",
+          "publisher": "ITmedia @IT",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2607/03/news056.html",
+          "date": "2026-07-03",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-019",
+      "company": "AWS",
+      "theme": "amazon-q",
+      "promise": "Kiro: spec-driven agentic IDE (preview July 2025).",
+      "promise_date": "2025-07",
+      "promise_source": {
+        "title": "AWS launches Kiro general availability with team features and CLI support",
+        "publisher": "SiliconANGLE",
+        "url": "https://siliconangle.com/2025/11/17/aws-launches-kiro-general-availability-team-features-cli-support/",
+        "date": "2025-11-17",
+        "stale": false
+      },
+      "promised_outcome": "Structured AI coding beyond 'vibe coding'.",
+      "timeline": "None stated.",
+      "what_shipped": "GA 2025-11-17 (~4 months) with Kiro CLI, property-based testing, checkpointing, organization plans via IAM Identity Center; paid tiers from $20/month (secondary). August 2025 pricing change criticised as 'a wallet-wrecking tragedy'.",
+      "current_status": "GA; designated successor for Q Developer IDE users.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "Jassy (Apr 2026, transcript renders the name 'Quro'): developers using it 'more than doubled quarter over quarter', enterprise usage 'nearly 10x' (AWS-CLAIM; name mapping uncertain).",
+      "remaining_gap": "No absolute user numbers disclosed.",
+      "customer_consequence": "Usable today; pricing has changed several times.",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "AWS launches Kiro general availability with team features and CLI support",
+          "publisher": "SiliconANGLE",
+          "url": "https://siliconangle.com/2025/11/17/aws-launches-kiro-general-availability-team-features-cli-support/",
+          "date": "2025-11-17",
+          "stale": false
+        },
+        {
+          "title": "Kiro is generally available: Build with your team in the IDE and terminal",
+          "publisher": "Kiro (AWS)",
+          "url": "https://kiro.dev/blog/general-availability/",
+          "date": "2025-11-17",
+          "stale": false
+        },
+        {
+          "title": "AWS pricing for Kiro dev tool dubbed 'a wallet-wrecking tragedy'",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/2025/08/18/aws_updated_kiro_pricing/",
+          "date": "2025-08-18",
+          "stale": false
+        },
+        {
+          "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+          "date": "2026-04-29",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-020",
+      "company": "AWS",
+      "theme": "amazon-q",
+      "promise": "Amazon Q in QuickSight (preview): generative BI so analysts 'build dashboards in hours when it used to take days' (customer quote in AWS release).",
+      "promise_date": "2023-11-28",
+      "promise_source": {
+        "title": "AWS Announces Amazon Q to Reimagine the Future of Work",
+        "publisher": "Amazon press release",
+        "url": "https://press.aboutamazon.com/2023/11/aws-announces-amazon-q-to-reimagine-the-future-of-work",
+        "date": "2023-11-28",
+        "stale": true
+      },
+      "promised_outcome": "Generative BI inside QuickSight.",
+      "timeline": "Preview.",
+      "what_shipped": "Q in QuickSight shipped; QuickSight evolved into Amazon Quick Suite (Oct 2025), later shortened to 'Amazon Quick'; Quick is the designated successor for Q Business; Quick desktop app v1 (Apr 2026); documents/sheets/slides added at re:Invent 2026.",
+      "current_status": "Capability live under a new brand.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "Amazon says Quick is 'growing very rapidly' with named enterprises; no metrics (AWS-CLAIM).",
+      "remaining_gap": "Brand churn: Q in QuickSight -> Quick Suite -> Amazon Quick in ~30 months.",
+      "customer_consequence": "Capabilities persist, but licensing, naming and admin surfaces changed repeatedly.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "AWS Announces Amazon Q to Reimagine the Future of Work",
+          "publisher": "Amazon press release",
+          "url": "https://press.aboutamazon.com/2023/11/aws-announces-amazon-q-to-reimagine-the-future-of-work",
+          "date": "2023-11-28",
+          "stale": true
+        },
+        {
+          "title": "Reimagine business intelligence: Amazon QuickSight evolves to Amazon Quick Suite (body not retrievable)",
+          "publisher": "AWS Japan Blog",
+          "url": "https://aws.amazon.com/jp/blogs/news/reimagine-business-intelligence-amazon-quicksight-evolves-to-amazon-quick-suite",
+          "date": "2025-10",
+          "stale": false
+        },
+        {
+          "title": "Amazon Q Business availability change (migration to Amazon Quick)",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "AWS growth and AI demand: Q3 2026 earnings",
+          "publisher": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/company-news/aws-growth-ai-demand-q3-2026-earnings",
+          "date": "2026-10-30",
+          "stale": false
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote",
+          "publisher": "Logicata",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-021",
+      "company": "AWS",
+      "theme": "adoption-claims",
+      "promise": "Bedrock adoption claims: 'tens of thousands' of customers (re:Invent 2024); 'over 125,000 customers' and 'almost 80% of the Fortune 100' (Apr 2026); 'over 300,000 customers' (re:Invent 2026 keynote, per recap) (AWS-CLAIM).",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "AWS re:Invent 2024: Innovating and Integrating to Meet AI's Moment ('tens of thousands' of Bedrock customers)",
+        "publisher": "TBR",
+        "url": "https://tbri.com/special-reports/aws-reinvent-2024-innovating-and-integrating-to-meet-ais-moment/",
+        "date": "2024-12",
+        "stale": true
+      },
+      "promised_outcome": "Evidence of mainstream enterprise adoption.",
+      "timeline": "n/a.",
+      "what_shipped": "Bedrock GA since 2023-09-28; Q3 2026: Fortune 500 Bedrock spend ~7x YoY, token volume ~17x YoY, 'fastest growing multi-billion dollar service in AWS's history' (AWS-CLAIM).",
+      "current_status": "Claims rising quarter to quarter.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No independent count found; 'customer' is undefined (could include any account with usage).",
+      "remaining_gap": "Unaudited and undefined metric; no breakdown of production vs experimentation.",
+      "customer_consequence": "Treat as directional; not comparable with Google or Microsoft counts.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "AWS re:Invent 2024: Innovating and Integrating to Meet AI's Moment ('tens of thousands' of Bedrock customers)",
+          "publisher": "TBR",
+          "url": "https://tbri.com/special-reports/aws-reinvent-2024-innovating-and-integrating-to-meet-ais-moment/",
+          "date": "2024-12",
+          "stale": true
+        },
+        {
+          "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+          "date": "2026-04-29",
+          "stale": false
+        },
+        {
+          "title": "AWS growth and AI demand: Q3 2026 earnings",
+          "publisher": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/company-news/aws-growth-ai-demand-q3-2026-earnings",
+          "date": "2026-10-30",
+          "stale": false
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote",
+          "publisher": "Logicata",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-022",
+      "company": "AWS",
+      "theme": "adoption-claims",
+      "promise": "Agent production-scale claims: AgentCore 'used to deploy an agent as frequently as every 10 seconds' (Apr 2026); 'tens of thousands of customers'; 2x more agents deployed in Q3 2026 than in the prior three quarters combined (AWS-CLAIM).",
+      "promise_date": "2026-04-29",
+      "promise_source": {
+        "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+        "publisher": "The Motley Fool",
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+        "date": "2026-04-29",
+        "stale": false
+      },
+      "promised_outcome": "Enterprise agents in production at scale.",
+      "timeline": "n/a.",
+      "what_shipped": "AgentCore GA since 2025-10-13 (PD-AWS-028).",
+      "current_status": "Claims only.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No independent production-scale evidence found beyond AWS-published case studies.",
+      "remaining_gap": "Deployment counts do not distinguish test from production.",
+      "customer_consequence": "Ask for reference customers in production, not deployment counts.",
+      "verdict": "UNVERIFIABLE",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+          "date": "2026-04-29",
+          "stale": false
+        },
+        {
+          "title": "AWS growth and AI demand: Q3 2026 earnings",
+          "publisher": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/company-news/aws-growth-ai-demand-q3-2026-earnings",
+          "date": "2026-10-30",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-023",
+      "company": "AWS",
+      "theme": "model-choice",
+      "promise": "Bedrock offers the broadest choice of leading foundation models from multiple providers via one API.",
+      "promise_date": "2023-09-28",
+      "promise_source": {
+        "title": "Amazon Bedrock is now generally available",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2023/09/amazon-bedrock-generally-available/",
+        "date": "2023-09-28",
+        "stale": true
+      },
+      "promised_outcome": "Choice of leading models without lock-in to one lab.",
+      "timeline": "Ongoing.",
+      "what_shipped": "At GA: AI21, Anthropic, Cohere, Meta (Llama 2), Stability AI, Amazon in two US regions. By Dec 2026 the catalog also includes Mistral, DeepSeek, Google Gemma, MiniMax, Moonshot Kimi, NVIDIA Nemotron, Qwen, TwelveLabs, Writer, Z.AI and OpenAI (open-weight gpt-oss; frontier GPT-5.4/5.5 from Apr-Jun 2026, GPT-5.6 GA 2026-07-09, GPT-6 Astra GA 2026-09-08, GPT-6.2 Astra/Sol GA 2026-11-17).",
+      "current_status": "Broadest third-party catalog of the hyperscalers on this evidence; OpenAI frontier models now GA.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "AWS-CLAIM only (see PD-AWS-021).",
+      "remaining_gap": "OpenAI frontier models arrived ~31 months after Bedrock GA and after Amazon's $50B OpenAI investment (Feb 2026); press reports Azure keeps exclusivity for OpenAI stateless APIs; no Google Gemini models (only Gemma) found.",
+      "customer_consequence": "Most leading model families are now reachable through one AWS contract, with spend counting toward AWS commitments.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Amazon Bedrock is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/09/amazon-bedrock-generally-available/",
+          "date": "2023-09-28",
+          "stale": true
+        },
+        {
+          "title": "Model lifecycle (Legacy) - Amazon Bedrock",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "OpenAI models on Amazon Bedrock",
+          "publisher": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/bedrock-openai-models",
+          "date": "2026-04-28 (updated 2026-09-08)",
+          "stale": false
+        },
+        {
+          "title": "OpenAI GPT-5.6 Sol, Terra, and Luna now generally available on Amazon Bedrock",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/07/openai-gpt-sol-terra/",
+          "date": "2026-07-09",
+          "stale": false
+        },
+        {
+          "title": "OpenAI GPT-6.2 Astra and GPT-6.2 Sol are now generally available on Amazon Bedrock",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/",
+          "date": "2026-11-17",
+          "stale": false
+        },
+        {
+          "title": "Amazon invests $50 billion in OpenAI",
+          "publisher": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/amazon-invests-50-billion-in-openai",
+          "date": "2026-02",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-024",
+      "company": "AWS",
+      "theme": "model-choice",
+      "promise": "Custom Model Import: bring customized open-weight models into Bedrock's serverless API.",
+      "promise_date": "2024-04",
+      "promise_source": {
+        "title": "Custom Model Import for Amazon Bedrock (preview)",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2024/04/custom-model-import-amazon-bedrock",
+        "date": "2024-04",
+        "stale": true
+      },
+      "promised_outcome": "Portability of customer-tuned models into Bedrock.",
+      "timeline": "Preview.",
+      "what_shipped": "GA 2024-10-21 in us-east-1 and us-west-2 (6 months); documentation later lists Europe (Frankfurt).",
+      "current_status": "GA in three regions per documentation; limited to supported open-weight architectures.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "No APAC region found in documentation.",
+      "customer_consequence": "APAC and many EU customers cannot host imported models in-region.",
+      "verdict": "LIMITED-AVAILABILITY",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Custom Model Import for Amazon Bedrock (preview)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/04/custom-model-import-amazon-bedrock",
+          "date": "2024-04",
+          "stale": true
+        },
+        {
+          "title": "Amazon Bedrock Custom Model Import now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/10/amazon-bedrock-custom-model-import",
+          "date": "2024-10-21",
+          "stale": true
+        },
+        {
+          "title": "Use Custom model import to import a customized open-source model into Amazon Bedrock",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-customization-import-model.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-025",
+      "company": "AWS",
+      "theme": "model-choice",
+      "promise": "Bedrock Model Distillation: smaller models that approach teacher accuracy at lower cost.",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "Amazon Bedrock Model Distillation is now available in preview",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-bedrock-model-distillation-preview",
+        "date": "2024-12-03",
+        "stale": true
+      },
+      "promised_outcome": "Automated teacher-student distillation.",
+      "timeline": "Preview.",
+      "what_shipped": "GA 2025-05-01 (5 months) with data synthesis and wider model pairs (e.g., Nova Premier teacher).",
+      "current_status": "GA; teacher and student must come from the same provider family.",
+      "current_status_relies_on_stale_sources": true,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Same-family constraint limits cross-provider portability.",
+      "customer_consequence": "Useful cost lever, but reinforces dependence on a provider family.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Amazon Bedrock Model Distillation is now available in preview",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-bedrock-model-distillation-preview",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Amazon Bedrock Model Distillation is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-bedrock-model-distillation-generally-available",
+          "date": "2025-05-01",
+          "stale": true
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-026",
+      "company": "AWS",
+      "theme": "model-choice",
+      "promise": "Model lifecycle commitment: a model stays on Bedrock at least 12 months before EOL, with at least 6 months in Legacy state.",
+      "promise_date": "2023-09-28",
+      "promise_source": {
+        "title": "Model lifecycle (Legacy) - Amazon Bedrock",
+        "publisher": "AWS documentation",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+        "date": "accessed 2026-12-05",
+        "stale": false
+      },
+      "promised_outcome": "Predictable model retirement.",
+      "timeline": "Policy.",
+      "what_shipped": "Observed EOLs consistent with policy (e.g., Nova Canvas ~21 months, Claude 3 Haiku >2 years). From Feb 2026: 'public extended access' late in Legacy with provider-set higher prices. New policy for models launched from 2026-09-07: per-model-card 'EOL no sooner than' dates, 6-month or 45-day Legacy periods; GPT-6.1 Sol follows OpenAI's own deprecation terms with no separate Bedrock minimum.",
+      "current_status": "Policy published and applied; Legacy models closed to new customers, existing users may lose access after 15 days of inactivity, no new fine-tuning or Provisioned Throughput.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "n/a.",
+      "remaining_gap": "45-day Legacy option and extended-access price rises shorten effective notice; customizations cannot move to successor models.",
+      "customer_consequence": "Budget re-tuning and re-evaluation every 12-24 months; lock-in through customizations.",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Model lifecycle (Legacy) - Amazon Bedrock",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "Model lifecycle - Amazon Bedrock (models launched on/after 2026-09-07)",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-027",
+      "company": "AWS",
+      "theme": "agents",
+      "promise": "Agents for Amazon Bedrock: orchestrate multistep tasks across company systems (preview Jul 2023); multi-agent collaboration with supervisor agents (preview Dec 2024).",
+      "promise_date": "2023-07",
+      "promise_source": {
+        "title": "Enable generative AI applications to complete tasks in just a few clicks (Agents for Amazon Bedrock preview)",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2023/07/enable-generative-ai-applications-complete-tasks",
+        "date": "2023-07",
+        "stale": true
+      },
+      "promised_outcome": "Managed agent orchestration.",
+      "timeline": "Preview.",
+      "what_shipped": "GA 2023-11-28 (two US regions, ~4 months); multi-agent collaboration GA 2025-03-10 in all Bedrock regions (~3 months).",
+      "current_status": "Renamed 'Amazon Bedrock Agents Classic' and closed to new customers from 2026-07-30; Knowledge Bases and Guardrails unaffected; migration to AgentCore harness (Strands Agents SDK).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public customer count found.",
+      "remaining_gap": "~32 months from GA to maintenance; multi-agent feature in maintenance ~16 months after GA.",
+      "customer_consequence": "Re-platforming of agent orchestration onto AgentCore.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Enable generative AI applications to complete tasks in just a few clicks (Agents for Amazon Bedrock preview)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/07/enable-generative-ai-applications-complete-tasks",
+          "date": "2023-07",
+          "stale": true
+        },
+        {
+          "title": "Boost generative AI application development with Agents for Amazon Bedrock",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/11/boost-generative-ai-development-agents-bedrock",
+          "date": "2023-11-28",
+          "stale": true
+        },
+        {
+          "title": "Amazon Bedrock now supports multi-agent collaboration (preview)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-bedrock-multi-agent-collaboration",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Amazon Bedrock now supports multi-agent collaboration (GA)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/03/amazon-bedrock-multi-agent-collaboration",
+          "date": "2025-03-10",
+          "stale": true
+        },
+        {
+          "title": "AWS Service Availability Updates (June 2026)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/",
+          "date": "2026-06-30",
+          "stale": false
+        },
+        {
+          "title": "Amazon Bedrock Agents Classic maintenance mode",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-028",
+      "company": "AWS",
+      "theme": "agents",
+      "promise": "Amazon Bedrock AgentCore: deploy and operate agents securely at scale with any framework and any model (preview at AWS Summit New York).",
+      "promise_date": "2025-07-16",
+      "promise_source": {
+        "title": "AWS goes full speed ahead on the AI agent train (AgentCore preview)",
+        "publisher": "The Register",
+        "url": "https://www.theregister.com/2025/07/17/aws_agentcore_ai/",
+        "date": "2025-07-17",
+        "stale": false
+      },
+      "promised_outcome": "Framework-agnostic agent runtime, memory, identity, gateway, observability.",
+      "timeline": "Preview.",
+      "what_shipped": "GA 2025-10-13 (~3 months) in 9 regions incl. Mumbai, Singapore, Sydney, Tokyo; Runtime, Memory, Gateway, Identity, Observability with VPC, PrivateLink, CloudFormation; consumption pricing. Expanded to 15+ regions, GovCloud (US-West), Sao Paulo, and Bangkok/Malaysia/Milan/Spain in mid-2026.",
+      "current_status": "GA; designated successor to Bedrock Agents Classic; OpenAI stateful runtime to integrate with it.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "AWS-CLAIM only (PD-AWS-022).",
+      "remaining_gap": "A2A not yet across all services (PD-AWS-029).",
+      "customer_consequence": "Usable today, including APAC from day one.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS goes full speed ahead on the AI agent train (AgentCore preview)",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/2025/07/17/aws_agentcore_ai/",
+          "date": "2025-07-17",
+          "stale": false
+        },
+        {
+          "title": "Amazon Bedrock AgentCore is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available",
+          "date": "2025-10-13",
+          "stale": false
+        },
+        {
+          "title": "Amazon Bedrock AgentCore now available in four additional AWS Regions",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/amazon-bedrock-agentcore-four-additional-regions/",
+          "date": "2026-06/07",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-029",
+      "company": "AWS",
+      "theme": "agents",
+      "promise": "Open agent interoperability: MCP and A2A support across AgentCore (GA notice: A2A in Runtime, 'broader A2A support coming soon').",
+      "promise_date": "2025-10-13",
+      "promise_source": {
+        "title": "Amazon Bedrock AgentCore is now generally available",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available",
+        "date": "2025-10-13",
+        "stale": false
+      },
+      "promised_outcome": "Standards-based agent and tool interoperability.",
+      "timeline": "'Coming soon' (undated).",
+      "what_shipped": "MCP: Gateway connects existing MCP servers with IAM/OAuth (GA); Amazon Quick supports MCP actions. A2A: AgentCore Runtime only.",
+      "current_status": "AgentCore FAQ still says broader A2A support is 'coming soon' (as indexed Dec 2026). Quick MCP limits: 60-second timeout, no custom headers, static tool lists, no step-up auth, not usable as a knowledge-base source.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "A2A coverage partial after 14 months; MCP implementations constrained.",
+      "customer_consequence": "Cross-vendor agent meshes need custom glue beyond Runtime.",
+      "verdict": "PARTIAL",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Amazon Bedrock AgentCore is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available",
+          "date": "2025-10-13",
+          "stale": false
+        },
+        {
+          "title": "Amazon Bedrock AgentCore FAQs (A2A 'broader support coming soon')",
+          "publisher": "AWS",
+          "url": "https://aws.amazon.com/bedrock/agentcore/faqs/",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "Amazon Q Business availability change (migration to Amazon Quick)",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-030",
+      "company": "AWS",
+      "theme": "agents",
+      "promise": "Frontier agents (preview): Kiro autonomous agent, AWS Security Agent and AWS DevOps Agent that 'work for hours or days' autonomously.",
+      "promise_date": "2025-12-02",
+      "promise_source": {
+        "title": "Amazon previews 3 AI agents, including Kiro that can code on its own for days",
+        "publisher": "TechCrunch",
+        "url": "https://techcrunch.com/2025/12/02/amazon-previews-3-ai-agents-including-kiro-that-can-code-on-its-own-for-days/",
+        "date": "2025-12-02",
+        "stale": false
+      },
+      "promised_outcome": "Autonomous agents extending engineering teams.",
+      "timeline": "Preview; none stated.",
+      "what_shipped": "AWS states Security Agent on-demand penetration testing and DevOps Agent are now GA (date not retrieved); FinOps Agent added. Kiro autonomous agent GA not confirmed.",
+      "current_status": "Two of three GA per AWS page.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "AWS cites preview customers compressing pen-testing from weeks to hours (AWS-CLAIM).",
+      "remaining_gap": "Kiro autonomous agent status unverified; GA dates not retrieved.",
+      "customer_consequence": "Ops/security agents usable; autonomous coding agent status unclear.",
+      "verdict": "PARTIAL",
+      "confidence": "L",
+      "sources": [
+        {
+          "title": "Amazon previews 3 AI agents, including Kiro that can code on its own for days",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2025/12/02/amazon-previews-3-ai-agents-including-kiro-that-can-code-on-its-own-for-days/",
+          "date": "2025-12-02",
+          "stale": false
+        },
+        {
+          "title": "AWS frontier agents (product page)",
+          "publisher": "AWS",
+          "url": "https://aws.amazon.com/ai/frontier-agents",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-031",
+      "company": "AWS",
+      "theme": "serverless",
+      "promise": "Aurora Serverless v2 preview: scale instantly to hundreds of thousands of transactions in a fraction of a second.",
+      "promise_date": "2020-12-01",
+      "promise_source": {
+        "title": "Introducing the next version of Amazon Aurora Serverless in preview",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2020/12/introducing-the-next-version-of-amazon-aurora-serverless-in-preview/",
+        "date": "2020-12-01",
+        "stale": true
+      },
+      "promised_outcome": "Serverless relational database for demanding workloads.",
+      "timeline": "Preview (MySQL 5.7, us-east-1, sign-up).",
+      "what_shipped": "GA 2022-04-21 for MySQL 8.0 / PostgreSQL 13 (~16.7 months); scale to 0 ACU with auto-pause added 2024-11-20 (~15-second resume).",
+      "current_status": "GA with scale-to-zero on supported versions.",
+      "current_status_relies_on_stale_sources": true,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "True pay-for-use (zero idle cost) arrived ~4 years after preview; cold-start on resume.",
+      "customer_consequence": "Before Nov 2024, idle dev/test clusters still incurred minimum-capacity charges.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Introducing the next version of Amazon Aurora Serverless in preview",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2020/12/introducing-the-next-version-of-amazon-aurora-serverless-in-preview/",
+          "date": "2020-12-01",
+          "stale": true
+        },
+        {
+          "title": "Amazon Aurora Serverless v2 is generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2022/04/amazon-aurora-serverless-v2",
+          "date": "2022-04-21",
+          "stale": true
+        },
+        {
+          "title": "Amazon Aurora Serverless v2 supports scaling to zero capacity",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/11/amazon-aurora-serverless-v2-scaling-zero-capacity",
+          "date": "2024-11-20",
+          "stale": true
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-032",
+      "company": "AWS",
+      "theme": "serverless",
+      "promise": "Redshift Serverless (re:Invent 2021 preview): run analytics without managing clusters, pay for use.",
+      "promise_date": "2021-11",
+      "promise_source": {
+        "title": "Announcing lower data warehouse base capacity configuration for Amazon Redshift Serverless (8 RPU)",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2023/03/lower-data-warehouse-base-capacity-configuration-amazon-redshift-serverless",
+        "date": "2023-03",
+        "stale": true
+      },
+      "promised_outcome": "Low entry cost serverless warehouse.",
+      "timeline": "Not stated.",
+      "what_shipped": "Minimum base capacity 32 RPU at launch, lowered to 8 RPU (Mar 2023) and 4 RPU (2025-06-30, four US regions), extended to more regions Nov 2025 and 7 more (incl. London, Sao Paulo, GovCloud) May 2026; re:Invent 2026 cites few-second provisioning.",
+      "current_status": "GA; 4-RPU floor broadly available.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Lower floor took ~3.5 years and ~11 months to roll across regions.",
+      "customer_consequence": "Small workloads were over-provisioned for years.",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Announcing lower data warehouse base capacity configuration for Amazon Redshift Serverless (8 RPU)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/03/lower-data-warehouse-base-capacity-configuration-amazon-redshift-serverless",
+          "date": "2023-03",
+          "stale": true
+        },
+        {
+          "title": "Amazon Redshift Serverless now supports 4 RPU Minimum Capacity Option",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/06/amazon-redshift-serverless-4-rpu-capacity-option",
+          "date": "2025-06-30",
+          "stale": false
+        },
+        {
+          "title": "Amazon Redshift Serverless now offers 4-RPU Minimum Capacity in 7 additional AWS Regions",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/05/amazon-redshift-serverless-4-rpu-seven-regions",
+          "date": "2026-05",
+          "stale": false
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote",
+          "publisher": "Logicata",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-033",
+      "company": "AWS",
+      "theme": "serverless",
+      "promise": "OpenSearch Serverless (re:Invent 2022): search and analytics without managing capacity.",
+      "promise_date": "2022-11",
+      "promise_source": {
+        "title": "AWS announces OpenSearch Serverless (minimum-capacity criticism)",
+        "publisher": "InfoQ",
+        "url": "https://www.infoq.com/news/2022/12/aws-opensearch-serverless",
+        "date": "2022-12",
+        "stale": true
+      },
+      "promised_outcome": "Serverless economics for search/vector workloads.",
+      "timeline": "Preview.",
+      "what_shipped": "Launched with a 4-OCU minimum (~$700/month), criticised as 'fake serverless'. June 2024: entry cost halved (2 OCU production; 1 OCU dev/test, ~$350/month). 2026-05-28: 'NextGen' collections GA with scale-to-zero after 10 minutes idle (~10-second cold start), search and vector types only at launch; older collections now 'Classic'.",
+      "current_status": "Scale-to-zero available on NextGen collections.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "True pay-per-use ~3.5 years after launch; Classic collections retain floors.",
+      "customer_consequence": "Bedrock Knowledge Bases users paid idle vector-store minimums from 2023 to 2026.",
+      "verdict": "DELAYED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS announces OpenSearch Serverless (minimum-capacity criticism)",
+          "publisher": "InfoQ",
+          "url": "https://www.infoq.com/news/2022/12/aws-opensearch-serverless",
+          "date": "2022-12",
+          "stale": true
+        },
+        {
+          "title": "Amazon OpenSearch Serverless slashes entry cost in half for all collection types",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/06/amazon-opensearch-serverless-entry-cost-half-collection-types",
+          "date": "2024-06",
+          "stale": true
+        },
+        {
+          "title": "The next generation of Amazon OpenSearch Serverless is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/05/amazon-opensearch-serverless-next-generation-generally-available/",
+          "date": "2026-05-28",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-034",
+      "company": "AWS",
+      "theme": "zero-etl",
+      "promise": "'Zero-ETL future' vision (re:Invent 2022): remove the need to build ETL pipelines between AWS data stores.",
+      "promise_date": "2022-11-29",
+      "promise_source": {
+        "title": "Amazon takes a step towards a zero-ETL future with two announcements at re:Invent",
+        "publisher": "TechCrunch",
+        "url": "https://techcrunch.com/2022/11/29/amazon-takes-a-step-towards-a-zero-etl-future-with-two-announcements-at-reinvent",
+        "date": "2022-11-29",
+        "stale": true
+      },
+      "promised_outcome": "Analytics on operational data without pipelines.",
+      "timeline": "Vision; not dated.",
+      "what_shipped": "Integrations into Redshift from Aurora MySQL (GA Nov 2023), RDS MySQL (GA Sep 2024), Aurora PostgreSQL, DynamoDB, self-managed MySQL/PostgreSQL/SQL Server/Oracle and SaaS sources; AWS Glue zero-ETL from Salesforce, SAP OData, ServiceNow, Zendesk, Zoho CRM and DynamoDB.",
+      "current_status": "Broad catalogue of point integrations. Documented limits include DynamoDB-to-Redshift built on incremental exports (15-minute minimum latency per localized doc), 127-character name limit, one Redshift database per DynamoDB integration, VARCHAR overflow failing tables unless TRUNCATECOLUMNS is set.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Replication shipped; transformation, schema-evolution and latency caveats mean ETL work remains.",
+      "customer_consequence": "Simplifies ingestion for supported pairs; not a general replacement for pipelines.",
+      "verdict": "PARTIAL",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Amazon takes a step towards a zero-ETL future with two announcements at re:Invent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2022/11/29/amazon-takes-a-step-towards-a-zero-etl-future-with-two-announcements-at-reinvent",
+          "date": "2022-11-29",
+          "stale": true
+        },
+        {
+          "title": "AWS announces general availability of Amazon Aurora MySQL zero-ETL integration with Amazon Redshift",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/11/aws-general-availability-amazon-aurora-mysql-zero-etl-integration-redshift/",
+          "date": "2023-11-07",
+          "stale": true
+        },
+        {
+          "title": "Amazon RDS for MySQL zero-ETL integration with Amazon Redshift is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/09/amazon-rds-mysql-zero-etl-integration-redshift-generally-available",
+          "date": "2024-09-12",
+          "stale": true
+        },
+        {
+          "title": "Considerations when using zero-ETL integrations with Amazon Redshift",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/redshift/latest/mgmt/zero-etl.reqs-lims.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "Zero-ETL integrations - AWS Glue",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/glue/latest/dg/zero-etl-using.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-035",
+      "company": "AWS",
+      "theme": "zero-etl",
+      "promise": "Aurora zero-ETL integration with Redshift: near-real-time analytics on transactional data (limited preview, Aurora MySQL 3, us-east-1).",
+      "promise_date": "2022-11-29",
+      "promise_source": {
+        "title": "Amazon takes a step towards a zero-ETL future with two announcements at re:Invent",
+        "publisher": "TechCrunch",
+        "url": "https://techcrunch.com/2022/11/29/amazon-takes-a-step-towards-a-zero-etl-future-with-two-announcements-at-reinvent",
+        "date": "2022-11-29",
+        "stale": true
+      },
+      "promised_outcome": "Seconds-latency replication without pipelines.",
+      "timeline": "Preview.",
+      "what_shipped": "Public preview Jun 2023; GA 2023-11-07 (~11 months) for Aurora MySQL 3.05+ to Redshift Serverless/RA3; AWS claims >1M transactions/minute and <15 s p50 lag (AWS-CLAIM).",
+      "current_status": "GA; PostgreSQL and other sources followed.",
+      "current_status_relies_on_stale_sources": true,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Performance figures vendor-reported.",
+      "customer_consequence": "Usable today for supported engine versions.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Amazon takes a step towards a zero-ETL future with two announcements at re:Invent",
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2022/11/29/amazon-takes-a-step-towards-a-zero-etl-future-with-two-announcements-at-reinvent",
+          "date": "2022-11-29",
+          "stale": true
+        },
+        {
+          "title": "AWS announces general availability of Amazon Aurora MySQL zero-ETL integration with Amazon Redshift",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/11/aws-general-availability-amazon-aurora-mysql-zero-etl-integration-redshift/",
+          "date": "2023-11-07",
+          "stale": true
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-036",
+      "company": "AWS",
+      "theme": "zero-etl",
+      "promise": "Next generation of Amazon SageMaker: Unified Studio, SageMaker Lakehouse (Apache Iceberg-compatible) and Catalog as 'the center for all your data, analytics and AI'.",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "Introducing the next generation of Amazon SageMaker",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/next-generation-amazon-sagemaker",
+        "date": "2024-12-03",
+        "stale": true
+      },
+      "promised_outcome": "One studio for data, analytics and ML.",
+      "timeline": "Lakehouse GA; Unified Studio preview.",
+      "what_shipped": "Unified Studio GA 2025-03-13 (~3.3 months) with Q Developer and Bedrock capabilities.",
+      "current_status": "GA. June 2026: many classic SageMaker AI features moved to maintenance (A2I, Clarify, Debugger, GeoSpatial, Ground Truth, Model Monitor, Role Manager, Studio Lab); SageMaker Profiler entering sunset.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Consolidation shifts users off older SageMaker feature sets.",
+      "customer_consequence": "New platform usable; existing ML-ops estates face feature migrations.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Introducing the next generation of Amazon SageMaker",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/next-generation-amazon-sagemaker",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Amazon SageMaker Unified Studio is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/03/amazon-sagemaker-unified-studio-generally-available",
+          "date": "2025-03-13",
+          "stale": true
+        },
+        {
+          "title": "AWS Service Availability Updates (June 2026)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/",
+          "date": "2026-06-30",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-037",
+      "company": "AWS",
+      "theme": "dev-experience",
+      "promise": "Amazon CodeCatalyst (re:Invent 2022 preview): a unified software development service to plan, code, build, test and deploy on AWS.",
+      "promise_date": "2022-12",
+      "promise_source": {
+        "title": "Amazon CodeCatalyst product page (closed to new customers 11/7/2025)",
+        "publisher": "AWS",
+        "url": "https://aws.amazon.com/codecatalyst/",
+        "date": "accessed 2026-12-05",
+        "stale": false
+      },
+      "promised_outcome": "Integrated DevOps platform from AWS.",
+      "timeline": "Preview.",
+      "what_shipped": "Service shipped (GA 2023, date not re-verified).",
+      "current_status": "Closed to new customers 2025-11-07; no new features; existing users cannot create new spaces (per Classmethod); alternatives: GitHub/GitLab, CodeBuild/CodePipeline/CodeDeploy, GitLab Duo with Amazon Q.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "~3 years from preview to maintenance.",
+      "customer_consequence": "Teams must plan a move to third-party DevOps platforms.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Amazon CodeCatalyst product page (closed to new customers 11/7/2025)",
+          "publisher": "AWS",
+          "url": "https://aws.amazon.com/codecatalyst/",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        },
+        {
+          "title": "AWS Service Availability Updates (October 2025)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/aws-service-availability",
+          "date": "2025-10-07",
+          "stale": false
+        },
+        {
+          "title": "AWS service end-of-life / new-customer closure summary announced 2025-10-07",
+          "publisher": "Classmethod DevelopersIO",
+          "url": "https://dev.classmethod.jp/articles/aws-service-lifecycle-summary-20251007/",
+          "date": "2025-10-07",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-038",
+      "company": "AWS",
+      "theme": "dev-experience",
+      "promise": "AWS Cloud9 as AWS's browser-based cloud IDE (acquired 2016).",
+      "promise_date": "2024-07-25",
+      "promise_source": {
+        "title": "Jeff Barr statement on services closed to new customers (S3 Select, CloudSearch, Cloud9, SimpleDB, Forecast, Data Pipeline, CodeCommit)",
+        "publisher": "Simon Willison's blog (quoting Jeff Barr)",
+        "url": "https://simonwillison.net/2024/Jul/31/jeff-barr/",
+        "date": "2024-07-31",
+        "stale": true
+      },
+      "promised_outcome": "Continued cloud IDE.",
+      "timeline": "n/a.",
+      "what_shipped": "Closed to new customers 2024-07-25 without a public announcement; Jeff Barr confirmed on 2024-07-30.",
+      "current_status": "Documentation still states 'no longer available to new customers'; migrate to IDE toolkits or CloudShell.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "n/a.",
+      "remaining_gap": "No end-of-support date published; no replacement cloud IDE.",
+      "customer_consequence": "Workshops and onboarding flows built on Cloud9 had to be rebuilt.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Jeff Barr statement on services closed to new customers (S3 Select, CloudSearch, Cloud9, SimpleDB, Forecast, Data Pipeline, CodeCommit)",
+          "publisher": "Simon Willison's blog (quoting Jeff Barr)",
+          "url": "https://simonwillison.net/2024/Jul/31/jeff-barr/",
+          "date": "2024-07-31",
+          "stale": true
+        },
+        {
+          "title": "AWS discontinues services without announcement",
+          "publisher": "InfoQ",
+          "url": "https://www.infoq.com/news/2024/08/aws-discontinue-services/",
+          "date": "2024-08",
+          "stale": true
+        },
+        {
+          "title": "AWS CodeCommit, Cloud9 closure communication critiqued",
+          "publisher": "TechTarget",
+          "url": "https://www.techtarget.com/searchsoftwarequality/news/366599773/AWS-CodeCommit-Cloud9-closure-communication-critiqued",
+          "date": "2024-08",
+          "stale": true
+        },
+        {
+          "title": "What is AWS Cloud9? (notice: no longer available to new customers)",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/cloud9/latest/user-guide/welcome.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-039",
+      "company": "AWS",
+      "theme": "dev-experience",
+      "promise": "AWS CodeCommit 'de-emphasised based on adoption patterns' and closed to new customers (June/July 2024).",
+      "promise_date": "2024-07-25",
+      "promise_source": {
+        "title": "Jeff Barr statement on services closed to new customers (S3 Select, CloudSearch, Cloud9, SimpleDB, Forecast, Data Pipeline, CodeCommit)",
+        "publisher": "Simon Willison's blog (quoting Jeff Barr)",
+        "url": "https://simonwillison.net/2024/Jul/31/jeff-barr/",
+        "date": "2024-07-31",
+        "stale": true
+      },
+      "promised_outcome": "Wind-down of AWS-hosted Git.",
+      "timeline": "No end date.",
+      "what_shipped": "Reversed 2025-11-24: CodeCommit 'returning to full General Availability, effective immediately'; onboarding resumed, pricing and 99.9% SLA unchanged; Git LFS and new regions on the roadmap (single secondary source).",
+      "current_status": "GA (29 regions).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "16-month freeze; roadmap items unverified.",
+      "customer_consequence": "Customers who migrated away in 2024-25 bore costs that proved unnecessary; signal value for future 'maintenance' notices is reduced.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Jeff Barr statement on services closed to new customers (S3 Select, CloudSearch, Cloud9, SimpleDB, Forecast, Data Pipeline, CodeCommit)",
+          "publisher": "Simon Willison's blog (quoting Jeff Barr)",
+          "url": "https://simonwillison.net/2024/Jul/31/jeff-barr/",
+          "date": "2024-07-31",
+          "stale": true
+        },
+        {
+          "title": "AWS CodeCommit, Cloud9 closure communication critiqued",
+          "publisher": "TechTarget",
+          "url": "https://www.techtarget.com/searchsoftwarequality/news/366599773/AWS-CodeCommit-Cloud9-closure-communication-critiqued",
+          "date": "2024-08",
+          "stale": true
+        },
+        {
+          "title": "AWS CodeCommit returns to general availability",
+          "publisher": "AWS DevOps Blog",
+          "url": "https://aws.amazon.com/blogs/devops/aws-codecommit-returns-to-general-availability",
+          "date": "2025-11-24",
+          "stale": false
+        },
+        {
+          "title": "Praise Amazon for raising this service from the dead",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/2025/11/24/praise_amazon_for_reviving_codecommit_corey_quinn/",
+          "date": "2025-11-24",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-040",
+      "company": "AWS",
+      "theme": "infra-price-performance",
+      "promise": "Lower-cost, more accessible GPU capacity (EC2 Capacity Blocks for ML from Nov 2023; continuous price-performance improvements).",
+      "promise_date": "2025-06-05",
+      "promise_source": {
+        "title": "Announcing up to 45% price reduction for Amazon EC2 NVIDIA GPU-accelerated instances",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2025/06/pricing-usage-model-ec2-instances-nvidia-gpus/",
+        "date": "2025-06-05",
+        "stale": false
+      },
+      "promised_outcome": "Cheaper and more available NVIDIA GPU instances.",
+      "timeline": "Effective 2025-06-01.",
+      "what_shipped": "Up to 45% price cut on P5 and up to 33% on P4d/P4de (On-Demand and Savings Plans); at-scale On-Demand P5 in Mumbai, Tokyo, Jakarta and Sao Paulo. re:Invent 2026: P7 Rubin / Vera Rubin UltraServers available.",
+      "current_status": "Delivered as announced.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "n/a.",
+      "remaining_gap": "APAC at-scale P5 On-Demand only ~2 years after P5 launch.",
+      "customer_consequence": "Material cost relief for H100-class workloads.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Announcing up to 45% price reduction for Amazon EC2 NVIDIA GPU-accelerated instances",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/06/pricing-usage-model-ec2-instances-nvidia-gpus/",
+          "date": "2025-06-05",
+          "stale": false
+        },
+        {
+          "title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote",
+          "publisher": "Logicata",
+          "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+          "date": "2026-12-01",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-041",
+      "company": "AWS",
+      "theme": "operational-complexity",
+      "promise": "EKS Auto Mode: AWS operates cluster infrastructure (instance selection, scaling, OS patching, upgrades) to simplify Kubernetes (AWS-CLAIM).",
+      "promise_date": "2024-12-01",
+      "promise_source": {
+        "title": "Amazon EKS Auto Mode",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-eks-auto-mode/",
+        "date": "2024-12-01",
+        "stale": true
+      },
+      "promised_outcome": "Less Kubernetes operations work.",
+      "timeline": "Available at launch.",
+      "what_shipped": "Available 2024-12-01 in all commercial regions (not GovCloud/China) for Kubernetes 1.29+; management fee plus EC2.",
+      "current_status": "Available.",
+      "current_status_relies_on_stale_sources": true,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Operational-savings claims not independently measured.",
+      "customer_consequence": "Usable today; adds a management charge.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Amazon EKS Auto Mode",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-eks-auto-mode/",
+          "date": "2024-12-01",
+          "stale": true
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-042",
+      "company": "AWS",
+      "theme": "operational-complexity",
+      "promise": "Aurora DSQL (preview re:Invent 2024): serverless distributed SQL with multi-region strong consistency and no infrastructure management.",
+      "promise_date": "2024-12-03",
+      "promise_source": {
+        "title": "Amazon Aurora DSQL is now generally available",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-aurora-dsql-generally-available/",
+        "date": "2025-05-27",
+        "stale": true
+      },
+      "promised_outcome": "Active-active SQL without operations burden.",
+      "timeline": "Preview.",
+      "what_shipped": "GA 2025-05-27 (~5.8 months) in 8 regions incl. Tokyo and Osaka; designed for 99.99% single-region / 99.999% multi-region availability; 'fastest distributed SQL reads and writes' (unquantified AWS-CLAIM).",
+      "current_status": "GA.",
+      "current_status_relies_on_stale_sources": true,
+      "adoption_evidence": "No public evidence found.",
+      "remaining_gap": "Speed claim unquantified on GA page.",
+      "customer_consequence": "Usable today including APAC.",
+      "verdict": "DELIVERED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Amazon Aurora DSQL is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-aurora-dsql-generally-available/",
+          "date": "2025-05-27",
+          "stale": true
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-043",
+      "company": "AWS",
+      "theme": "partner-ecosystem",
+      "promise": "AI Agents and Tools category in AWS Marketplace: discover, buy and deploy partner agents and tools with AgentCore integration.",
+      "promise_date": "2025-07-16",
+      "promise_source": {
+        "title": "Introducing AI agents and tools in AWS Marketplace",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2025/07/ai-agents-tools-aws-marketplace",
+        "date": "2025-07-16",
+        "stale": false
+      },
+      "promised_outcome": "Open agent marketplace for partners.",
+      "timeline": "Available at launch.",
+      "what_shipped": "Launched 2025-07-16 with 800-900+ listings (press counts differ); deployable to AgentCore Runtime/Gateway.",
+      "current_status": "Available.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "No public evidence found of transaction volumes.",
+      "remaining_gap": "No disclosed GMV or usage.",
+      "customer_consequence": "Procurement via existing AWS billing/commitments.",
+      "verdict": "DELIVERED",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Introducing AI agents and tools in AWS Marketplace",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/07/ai-agents-tools-aws-marketplace",
+          "date": "2025-07-16",
+          "stale": false
+        },
+        {
+          "title": "AWS Unveils AI Agent Marketplace as 'One-Stop Shop' for Enterprise Deployment",
+          "publisher": "PYMNTS",
+          "url": "https://www.pymnts.com/artificial-intelligence-2/2025/aws-unveils-ai-agent-marketplace-as-one-stop-shop-for-enterprise-deployment/",
+          "date": "2025-07",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-044",
+      "company": "AWS",
+      "theme": "partner-ecosystem",
+      "promise": "Expanded AWS-OpenAI partnership (Feb 2026): AWS 'exclusive third-party cloud distribution provider for OpenAI Frontier'; co-developed Stateful Runtime Environment on Bedrock 'expected to launch in the next few months'; OpenAI to consume ~2 GW of Trainium; $38B contract expanded by $100B over 8 years.",
+      "promise_date": "2026-02",
+      "promise_source": {
+        "title": "Amazon partnership ($50B investment, ~2 GW Trainium, Bedrock stateful runtime)",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/amazon-partnership/",
+        "date": "2026-02",
+        "stale": false
+      },
+      "promised_outcome": "Frontier OpenAI capabilities natively on AWS.",
+      "timeline": "'Next few months' (runtime).",
+      "what_shipped": "OpenAI models on Bedrock in limited preview 2026-04-28 with Codex on Bedrock and 'Bedrock Managed Agents, powered by OpenAI' (preview); GPT-5.6 GA 2026-07-09; GPT-6.2 GA 2026-11-17; re:Invent 2026: GPT-6 Cyber for eligible customers and joint forward-deployed engineering.",
+      "current_status": "Models GA; stateful runtime GA not confirmed.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "OpenAI 'seeing unprecedented demand' (quoted by Jassy, OTHER-CLAIM).",
+      "remaining_gap": "Runtime GA and Trainium consumption milestones not independently verified.",
+      "customer_consequence": "OpenAI models usable under AWS contracts; agent runtime still preview-grade on available evidence.",
+      "verdict": "PARTIAL",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Amazon partnership ($50B investment, ~2 GW Trainium, Bedrock stateful runtime)",
+          "publisher": "OpenAI",
+          "url": "https://openai.com/index/amazon-partnership/",
+          "date": "2026-02",
+          "stale": false
+        },
+        {
+          "title": "Amazon invests $50 billion in OpenAI",
+          "publisher": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/amazon-invests-50-billion-in-openai",
+          "date": "2026-02",
+          "stale": false
+        },
+        {
+          "title": "OpenAI models on Amazon Bedrock",
+          "publisher": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/bedrock-openai-models",
+          "date": "2026-04-28 (updated 2026-09-08)",
+          "stale": false
+        },
+        {
+          "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+          "date": "2026-04-29",
+          "stale": false
+        },
+        {
+          "title": "OpenAI GPT-6.2 Astra and GPT-6.2 Sol are now generally available on Amazon Bedrock",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/",
+          "date": "2026-11-17",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-045",
+      "company": "AWS",
+      "theme": "regions-capacity",
+      "promise": "Elastic, on-demand capacity for AI training and inference (implicit core cloud promise).",
+      "promise_date": "2025-02-06",
+      "promise_source": {
+        "title": "Amazon echoes rival Microsoft, says it can't keep up with AI demand",
+        "publisher": "Business Standard (Bloomberg)",
+        "url": "https://www.business-standard.com/technology/tech-news/amazon-echoes-rival-microsoft-says-it-can-t-keep-up-with-ai-demand-125020700097_1.html",
+        "date": "2025-02-07",
+        "stale": true
+      },
+      "promised_outcome": "Customers get accelerators when needed.",
+      "timeline": "n/a.",
+      "what_shipped": "Jassy, Feb 2025: 'we could be growing faster were it not for some of the constraints on capacity' (chips, including Amazon's own, and power). Feb 2026: 'we could actually grow faster if we had all the supply'; +3.9 GW added in 12 months, to double by end-2027. Apr 2026: Trn2 'largely sold out', Trn3 'nearly fully subscribed', 'much of' Trn4 already reserved; memory supply short.",
+      "current_status": "Capacity-constrained by AWS's own account.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "n/a.",
+      "remaining_gap": "Demand exceeds supply for accelerators through at least 2026.",
+      "customer_consequence": "Smaller customers face reservations, waitlists or Bedrock-only access to new silicon.",
+      "verdict": "LIMITED-AVAILABILITY",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Amazon echoes rival Microsoft, says it can't keep up with AI demand",
+          "publisher": "Business Standard (Bloomberg)",
+          "url": "https://www.business-standard.com/technology/tech-news/amazon-echoes-rival-microsoft-says-it-can-t-keep-up-with-ai-demand-125020700097_1.html",
+          "date": "2025-02-07",
+          "stale": true
+        },
+        {
+          "title": "Amazon can't build AI capacity fast enough, throws another $200B at the problem",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/2026/02/06/amazon_earnings_q4_2025/",
+          "date": "2026-02-06",
+          "stale": false
+        },
+        {
+          "title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+          "date": "2026-04-29",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-046",
+      "company": "AWS",
+      "theme": "regions-capacity",
+      "promise": "Global availability of new AI services.",
+      "promise_date": "2023-09-28",
+      "promise_source": {
+        "title": "Amazon Bedrock is now generally available",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2023/09/amazon-bedrock-generally-available/",
+        "date": "2023-09-28",
+        "stale": true
+      },
+      "promised_outcome": "New services reachable in-region worldwide.",
+      "timeline": "n/a.",
+      "what_shipped": "US-first launches: Bedrock GA (2 US regions), Agents GA (2 US regions), Trn2 GA (Ohio only; still Ohio-only for Capacity Blocks Feb 2025), Nova Sonic (us-east-1), Nova Premier (3 US regions), Custom Model Import (2 US regions, later Frankfurt), Redshift 4-RPU (US first, ~11 months to London/Sao Paulo), AWS Context at re:Invent 2026 (us-east-1, us-west-2, eu-west-1). Counter-examples: AgentCore and Aurora DSQL included Tokyo/Singapore/Sydney/Mumbai/Osaka at GA.",
+      "current_status": "Improving for platform services; models and accelerators still US-first.",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "n/a.",
+      "remaining_gap": "Typical lag of months (sometimes >12) before APAC availability for models/accelerators; cross-region inference used as a stop-gap.",
+      "customer_consequence": "APAC and regulated customers wait or accept cross-region data processing.",
+      "verdict": "LIMITED-AVAILABILITY",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Amazon Bedrock is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/09/amazon-bedrock-generally-available/",
+          "date": "2023-09-28",
+          "stale": true
+        },
+        {
+          "title": "Boost generative AI application development with Agents for Amazon Bedrock",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2023/11/boost-generative-ai-development-agents-bedrock",
+          "date": "2023-11-28",
+          "stale": true
+        },
+        {
+          "title": "Amazon EC2 Trn2 instances are generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-ec2-trn2-instances-available",
+          "date": "2024-12-03",
+          "stale": true
+        },
+        {
+          "title": "Amazon EC2 Capacity Blocks for ML is now available in several new regions",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/02/amazon-ec2-capacity-blocks-ml-new-regions",
+          "date": "2025-02",
+          "stale": true
+        },
+        {
+          "title": "Amazon Nova Sonic speech-to-speech model available in Amazon Bedrock",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-sonic-speech-to-speech-conversations-bedrock/",
+          "date": "2025-04-08",
+          "stale": true
+        },
+        {
+          "title": "Amazon Bedrock Custom Model Import now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2024/10/amazon-bedrock-custom-model-import",
+          "date": "2024-10-21",
+          "stale": true
+        },
+        {
+          "title": "Amazon Redshift Serverless now offers 4-RPU Minimum Capacity in 7 additional AWS Regions",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/05/amazon-redshift-serverless-4-rpu-seven-regions",
+          "date": "2026-05",
+          "stale": false
+        },
+        {
+          "title": "Amazon Bedrock AgentCore is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available",
+          "date": "2025-10-13",
+          "stale": false
+        },
+        {
+          "title": "Amazon Aurora DSQL is now generally available",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/05/amazon-aurora-dsql-generally-available/",
+          "date": "2025-05-27",
+          "stale": true
+        },
+        {
+          "title": "AWS re:Invent 2026: Key announcements from Matt Garman's keynote",
+          "publisher": "tbreak",
+          "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+          "date": "2026-12-01 (updated 2026-12-03)",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-047",
+      "company": "AWS",
+      "theme": "deprecations",
+      "promise": "Amazon QLDB: managed ledger database with cryptographically verifiable history (GA 2019).",
+      "promise_date": "2024-07",
+      "promise_source": {
+        "title": "AWS to discontinue Amazon QLDB",
+        "publisher": "InfoQ",
+        "url": "https://www.infoq.com/news/2024/07/aws-kill-qldb",
+        "date": "2024-07",
+        "stale": true
+      },
+      "promised_outcome": "Durable ledger service.",
+      "timeline": "n/a.",
+      "what_shipped": "End of support announced July 2024 via docs and customer emails (no press release); service ended 2025-07-31. Migration: export to Aurora PostgreSQL via Glue/DMS.",
+      "current_status": "Retired.",
+      "current_status_relies_on_stale_sources": true,
+      "adoption_evidence": "n/a.",
+      "remaining_gap": "Recommended target lacks cryptographic verifiability.",
+      "customer_consequence": "Audit/verifiability features had to be rebuilt or sourced elsewhere.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS to discontinue Amazon QLDB",
+          "publisher": "InfoQ",
+          "url": "https://www.infoq.com/news/2024/07/aws-kill-qldb",
+          "date": "2024-07",
+          "stale": true
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-048",
+      "company": "AWS",
+      "theme": "deprecations",
+      "promise": "AWS App Mesh service mesh (launched 2019).",
+      "promise_date": "2024",
+      "promise_source": {
+        "title": "What Is AWS App Mesh? (end-of-support notice)",
+        "publisher": "AWS documentation",
+        "url": "https://docs.aws.amazon.com/app-mesh/latest/userguide/what-is-app-mesh.html",
+        "date": "accessed 2026-12-05",
+        "stale": false
+      },
+      "promised_outcome": "Managed service mesh.",
+      "timeline": "n/a.",
+      "what_shipped": "End of support 2026-09-30; console and resources inaccessible thereafter; migration guide to Amazon ECS Service Connect.",
+      "current_status": "Ended (as of 2026-12-05).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "n/a.",
+      "remaining_gap": "Feature parity of successors not assessed.",
+      "customer_consequence": "Service-mesh re-platforming.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "What Is AWS App Mesh? (end-of-support notice)",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/app-mesh/latest/userguide/what-is-app-mesh.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-049",
+      "company": "AWS",
+      "theme": "deprecations",
+      "promise": "Amazon Pinpoint customer-engagement service.",
+      "promise_date": "2025-05-20",
+      "promise_source": {
+        "title": "AWS service changes (May 2025)",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2025/05/aws-service-changes",
+        "date": "2025-05-20",
+        "stale": true
+      },
+      "promised_outcome": "Campaigns, journeys and messaging.",
+      "timeline": "n/a.",
+      "what_shipped": "Closed to new customers 2025-05-20; end of support 2026-10-30. Engagement features -> Amazon Connect (In-App Messaging, push in campaigns, custom channels, imported segments and journeys not available there); SMS/voice/push -> AWS End User Messaging; email -> SES.",
+      "current_status": "Ended (as of 2026-12-05).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "n/a.",
+      "remaining_gap": "Feature gaps in the recommended destination.",
+      "customer_consequence": "Re-implementation of journeys and in-app messaging.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS service changes (May 2025)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2025/05/aws-service-changes",
+          "date": "2025-05-20",
+          "stale": true
+        },
+        {
+          "title": "Amazon Pinpoint end of support",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/pinpoint/latest/userguide/migrate.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    },
+    {
+      "id": "PD-AWS-050",
+      "company": "AWS",
+      "theme": "deprecations",
+      "promise": "Amazon Kendra intelligent enterprise search (re:Invent 2019 preview) and classic SageMaker AI features.",
+      "promise_date": "2026-06-30",
+      "promise_source": {
+        "title": "AWS Service Availability Updates (June 2026)",
+        "publisher": "AWS What's New",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/",
+        "date": "2026-06-30",
+        "stale": false
+      },
+      "promised_outcome": "Durable enterprise search and ML tooling.",
+      "timeline": "n/a.",
+      "what_shipped": "June 2026 batch: Kendra, Q Business, Bedrock Agents Classic, SageMaker A2I/Clarify/Debugger/GeoSpatial/Ground Truth/Model Monitor/Role Manager/Studio Lab, Simple AD, myApplications moved to maintenance (closed to new customers 2026-07-30); WorkSpaces PCoIP/Pool, AMS Advanced, re:Post Private, SageMaker Profiler entering sunset.",
+      "current_status": "Maintenance (existing customers supported, no new features).",
+      "current_status_relies_on_stale_sources": false,
+      "adoption_evidence": "n/a.",
+      "remaining_gap": "Several generative-AI-era products (Q Business, Bedrock Agents) entered maintenance within ~3 years of launch.",
+      "customer_consequence": "Retrieval and agent stacks built 2023-2025 need re-platforming to Quick / AgentCore / Bedrock Knowledge Bases.",
+      "verdict": "DEPRECATED-REPOSITIONED",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AWS Service Availability Updates (June 2026)",
+          "publisher": "AWS What's New",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/",
+          "date": "2026-06-30",
+          "stale": false
+        },
+        {
+          "title": "AWS Lifecycle Changes (Maintenance / Sunset / Full Shutdown definitions)",
+          "publisher": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/general/latest/gr/service-lifecycle.html",
+          "date": "accessed 2026-12-05",
+          "stale": false
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F-001",
+      "topic": "silicon",
+      "claim": "Trainium announced 2020-12-01 for H2 2021; Trn1 GA 2022-10-10 (22.3 months after announcement).",
+      "value": 22.3,
+      "unit": "months",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "AWS launches Trainium, its new custom ML training chip",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2020/12/01/aws-launches-trainium-its-new-custom-ml-training-chip",
+      "pub_date": "2020-12-01",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "F-002",
+      "topic": "silicon",
+      "claim": "Trn2 GA 2024-12-03 in US East (Ohio) only, via EC2 Capacity Blocks; UltraServers in preview.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Amazon EC2 Trn2 instances are generally available",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-ec2-trn2-instances-available",
+      "pub_date": "2024-12-03",
+      "stale": true,
+      "note": "Historical point"
+    },
+    {
+      "id": "F-003",
+      "topic": "silicon",
+      "claim": "Trn2 offers 30-40% better price performance than P5e/P5en.",
+      "value": null,
+      "unit": null,
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Amazon EC2 Trn2 instances are generally available",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2024/12/amazon-ec2-trn2-instances-available",
+      "pub_date": "2024-12-03",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "F-004",
+      "topic": "silicon",
+      "claim": "Trn3 UltraServers announced GA 2025-12-02; up to 144 chips; 4.4x performance vs Trn2 UltraServers.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Announcing Amazon EC2 Trn3 UltraServers for faster, lower-cost generative AI training",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers",
+      "pub_date": "2025-12-02",
+      "stale": false,
+      "note": "Performance figure is AWS-CLAIM"
+    },
+    {
+      "id": "F-005",
+      "topic": "silicon",
+      "claim": "Trainium3 'just started shipping in 2026' and is 'nearly fully subscribed'; Trn2 'largely sold out'.",
+      "value": null,
+      "unit": null,
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+      "pub_date": "2026-04-29",
+      "stale": false,
+      "note": "Secondary transcript"
+    },
+    {
+      "id": "F-006",
+      "topic": "trainium-adoption",
+      "claim": "Over $225B in revenue commitments for Trainium (Apr 2026).",
+      "value": 225,
+      "unit": "USD billion",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+      "pub_date": "2026-04-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-007",
+      "topic": "trainium-adoption",
+      "claim": "Amazon custom-chip business >$20B annual revenue run rate (Q1 2026); recap of re:Invent 2026 cites $25B in Q2 2026.",
+      "value": 20,
+      "unit": "USD billion run rate",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+      "pub_date": "2026-04-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-008",
+      "topic": "trainium-adoption",
+      "claim": "In 2024 Trainium usage among AWS's largest customers was ~0.5% of Nvidia GPU usage (internal document).",
+      "value": 0.5,
+      "unit": "percent of GPU usage",
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Inside Amazon's struggle to crack Nvidia's AI chip dominance (syndicated Business Insider report; 0.5% adoption figure)",
+      "publisher": "Entrepreneur / Business Insider",
+      "url": "https://www.entrepreneur.com/business-news/inside-amazons-struggle-to-crack-nvidias-ai-chip-dominance/474792",
+      "pub_date": "accessed 2026-12-05",
+      "stale": false,
+      "note": "Leaked internal document via Business Insider"
+    },
+    {
+      "id": "F-009",
+      "topic": "trainium-adoption",
+      "claim": "July 2025 internal document: Cohere found Trn1/Trn2 underperformed H100 with limited Trn2 access and frequent disruptions; Stability AI found Trn2 slower and less cost-competitive; Typhoon found A100 ~3x the cost-performance of Inferentia2 for some workloads.",
+      "value": null,
+      "unit": null,
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Startups find Amazon's AI chips 'less competitive' than Nvidia GPUs, internal document shows (BI Japan translation of Business Insider report by Eugene Kim)",
+      "publisher": "Business Insider Japan",
+      "url": "https://www.businessinsider.jp/article/startups-amazon-ai-chips-less-competitive-nvidia-gpus-trainium-aws-2025-11/",
+      "pub_date": "2025-11-10",
+      "stale": false,
+      "note": "Amazon says issues are historical"
+    },
+    {
+      "id": "F-010",
+      "topic": "trainium-adoption",
+      "claim": "Omdia: AWS holds ~2% of the AI accelerator market (Nvidia >78%).",
+      "value": 2,
+      "unit": "percent",
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Startups find Amazon's AI chips 'less competitive' than Nvidia GPUs, internal document shows (BI Japan translation of Business Insider report by Eugene Kim)",
+      "publisher": "Business Insider Japan",
+      "url": "https://www.businessinsider.jp/article/startups-amazon-ai-chips-less-competitive-nvidia-gpus-trainium-aws-2025-11/",
+      "pub_date": "2025-11-10",
+      "stale": false,
+      "note": "Via BI Japan"
+    },
+    {
+      "id": "F-011",
+      "topic": "trainium-adoption",
+      "claim": "Project Rainier fully operational 2025-10-29 with nearly 500,000 Trainium2 chips.",
+      "value": 500000,
+      "unit": "chips",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "AWS activates Project Rainier: one of the world's largest AI compute clusters",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster",
+      "pub_date": "2025-10-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-012",
+      "topic": "trainium-adoption",
+      "claim": "Anthropic to access up to 1M Google TPUs, >1 GW in 2026, while calling Amazon its primary training partner.",
+      "value": 1000000,
+      "unit": "TPUs",
+      "label": "OTHER-CLAIM",
+      "confidence": "H",
+      "source_title": "Expanding our use of Google Cloud TPUs and services",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
+      "pub_date": "2025-10-23",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-013",
+      "topic": "model-choice",
+      "claim": "Amazon to invest $50B in OpenAI; OpenAI to consume ~2 GW of Trainium; $38B AWS agreement expanded by $100B over 8 years.",
+      "value": 50,
+      "unit": "USD billion",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Amazon partnership ($50B investment, ~2 GW Trainium, Bedrock stateful runtime)",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/amazon-partnership/",
+      "pub_date": "2026-02",
+      "stale": false,
+      "note": "Announced deal terms"
+    },
+    {
+      "id": "F-014",
+      "topic": "silicon",
+      "claim": "Phoronix measured ~30% geomean uplift of Graviton5 over Graviton4 (16-vCPU instances).",
+      "value": 30,
+      "unit": "percent",
+      "label": "INDEPENDENT",
+      "confidence": "H",
+      "source_title": "Graviton5 CPU Benchmarks: 30% Geo Mean Improvement Over Graviton4",
+      "publisher": "Phoronix",
+      "url": "https://www.phoronix.com/review/aws-graviton5",
+      "pub_date": "accessed 2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-015",
+      "topic": "silicon",
+      "claim": "TorchNeuron (native PyTorch backend) is labelled public beta in Neuron 2.33 documentation.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "M",
+      "source_title": "Native PyTorch (TorchNeuron) overview - public beta",
+      "publisher": "AWS Neuron documentation",
+      "url": "https://awsdocs-neuron.readthedocs-hosted.com/en/latest/frameworks/torch/pytorch-native-overview.html",
+      "pub_date": "accessed 2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-016",
+      "topic": "foundation-models",
+      "claim": "Nova Premier promised for 'Q1 2025 timeframe'; GA 2025-04-30.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Amazon Nova Premier, our most capable model for complex tasks and teacher for model distillation",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-premier-complex-tasks-model-distillation",
+      "pub_date": "2025-04-30",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "F-017",
+      "topic": "foundation-models",
+      "claim": "Nova speech-to-speech promised for Q1 2025; Nova Sonic available 2025-04-08 in us-east-1.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Amazon Nova Sonic speech-to-speech model available in Amazon Bedrock",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/04/amazon-nova-sonic-speech-to-speech-conversations-bedrock/",
+      "pub_date": "2025-04-08",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "F-018",
+      "topic": "foundation-models",
+      "claim": "Nova any-to-any promised for mid-2025; Nova 2 Omni preview 2025-12-02 for Nova Forge customers.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Introducing Amazon Nova 2 Omni in Preview",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-nova-2-omni-preview",
+      "pub_date": "2025-12-02",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-019",
+      "topic": "foundation-models",
+      "claim": "Nova Canvas and Nova Reel reached EOL 2026-09-30; Nova Sonic v1 EOL 2026-09-14.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Model lifecycle (Legacy) - Amazon Bedrock",
+      "publisher": "AWS documentation",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+      "pub_date": "accessed 2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-020",
+      "topic": "foundation-models",
+      "claim": "Amazon Ergo: open-weight 1.1T-parameter MoE (55B active), $1/$3 per 1M input/output tokens on Bedrock; AWS internal SWE benchmark 65.4 vs 85.3/80.8 for newest closed Anthropic/OpenAI models.",
+      "value": null,
+      "unit": null,
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "AWS re:Invent 2026: Key announcements from Matt Garman's keynote",
+      "publisher": "tbreak",
+      "url": "https://tbreak.com/aws-reinvent-2026-keynote-announcements-matt-garman/",
+      "pub_date": "2026-12-01 (updated 2026-12-03)",
+      "stale": false,
+      "note": "Secondary recaps of 2026-12-01 keynote"
+    },
+    {
+      "id": "F-021",
+      "topic": "amazon-q",
+      "claim": "Amazon Q Business closed to new customers from 2026-07-30; bug fixes and security updates only.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "AWS Service Availability Updates (June 2026)",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/",
+      "pub_date": "2026-06-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-022",
+      "topic": "amazon-q",
+      "claim": "Amazon Q Developer IDE plugins end of support 2027-04-30; new subscriptions blocked from 2026-05-15.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Amazon Q Developer IDE plugins end of support",
+      "publisher": "AWS documentation",
+      "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html",
+      "pub_date": "accessed 2026-12-05",
+      "stale": false,
+      "note": "Block date from secondary (ITmedia)"
+    },
+    {
+      "id": "F-023",
+      "topic": "amazon-q",
+      "claim": "Kiro GA 2025-11-17 (preview July 2025).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Kiro is generally available: Build with your team in the IDE and terminal",
+      "publisher": "Kiro (AWS)",
+      "url": "https://kiro.dev/blog/general-availability/",
+      "pub_date": "2025-11-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-024",
+      "topic": "adoption-claims",
+      "claim": "Bedrock used by over 125,000 customers and almost 80% of the Fortune 100 (Apr 2026).",
+      "value": 125000,
+      "unit": "customers",
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "Amazon (AMZN) Q1 2026 earnings call transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/",
+      "pub_date": "2026-04-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-025",
+      "topic": "adoption-claims",
+      "claim": "Bedrock has over 300,000 customers (re:Invent 2026 keynote).",
+      "value": 300000,
+      "unit": "customers",
+      "label": "AWS-CLAIM",
+      "confidence": "L",
+      "source_title": "31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote",
+      "publisher": "Logicata",
+      "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+      "pub_date": "2026-12-01",
+      "stale": false,
+      "note": "Secondary recap"
+    },
+    {
+      "id": "F-026",
+      "topic": "adoption-claims",
+      "claim": "Tens of thousands of customers use AgentCore; 2x more agents deployed in Q3 2026 than prior three quarters combined.",
+      "value": null,
+      "unit": null,
+      "label": "AWS-CLAIM",
+      "confidence": "M",
+      "source_title": "AWS growth and AI demand: Q3 2026 earnings",
+      "publisher": "About Amazon",
+      "url": "https://www.aboutamazon.com/news/company-news/aws-growth-ai-demand-q3-2026-earnings",
+      "pub_date": "2026-10-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-027",
+      "topic": "model-choice",
+      "claim": "OpenAI GPT-5.6 Sol/Terra/Luna GA on Bedrock 2026-07-09; GPT-6.2 Astra/Sol GA 2026-11-17.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "OpenAI GPT-6.2 Astra and GPT-6.2 Sol are now generally available on Amazon Bedrock",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/",
+      "pub_date": "2026-11-17",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-028",
+      "topic": "agents",
+      "claim": "Bedrock Agents renamed 'Agents Classic' and closed to new customers 2026-07-30.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "AWS Service Availability Updates (June 2026)",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/",
+      "pub_date": "2026-06-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-029",
+      "topic": "agents",
+      "claim": "AgentCore GA 2025-10-13 in 9 regions including Mumbai, Singapore, Sydney and Tokyo.",
+      "value": 9,
+      "unit": "regions",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Amazon Bedrock AgentCore is now generally available",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available",
+      "pub_date": "2025-10-13",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-030",
+      "topic": "serverless",
+      "claim": "OpenSearch Serverless NextGen (scale-to-zero after 10 min idle) GA 2026-05-28, ~3.5 years after launch with a 4-OCU (~$700/month) minimum.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "The next generation of Amazon OpenSearch Serverless is now generally available",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/05/amazon-opensearch-serverless-next-generation-generally-available/",
+      "pub_date": "2026-05-28",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-031",
+      "topic": "serverless",
+      "claim": "Aurora Serverless v2 preview-to-GA took 16.7 months (2020-12-01 to 2022-04-21); scale-to-zero added 2024-11-20.",
+      "value": 16.7,
+      "unit": "months",
+      "label": "ESTIMATE",
+      "confidence": "H",
+      "source_title": "Amazon Aurora Serverless v2 is generally available",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2022/04/amazon-aurora-serverless-v2",
+      "pub_date": "2022-04-21",
+      "stale": true,
+      "note": "Computed from AWS dates"
+    },
+    {
+      "id": "F-032",
+      "topic": "infra-price-performance",
+      "claim": "AWS cut P5 prices by up to 45% and P4d/P4de by up to 33% effective June 2025.",
+      "value": 45,
+      "unit": "percent",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Announcing up to 45% price reduction for Amazon EC2 NVIDIA GPU-accelerated instances",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/06/pricing-usage-model-ec2-instances-nvidia-gpus/",
+      "pub_date": "2025-06-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-033",
+      "topic": "regions-capacity",
+      "claim": "Jassy: 'we could be growing faster were it not for some of the constraints on capacity' (Feb 2025); 'could actually grow faster if we had all the supply' (Feb 2026); 3.9 GW added in 12 months.",
+      "value": 3.9,
+      "unit": "GW added in 12 months",
+      "label": "AWS-CLAIM",
+      "confidence": "H",
+      "source_title": "Amazon can't build AI capacity fast enough, throws another $200B at the problem",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2026/02/06/amazon_earnings_q4_2025/",
+      "pub_date": "2026-02-06",
+      "stale": false,
+      "note": "Self-reported constraint"
+    },
+    {
+      "id": "F-034",
+      "topic": "dev-experience",
+      "claim": "CodeCommit returned to full GA 2025-11-24 after being closed to new customers in mid-2024.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "AWS CodeCommit returns to general availability",
+      "publisher": "AWS DevOps Blog",
+      "url": "https://aws.amazon.com/blogs/devops/aws-codecommit-returns-to-general-availability",
+      "pub_date": "2025-11-24",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-035",
+      "topic": "deprecations",
+      "claim": "October 2025 availability update closed 17+ services/features to new customers from 2025-11-07, plus sunsets (Proton, FinSpace, Lookout for Equipment) for 2026-10-07.",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "AWS Service Availability Updates (October 2025)",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/aws-service-availability",
+      "pub_date": "2025-10-07",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-036",
+      "topic": "patterns",
+      "claim": "Median preview-to-GA for AWS-built AI/data software features announced 2023-2025 is ~4.5 months (n=10; range 2.9-6.0): Bedrock Agents 4.0, Amazon Q 5.1, Custom Model Import ~6.0, multi-agent 3.2, Distillation 4.9, Unified Studio 3.3, DSQL 5.8, AgentCore 2.9, Kiro ~4.1, Bedrock ~5.5 (Bedrock preview date 2023-04-13 not re-verified).",
+      "value": 4.5,
+      "unit": "months",
+      "label": "ESTIMATE",
+      "confidence": "M",
+      "source_title": "Amazon Bedrock AgentCore is now generally available",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available",
+      "pub_date": "2025-10-13",
+      "stale": false,
+      "note": "Method: median of month differences between AWS preview and GA notices"
+    },
+    {
+      "id": "F-037",
+      "topic": "patterns",
+      "claim": "Dated first-party model commitments from re:Invent 2024 (Nova): 1 on time within 2 weeks (Sonic), 1 one month late (Premier), 1 preview ~5 months late and not GA after 17 months (any-to-any), 1 unverified (2M context).",
+      "value": 4,
+      "unit": "commitments",
+      "label": "ESTIMATE",
+      "confidence": "M",
+      "source_title": "Introducing Amazon Nova, a new generation of foundation models",
+      "publisher": "Amazon press release",
+      "url": "https://press.aboutamazon.com/2024/12/introducing-amazon-nova-a-new-generation-of-foundation-models",
+      "pub_date": "2024-12-03",
+      "stale": true,
+      "note": ""
+    },
+    {
+      "id": "F-038",
+      "topic": "patterns",
+      "claim": "Custom-silicon dated commitments: first generation slipped 9-15 months (Trainium1); Trainium2 and Trainium3 met their announced windows (GA labels), with Trainium3 volume following in 2026.",
+      "value": null,
+      "unit": null,
+      "label": "ESTIMATE",
+      "confidence": "H",
+      "source_title": "Announcing Amazon EC2 Trn3 UltraServers for faster, lower-cost generative AI training",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers",
+      "pub_date": "2025-12-02",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-039",
+      "topic": "deprecations",
+      "claim": "Generative-AI-era products moved to maintenance or EOS within ~3 years of launch: Bedrock Agents (GA 2023-11 -> maintenance 2026-07), Q Business (GA 2024-04 -> 2026-07), Q Developer IDE (GA 2024-04 -> EOS 2027-04), Nova Canvas/Reel (GA 2024-12 -> EOL 2026-09).",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "AWS Service Availability Updates (June 2026)",
+      "publisher": "AWS What's New",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/06/aws-service-availability/",
+      "pub_date": "2026-06-30",
+      "stale": false,
+      "note": ""
+    }
+  ],
+  "gaps": [
+    "Web search budget (shared across agents) was exhausted mid-research; remaining checks used direct fetches of known primary URLs only. Items left unverified are listed below.",
+    "Several AWS News Blog pages could not be read by the fetch tool (navigation truncation): Q Business GA blog, Nova Sonic blog, Quick Suite blog, Q Developer end-of-support blog, frontier-agents GA blog. Dates were taken from What's New pages, AWS docs, or secondary reports and marked accordingly.",
+    "Nova 2 Pro and Nova 2 Omni GA status after Dec 2025: only secondary/aggregator sources found (no GA announcement located); treat as preview with M confidence.",
+    "Nova '>2M input tokens in early 2025' commitment: no evidence either way located (PD-AWS-014 UNVERIFIABLE).",
+    "Frontier agents: AWS page states Security Agent (on-demand pen testing) and DevOps Agent are GA, but the GA date and Kiro autonomous agent status were not retrieved.",
+    "TorchNeuron status taken from Neuron documentation snippets (public beta, Neuron 2.33); release-note page not fetched in full.",
+    "Trn2/Trn3 regional lists after GA (especially APAC) not confirmed; Trn3 GA notice publishes no region list.",
+    "Graviton4 R8g GA date (mid-2024) not re-verified; Redshift Serverless preview/GA dates (Nov 2021 / mid-2022) and OpenSearch Serverless GA date not re-verified; CodeCatalyst GA date (2023) not re-verified.",
+    "Titan announcement and GA dates not re-verified; Titan embeddings current lifecycle state not confirmed (an earlier lifecycle snapshot listed Titan Image Generator v2 Legacy 2025-12-30, EOL 2026-06-30; the current page does not list it).",
+    "Independent benchmarks for Nova (gen-1, gen-2) and Ergo versus competitors were not gathered; Ergo figures are AWS claims from secondary keynote recaps.",
+    "Independent Trainium performance benchmarks were not found; evidence of customer experience relies on a leaked internal Amazon document reported by Business Insider (Japanese translation used; English original not fetched).",
+    "Bedrock and AgentCore customer counts have no published definition and no independent verification; the '>300,000 Bedrock customers' figure comes from a secondary recap of the re:Invent 2026 keynote.",
+    "Q1 2026 earnings remarks come from a Motley Fool transcript that renders product names inconsistently ('Quro', 'Qwik'); mapping to Kiro/Quick is uncertain.",
+    "Bloomberg (Trainium3 'rushed') and GeekWire (Ergo vs Nova 'frontier' label) articles were not read in full (paywall / HTTP 403); only headlines/search snippets used; no paywall or bot-protection bypass attempted.",
+    "re:Invent 2026 announcements captured from secondary recaps (Logicata, tbreak, TechCrunch); primary AWS posts for Ergo, Trainium3SR, Greenlight, Bedrock Gateway, AWS Context were not fetched. Sources disagree on some statuses (e.g., AWS Context GA vs preview).",
+    "Q Business GA regions, Quick Suite launch date/regions, Application Composer -> Infrastructure Composer rename, Amplify Gen 2, Lookout for Metrics, and Elastic Inference final shutdown date not verified.",
+    "Adoption of most features (EKS Auto Mode, DSQL, zero-ETL, Distillation, Custom Model Import, Marketplace agents) has no public quantitative evidence; recorded as 'no public evidence found', not as failure.",
+    "The original Inferentia announcement (re:Invent 2018) was not re-verified; PD-AWS-001 uses the Inf1 launch (Dec 2019) as the promise point."
+  ]
+}
