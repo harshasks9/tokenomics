@@ -6,11 +6,11 @@ This appendix records how the study was built and how far its evidence reaches. 
 
 **The evidence base in numbers.**
 
-- **Research.** Ten research briefs produced 2,617 structured records and 171 recorded gaps (FACT, counted from the briefs' JSON files).
+- **Research.** Ten research briefs produced 2,617 structured records and 171 recorded gaps, counted from the briefs' JSON files.
 - **Sources.** 728 distinct URLs across the research files and the deliverables, after de-duplication. 513 of them are cited in at least one deliverable.
 - **Assumptions.** 163 explicit assumptions: 127 in the workload cost workbook and 36 model and method assumptions stated in the deliverables.
 - **Open questions.** 97 unresolved questions after de-duplication, 32 of which need Google-internal data.
-- **Conflicts.** 26 evidence conflicts were found and resolved, and 14 inconsistencies are still open in the deliverables.
+- **Conflicts.** 26 evidence conflicts were found. 21 were resolved and 5 were deliberately left open with a re-check. A further 14 inconsistencies between the deliverables are still open.
 
 **Scope of this compilation.** It reads the ten research briefs, the conventions file and deliverables 02, 03, 04, 05, 06, 08, 11, 12 and 13 as they stood on 2026-12-05. Deliverable 08 appeared while this appendix was being written and is included as of that time. Deliverables 01, 07, 09 and 14 did not exist yet, so their sources, assumptions and open questions are not included.
 
@@ -29,7 +29,7 @@ The mandate asks for research to be substantially complete before any conclusion
 2. **Synthesis.**
    - Drafting agents wrote deliverables 02 to 13 from the ten briefs alone.
    - They followed a shared conventions file. It fixes the figures every document uses, the label and status vocabularies, the renderer limits and the conflicts already resolved.
-   - Drafting agents could not run new searches. They could fetch a known primary URL to settle a disputed fact, and had to cite it if they did. Deliverables 03, 04 and 05 record such checks, for example on the Claude Managed Agents price [1][2].
+   - Drafting agents could not run new searches. They could fetch a known primary URL to settle a disputed fact, and had to cite it if they did. Deliverables 03 and 04 record such checks, for example on the Claude Managed Agents price [1][2].
 3. **Adversarial review.**
    - The mandate requires the whole analysis to be attacked from four seats before it is final: the AWS CEO, an AWS principal engineer, an enterprise CIO and an independent investor (mandate §13). That review is deliverable 14.
    - Deliverable 14 had not been written when this appendix was drafted, so its corrections are not reflected here.
@@ -208,7 +208,7 @@ Across the nine deliverables, 1,178 numbered source entries were checked, counti
 
 **Method.**
 
-- Every URL in the ten research narratives, the ten JSON files and the nine deliverables was extracted and normalized. Normalizing lowercases the host, drops the scheme, `www.` and any fragment, trims trailing punctuation and slashes, and strips leading zeros from SEC company IDs.
+- Every URL in the ten research narratives, the ten JSON files and the nine deliverables was extracted and normalized. Normalizing lowercases the URL, drops the scheme, `www.` and any fragment, trims trailing punctuation and slashes, and strips leading zeros from SEC company IDs.
 - Duplicates were merged. Titles, publishers and dates come from the deliverables' source lists first, then the JSON records, then the research narratives.
 - "(title not recorded)" or "(date not recorded)" means no file recorded that field. "(accessed)" means the page was undated and the date is the retrieval date.
 - Parentheses inside three URLs are written as `%28` and `%29` so the links render. `|` and `*` were removed from titles for the same reason.
@@ -1564,7 +1564,7 @@ These are quality problems found while compiling this appendix. Each one has a s
 | Q-08 | 03: §3 Models, row "Latency to first answer token" | The row's AWS evidence is Ergo throughput in tokens per second, a different metric from time to first token | Rename the row or give time-to-first-token figures |
 | Q-09 | 02: deep dive "8. AI spend governance"; 03: §4 Model platforms, Spend controls row; 13: §2.2 Digital natives | The same Hacker News report [14] is labeled OTHER-CLAIM, unverified in 02 and INDEPENDENT, M in 13. 03's "spend caps GA 2026-10-30" rests on commenters in the same thread | Use one label (OTHER-CLAIM for the user's report) and mark the GA date as unverified |
 | Q-10 | Sources lists of 02, 03, 04, 05, 06, 08, 11, 12 and 13 | Metadata differs for the same URL. The ITPro live blog [8] is dated 12-02 in 02 and 11 and 12-01 in 04. About Amazon's AWS–OpenAI post [25] is dated 12-02 in 02, 03, 06 and 13, 12-01 in 05 and 11, and "12-01, updated 12-02" in 04 and 08. Google's Ironwood post [21] carries two titles: one in 02, 03, 05 and 06, another in 04 and 12 | Harmonize titles and dates; this register uses one version of each |
-| Q-11 | 08: Sources, and references to action IDs | 14 numbered sources are never cited in the text: [4], [5], [8], [34], [37], [50] to [54], [57], [58], [64] and [75]. 08 also cites action IDs (for example CM-01, PE-07, GT-06) defined in 09, which did not exist when this was written | Cite or remove the 14 entries; check action IDs once 09 lands |
+| Q-11 | 08: Sources, and references to action IDs | 14 numbered sources are never cited in the text: entries 4, 5, 8, 34, 37, 50 to 54, 57, 58, 64 and 75. 08 also cites action IDs (for example CM-01, PE-07, GT-06) defined in 09, which did not exist when this was written | Cite or remove the 14 entries; check action IDs once 09 lands |
 | Q-12 | 05: §B, the $100 model | Compute as a share of token revenue is 25–45% in Step 2, 30–45% as the infrastructure fee in outcome (i) and 25–40% in the outcome (ii) assumptions | Use one range, or explain why the fee and the lab's wholesale cost differ |
 | Q-13 | 12: Bottom line. 06: GAP-07 | "1.2x to 2.7x" mixes effort levels. The 1.2x is Opus 5.5 at max effort; the 2.7x is Opus 5.5 at low effort ($2.64 against $0.98), which 06 compares with providers "elsewhere" and 12 attributes to Bedrock. The workbook uses max effort only (1.17x and 1.62x) | State the effort level and the comparator |
 | Q-14 | Research files: google-portfolio gap 8 | It calls 2026-03-31 an "independent tracker" date, though the date comes from Google's release notes | Note the correction in the research file, or rely on R-02 |
