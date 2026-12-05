@@ -267,6 +267,115 @@
    ]
   },
   {
+   "id": "PD-GOOG-W-007",
+   "company": "Google",
+   "theme": "enterprise agents (Agentspace / Gemini Enterprise reach into Microsoft 365)",
+   "promise": "\"With pre-built connectors for the most commonly used third-party applications, such as Confluence, Google Drive, Jira, Microsoft SharePoint, ServiceNow, and more, your employees can now easily access and query relevant data sources\" (Agentspace early access).",
+   "promise_date": "2024-12-13",
+   "promise_source": {
+    "title": "Introducing Google Agentspace: Bringing AI agents and AI-powered search to enterprises (S. Tiwary)",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+    "date": "2024-12-13"
+   },
+   "promised_outcome": "Google's enterprise agent/search product works over Microsoft 365 content, so customers need not be on Workspace",
+   "timeline": "early access at announcement; no GA date",
+   "what_shipped": "Per Gemini Enterprise release notes: SharePoint, Outlook and OneDrive connectors GA in a unified flow 2025-12-12 (Teams preview); chat with files in SharePoint (2026-02-19) and Outlook (2026-03-04) GA; Entra ID mobile sign-in GA with allowlist 2026-06-12; Microsoft Teams federated data store GA 2026-07-28; Workflow Builder GA with OneDrive/SharePoint/Outlook connectors 2026-09-03; new OneDrive/Outlook/SharePoint/Teams actions preview 2026-09-18; Microsoft 365 data store GA 2026-11-19.",
+   "current_status": "Microsoft 365 content and actions are GA in Gemini Enterprise; several write actions remain preview.",
+   "adoption_evidence": "GOOGLE-CLAIM: ~90% of the Fortune 100 use Gemini Enterprise (Q2-Q3 2026, re:Invent ledger PD-G-008); no figure for Microsoft-365-connected deployments.",
+   "remaining_gap": "GA for SharePoint came ~12 months after the 'now' framing; Teams ~19 months; a unified Microsoft 365 data store ~23 months. Some Microsoft actions still preview.",
+   "customer_consequence": "Microsoft 365 shops evaluating Gemini Enterprise against Microsoft 365 Copilot could only run GA, production-grade grounding on SharePoint/Outlook from Dec 2025 and on Teams from Jul 2026.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Introducing Google Agentspace",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+     "date": "2024-12-13"
+    },
+    {
+     "title": "Gemini Enterprise release notes",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-008",
+   "company": "Google",
+   "theme": "enterprise agents (no-code agent builder in Agentspace / Gemini Enterprise)",
+   "promise": "\"Soon, employees will be able to use a low-code visual tool to build and tune their own expert agents with Google Agentspace.\"",
+   "promise_date": "2024-12-13",
+   "promise_source": {
+    "title": "Introducing Google Agentspace",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+    "date": "2024-12-13"
+   },
+   "promised_outcome": "Business users build their own agents without code (Google's counterpart to Copilot Studio / Copilot agent builder)",
+   "timeline": "\"Soon\"",
+   "what_shipped": "Agent Designer (preview in 2025); visual flow builder preview 2025-11-19; scheduled executions preview 2025-12-19; Agent Designer GA 2026-01-12; sharing GA 2026-02-23; workflow agents GA with allowlist 2026-06-18; renamed Workflow Builder and GA 2026-09-03 (imports A2A/ADK agents).",
+   "current_status": "GA as Workflow Builder in Gemini Enterprise.",
+   "adoption_evidence": "no public evidence found (no agent-count disclosure for Workflow Builder)",
+   "remaining_gap": "None functionally; ~13 months from 'soon' to first GA and a rename at the 21-month mark.",
+   "customer_consequence": "Customers comparing with Copilot Studio (GA since 2023) waited until 2026 for a GA Google no-code builder; two Google builders now exist (Workflow Builder and Workspace Studio, PD-GOOG-W-004).",
+   "verdict": "DELAYED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Introducing Google Agentspace",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+     "date": "2024-12-13"
+    },
+    {
+     "title": "Gemini Enterprise release notes",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-009",
+   "company": "Google",
+   "theme": "NotebookLM enterprise",
+   "promise": "\"You can sign up for the early access program for NotebookLM for enterprise today\" (with Agentspace); NotebookLM Plus for Workspace. Then (2025-01-15) NotebookLM Plus included in Workspace Business/Enterprise plans.",
+   "promise_date": "2024-12-13",
+   "promise_source": {
+    "title": "Introducing Google Agentspace",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+    "date": "2024-12-13"
+   },
+   "promised_outcome": "An enterprise-grade NotebookLM under Google Cloud terms (VPC-SC, data in the customer's project)",
+   "timeline": "early access; no GA date",
+   "what_shipped": "NotebookLM Enterprise documented as VPC-SC compliant, data in the customer's Google Cloud project, US/EU multi-region and global. Release notes: usage audit logs GA 2026-02-04; BSI C5:2020 certification 2026-03-31; EU data residency and ML processing for adding and chatting with sources 2026-06-03 (Discover Sources and Studio excluded); India, Singapore, Japan, UK regions GA with allowlist (Jun-Jul 2026); Podcast API deprecated 2026-05-20. Renamed Gemini Notebook Enterprise (2026-07-16) and Gemini Notebook for business (2026-11-12).",
+   "current_status": "Available as Gemini Notebook for business; NotebookLM Plus features included in Workspace plans.",
+   "adoption_evidence": "no public evidence found for the enterprise edition",
+   "remaining_gap": "EU ML-processing commitment excludes some features; new regions are allowlist-gated; GA date of the edition itself not captured.",
+   "customer_consequence": "Two renames in four months of 2026 and an API deprecation add procurement and integration churn; EU-regulated users must avoid features outside the residency commitment.",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Introducing Google Agentspace",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/bringing-ai-agents-to-enterprises-with-google-agentspace",
+     "date": "2024-12-13"
+    },
+    {
+     "title": "What is NotebookLM Enterprise? (Google Cloud docs)",
+     "url": "https://cloud.google.com/agentspace/notebooklm-enterprise/docs/overview",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Gemini Enterprise release notes",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Google Workspace enables the future of AI-powered work for every business",
+     "url": "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI",
+     "date": "2025-01-15"
+    }
+   ]
+  },
+  {
    "id": "PD-GOOG-W-012",
    "company": "Google",
    "theme": "coding (free tier for individuals)",
