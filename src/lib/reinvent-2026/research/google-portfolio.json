@@ -1,0 +1,3228 @@
+{
+  "agent": "google-portfolio",
+  "as_of": "2026-12-05",
+  "capabilities": [
+    {
+      "id": "GC-001",
+      "company": "Google",
+      "layer": "silicon",
+      "capability": "7th-gen TPU (Ironwood / TPU7x) VMs",
+      "product": "Cloud TPU Ironwood",
+      "status": "GA",
+      "since": "2025-11-06",
+      "regions": "Public zones: us-central1-ai1a, us-central1-c (pricing page also lists europe-west2)",
+      "pricing": "$12.00/chip-hr on-demand us-central1; $6.00 DWS Flex-start; $8.40 Calendar/1y CUD; $5.40 3y CUD",
+      "limits": "Superpod 9,216 chips (GOOGLE-CLAIM); GA date conflicting (2025-11-06 announcement vs 2026-03-31 per independent tracker)",
+      "evidence": "On public price sheet and zone list",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Cloud TPU pricing",
+          "url": "https://cloud.google.com/tpu/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "TPU regions and zones",
+          "url": "https://docs.cloud.google.com/tpu/docs/regions-zones",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Announcing Ironwood TPUs General Availability and new Axion VMs",
+          "url": "https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads",
+          "date": "2025-11-06"
+        },
+        {
+          "title": "Vitna: Google TPU pricing vs Nvidia GPUs",
+          "url": "https://vitna.ai/posts/google-tpu-pricing",
+          "date": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-002",
+      "company": "Google",
+      "layer": "silicon",
+      "capability": "Trillium (TPU v6e)",
+      "product": "Cloud TPU v6e",
+      "status": "GA",
+      "since": "2024-12",
+      "regions": "US (central1/east1/east5/south1), europe-west4, asia-northeast1, southamerica-west1",
+      "pricing": "$2.70-$3.24/chip-hr on-demand; $1.22-1.46 3y CUD",
+      "limits": "",
+      "evidence": "Price sheet + zones",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Cloud TPU pricing",
+          "url": "https://cloud.google.com/tpu/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "TPU regions and zones",
+          "url": "https://docs.cloud.google.com/tpu/docs/regions-zones",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "GC-003",
+      "company": "Google",
+      "layer": "silicon",
+      "capability": "TPU v5p / v5e",
+      "product": "Cloud TPU v5p, v5e",
+      "status": "GA",
+      "since": "2023-12",
+      "regions": "v5p: us-central1, us-east5, europe-west4; v5e: 4 US zones, europe-west4",
+      "pricing": "v5p $4.20; v5e $1.20-$1.56 /chip-hr",
+      "limits": "",
+      "evidence": "Price sheet + zones",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Cloud TPU pricing",
+          "url": "https://cloud.google.com/tpu/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "TPU regions and zones",
+          "url": "https://docs.cloud.google.com/tpu/docs/regions-zones",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "GC-004",
+      "company": "Google",
+      "layer": "silicon",
+      "capability": "8th-gen TPU 8t (training) and TPU 8i (inference)",
+      "product": "TPU 8t / TPU 8i",
+      "status": "ANNOUNCED-DATED",
+      "since": "2026-04-22",
+      "regions": "none published",
+      "pricing": "not published",
+      "limits": "8t: 9,600-chip superpod, 2 PB HBM, ~121 EFLOPS; 8i: 288 GB HBM, 384 MB SRAM, 1,152-chip pods (GOOGLE-CLAIM)",
+      "evidence": "Promised 'GA later this year' (2026); absent from price sheet and zone list on 2026-12-05",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Our eighth generation TPUs: two chips for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/",
+          "date": "2026-04-22"
+        },
+        {
+          "title": "Cloud TPU pricing",
+          "url": "https://cloud.google.com/tpu/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "TPU regions and zones",
+          "url": "https://docs.cloud.google.com/tpu/docs/regions-zones",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Next '26 day 1 recap",
+          "url": "https://cloud.google.com/blog/topics/google-cloud-next/next26-day-1-recap",
+          "date": "2026-04-23"
+        }
+      ]
+    },
+    {
+      "id": "GC-005",
+      "company": "Google",
+      "layer": "silicon",
+      "capability": "TPU 8tx (AMD EPYC host, confidential inference) and TPU 8i Max (dual-die 8i)",
+      "product": "TPU 8tx / 8i Max",
+      "status": "ANNOUNCED-UNDATED",
+      "since": "2026-11-09",
+      "regions": "none",
+      "pricing": "not published",
+      "limits": "No GA date or price",
+      "evidence": "Announced via Google Cloud social/press; reported by TrendForce",
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "TrendForce: Google marks first 4-TPU year with 8tx and 8i Max",
+          "url": "https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Vitna: Google TPU pricing vs Nvidia GPUs",
+          "url": "https://vitna.ai/posts/google-tpu-pricing",
+          "date": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "GC-006",
+      "company": "Google",
+      "layer": "infrastructure",
+      "capability": "TPU systems placed in customer and third-party data centres (Oracle, Crux AI)",
+      "product": "TPU system sales",
+      "status": "GA",
+      "since": "2026-Q2",
+      "regions": "customer sites",
+      "pricing": "not published",
+      "limits": "Bulk of sales expected 2027",
+      "evidence": "Q3 2026 call: TPUs placed in customers' own data centres and third-party facilities; Q3 8-K: TPU system sales 'meaningful contributor'",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Alphabet Q3 2026 results (8-K Ex. 99.1)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm",
+          "date": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "id": "GC-007",
+      "company": "Google",
+      "layer": "infrastructure",
+      "capability": "NVIDIA Vera Rubin NVL72 (A5X bare metal)",
+      "product": "Compute Engine A5X",
+      "status": "PRIVATE-PREVIEW",
+      "since": "2026-10-21",
+      "regions": "not published; Europe expansion planned",
+      "pricing": "not published",
+      "limits": "Capacity-block future reservations only; contact account team; 4 Rubin GPUs / 1,152 GB HBM4 per machine",
+      "evidence": "First instances live with an initial customer 2026-10-21; GA planned November 2026 (not confirmed)",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "GPU machine types",
+          "url": "https://docs.cloud.google.com/compute/docs/gpus",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "NVIDIA: Google Cloud and NVIDIA announce GA of Vera Rubin infrastructure",
+          "url": "https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure/",
+          "date": "2026-10-21"
+        }
+      ]
+    },
+    {
+      "id": "GC-008",
+      "company": "Google",
+      "layer": "infrastructure",
+      "capability": "NVIDIA GB300 (A4X Max) and GB200 (A4X) rack-scale VMs",
+      "product": "Compute Engine A4X Max / A4X",
+      "status": "GA",
+      "since": "2025",
+      "regions": "various",
+      "pricing": "reservation pricing",
+      "limits": "Capacity-block future reservations only; no unreserved on-demand",
+      "evidence": "GPU docs",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "GPU machine types",
+          "url": "https://docs.cloud.google.com/compute/docs/gpus",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "GC-009",
+      "company": "Google",
+      "layer": "infrastructure",
+      "capability": "Dynamic Workload Scheduler (Flex-start 50% off; Calendar mode) for TPUs",
+      "product": "DWS",
+      "status": "GA",
+      "since": "2024",
+      "regions": "TPU regions",
+      "pricing": "Flex-start 50% off on-demand; Calendar 30% off",
+      "limits": "",
+      "evidence": "TPU price sheet",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Cloud TPU pricing",
+          "url": "https://cloud.google.com/tpu/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-010",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Gemini 4 Carbon (frontier reasoning, 1M unified context, long decode to 1M)",
+      "product": "gemini-4-carbon",
+      "status": "GA",
+      "since": "2026-11-10",
+      "regions": "global, us, eu",
+      "pricing": "$4/$20 per 1M (from 2026-12-01; intro $2/$10); cached $0.20",
+      "limits": "Implicit caching only; thinking LOW/MEDIUM/HIGH",
+      "evidence": "Agent Platform release note 2026-11-10 GA; Gemini API paid tier",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Developer API pricing",
+          "url": "https://aistudio.google.com/docs/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini 4 Carbon is now available",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "date": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "GC-011",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Gemini 4 Neon (fast frontier, agentic coding)",
+      "product": "gemini-4-neon",
+      "status": "GA",
+      "since": "2026-11-18",
+      "regions": "global, us, eu only",
+      "pricing": "$3/$15 per 1M; cached $0.15; cache write $3.75 from 2027-01-12; Priority $5.40/$27",
+      "limits": "Access limited to 'verified enterprise customers in select regions'; no tuning; no explicit caching; sampling params fixed; PT 345 tok/s/GSU",
+      "evidence": "Model card + release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini 4 Neon model card",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-012",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Gemini 4 Hydrogen (efficient tier, 1M context)",
+      "product": "gemini-4-hydrogen",
+      "status": "GA",
+      "since": "2026-11-12",
+      "regions": "global, us, eu",
+      "pricing": "$1.50/$7.50; cached $0.075; free tier on Gemini API",
+      "limits": "PT 685 tok/s/GSU",
+      "evidence": "Release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Developer API pricing",
+          "url": "https://aistudio.google.com/docs/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-013",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Gemini 4 Argon",
+      "product": "gemini-4-argon",
+      "status": "DEPRECATED",
+      "since": "2026-10-13",
+      "regions": "global, us, eu",
+      "pricing": "$4/$20 from 2026-12-01 (intro $2/$10)",
+      "limits": "Gemini API: deprecated; auto-routes to Carbon at Carbon rates from 2026-12-15",
+      "evidence": "Launched 2026-09-30; GA on Agent Platform 2026-10-13; deprecated on Gemini API",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini 4 Argon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+          "date": "2026-09-30"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini API models",
+          "url": "https://aistudio.google.com/docs/models",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-014",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Gemini 4 Live and Live Translate (real-time audio)",
+      "product": "gemini-4-live",
+      "status": "GA",
+      "since": "2026-12-02",
+      "regions": "Gemini API (not listed on Agent Platform)",
+      "pricing": "Text in $0.75, audio in $3.00, text out $4.50, audio out $12.00 per 1M",
+      "limits": "Live: 128K context, 64K output; Translate: 16K",
+      "evidence": "Listed on Gemini API models/pricing; absent from Agent Platform model list 2026-12-04; launch-stage label not captured",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Gemini API models",
+          "url": "https://aistudio.google.com/docs/models",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Developer API pricing",
+          "url": "https://aistudio.google.com/docs/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform: Google models",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "KnowFlowHub: Google ships Gemini 4 Live and Live Translate",
+          "url": "https://www.knowflowhub.com/en/content/news/2026-12-04/gemini-4-live-2026-12-03",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "GC-015",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Gemini 3.8 / 3.7 / 3.6 Flash",
+      "product": "gemini-3.x-flash",
+      "status": "GA",
+      "since": "2026-09-02",
+      "regions": "global, us, eu; 3.8 also Canada, Japan, UK, Singapore",
+      "pricing": "$0.75/$3.75 intro to 2026-12-31, then $1.50/$7.50",
+      "limits": "3.8 Flash SFT GA 2026-11-20",
+      "evidence": "Release notes + pricing",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-016",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Gemini 3.1 Pro",
+      "product": "gemini-3.1-pro-preview",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-02-19",
+      "regions": "global",
+      "pricing": "$2/$12 (<=200K), $4/$18 (>200K)",
+      "limits": "Still preview after 9+ months",
+      "evidence": "Models page lists under Preview",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Agent Platform: Google models",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Vertex AI generative AI release notes (legacy)",
+          "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-017",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Image generation (Nano Banana 2.1, 3.1 Flash Image, 3 Pro Image; Imagen 4)",
+      "product": "Gemini image / Imagen",
+      "status": "GA",
+      "since": "2026-10-06",
+      "regions": "global (+us/eu for some)",
+      "pricing": "Nano Banana 2.1 ~$0.034-0.113/image; 3 Pro Image ~$0.134-0.24/image; Imagen 4 $0.04",
+      "limits": "",
+      "evidence": "Pricing page",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform: Google models",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "GC-018",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Video generation (Veo 3.1 / Fast / Lite; Gemini Omni 1.2 Flash)",
+      "product": "Veo / Gemini Omni",
+      "status": "GA",
+      "since": "2026-11-05",
+      "regions": "global",
+      "pricing": "Veo 3.1 $0.40/s (720p-1080p w/ audio), $0.60/s 4K; Omni 1.2 Flash $12/1M video-output tokens",
+      "limits": "Veo 3.1 Lite preview",
+      "evidence": "Pricing + models page",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform: Google models",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-019",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Embeddings (Gemini Embedding; Gemini Embedding 2 multimodal preview; EmbeddingGemma 2 open)",
+      "product": "Gemini Embedding",
+      "status": "GA",
+      "since": "2025",
+      "regions": "global",
+      "pricing": "$0.15/1M (Gemini Embedding); Embedding 2 text $0.20/1M (preview)",
+      "limits": "",
+      "evidence": "Pricing",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "The latest AI news we announced in October 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
+          "date": "2026-11-02"
+        }
+      ]
+    },
+    {
+      "id": "GC-020",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Gemma 4 open models (MaaS + self-deploy; PT supported)",
+      "product": "Gemma 4",
+      "status": "GA",
+      "since": "2026-04-03",
+      "regions": "global",
+      "pricing": "Gemma 4 26B MaaS $0.15/$0.60",
+      "limits": "",
+      "evidence": "Release notes / pricing",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Vertex AI generative AI release notes (legacy)",
+          "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-021",
+      "company": "Google",
+      "layer": "models",
+      "capability": "Computer-use tool and native computer use in Gemini 4",
+      "product": "Computer use",
+      "status": "GA",
+      "since": "2026-10-30",
+      "regions": "global, us, eu",
+      "pricing": "model token rates",
+      "limits": "",
+      "evidence": "Release note 2026-10-30",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini 4 Neon model card",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "GC-022",
+      "company": "Google",
+      "layer": "model-platform",
+      "capability": "Anthropic Claude on Model Garden with same-day launches (Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5)",
+      "product": "Claude on Agent Platform",
+      "status": "GA",
+      "since": "2026-11-09",
+      "regions": "global, US/EU multi-region, us-east5, europe-west1, asia-southeast1, asia-east1",
+      "pricing": "Fable 5.2 $8/$40; Sonnet 5.5 $2/$10; Haiku 5.5 $0.10/$0.50; regional +10%",
+      "limits": "Claude Mythos 5.2 not on public price list",
+      "evidence": "Release-note dates match Anthropic announcement dates",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Partner models pricing (Model Garden)",
+          "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Anthropic newsroom",
+          "url": "https://www.anthropic.com/news",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-023",
+      "company": "Google",
+      "layer": "model-platform",
+      "capability": "Third-party/open MaaS: xAI Grok 4.x, Meta Muse (preview) + Llama 4, DeepSeek V4.1, Qwen3, Kimi K2, MiniMax M2, GLM-5.x, gpt-oss, Mistral",
+      "product": "Model Garden MaaS",
+      "status": "GA",
+      "since": "2026",
+      "regions": "mostly global",
+      "pricing": "e.g. Grok 4.7 $2/$6; gpt-oss-120b $0.09/$0.36; DeepSeek V4.1 Flash $0.30/$1.20",
+      "limits": "No OpenAI proprietary models; no AI21",
+      "evidence": "Partner pricing page",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Partner models pricing (Model Garden)",
+          "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-024",
+      "company": "Google",
+      "layer": "model-platform",
+      "capability": "Consumption tiers: Standard PayGo usage tiers, Priority PayGo (1.8x), Flex/Batch (50%), Deferred (50%), Provisioned Throughput",
+      "product": "Agent Platform consumption options",
+      "status": "GA",
+      "since": "2026-05-14",
+      "regions": "global; us/eu multi-region",
+      "pricing": "See prices",
+      "limits": "Tiers only on global endpoint",
+      "evidence": "Release notes + PayGo doc",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Standard PayGo usage tiers",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/standard-paygo",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-025",
+      "company": "Google",
+      "layer": "model-platform",
+      "capability": "Online inference SLA 99.5% uptime; PT latency SLO",
+      "product": "Gemini Online Inference SLA",
+      "status": "GA",
+      "since": "2026-06-30",
+      "regions": "covered endpoints",
+      "pricing": "credits 10/25/50%",
+      "limits": "Latency targets listed only for Gemini 2.5 Pro/Flash/Flash-Lite",
+      "evidence": "SLA page",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Online Inference API SLA",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/sla",
+          "date": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "id": "GC-026",
+      "company": "Google",
+      "layer": "model-platform",
+      "capability": "Supervised fine-tuning (Gemini 3.x GA; 3.8 Flash GA), RL fine-tuning (preview), distillation (early access)",
+      "product": "Agent Platform tuning",
+      "status": "GA",
+      "since": "2026-10-19",
+      "regions": "us, eu multi-region",
+      "pricing": "3.8 Flash SFT $0.01/1K training tokens",
+      "limits": "Gemini 4 models not tunable",
+      "evidence": "Release notes",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini 4 Neon model card",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "GC-027",
+      "company": "Google",
+      "layer": "model-platform",
+      "capability": "Data residency / ML processing in-region (us, eu multi-region; Canada, Japan, UK, Singapore for 3.8 Flash); CMEK, VPC-SC, AXT",
+      "product": "Agent Platform residency",
+      "status": "GA",
+      "since": "2026",
+      "regions": "us, eu, CA, JP, UK, SG",
+      "pricing": "+10% non-global price",
+      "limits": "Gemini 4: us/eu only",
+      "evidence": "Model card + release notes",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini 4 Neon model card",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-028",
+      "company": "Google",
+      "layer": "model-platform",
+      "capability": "Model Armor (prompt/response screening; any LLM via REST; inline on Agent Gateway)",
+      "product": "Model Armor",
+      "status": "GA",
+      "since": "2026-06-24",
+      "regions": "global",
+      "pricing": "Free to 2M tokens/month, then $0.10/1M; included in SCC Premium up to 3B tokens/month",
+      "limits": "",
+      "evidence": "Product page + release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Model Armor",
+          "url": "https://cloud.google.com/security/products/model-armor",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-029",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Agent Development Kit (open source)",
+      "product": "google-adk",
+      "status": "GA",
+      "since": "2025-03-17",
+      "regions": "n/a",
+      "pricing": "free (OSS)",
+      "limits": "",
+      "evidence": "v2.16.0 released 2026-12-03",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "PyPI google-adk",
+          "url": "https://pypi.org/project/google-adk/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "GC-030",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Agent Runtime (ex-Agent Engine): managed agent hosting, 7-day long-running ops, custom containers, revisions/traffic split",
+      "product": "Agent Runtime",
+      "status": "GA",
+      "since": "2026-04-22",
+      "regions": "multiple regions; Sessions/Memory Bank global + multi-region GA 2026-06-17",
+      "pricing": "$0.085/vCPU-h, $0.009/GiB-h; idle between turns not billed",
+      "limits": "Default 90 queries/min per project per region",
+      "evidence": "Release notes + pricing + quotas",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform pricing",
+          "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent quotas",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-031",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Memory Bank and Sessions",
+      "product": "Agent Platform Memory Bank / Sessions",
+      "status": "GA",
+      "since": "2026-07-15",
+      "regions": "regional, us/eu, global",
+      "pricing": "$0.30/GiB-month storage; 1 vCPU-h ($0.085) per 3M reads / 1M writes (billing from 2026-09-01)",
+      "limits": "300 Memory Bank reads/min default",
+      "evidence": "Pricing + release notes",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform pricing",
+          "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent quotas",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-032",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Sandboxes: code execution, Computer Use and Shell sandboxes (VPC-SC, PSC, CMEK)",
+      "product": "Agent Platform sandboxes",
+      "status": "GA",
+      "since": "2026-09-09",
+      "regions": "regional",
+      "pricing": "Agent Compute/Memory SKUs",
+      "limits": "1,000 execute requests/min default",
+      "evidence": "Release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent quotas",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-033",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Agent Gateway, Agent Registry, Agent Observability (agent governance)",
+      "product": "Agent Gateway / Registry",
+      "status": "GA",
+      "since": "2026-06-18",
+      "regions": "regional + global",
+      "pricing": "Gateway: 1 vCPU-h per 15,000 calls (from 2026-07-13)",
+      "limits": "Agent Identity API launch stage not captured",
+      "evidence": "Release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform pricing",
+          "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-034",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Agent Gateway for GKE",
+      "product": "Agent Gateway for GKE",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-11-12",
+      "regions": "europe-west1, us-central1",
+      "pricing": "not published",
+      "limits": "Rapid channel GKE only",
+      "evidence": "Release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-035",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Agent Gateway for cross-cloud (govern agents on EKS, AKS, OpenShift, bare metal)",
+      "product": "Agent Gateway cross-cloud",
+      "status": "PRIVATE-PREVIEW",
+      "since": "2026-11-11",
+      "regions": "any CNCF cluster",
+      "pricing": "no charge in Limited Preview",
+      "limits": "access request form",
+      "evidence": "Release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-036",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Semantic governance policies (natural-language tool-call constraints)",
+      "product": "Semantic governance policies",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-06-29",
+      "regions": "Agent Runtime",
+      "pricing": "1 vCPU-h per 15,000 evaluations (billing later in 2026)",
+      "limits": "",
+      "evidence": "Release notes + pricing",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform pricing",
+          "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-037",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "A2A protocol v1.0 under Linux Foundation; a2a-sdk 1.4.0",
+      "product": "A2A",
+      "status": "GA",
+      "since": "2025",
+      "regions": "n/a",
+      "pricing": "free",
+      "limits": "60 A2A posts/min default on Agent Runtime",
+      "evidence": "Site copyright The Linux Foundation 2026; v1.0 spec",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "A2A Protocol (Linux Foundation)",
+          "url": "https://a2a-protocol.org/latest/",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "PyPI a2a-sdk",
+          "url": "https://pypi.org/project/a2a-sdk/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Agent quotas",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-038",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Agent Payments Protocol (AP2) v0.2, donated to FIDO Alliance",
+      "product": "AP2",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2025-09-16",
+      "regions": "n/a",
+      "pricing": "free",
+      "limits": "Specification still pre-1.0",
+      "evidence": "ap2-protocol.org",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Agent Payments Protocol (AP2)",
+          "url": "https://ap2-protocol.org/",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-039",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Deferred tier for agents and async model calls (50% off; 24h target)",
+      "product": "Deferred tier",
+      "status": "GA",
+      "since": "2026-11-16",
+      "regions": "global",
+      "pricing": "50% of Standard PayGo",
+      "limits": "No fallback to Standard",
+      "evidence": "Release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-040",
+      "company": "Google",
+      "layer": "agents",
+      "capability": "Gemini Deep Research Agent (API)",
+      "product": "Deep Research Agent",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-05-26",
+      "regions": "global",
+      "pricing": "$2/$12 per 1M ($1/$6 deferred)",
+      "limits": "",
+      "evidence": "Release note + pricing",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-041",
+      "company": "Google",
+      "layer": "data",
+      "capability": "BigQuery cross-cloud connections to AWS, Azure, Salesforce Data 360 from all BigQuery regions",
+      "product": "BigQuery Lakehouse cross-cloud",
+      "status": "GA",
+      "since": "2026-11-25",
+      "regions": "all BigQuery regions",
+      "pricing": "BigQuery pricing",
+      "limits": "",
+      "evidence": "BigQuery release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "BigQuery release notes",
+          "url": "https://docs.cloud.google.com/bigquery/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-042",
+      "company": "Google",
+      "layer": "data",
+      "capability": "BigQuery AI functions, AI indexes (AI.SEARCH preview), hybrid vector search, Data Engineering Agent, conversational analytics agents publishable to Gemini Enterprise",
+      "product": "BigQuery AI",
+      "status": "GA",
+      "since": "2026",
+      "regions": "BigQuery regions",
+      "pricing": "BigQuery + model pricing",
+      "limits": "AI index in Preview (2026-11-19)",
+      "evidence": "BigQuery release notes",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "BigQuery release notes",
+          "url": "https://docs.cloud.google.com/bigquery/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-043",
+      "company": "Google",
+      "layer": "data",
+      "capability": "AlloyDB AI (vector search, HNSW in columnar engine, ai.tune_sql, Lakehouse federation, BigQuery sync, MCP Toolbox)",
+      "product": "AlloyDB AI",
+      "status": "GA",
+      "since": "2026-10-28",
+      "regions": "AlloyDB regions",
+      "pricing": "AlloyDB pricing",
+      "limits": "",
+      "evidence": "AlloyDB release notes",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "AlloyDB release notes",
+          "url": "https://docs.cloud.google.com/alloydb/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-044",
+      "company": "Google",
+      "layer": "data",
+      "capability": "RAG Engine (serverless mode preview, metadata search, cross-corpus retrieval preview)",
+      "product": "Agent Platform RAG Engine",
+      "status": "GA",
+      "since": "2024",
+      "regions": "regional",
+      "pricing": "Grounding with your data $2.50/1K prompts",
+      "limits": "",
+      "evidence": "Release notes + pricing",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Vertex AI generative AI release notes (legacy)",
+          "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-045",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Gemini Enterprise (Gemini for business): Business, Standard, Plus, Pay-as-you-go, Frontline editions",
+      "product": "Gemini Enterprise",
+      "status": "GA",
+      "since": "2025-10-09",
+      "regions": "global, us, eu; Brazil (allowlist), CA, JP, UK, SG for some models",
+      "pricing": "Standard/Plus 'starting at $30 per seat per month' (Antigravity page); seat credits $10 (Std)/$15 (Plus); PAYG $0 seat fee",
+      "limits": "Business max 500 users; Frontline min 150 Std/Plus users",
+      "evidence": "Editions doc + Antigravity pricing page",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Gemini Enterprise editions",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/editions",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Google Antigravity pricing",
+          "url": "https://antigravity.google/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-046",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Workflow Builder (ex-Agent Designer) with A2A/ADK agent import and enterprise connectors",
+      "product": "Gemini Enterprise Workflow Builder",
+      "status": "GA",
+      "since": "2026-09-03",
+      "regions": "Gemini Enterprise regions",
+      "pricing": "included in editions",
+      "limits": "",
+      "evidence": "GE release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-047",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Claude Opus 5.5 / Sonnet 5.5 selectable in Gemini Enterprise app",
+      "product": "Gemini Enterprise third-party models",
+      "status": "GA",
+      "since": "2026-10-15",
+      "regions": "global, us, eu",
+      "pricing": "pay-as-you-go",
+      "limits": "Admin opt-in",
+      "evidence": "GE release note",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-048",
+      "company": "Google",
+      "layer": "enterprise-ai",
+      "capability": "Gemini Notebook for business (ex-NotebookLM Enterprise)",
+      "product": "Gemini Notebook for business",
+      "status": "GA",
+      "since": "2025",
+      "regions": "GE regions",
+      "pricing": "included in editions",
+      "limits": "",
+      "evidence": "GE release note 2026-11-12 rename",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Gemini Enterprise release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-049",
+      "company": "Google",
+      "layer": "coding",
+      "capability": "Google Antigravity (app, CLI, IDE extensions, SDK) with Gemini 4 + Claude Sonnet/Opus 5.5",
+      "product": "Google Antigravity",
+      "status": "GA",
+      "since": "2025-11",
+      "regions": "global",
+      "pricing": "Free tier; Google AI Pro/Ultra; Business via Google Cloud (API consumption or Gemini Enterprise seats)",
+      "limits": "Quota refreshed per 5h/weekly",
+      "evidence": "Antigravity pricing page states 'Generally Available'",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Google Antigravity pricing",
+          "url": "https://antigravity.google/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-050",
+      "company": "Google",
+      "layer": "coding",
+      "capability": "Gemini Code Assist Standard/Enterprise",
+      "product": "Gemini Code Assist",
+      "status": "DEPRECATED",
+      "since": "2026-10-09",
+      "regions": "global",
+      "pricing": "Last list ~$19/$45 per user-month annual (ESTIMATE from hourly SKUs)",
+      "limits": "No new subscriptions after 2026-10-09; models frozen at Gemini 3.x",
+      "evidence": "Sunset page",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Code Assist sunset",
+          "url": "https://docs.cloud.google.com/gemini/docs/codeassist/sunset",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Gemini for Google Cloud pricing",
+          "url": "https://cloud.google.com/products/gemini/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-051",
+      "company": "Google",
+      "layer": "coding",
+      "capability": "CodeMender (agentic vulnerability detection and patching CLI)",
+      "product": "CodeMender",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-07-21",
+      "regions": "global",
+      "pricing": "underlying model token price",
+      "limits": "",
+      "evidence": "Release notes (v0.26.0 2026-12-03)",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-052",
+      "company": "Google",
+      "layer": "security",
+      "capability": "Wiz integrated into Google Cloud (AI-APP, AI-BOM, Wiz Skills)",
+      "product": "Wiz",
+      "status": "GA",
+      "since": "2026-Q1",
+      "regions": "multi-cloud",
+      "pricing": "Wiz pricing (not published here)",
+      "limits": "Closing date not captured; Q1 2026 acquisitions $33.6B",
+      "evidence": "Next '26: 'Wiz is now part of Google Cloud'",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "7 highlights from Google Cloud Next '26",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-26-recap/",
+          "date": "2026-04-24"
+        },
+        {
+          "title": "Next '26 day 1 recap",
+          "url": "https://cloud.google.com/blog/topics/google-cloud-next/next26-day-1-recap",
+          "date": "2026-04-23"
+        },
+        {
+          "title": "Alphabet Q1 2026 results (8-K Ex. 99.1)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000043/googexhibit991q12026.htm",
+          "date": "2026-04-29"
+        }
+      ]
+    },
+    {
+      "id": "GC-053",
+      "company": "Google",
+      "layer": "security",
+      "capability": "Google SecOps agentic defense: Threat Hunting and Detection Engineering agents",
+      "product": "Google Security Operations",
+      "status": "PUBLIC-PREVIEW",
+      "since": "2026-04-22",
+      "regions": "SecOps regions",
+      "pricing": "not published",
+      "limits": "Current status not re-verified since April",
+      "evidence": "Next '26 recap",
+      "label": "FACT",
+      "confidence": "M",
+      "sources": [
+        {
+          "title": "Next '26 day 1 recap",
+          "url": "https://cloud.google.com/blog/topics/google-cloud-next/next26-day-1-recap",
+          "date": "2026-04-23"
+        }
+      ]
+    },
+    {
+      "id": "GC-054",
+      "company": "Google",
+      "layer": "sovereign",
+      "capability": "Google Distributed Cloud air-gapped with Gemini, Gemma, sovereign RAG (IL6)",
+      "product": "GDC air-gapped",
+      "status": "GA",
+      "since": "2025",
+      "regions": "customer sites",
+      "pricing": "contract",
+      "limits": "",
+      "evidence": "Product + sovereign pages",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Google Distributed Cloud",
+          "url": "https://cloud.google.com/distributed-cloud",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Google Cloud sovereign cloud",
+          "url": "https://cloud.google.com/sovereign-cloud",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-055",
+      "company": "Google",
+      "layer": "sovereign",
+      "capability": "Google Cloud Data Boundary (25+ boundaries) and Google Cloud Dedicated (partner-operated, e.g. S3NS)",
+      "product": "Sovereign cloud portfolio",
+      "status": "GA",
+      "since": "2025",
+      "regions": "EU and other jurisdictions",
+      "pricing": "contract",
+      "limits": "Dedicated designed to run 12 months disconnected",
+      "evidence": "Sovereign page",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Google Cloud sovereign cloud",
+          "url": "https://cloud.google.com/sovereign-cloud",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-056",
+      "company": "Google",
+      "layer": "commercial",
+      "capability": "Provisioned Throughput commitments (1 week to 1 year) incl. fine-tuned models and Gemma 4",
+      "product": "Provisioned Throughput",
+      "status": "GA",
+      "since": "2024",
+      "regions": "global; non-global +10%",
+      "pricing": "$7.14 / $3.70 / $3.29 / $2.74 per GSU-hour (1w/1m/3m/1y)",
+      "limits": "",
+      "evidence": "Pricing page",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Agent Platform Pricing (Google models)",
+          "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+          "date": "accessed 2026-12-05"
+        },
+        {
+          "title": "Gemini Enterprise Agent Platform release notes",
+          "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-057",
+      "company": "Google",
+      "layer": "commercial",
+      "capability": "Gemini Enterprise Flexible Savings Plans (1y 10%, 3y 20%) on agent SKUs",
+      "product": "Flexible Savings Plans",
+      "status": "GA",
+      "since": "2026",
+      "regions": "global",
+      "pricing": "10% / 20% discount",
+      "limits": "",
+      "evidence": "Agent Platform pricing page",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Gemini Enterprise Agent Platform pricing",
+          "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "GC-058",
+      "company": "Google",
+      "layer": "commercial",
+      "capability": "Google for Startups Cloud Program: up to $350K credits for AI startups",
+      "product": "Startup credits",
+      "status": "GA",
+      "since": "2024",
+      "regions": "global",
+      "pricing": "credits",
+      "limits": "Pre-seed/seed within 5 yrs or Series A within 12 months",
+      "evidence": "Startup AI page",
+      "label": "FACT",
+      "confidence": "H",
+      "sources": [
+        {
+          "title": "Google for Startups Cloud Program - AI",
+          "url": "https://cloud.google.com/startup/ai",
+          "date": "accessed 2026-12-05"
+        }
+      ]
+    }
+  ],
+  "prices": [
+    {
+      "id": "PR-G-001",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Carbon",
+      "unit": "per 1M input tokens",
+      "price_usd": 4.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "List from 2026-12-01 (Carbon/Argon intro was $2 through 2026-11-30)",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-002",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Carbon",
+      "unit": "per 1M output tokens",
+      "price_usd": 20.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Includes reasoning tokens",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-003",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Carbon",
+      "unit": "per 1M cached input tokens",
+      "price_usd": 0.2,
+      "tier": "cached-input",
+      "region": "global",
+      "conditions": "Implicit caching",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-004",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Argon",
+      "unit": "per 1M input tokens",
+      "price_usd": 4.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "List from 2026-12-01 (Carbon/Argon intro was $2 through 2026-11-30)",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-005",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Argon",
+      "unit": "per 1M output tokens",
+      "price_usd": 20.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Includes reasoning tokens",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-006",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Argon",
+      "unit": "per 1M cached input tokens",
+      "price_usd": 0.2,
+      "tier": "cached-input",
+      "region": "global",
+      "conditions": "Implicit caching",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-007",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Neon",
+      "unit": "per 1M input tokens",
+      "price_usd": 3.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Standard PayGo",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-008",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Neon",
+      "unit": "per 1M output tokens",
+      "price_usd": 15.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Includes reasoning tokens",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-009",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Neon",
+      "unit": "per 1M cached input tokens",
+      "price_usd": 0.15,
+      "tier": "cached-input",
+      "region": "global",
+      "conditions": "Implicit caching",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-010",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Hydrogen",
+      "unit": "per 1M input tokens",
+      "price_usd": 1.5,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Standard PayGo",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-011",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Hydrogen",
+      "unit": "per 1M output tokens",
+      "price_usd": 7.5,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Includes reasoning tokens",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-012",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Hydrogen",
+      "unit": "per 1M cached input tokens",
+      "price_usd": 0.075,
+      "tier": "cached-input",
+      "region": "global",
+      "conditions": "Implicit caching",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-013",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Neon",
+      "unit": "per 1M input tokens",
+      "price_usd": 3.3,
+      "tier": "on-demand",
+      "region": "us/eu multi-region",
+      "conditions": "Non-global endpoint +10%",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-014",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Neon",
+      "unit": "per 1M input tokens",
+      "price_usd": 5.4,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Priority PayGo (1.8x)",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-015",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 4 Neon",
+      "unit": "per 1M cache-write tokens",
+      "price_usd": 3.75,
+      "tier": "cached-input",
+      "region": "global",
+      "conditions": "Cache-write billing effective 2027-01-12",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-016",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.8 Flash",
+      "unit": "per 1M input tokens",
+      "price_usd": 0.75,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Introductory through 2026-12-31",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-017",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.8 Flash",
+      "unit": "per 1M input tokens",
+      "price_usd": 1.5,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "From 2027-01-01",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-018",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.8 Flash",
+      "unit": "per 1M output tokens",
+      "price_usd": 3.75,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Introductory through 2026-12-31",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-019",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.8 Flash",
+      "unit": "per 1M output tokens",
+      "price_usd": 7.5,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "From 2027-01-01",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-020",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.8 Flash",
+      "unit": "per 1M input tokens",
+      "price_usd": 0.375,
+      "tier": "batch",
+      "region": "global",
+      "conditions": "Flex/Batch, intro period",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-021",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.5 Flash",
+      "unit": "per 1M input tokens",
+      "price_usd": 1.5,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-022",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.5 Flash",
+      "unit": "per 1M output tokens",
+      "price_usd": 9.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-023",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.5 Flash-Lite",
+      "unit": "per 1M input tokens",
+      "price_usd": 0.3,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-024",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.5 Flash-Lite",
+      "unit": "per 1M output tokens",
+      "price_usd": 2.5,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-025",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.1 Flash-Lite",
+      "unit": "per 1M input tokens",
+      "price_usd": 0.25,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "text/image/video input",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-026",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.1 Pro Preview",
+      "unit": "per 1M input tokens",
+      "price_usd": 2.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "<=200K context; $4 above",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-027",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 3.1 Pro Preview",
+      "unit": "per 1M output tokens",
+      "price_usd": 12.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "<=200K context; $18 above",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-028",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini 2.5 Pro",
+      "unit": "per 1M input tokens",
+      "price_usd": 1.25,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "<=200K",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-029",
+      "provider": "Google",
+      "service": "Gemini API",
+      "sku": "Gemini 4 Live",
+      "unit": "per 1M audio input tokens",
+      "price_usd": 3.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Also quoted $0.005/min",
+      "checked": "2026-12-05",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-030",
+      "provider": "Google",
+      "service": "Gemini API",
+      "sku": "Gemini 4 Live",
+      "unit": "per 1M audio output tokens",
+      "price_usd": 12.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Also quoted $0.018/min",
+      "checked": "2026-12-05",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-031",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Grounding with Google Search (Gemini 3/4)",
+      "unit": "per 1,000 search queries",
+      "price_usd": 14.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "First 5,000 queries/month free",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-032",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Provisioned Throughput GSU, 1-week",
+      "unit": "per GSU-hour",
+      "price_usd": 7.14,
+      "tier": "provisioned",
+      "region": "global",
+      "conditions": "~$1,200/week; non-global $7.854",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-033",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Provisioned Throughput GSU, 1-month",
+      "unit": "per GSU-hour",
+      "price_usd": 3.698630137,
+      "tier": "provisioned",
+      "region": "global",
+      "conditions": "~$2,700/month",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-034",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Provisioned Throughput GSU, 1-year",
+      "unit": "per GSU-hour",
+      "price_usd": 2.739726027,
+      "tier": "commit-1y",
+      "region": "global",
+      "conditions": "~$2,000/month",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-035",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Veo 3.1 video+audio 720p/1080p",
+      "unit": "per second of video",
+      "price_usd": 0.4,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "4K $0.60/s",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-036",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Imagen 4",
+      "unit": "per image",
+      "price_usd": 0.04,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Ultra $0.06, Fast $0.02",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-037",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemini Embedding",
+      "unit": "per 1K tokens",
+      "price_usd": 0.00015,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Batch $0.00012",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-038",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Gemma 4 26B (MaaS)",
+      "unit": "per 1M input tokens",
+      "price_usd": 0.15,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Output $0.60",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-039",
+      "provider": "Google",
+      "service": "Agent Platform (Anthropic)",
+      "sku": "Claude Fable 5.2",
+      "unit": "per 1M input tokens",
+      "price_usd": 8.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Output $40; regional +10%",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+      "label": "FACT",
+      "confidence": "M"
+    },
+    {
+      "id": "PR-G-040",
+      "provider": "Google",
+      "service": "Agent Platform (Anthropic)",
+      "sku": "Claude Sonnet 5.5",
+      "unit": "per 1M input tokens",
+      "price_usd": 2.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Output $10",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+      "label": "FACT",
+      "confidence": "M"
+    },
+    {
+      "id": "PR-G-041",
+      "provider": "Google",
+      "service": "Agent Platform (Anthropic)",
+      "sku": "Claude Opus 5.5",
+      "unit": "per 1M output tokens",
+      "price_usd": 20.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Input shown as $4.00 (table irregular)",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+      "label": "FACT",
+      "confidence": "M"
+    },
+    {
+      "id": "PR-G-042",
+      "provider": "Google",
+      "service": "Agent Platform (Anthropic)",
+      "sku": "Claude Haiku 5.5",
+      "unit": "per 1M input tokens",
+      "price_usd": 0.1,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "<=100K context; $0.50 above; output $0.50/$2.50",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+      "label": "FACT",
+      "confidence": "M"
+    },
+    {
+      "id": "PR-G-043",
+      "provider": "Google",
+      "service": "Agent Platform (xAI)",
+      "sku": "Grok 4.7",
+      "unit": "per 1M input tokens",
+      "price_usd": 2.0,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Output $6",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-044",
+      "provider": "Google",
+      "service": "Agent Platform (OpenAI open-weight)",
+      "sku": "gpt-oss-120b",
+      "unit": "per 1M input tokens",
+      "price_usd": 0.09,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Output $0.36",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-045",
+      "provider": "Google",
+      "service": "Cloud TPU",
+      "sku": "Ironwood (TPU7x)",
+      "unit": "per chip-hour",
+      "price_usd": 12.0,
+      "tier": "on-demand",
+      "region": "us-central1",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-046",
+      "provider": "Google",
+      "service": "Cloud TPU",
+      "sku": "Ironwood (TPU7x)",
+      "unit": "per chip-hour",
+      "price_usd": 6.0,
+      "tier": "spot",
+      "region": "us-central1",
+      "conditions": "DWS Flex-start (not spot; closest tier)",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-047",
+      "provider": "Google",
+      "service": "Cloud TPU",
+      "sku": "Ironwood (TPU7x)",
+      "unit": "per chip-hour",
+      "price_usd": 8.4,
+      "tier": "commit-1y",
+      "region": "us-central1",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-048",
+      "provider": "Google",
+      "service": "Cloud TPU",
+      "sku": "Ironwood (TPU7x)",
+      "unit": "per chip-hour",
+      "price_usd": 5.4,
+      "tier": "commit-3y",
+      "region": "us-central1",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-049",
+      "provider": "Google",
+      "service": "Cloud TPU",
+      "sku": "Ironwood (TPU7x)",
+      "unit": "per chip-hour",
+      "price_usd": 13.2,
+      "tier": "on-demand",
+      "region": "europe-west2",
+      "conditions": "Listed on price sheet; no public zone on regions page",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "label": "FACT",
+      "confidence": "M"
+    },
+    {
+      "id": "PR-G-050",
+      "provider": "Google",
+      "service": "Cloud TPU",
+      "sku": "Trillium (v6e)",
+      "unit": "per chip-hour",
+      "price_usd": 2.7,
+      "tier": "on-demand",
+      "region": "us-east1",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-051",
+      "provider": "Google",
+      "service": "Cloud TPU",
+      "sku": "Trillium (v6e)",
+      "unit": "per chip-hour",
+      "price_usd": 1.22,
+      "tier": "commit-3y",
+      "region": "us-east1",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-052",
+      "provider": "Google",
+      "service": "Cloud TPU",
+      "sku": "TPU v5p",
+      "unit": "per chip-hour",
+      "price_usd": 4.2,
+      "tier": "on-demand",
+      "region": "us-east5",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-053",
+      "provider": "Google",
+      "service": "Cloud TPU",
+      "sku": "TPU v5e",
+      "unit": "per chip-hour",
+      "price_usd": 1.2,
+      "tier": "on-demand",
+      "region": "us-central1",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/tpu/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-054",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Agent Compute (Runtime, sandboxes)",
+      "unit": "per vCPU-hour",
+      "price_usd": 0.085,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "1y FSP $0.0765; 3y FSP $0.068",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-055",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Agent Memory",
+      "unit": "per GiB-hour",
+      "price_usd": 0.009,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-056",
+      "provider": "Google",
+      "service": "Agent Platform",
+      "sku": "Agent Storage (Sessions, Memory Bank, Skill Registry)",
+      "unit": "per GiB-month",
+      "price_usd": 0.3,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "Ops: 1 vCPU-h per 3M reads / 1M writes",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-057",
+      "provider": "Google",
+      "service": "Model Armor",
+      "sku": "Model Armor PAYG",
+      "unit": "per 1M tokens",
+      "price_usd": 0.1,
+      "tier": "on-demand",
+      "region": "global",
+      "conditions": "First 2M tokens/month free",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/security/products/model-armor",
+      "label": "FACT",
+      "confidence": "H"
+    },
+    {
+      "id": "PR-G-058",
+      "provider": "Google",
+      "service": "Gemini Code Assist",
+      "sku": "Standard (12-month commit)",
+      "unit": "per user-month",
+      "price_usd": 19.0,
+      "tier": "list-seat",
+      "region": "global",
+      "conditions": "ESTIMATE: $0.026027397/hr x 730; no new sales after 2026-10-09",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/products/gemini/pricing",
+      "label": "FACT",
+      "confidence": "M"
+    },
+    {
+      "id": "PR-G-059",
+      "provider": "Google",
+      "service": "Gemini Code Assist",
+      "sku": "Enterprise (12-month commit)",
+      "unit": "per user-month",
+      "price_usd": 45.0,
+      "tier": "list-seat",
+      "region": "global",
+      "conditions": "ESTIMATE: $0.061643836/hr x 730; no new sales after 2026-10-09",
+      "checked": "2026-12-05",
+      "url": "https://cloud.google.com/products/gemini/pricing",
+      "label": "FACT",
+      "confidence": "M"
+    },
+    {
+      "id": "PR-G-060",
+      "provider": "Google",
+      "service": "Gemini Enterprise",
+      "sku": "Standard/Plus",
+      "unit": "per user-month",
+      "price_usd": 30.0,
+      "tier": "list-seat",
+      "region": "global",
+      "conditions": "'starting at' per Antigravity pricing page; seat credits $10 Std / $15 Plus",
+      "checked": "2026-12-05",
+      "url": "https://antigravity.google/pricing",
+      "label": "FACT",
+      "confidence": "M"
+    }
+  ],
+  "quotas": [
+    {
+      "provider": "Google",
+      "service": "Agent Platform Standard PayGo",
+      "limit": "Org TPM threshold, Pro/Neon/Carbon/Argon, Tier 1 ($10-250/30d)",
+      "value": "500,000 TPM",
+      "region": "global endpoint only",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/standard-paygo",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Platform Standard PayGo",
+      "limit": "Org TPM threshold, Pro/Neon/Carbon/Argon, Tier 2 ($250-2K)",
+      "value": "1,000,000 TPM",
+      "region": "global endpoint only",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/standard-paygo",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Platform Standard PayGo",
+      "limit": "Org TPM threshold, Pro/Neon/Carbon/Argon, Tier 3 ($2K-50K)",
+      "value": "2,000,000 TPM",
+      "region": "global endpoint only",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/standard-paygo",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Platform Standard PayGo",
+      "limit": "Org TPM threshold, Pro/Neon/Carbon/Argon, Tier 4 (>$50K)",
+      "value": "10,000,000 TPM",
+      "region": "global endpoint only",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/standard-paygo",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Platform Standard PayGo",
+      "limit": "Org TPM threshold, Flash/Flash-Lite/Hydrogen, Tier 1-4",
+      "value": "2M / 4M / 10M / 50M TPM",
+      "region": "global endpoint only",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/standard-paygo",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Platform Standard PayGo",
+      "limit": "Multi-region (us/eu) endpoints",
+      "value": "Separate pools without usage tiers",
+      "region": "us, eu",
+      "adjustable": false,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/standard-paygo",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Runtime",
+      "limit": "Query or StreamQuery per minute",
+      "value": "90",
+      "region": "per project per region",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Runtime",
+      "limit": "Session create/update per minute",
+      "value": "500",
+      "region": "per project per region",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Runtime",
+      "limit": "Session event appends per minute",
+      "value": "1,000",
+      "region": "per project per region",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Runtime",
+      "limit": "Memory Bank reads per minute",
+      "value": "300",
+      "region": "per project per region",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Runtime",
+      "limit": "Code Execution sandbox execute requests per minute",
+      "value": "1,000",
+      "region": "per project per region",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Runtime",
+      "limit": "A2A post requests per minute",
+      "value": "60",
+      "region": "per project per region",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Agent Runtime",
+      "limit": "Maximum agent resources",
+      "value": "100",
+      "region": "per project per region",
+      "adjustable": true,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/agent-quotas",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Provisioned Throughput",
+      "limit": "Gemini 4 Neon throughput per GSU",
+      "value": "345 tokens/s",
+      "region": "global, us, eu",
+      "adjustable": false,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Provisioned Throughput",
+      "limit": "Gemini 4 Hydrogen throughput per GSU",
+      "value": "685 tokens/s",
+      "region": "global, us, eu",
+      "adjustable": false,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "checked": "2026-12-05"
+    },
+    {
+      "provider": "Google",
+      "service": "Gemini 4 Neon",
+      "limit": "Unified input+output token limit",
+      "value": "1,048,576 tokens; 65,536 per foreground segment",
+      "region": "global, us, eu",
+      "adjustable": false,
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F-G-001",
+      "topic": "rebrand",
+      "claim": "Vertex AI became part of Gemini Enterprise Agent Platform; Agent Engine renamed Agent Runtime",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Gemini Enterprise Agent Platform release notes",
+      "publisher": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": "Release note 2026-04-22"
+    },
+    {
+      "id": "F-G-002",
+      "topic": "cloud revenue",
+      "claim": "Google Cloud Q3 2026 revenue",
+      "value": 30.7,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Alphabet Q3 2026 results (8-K Ex. 99.1)",
+      "publisher": "www.sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": "+103% y/y"
+    },
+    {
+      "id": "F-G-003",
+      "topic": "cloud revenue",
+      "claim": "Google Cloud Q2 2026 revenue",
+      "value": 24.8,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Alphabet Q2 2026 results (8-K Ex. 99.1)",
+      "publisher": "www.sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000066/googexhibit991q22026.htm",
+      "pub_date": "2026-07-22",
+      "stale": false,
+      "note": "+82% y/y"
+    },
+    {
+      "id": "F-G-004",
+      "topic": "cloud revenue",
+      "claim": "Google Cloud Q1 2026 revenue",
+      "value": 20.0,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Alphabet Q1 2026 results (8-K Ex. 99.1)",
+      "publisher": "www.sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000043/googexhibit991q12026.htm",
+      "pub_date": "2026-04-29",
+      "stale": false,
+      "note": "+63% y/y"
+    },
+    {
+      "id": "F-G-005",
+      "topic": "cloud margin",
+      "claim": "Google Cloud Q3 2026 operating margin",
+      "value": 36.2,
+      "unit": "%",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+      "publisher": "www.fool.com",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": "vs 23.7% Q3 2025"
+    },
+    {
+      "id": "F-G-006",
+      "topic": "backlog",
+      "claim": "Google Cloud backlog end Q3 2026",
+      "value": 561,
+      "unit": "USD bn",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+      "publisher": "www.fool.com",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": ">55% expected within 24 months; Q1 was >$460bn"
+    },
+    {
+      "id": "F-G-007",
+      "topic": "tokens",
+      "claim": "First-party model APIs process ~32B tokens per minute (Q3 2026)",
+      "value": 32,
+      "unit": "bn tokens/min",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet Q3 2026 results (8-K Ex. 99.1)",
+      "publisher": "www.sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": "Q1 >16B/min; Q2 22B/min"
+    },
+    {
+      "id": "F-G-008",
+      "topic": "tokens",
+      "claim": "Monthly token volume implied by 32B tokens/min",
+      "value": 1.38,
+      "unit": "quadrillion tokens/month",
+      "label": "ESTIMATE",
+      "confidence": "M",
+      "source_title": "Alphabet Q3 2026 results (8-K Ex. 99.1)",
+      "publisher": "www.sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": "32e9 x 60 x 24 x 30"
+    },
+    {
+      "id": "F-G-009",
+      "topic": "users",
+      "claim": "Gemini app reached 1 billion users",
+      "value": 1000,
+      "unit": "million users",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet Q3 2026 results (8-K Ex. 99.1)",
+      "publisher": "www.sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": "Q2: 950M MAU"
+    },
+    {
+      "id": "F-G-010",
+      "topic": "enterprise adoption",
+      "claim": "Nearly 90% of Fortune 100 use Gemini Enterprise",
+      "value": 90,
+      "unit": "% of Fortune 100",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+      "publisher": "www.fool.com",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-011",
+      "topic": "enterprise adoption",
+      "claim": ">2,600 customers used >=100B tokens and ~75 used >=10T tokens in past 12 months",
+      "value": 2600,
+      "unit": "customers",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+      "publisher": "www.fool.com",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-012",
+      "topic": "TPU",
+      "claim": "TPU systems placed in customers' own data centres and third-party facilities; Oracle and Crux AI partnerships",
+      "value": null,
+      "unit": null,
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+      "publisher": "www.fool.com",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-013",
+      "topic": "TPU",
+      "claim": "Nearly 100 customers use TPUs (100+ 'significant' per Q&A)",
+      "value": 100,
+      "unit": "customers",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+      "publisher": "www.fool.com",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-014",
+      "topic": "TPU",
+      "claim": "Inventory rose to $13.3bn from $2.4bn at YE2025, driven by TPU system builds",
+      "value": 13.3,
+      "unit": "USD bn",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+      "publisher": "www.fool.com",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-015",
+      "topic": "TPU",
+      "claim": "Meta nearing ~375 MW TPU lease from Crux AI plus a similar Google Cloud deal (not signed)",
+      "value": 375,
+      "unit": "MW",
+      "label": "INDEPENDENT",
+      "confidence": "L",
+      "source_title": "Tech Times (Bloomberg): Meta nears TPU lease from Crux AI",
+      "publisher": "www.techtimes.com",
+      "url": "https://www.techtimes.com/articles/332116/20261203/google-tpu-lease-meta-nears-deal-75-blackstone-backed-crux-ai-capacity-not-yet-online.htm",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-016",
+      "topic": "capex",
+      "claim": "2026 capex guidance $195-205bn; Q3 capex $51.4bn",
+      "value": 51.4,
+      "unit": "USD bn",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+      "publisher": "www.fool.com",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-017",
+      "topic": "capacity",
+      "claim": "Google says it is supply constrained; third-party capacity came online end Q3",
+      "value": null,
+      "unit": null,
+      "label": "GOOGLE-CLAIM",
+      "confidence": "H",
+      "source_title": "Alphabet Q3 2026 earnings call transcript (Motley Fool)",
+      "publisher": "www.fool.com",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/",
+      "pub_date": "2026-10-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-018",
+      "topic": "benchmarks",
+      "claim": "Gemini 4 Carbon #1 on AA Intelligence Index v5.0 with 59 (at 2026-10-28)",
+      "value": 59,
+      "unit": "index points",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "Gemini 4 Carbon: our next frontier model",
+      "publisher": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "pub_date": "2026-10-28",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-019",
+      "topic": "benchmarks",
+      "claim": "Gemini 4 Neon 61 on AA Intelligence Index, #3 overall (2026-11-18); #1 AA Coding Agent Index 58.6",
+      "value": 61,
+      "unit": "index points",
+      "label": "GOOGLE-CLAIM",
+      "confidence": "M",
+      "source_title": "Introducing Gemini 4 Neon",
+      "publisher": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "pub_date": "2026-11-18",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-020",
+      "topic": "benchmarks",
+      "claim": "AA Capability Index: Claude Fable 5.2 #1 in 4 of 6 domains; Gemini 4 Neon #1 in Finance and Legal",
+      "value": null,
+      "unit": null,
+      "label": "INDEPENDENT",
+      "confidence": "M",
+      "source_title": "Artificial Analysis homepage (Capability Index)",
+      "publisher": "artificialanalysis.ai",
+      "url": "https://artificialanalysis.ai/",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-021",
+      "topic": "pricing",
+      "claim": "Gemini 4 Argon/Carbon list price doubled from $2/$10 to $4/$20 on 2026-12-01",
+      "value": 2.0,
+      "unit": "x",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Agent Platform Pricing (Google models)",
+      "publisher": "cloud.google.com",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-022",
+      "topic": "pricing",
+      "claim": "Gemini 3.6/3.7/3.8 Flash prices double on 2027-01-01 ($0.75/$3.75 -> $1.50/$7.50)",
+      "value": 2.0,
+      "unit": "x",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Agent Platform Pricing (Google models)",
+      "publisher": "cloud.google.com",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-023",
+      "topic": "pricing",
+      "claim": "Non-global (regional/multi-region) endpoints priced +10% for GA Gemini 3+ from 2026-07-01",
+      "value": 10,
+      "unit": "%",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Agent Platform Pricing (Google models)",
+      "publisher": "cloud.google.com",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-024",
+      "topic": "deprecation",
+      "claim": "Gemini Code Assist: no new subscriptions after 2026-10-09; Gemini Enterprise entitlement ends 2027-03-31; replaced by Antigravity",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Gemini Code Assist sunset",
+      "publisher": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/gemini/docs/codeassist/sunset",
+      "pub_date": "2026-12-03",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-025",
+      "topic": "deprecation",
+      "claim": "gemini-4-argon deprecated on Gemini API; auto-routes to gemini-4-carbon at Carbon rates from 2026-12-15",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Gemini API models",
+      "publisher": "aistudio.google.com",
+      "url": "https://aistudio.google.com/docs/models",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-026",
+      "topic": "SLA",
+      "claim": "Latency SLO covered-model list names only Gemini 2.5 Pro/Flash/Flash-Lite",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Gemini Online Inference API SLA",
+      "publisher": "cloud.google.com",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/sla",
+      "pub_date": "2026-06-30",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-027",
+      "topic": "access",
+      "claim": "Gemini 4 Neon available to verified enterprise customers in select regions (global, us, eu)",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Gemini 4 Neon model card",
+      "publisher": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon",
+      "pub_date": "2026-12-04",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-028",
+      "topic": "model-platform",
+      "claim": "Claude launches on Agent Platform same day as Anthropic announcements (Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.2)",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Gemini Enterprise Agent Platform release notes",
+      "publisher": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-029",
+      "topic": "model-platform",
+      "claim": "Claude Mythos 5.2 (announced 2026-11-09) absent from public Vertex partner price list",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "M",
+      "source_title": "Partner models pricing (Model Garden)",
+      "publisher": "cloud.google.com",
+      "url": "https://cloud.google.com/model-garden/partner-models/pricing",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-030",
+      "topic": "security",
+      "claim": "Agent Studio App Builder SSRF/confused-deputy fixes 2026-07-20 and 2026-11-30 (regenerate apps built before 2026-09-02)",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Gemini Enterprise Agent Platform release notes",
+      "publisher": "docs.cloud.google.com",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-031",
+      "topic": "wiz",
+      "claim": "Wiz is part of Google Cloud by Next '26 (2026-04-22)",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "7 highlights from Google Cloud Next '26",
+      "publisher": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-26-recap/",
+      "pub_date": "2026-04-24",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-032",
+      "topic": "wiz",
+      "claim": "Q1 2026 acquisitions $33.6bn and goodwill +$24.4bn consistent with Wiz closing in Q1",
+      "value": 33.6,
+      "unit": "USD bn",
+      "label": "HYPOTHESIS",
+      "confidence": "M",
+      "source_title": "Alphabet Q1 2026 results (8-K Ex. 99.1)",
+      "publisher": "www.sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000043/googexhibit991q12026.htm",
+      "pub_date": "2026-04-29",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-033",
+      "topic": "protocols",
+      "claim": "A2A v1.0 specification hosted by the Linux Foundation",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "A2A Protocol (Linux Foundation)",
+      "publisher": "a2a-protocol.org",
+      "url": "https://a2a-protocol.org/latest/",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-034",
+      "topic": "protocols",
+      "claim": "AP2 v0.2 released and donated to FIDO Alliance",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "M",
+      "source_title": "Agent Payments Protocol (AP2)",
+      "publisher": "ap2-protocol.org",
+      "url": "https://ap2-protocol.org/",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-035",
+      "topic": "startups",
+      "claim": "AI startups get up to $350K Google Cloud credits over 2 years",
+      "value": 350000,
+      "unit": "USD",
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Google for Startups Cloud Program - AI",
+      "publisher": "cloud.google.com",
+      "url": "https://cloud.google.com/startup/ai",
+      "pub_date": "2026-12-05",
+      "stale": false,
+      "note": ""
+    },
+    {
+      "id": "F-G-036",
+      "topic": "next26",
+      "claim": "TPU 8t/8i promised 'generally available later this year'; not on public price sheet or zones at 2026-12-05",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "H",
+      "source_title": "Our eighth generation TPUs: two chips for the agentic era",
+      "publisher": "blog.google",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/",
+      "pub_date": "2026-04-22",
+      "stale": false,
+      "note": "Ledger candidate: DELAYED/not public"
+    },
+    {
+      "id": "F-G-037",
+      "topic": "next26",
+      "claim": "Vera Rubin A5X: first instances live 2026-10-21; GA planned November 2026; reservation-only in docs",
+      "value": null,
+      "unit": null,
+      "label": "FACT",
+      "confidence": "M",
+      "source_title": "NVIDIA: Google Cloud and NVIDIA announce GA of Vera Rubin infrastructure",
+      "publisher": "blogs.nvidia.com",
+      "url": "https://blogs.nvidia.com/blog/google-cloud-vera-rubin-infrastructure/",
+      "pub_date": "2026-10-21",
+      "stale": false,
+      "note": ""
+    }
+  ],
+  "gaps": [
+    "Web-search budget for the run was exhausted mid-research; later items were checked only by fetching known official URLs.",
+    "Google Workspace seat prices and Gemini Enterprise Business/Frontline list prices are rendered by JavaScript and were not captured; only 'Standard/Plus starting at $30/seat/month' (Antigravity page) verified.",
+    "LMArena leaderboard returned HTTP 403; SWE-bench leaderboard not parseable: no independent arena or SWE-bench ranks recorded.",
+    "Current Artificial Analysis Intelligence Index top-3 values not captured (only Capability Index table); Google's own Neon post implies Gemini was #3 on 2026-11-18.",
+    "Jules, Firebase Studio, Colab, Gemini CLI repo status, and Project Mariner standalone status not verified.",
+    "Customer Engagement Suite / 'Gemini Enterprise for Customer Experience' GA status and pricing not verified.",
+    "Spanner, Cloud SQL, Looker / Data Studio, Lightning Engine for Spark, Data Agent Kit, Managed Lustre 10 TB/s, Virgo Network GA status not verified.",
+    "Ironwood GA date conflicts (Google announcement 2025-11-06 vs independent tracker 2026-03-31); A5X November GA not confirmed; Wiz closing date not captured; AP2 FIDO donation date not captured; Agent Identity API launch stage not captured.",
+    "Vertex/Agent Platform compliance attestation list (FedRAMP High, DoD IL levels, ISO etc.) for Gemini 4 models not captured.",
+    "Gemini API developer counts and Workspace user counts for 2026 not found.",
+    "Partner programs, GSI agent practices and independently verified 2026 production customer references not researched; named customers are Google keynote claims only.",
+    "Gemini 4 Live launch-stage label (GA vs preview) on the Gemini API not explicitly captured; launch date (2026-12-02/03) from a secondary source.",
+    "Partner-model pricing table on Google's page has formatting irregularities (e.g. Opus 5.5 input $4.00 vs batch $2.50); Claude prices carry confidence M."
+  ]
+}
