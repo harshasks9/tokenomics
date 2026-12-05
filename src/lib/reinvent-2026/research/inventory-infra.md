@@ -82,7 +82,7 @@ Named Trainium3 workloads are RunwayML's Praxis-1 and Odyssey-3. Odyssey claims 
 - *Launched in the window:*
   - T9g burstable, GA 20 Nov [24].
   - On 1 Dec, AWS called these "six new instances" [3]:
-    - C9gn: up to 600 Gbps, first on Nitro v7, preview in us-east-1 [19].
+    - C9gn: up to 600 Gbps, first on Nitro v7, preview in us-east-1 [19][20].
     - X9g and X9gd: up to 3 TiB, GA in us-east-1 and us-west-2 [21].
     - X9gdz: high-frequency chips for EDA, preview in us-west-2 [22].
     - I9g and I9ge: up to 45 TB and 120 TB NVMe, 300 Gbps, GA in two US regions [23].

@@ -88,6 +88,8 @@ MISSED-EXPLICIT · ASPIRATIONAL-NOT-COMMITMENT · UNVERIFIABLE.
 
 ## Patterns
 
+**Verdict distribution (34 entries).** DELIVERED 13 · DEPRECATED-REPOSITIONED 6 · PARTIAL 5 · UNVERIFIABLE 4 · LIMITED-AVAILABILITY 3 · DELAYED 2 · DELIVERED-LIMITED-ADOPTION 1 · MISSED-EXPLICIT 0. No explicitly dated Google commitment in this sample was missed outright. Slips are measured in weeks to months.
+
 **Where Google consistently delivers (fair reading).**
 1. *Silicon generations and TPU commercialisation.* Trillium arrived inside its stated window (PD-G-015). TPU-in-customer-data-center sales went from announcement (Apr 2026) to recognised revenue the next quarter (PD-G-018).
 2. *Model quality at launch, recently.* Gemini 3 Pro's "frontier" claim was independently corroborated on aggregate indices, though not for agentic work or coding (PD-G-034). Dated model GAs land within weeks of the promise (PD-G-001, -003).
