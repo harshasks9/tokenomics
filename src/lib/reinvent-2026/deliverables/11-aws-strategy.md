@@ -67,7 +67,7 @@ Each area gives what AWS did, then the inferred intent. "Before" covers roughly 
   - Bedrock Gateway and smart routing (gated preview; works with external models) [39].
   - AI cost governance in Billing and Cost Management (GA) [40].
   - Trusted-access programs that formalize provider-specific retention rules (FACT, H) [15].
-  - Claude Managed Agents for Bedrock (public preview, 14 Regions) [36]. Managed Agents for OpenAI (public preview) [14].
+  - Claude Managed Agents for Bedrock (public preview, 14 Regions), with no additional charge during the preview [36]. Anthropic's $0.08 per session-hour applies only on its own platform, and its pricing page says those rates do not apply on Bedrock (FACT, H) [37]. Managed Agents for OpenAI (public preview) [14].
 - **Before.** Bedrock spend grew 170% quarter on quarter in Q1 2026. In Q3 2026, Fortune 500 Bedrock spend was up about 7x year on year and tokens about 17x (AWS-CLAIM, H) [5][1]. At re:Invent AWS claimed more than 300,000 Bedrock customers (AWS-CLAIM) [7].
 - **Independent read.** SemiAnalysis estimates Bedrock at about a $5.5B run-rate in Q1 2026, about 37% of AWS AI revenue, with 80–90% or more of customers using Anthropic models. It models Bedrock EBIT at about 55% (INDEPENDENT, M) [22].
 - **Pricing.** Claude list prices are identical on Anthropic's API, Bedrock and Google's Agent Platform. Bedrock has no batch tier for the newest Claude models, but sells a Reserved tier (FACT, H) [37][38].
@@ -104,7 +104,7 @@ Each area gives what AWS did, then the inferred intent. "Before" covers roughly 
   - Trainium3SR, an SRAM-heavy decode chip (limited preview) [25].
   - Trainium4 targets raised to 10x FP4 performance, with UltraServers in H2 2027 (AWS-CLAIM) [7].
   - Graviton5 and Nitro v7 [25]. A restatement of "2 million more NVIDIA GPUs", first announced in August 2026 [27].
-- **Before.** Trainium2 and Trainium3 are in volume. Project Rainier runs about 500,000 Trainium2 chips; Anthropic says it uses "over one million" (AWS-CLAIM and OTHER-CLAIM) [9].
+- **Before.** Trainium2 and Trainium3 are shipping. Trainium2 met its date but is rated LIMITED-AVAILABILITY in this study's delivery ledger: it reached GA in one region through Capacity Blocks [104], and AWS called it "largely sold out" in April 2026 (AWS-CLAIM) [5]. Project Rainier runs about 500,000 Trainium2 chips; Anthropic says it uses "over one million" (AWS-CLAIM and OTHER-CLAIM) [9].
 - **Independent read.**
   - SemiAnalysis (2026-11-27, with AWS engineering support) finds Trainium3 with vLLM beats GB300 on cost per token at TCO across most of the curve. Time to first token is weaker (INDEPENDENT, M) [24].
   - i10x estimates Trainium3SR saves only 2–24% of agent task time, because decode is only part of a task (INDEPENDENT, L–M) [26].
@@ -262,7 +262,7 @@ Ranking rule: capital and contracts at stake, multiplied by how hard the bet wou
 
 | Rank | Bet | Status | Signal to watch, and by when |
 |---|---|---|---|
-| 1 | Trainium becomes AWS's AI cost base | Shipped (Trainium2 and 3); Trainium4 promised for H2 2027 | AWS AI margin converges with core AWS margin by end-2028 |
+| 1 | Trainium becomes AWS's AI cost base | Shipped (Trainium2 and 3), but access is limited: Trainium2 is LIMITED-AVAILABILITY and Trainium3 "nearly fully subscribed"; Trainium4 promised for H2 2027 | AWS AI margin converges with core AWS margin by end-2028 |
 | 2 | Frontier labs as equity-secured anchor tenants | Contracted | Lab capacity ramps on schedule; no renegotiation through 2027 |
 | 3 | Owned power and buildings at unprecedented scale | In progress | Capacity constraint eases in 2027 while operating margin holds near 38–40% |
 | 4 | Bedrock as the neutral multi-lab exchange | Shipped; Gateway in gated preview | Bedrock revenue disclosed and growing; lab-direct channels on AWS stay small through 2027 |
@@ -276,7 +276,7 @@ Ranking rule: capital and contracts at stake, multiplied by how hard the bet wou
 
 - **The bet.** AWS can serve most AI workloads, its own and the labs', on Trainium at a cost GPUs cannot match, and turn the saving into margin and price.
 - **Evidence.** Trainium "powers the majority of customer usage in Bedrock" (AWS-CLAIM) [7]. "Over $225 billion in revenue commitments for Trainium" (AWS-CLAIM, M) [5]. SemiAnalysis's Trainium3 study supports the cost-per-token claim, with AWS assistance and weaker time to first token (INDEPENDENT, M) [24]. Anthropic's deal ties some obligations to "AWS chip performance" (FACT) [2].
-- **Status.** Trainium2 and Trainium3 shipped. Trainium3SR is in limited preview. Trainium4 UltraServers are promised for H2 2027 [7][25].
+- **Status.** Trainium2 and Trainium3 shipped, but most customers cannot buy them freely. Trainium2 is rated LIMITED-AVAILABILITY: one region at launch and still sold out [104][5]. Trainium3SR is in limited preview. Trainium4 UltraServers are promised for H2 2027 [7][25].
 - **Right or wrong.** Right if AWS AI operating margin converges with core AWS margin by end-2028, Trainium4 ships in H2 2027, and an independent study without vendor support confirms the TCO lead. Wrong if Trainium4 slips into 2028, if Anthropic or OpenAI shift incremental capacity to GPUs or TPUs, or if AWS keeps declining MLPerf while rivals publish.
 - **Implication for Google.** TPU's demonstrated lead is in training co-design and pod scale. The inference cost contest is open (see document 05, hypothesis D). Option: publish verifiable inference TCO for Ironwood and TPU 8i, including MLPerf. Trade-off: it invites direct comparison where FP4 GPUs currently win at many operating points.
 
@@ -465,3 +465,4 @@ Ranking rule: capital and contracts at stake, multiplied by how hard the bet wou
 101. Alphabet Q1 2026 Earnings Call Transcript — Alphabet, 2026-04-29. https://s206.q4cdn.com/479360582/files/doc_events/2026/Apr/29/2026_Q1_Earnings_Transcript.pdf
 102. Amazon Bedrock AgentCore is now generally available — AWS What's New, 2025-10-13. https://aws.amazon.com/about-aws/whats-new/2025/10/amazon-bedrock-agentcore-available
 103. Kiro changelog — Kiro, 2026-12-04. https://kiro.dev/changelog/
+104. AWS Trainium2 Instances Now Generally Available — Amazon press release, 2024-12-03. https://press.aboutamazon.com/2024/12/aws-trainium2-instances-now-generally-available
