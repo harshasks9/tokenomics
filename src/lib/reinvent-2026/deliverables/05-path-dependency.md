@@ -304,7 +304,7 @@ Compare Google's and AWS's ability to co-design models, compilers, silicon, netw
 | Trainium3 UltraServer Capacity Block | 1.77 ($4.47 per chip-hour) | Short-term reservation |
 | Ironwood DWS Calendar | 1.82 ($8.40 ÷ 4.614) | Short-term reservation |
 | Ironwood on demand | 2.60 ($12.00 ÷ 4.614) | None |
-| Trainium3 on demand | 4.26 ($10.75 per chip-hour) | None |
+| Trainium3 on demand | 4.27 ($10.75 ÷ 2.52) | None |
 
 Sources: [77][78][60][79].
 

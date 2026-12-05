@@ -46,7 +46,7 @@ Google is ahead in:
 - 50% Claude batch pricing [30];
 - in-country Gemini in India and Singapore.
 
-It has no general latency lead and no lead in available silicon. Across 83 capabilities we rate Google ahead in {AHEAD}, at parity in {PARITY}, behind in {BEHIND}, with insufficient evidence for {INSUFF} (`03-capability-matrix.md`).
+It has no general latency lead and no lead in available silicon. Across 84 capabilities we rate Google ahead in 18, at parity in 17, behind in 21, with insufficient evidence for 28 (`03-capability-matrix.md`).
 
 ## What AWS is promising that customers should scrutinize
 
