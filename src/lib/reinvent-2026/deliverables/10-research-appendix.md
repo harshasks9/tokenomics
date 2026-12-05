@@ -7,12 +7,12 @@ This appendix records how the study was built and how far its evidence reaches. 
 **The evidence base in numbers.**
 
 - **Research.** Ten research briefs produced 2,617 structured records and 171 recorded gaps, counted from the briefs' JSON files.
-- **Sources.** 728 distinct URLs across the research files and the deliverables, after de-duplication. 513 of them are cited in at least one deliverable.
+- **Sources.** 728 distinct URLs across the research files and the deliverables, after de-duplication. 517 of them are cited in at least one deliverable.
 - **Assumptions.** 163 explicit assumptions: 127 in the workload cost workbook and 36 model and method assumptions stated in the deliverables.
-- **Open questions.** 97 unresolved questions after de-duplication, 32 of which need Google-internal data.
-- **Conflicts.** 26 evidence conflicts were found. 21 were resolved and 5 were deliberately left open with a re-check. A further 14 inconsistencies between the deliverables are still open.
+- **Open questions.** 103 unresolved questions after de-duplication, 44 of which need Google-internal data.
+- **Conflicts.** 26 evidence conflicts were found. 21 were resolved and 5 were deliberately left open with a re-check. A further 15 inconsistencies between the deliverables are still open.
 
-**Scope of this compilation.** It reads the ten research briefs, the conventions file and deliverables 02, 03, 04, 05, 06, 08, 11, 12 and 13 as they stood on 2026-12-05. Deliverable 08 appeared while this appendix was being written and is included as of that time. Deliverables 01, 07, 09 and 14 did not exist yet, so their sources, assumptions and open questions are not included.
+**Scope of this compilation.** It reads the ten research briefs, the conventions file and deliverables 01 to 09 and 11 to 13 as they stood on 2026-12-05. Deliverables 01, 07, 08 and 09 were written in parallel with this appendix and are included as they stood when it was finished. Deliverable 14, the adversarial review, did not exist yet, so its corrections are not included.
 
 ## 1. Method
 
@@ -27,7 +27,7 @@ The mandate asks for research to be substantially complete before any conclusion
      - a JSON file of structured records under a shared schema: announcements, capabilities, ledger entries, prices, quotas, facts and gaps.
    - Every record carries an evidence label, a confidence level and its sources.
 2. **Synthesis.**
-   - Drafting agents wrote deliverables 02 to 13 from the ten briefs alone.
+   - Drafting agents wrote deliverables 02 to 06 and 11 to 13 from the ten briefs. Deliverables 07, 08 and 09 build on those documents, and 01 summarizes the set.
    - They followed a shared conventions file. It fixes the figures every document uses, the label and status vocabularies, the renderer limits and the conflicts already resolved.
    - Drafting agents could not run new searches. They could fetch a known primary URL to settle a disputed fact, and had to cite it if they did. Deliverables 03 and 04 record such checks, for example on the Claude Managed Agents price [1][2].
 3. **Adversarial review.**
@@ -174,12 +174,15 @@ There was no Werner Vogels keynote, so nothing is missing there.
 
 | Deliverable | Main exposure to these limits | Effect on confidence |
 |---|---|---|
+| 01 Executive readout | Summarizes the other deliverables and inherits their limits. One Ergo figure is miscited (section 8.3, Q-05). Points to deliverable 14, which does not exist yet | Confidence follows the cited deliverables |
 | 02 Announcement inventory | Two keynotes partly captured; no What's New posts dated 12-03; five records Not verified | The 135-announcement count is a floor. Statuses of GA items are H. Statuses of Technical Innovations items are L |
 | 03 Capability matrix | Gemini Enterprise, Workspace and contact-center prices missing; one benchmark source for cost per task; 17 rows rated Insufficient evidence | Position ratings are M on average. Commercial rows are L where prices are missing |
 | 04 Promise-to-delivery ledger | Built on historical sources by design (81 of the 90 stale sources); nine AWS entries rest only on stale sources for current status; truncated AWS blog pages; samples of 50 and 34 entries chosen differently | Verdicts are H where well documented and L for UNVERIFIABLE entries. Cross-vendor comparisons are M |
 | 05 Path dependency | Anthropic S-1 not captured; no revenue by channel; key economics are estimates | Verdicts are M. The outcome (i) and (ii) economics are L |
 | 06 Gap register | List prices only; no Google win/loss data; six gaps rest on thin evidence | Severities are M. GAP-03, -07, -08, -11, -16 and -21 are L |
-| 08 Asymmetric bets | Built on 03, 05, 06 and 12; Google-internal sizing absent; refers to action IDs in 09, which did not yet exist | Prioritization is M at best. Sizing waits on `[INPUT]` items |
+| 07 Rebuttal playbook | Built on 02 to 04, 06 and 11 to 13. Google has no good answer today to six AWS claims. 33 `[INPUT]` proof items. Rebuttals that set a Google GA product against an AWS preview expire on dated re-checks | Use only rebuttals whose proof exists. Each re-check date in 07 is a hard expiry |
+| 08 Asymmetric bets | Built on 03, 05, 06 and 12; Google-internal sizing absent (19 `[INPUT]` items) | Prioritization is M at best. Sizing waits on `[INPUT]` items |
+| 09 Action plan | Built mainly on 06 and 08. Most P0 baselines and targets are `[INPUT]` (28 items) | Priorities are M. Targets are provisional until baselines exist |
 | 11 AWS strategy | Machine-translated earnings transcript; paywalled analysts; backlog composition is an estimate | M |
 | 12 Workload architectures | 127 assumptions; key Google prices unverified (Gemini Enterprise, contact center, Provisioned Throughput) | W1, W2 and the W6 US variant are H on prices. W3 and W4 are L. Volumes are illustrative |
 | 13 Customers and JAPAC | Country market shares missing; APAC Region dates from earlier knowledge; APAC price pages did not render | M overall. Country rows are L where marked |
@@ -202,13 +205,13 @@ Record counts and gap counts are computed from each brief's JSON file. Distinct 
 | japac | Japan, India, Korea, ASEAN, ANZ and GCR | 5 announcements, 18 capabilities, 8 prices, 45 facts, 13 market summaries | 60 | 55 | 18 | Search ran out after about 60 searches. APAC price pages did not render. MeitY 403. Investment figures and Region dates from earlier knowledge |
 | **Total** | | **2,617 records** | **727 distinct across briefs** | **726** | **171** | |
 
-Across the nine deliverables, 1,178 numbered source entries were checked, counting deliverable 08 as it stood on 2026-12-05. Every in-text citation resolves to a listed source, no list has numbering gaps and every entry has a URL. Every listed source is cited in the text, except 14 in deliverable 08. Every deliverable URL traces to a research file except one, an AWS China page cited by deliverable 13 (section 8.3).
+Across the twelve deliverables, 1,373 numbered source entries were checked. Every in-text citation resolves to a listed source, no list has numbering gaps, every entry has a URL and every listed source is cited in the text. Every deliverable URL traces to a research file except one, an AWS China page cited by deliverable 13 (section 8.3).
 
 ## 4. Consolidated source register
 
 **Method.**
 
-- Every URL in the ten research narratives, the ten JSON files and the nine deliverables was extracted and normalized. Normalizing lowercases the URL, drops the scheme, `www.` and any fragment, trims trailing punctuation and slashes, and strips leading zeros from SEC company IDs.
+- Every URL in the ten research narratives, the ten JSON files and the twelve deliverables was extracted and normalized. Normalizing lowercases the URL, drops the scheme, `www.` and any fragment, trims trailing punctuation and slashes, and strips leading zeros from SEC company IDs.
 - Duplicates were merged. Titles, publishers and dates come from the deliverables' source lists first, then the JSON records, then the research narratives.
 - "(title not recorded)" or "(date not recorded)" means no file recorded that field. "(accessed)" means the page was undated and the date is the retrieval date.
 - Parentheses inside three URLs are written as `%28` and `%29` so the links render. `|` and `*` were removed from titles for the same reason.
@@ -244,9 +247,9 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - Amazon workforce reduction — About Amazon, 2025-10-28. https://www.aboutamazon.com/news/company-news/amazon-workforce-reduction
 - Andy Jassy makes Amazon leadership announcement — About Amazon, 2025-12-17. https://aboutamazon.com/news/company-news/andy-jassy-peter-desantis-amazon-leadership-update
 - AWS activates Project Rainier: one of the world's largest AI compute clusters — About Amazon, 2025-10-29. https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster
-- AWS and Anthropic extend partnership (Claude on-premises, Managed Agents) — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
+- AWS and Anthropic extend partnership (Claude on-premises via AI Factories, Managed Agents) — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
 - AWS and OpenAI announce multi-year strategic partnership — About Amazon, 2025-11-03. https://www.aboutamazon.com/news/aws/aws-open-ai-workloads-compute-infrastructure
-- AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
+- AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
 - AWS Context now generally available with free graph creation — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation
 - AWS Continuum now provides end-to-end security for AI agents and software at machine speed — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents
 - AWS goes all in on DuckDB to power analytics for the agentic era — About Amazon, 2026-12-01. https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries
@@ -301,6 +304,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - Amazon EC2 C9g instance page — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/instance-types/c9g/
 - Amazon EC2 Capacity Blocks for ML pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/capacityblocks/pricing/
 - Amazon EC2 Inf2 instances — AWS, (date not recorded). https://aws.amazon.com/ec2/instance-types/inf2/
+- Amazon EC2 On-Demand pricing — AWS, 2026-12-03. https://aws.amazon.com/ec2/pricing/on-demand/
 - Amazon EC2 P7 instances — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/instance-types/p7/
 - Amazon EC2 Trn3 UltraServers — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/instance-types/trn3/
 - Amazon Lookout for Vision FAQs (end of support 2025-10-31) — AWS, 2026-12-05 (accessed). https://aws.amazon.com/lookout-for-vision/faqs
@@ -308,7 +312,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - Amazon Neptune Serverless now delivers up to 30% better performance — AWS, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-neptune-serverless-r8g-generally-available
 - Amazon Nova product page — AWS, 2026-12-05 (accessed). https://aws.amazon.com/nova/
 - Amazon Q Developer — AWS, 2026-12-05 (accessed). https://aws.amazon.com/q/developer/
-- Amazon Quick Suite pricing — AWS, 2026-12-05. https://aws.amazon.com/quick/pricing/
+- Amazon Quick Suite pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/quick/pricing/
 - Amazon RDS for MySQL now supports MySQL major version 9.7 — AWS, 2026-11-18. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-mysql-974-available/
 - Amazon S3 adds post-quantum TLS key exchange support to additional S3 endpoints — AWS, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-post-quantum-tls-key-exchange-support/
 - Amazon S3 Vectors raises the filterable metadata limit to 40 KB per vector — AWS, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-vectors-raises-filterable-metadata-40kb-per-vector/
@@ -316,7 +320,6 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - Amazon Transcribe now available in AWS European Sovereign Cloud — AWS, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-transcribe-germany/
 - Amazon VPC SSE connect helps secure network access — AWS, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/
 - AWS - Amazon EC2 Trn2 instances — AWS, 2026-12-05. https://aws.amazon.com/ec2/instance-types/trn2/
-- AWS - EC2 On-Demand pricing (public price map, published 2026-12-03) — AWS, 2026-12-05. https://aws.amazon.com/ec2/pricing/on-demand/
 - AWS analyst reports (Gartner 2025 Magic Quadrant for AI Application Development Platforms) — AWS, 2025. https://aws.amazon.com/resources/analyst-reports/
 - AWS builds for more ambitious agents (AWS News Blog) — AWS, 2026-12-01. https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
 - AWS CloudFormation makes resource coverage comprehensive with 206 new types — AWS, 2026-11-24. https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-coverage-expansion/
@@ -333,11 +336,11 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances (AWS News Blog) — AWS, 2026-11-18. https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/
 - AWS Lambda now supports scale to and from zero for Lambda Managed Instances — AWS, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-managed-instances-scale-to-zero/
 - AWS Local Zones locations — AWS, 2026-12-05 (accessed). https://aws.amazon.com/about-aws/global-infrastructure/localzones/locations/
-- AWS Neuron SDK release notes (2.34.0) — AWS, 2026-11-30. https://awsdocs-neuron.readthedocs-hosted.com/en/latest/release-notes/index.html
+- AWS Neuron SDK release notes — AWS, 2026-11-30. https://awsdocs-neuron.readthedocs-hosted.com/en/latest/release-notes/index.html
 - AWS Post-Event Summaries — AWS, 2026-12-05. https://aws.amazon.com/premiumsupport/technology/pes/
 - AWS Price List API index (S3 Vectors, OpenSearch Serverless, Kendra and agent offers) — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/index.json
+- AWS Price List API, AmazonBedrockAgentCore — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockAgentCore/current/region_index.json
 - AWS Price List API, AmazonBedrockFoundationModels — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json
-- AWS Price List API, offer AmazonBedrockAgentCore — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockAgentCore/current/region_index.json
 - AWS Price List API, offer AmazonQ — AWS, 2026-12-05 (accessed). https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonQ/current/region_index.json
 - AWS Price List API, offer AWSDataTransfer — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/region_index.json
 - AWS Price List API, offers AmazonBedrock and AmazonBedrockService — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/region_index.json
@@ -359,7 +362,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - Kiro pricing — AWS, 2026-12-05 (accessed). https://kiro.dev/pricing/
 - Price List API, offer DevOpsAgent — AWS, 2026-12-05 (accessed). https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/DevOpsAgent/current/region_index.json
 - Price List API, offer SecAgent — AWS, 2026-12-05 (accessed). https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/SecAgent/current/region_index.json
-- Quotas for Amazon Bedrock AgentCore — AWS, 2026-12-05. https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html
+- Quotas for Amazon Bedrock AgentCore — AWS, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html
 - Release notes for Amazon Bedrock AgentCore — AWS, 2026-12-05. https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html
 - Summary of the Amazon DynamoDB Service Disruption — AWS, 2025-10. https://aws.amazon.com/message/101925/
 - AWS positioned as Leader in 2025 Gartner MQ for AI Application Development Platforms — AWS (Gartner reprint landing page), 2025-01-01. https://pages.awscloud.com/GLOBAL-brand-awareness-content-download-25-gartner-ardm-ai-application-development-platforms-mq-learn.html
@@ -378,7 +381,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - Amazon Bedrock AgentCore supported Regions — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html
 - Amazon Bedrock Agents Classic maintenance mode — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/bedrock/latest/userguide/agents-classic-maintenance-mode.html
 - Amazon Pinpoint end of support — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/pinpoint/latest/userguide/migrate.html
-- Amazon Q Business availability change (migration to Amazon Quick) — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html
+- Amazon Q Business availability change (migration to Amazon Quick) — AWS documentation, 2026-12-05. https://docs.aws.amazon.com/amazonq/latest/qbusiness-ug/qbusiness-availability-change.html
 - Amazon Q Developer IDE plugins end of support — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html
 - Amazon SageMaker HyperPod release notes — AWS documentation, 2026-11-20. https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-hyperpod-release-notes.html
 - AWS IoT Analytics end of support — AWS documentation, 2026-12-05 (accessed). https://docs.aws.amazon.com/iotanalytics/latest/userguide/iotanalytics-end-of-support.html
@@ -464,7 +467,6 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - Amazon RDS for MySQL zero-ETL integration with Amazon Redshift is now generally available — AWS What's New, 2024-09-12. https://aws.amazon.com/about-aws/whats-new/2024/09/amazon-rds-mysql-zero-etl-integration-redshift-generally-available
 - Amazon Redshift extension for DuckDB brings warehouse scale to local SQL — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/
 - Amazon Redshift now supports multi-statement transactions, conflict resolution, and time travel for Apache Iceberg — AWS What's New, 2026-11-16. https://aws.amazon.com/about-aws/whats-new/2026/11/redshift-time-travel-multi-statement
-- Amazon Redshift Serverless now lets you run SQL within seconds with no setup — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/
 - Amazon Redshift Serverless now offers 4-RPU Minimum Capacity in 7 additional AWS Regions — AWS What's New, 2026-05. https://aws.amazon.com/about-aws/whats-new/2026/05/amazon-redshift-serverless-4-rpu-seven-regions
 - Amazon Redshift Serverless now supports 4 RPU Minimum Capacity Option — AWS What's New, 2025-06-30. https://aws.amazon.com/about-aws/whats-new/2025/06/amazon-redshift-serverless-4-rpu-capacity-option
 - Amazon S3 Files now supports mounting from agents outside your VPC — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/
@@ -497,7 +499,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - Announcing the general availability of a new AWS Local Zone in Bogota, Colombia — AWS What's New, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-local-zone-bogota-colombia/
 - Announcing up to 45% price reduction for Amazon EC2 NVIDIA GPU-accelerated instances — AWS What's New, 2025-06-05. https://aws.amazon.com/about-aws/whats-new/2025/06/pricing-usage-model-ec2-instances-nvidia-gpus/
 - Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview) — AWS What's New, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/
-- AWS AI Factories now bring Anthropic and OpenAI models to customers' own data centers — AWS What's New, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
+- AWS AI Factories now bring Anthropic and OpenAI models on-premises — AWS What's New, 2026-12-02. https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
 - AWS announces Amazon EC2 Inf2 instances (Preview) — AWS What's New, 2022-11-29. https://aws.amazon.com/about-aws/whats-new/2022/11/aws-announces-amazon-ec2-inf2-instances-preview
 - AWS announces ExtendDB 1.0 — AWS What's New, 2026-11-18. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-extenddb-1-0/
 - AWS announces gated preview of Amazon EC2 at the edge — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/
@@ -566,6 +568,7 @@ Amazon and AWS pages: What's New, News Blog, About Amazon, documentation, pricin
 - OpenAI GPT-5.6 Sol, Terra, and Luna now generally available on Amazon Bedrock — AWS What's New, 2026-07-09. https://aws.amazon.com/about-aws/whats-new/2026/07/openai-gpt-sol-terra/
 - OpenAI GPT-6.2 Astra and GPT-6.2 Sol are now generally available on Amazon Bedrock — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/
 - Quick Docs (Preview) — AWS What's New, 2026-11-29. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/
+- Redshift Serverless express configuration — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/
 - Reintroducing AWS Amplify for web apps that go live in under a minute — AWS What's New, 2026-11-30. https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/
 - Second-generation AWS Outposts racks now supported in the AWS Asia Pacific (Osaka) Region — AWS What's New, 2026-11-20. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-outposts-racks-osaka/
 - Second-generation AWS Outposts racks now supported in the AWS European Sovereign Cloud (Germany) Region — AWS What's New, 2026-11-19. https://aws.amazon.com/about-aws/whats-new/2026/11/aws-outposts-thf-european-sovereign/
@@ -603,7 +606,6 @@ Google, Google Cloud, Google DeepMind and Alphabet pages, documentation and pric
 - Jules is now available — Google, 2025-08-06. https://blog.google/technology/google-labs/jules-now-available/
 - Models (Gemini API) — Google, 2026-12-05 (accessed). https://aistudio.google.com/docs/models
 - Our eighth generation TPUs: two chips for the agentic era — Google, 2026-04-22. https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/
-- Text-to-Speech pricing / AWS Price List AmazonPolly — Google, 2026-12-05 (accessed). https://cloud.google.com/text-to-speech/pricing
 - The latest AI news we announced in October 2026 — Google, 2026-11-02. https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/
 - Gemini 4 Argon — Google (blog.google), 2026-09-30. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/
 - Gemini 4 Carbon is now available — Google (blog.google), 2026-11-10. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
@@ -613,15 +615,15 @@ Google, Google Cloud, Google DeepMind and Alphabet pages, documentation and pric
 - Agent Platform pricing: Gemini and Google models — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/vertex-ai/generative-ai/pricing
 - Agent Platform pricing: Gemini and Google models (redirect target) — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/model-garden/pricing
 - Agent Search (Vertex AI Search) pricing — Google Cloud, 2026-12-05. https://cloud.google.com/generative-ai-app-builder/pricing
-- BigQuery release notes — Google Cloud, 2026-12-05. https://docs.cloud.google.com/bigquery/docs/release-notes
+- BigQuery release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/bigquery/docs/release-notes
 - Cloud TPU pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/tpu/pricing
 - Cloud TPU release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/tpu/docs/release-notes
 - Gemini 3.1 Pro (Vertex AI model page) — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/3-1-pro
 - Gemini 3.1 Pro on Gemini CLI, Gemini Enterprise and Vertex AI — Google Cloud, 2026-02-19. https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-1-pro-on-gemini-cli-gemini-enterprise-and-vertex-ai
 - Gemini Enterprise Agent Platform (Agent Builder) release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/agent-builder/release-notes
 - Gemini Enterprise Agent Platform pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing
-- Gemini Enterprise Agent Platform release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
 - Gemini Enterprise editions — Google Cloud, 2026-12-03. https://docs.cloud.google.com/gemini/enterprise/docs/editions
+- Gemini Enterprise release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini/enterprise/docs/release-notes
 - Gemini for business — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/gemini
 - Gemini for Google Cloud pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/products/gemini/pricing
 - Gemini Online Inference API SLA — Google Cloud, 2026-06-30. https://cloud.google.com/vertex-ai/generative-ai/sla
@@ -639,11 +641,11 @@ Google, Google Cloud, Google DeepMind and Alphabet pages, documentation and pric
 - Model Armor — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/security/products/model-armor
 - Next '26 day 1 recap — Google Cloud, 2026-04-23. https://cloud.google.com/blog/topics/google-cloud-next/next26-day-1-recap
 - Partner models pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/model-garden/partner-models/pricing
-- Run a calculation on a Cloud TPU VM using PyTorch (PyTorch/XLA deprecation notice) — Google Cloud, 2026-12-05. https://docs.cloud.google.com/tpu/docs/run-calculation-pytorch
 - Security Command Center pricing (Model Armor section) — Google Cloud, 2026-12-05. https://cloud.google.com/security-command-center/pricing
 - Sovereign cloud — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/sovereign-cloud
 - Standard PayGo — Google Cloud, 2026-12-05. https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota
 - Standard PayGo / dynamic shared quota — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota
+- Text-to-Speech pricing — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/text-to-speech/pricing
 - TPU regions and zones — Google Cloud, 2026-12-05. https://docs.cloud.google.com/compute/docs/regions-zones/tpu-regions-zones
 - Vertex AI deprecations — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/docs/deprecations
 - Vertex AI legacy models — Google Cloud, 2026-12-05 (accessed). https://cloud.google.com/vertex-ai/generative-ai/docs/legacy/legacy-models
@@ -665,6 +667,7 @@ Google, Google Cloud, Google DeepMind and Alphabet pages, documentation and pric
 - Data residency — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency
 - Gemini 4 Neon — Google Cloud docs, 2026-12-04. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon
 - Gemini Code Assist sunset — Google Cloud docs, 2026-12-03. https://docs.cloud.google.com/gemini/docs/codeassist/sunset
+- Gemini Enterprise Agent Platform release notes — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
 - Gemini Enterprise locations — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini/enterprise/docs/locations
 - Google Cloud docs - Pathways on Cloud — Google Cloud docs, 2026-12-05. https://docs.cloud.google.com/ai-hypercomputer/docs/workloads/pathways-on-cloud/pathways-intro
 - Google Cloud TPU docs (v5e, v5p, v6e system architecture) — Google Cloud docs, (date not recorded). https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm
@@ -672,10 +675,10 @@ Google, Google Cloud, Google DeepMind and Alphabet pages, documentation and pric
 - GPU machine types — Google Cloud docs, 2026-12-04. https://docs.cloud.google.com/compute/docs/gpus
 - GPU regions and zones — Google Cloud Docs, 2026-12-05 (accessed). https://docs.cloud.google.com/compute/docs/gpus/gpu-regions-zones
 - Model versions and lifecycle — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+- Run a calculation on a Cloud TPU VM using PyTorch (deprecation notice) — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/tpu/docs/run-calculation-pytorch
 - Standard PayGo — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/standard-paygo
 - TPU regions and zones — Google Cloud docs, 2026-12-02. https://docs.cloud.google.com/tpu/docs/regions-zones
 - TPU7x (Ironwood) — Google Cloud docs, 2026-12-05 (accessed). https://docs.cloud.google.com/tpu/docs/tpu7x
-- Gemini Enterprise release notes — Google Cloud documentation, 2026-12-05 (accessed). https://docs.cloud.google.com/gemini/enterprise/docs/release-notes
 - Meet TPU 8i Max and TPU 8tx… — Google Cloud on X, 2026-11-09. https://x.com/googlecloud/status/2119792125197836330
 - Google announces US$15B Malaysia investment — Google Cloud Press Corner, 2026-11-04. https://www.googlecloudpresscorner.com/2026-11-04-Google-Announces-Digital-Infrastructure-Expansion-Local-Jobs-Water-Replenishment-and-Clean-Energy-Initiatives-with-US-15-Billion-Malaysia-Investment
 - Google Cloud launches new cloud region in Thailand — Google Cloud Press Corner, 2026-01-21. https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy
@@ -735,7 +738,7 @@ EDGAR filings, investor-relations releases (Amazon, Alphabet, Microsoft, Broadco
 - Q3 2024 earnings call remarks — Google, 2024-10-29. https://blog.google/inside-google/message-ceo/alphabet-earnings-q3-2024/
 - Q3 earnings call: Remarks from our CEO — Google, 2025-10-29. https://blog.google/inside-google/message-ceo/alphabet-earnings-q3-2025/
 - Q4 earnings call: Remarks from our CEO — Google, 2026-02-04. https://blog.google/inside-google/message-ceo/alphabet-earnings-q4-2025/
-- Investing.com - AWS at re:Invent 2026 (Technical Innovations keynote) — Investing.com, 2026-12-03. https://www.investing.com/news/transcripts/aws-at-reinvent-2026-betting-on-faster-ai-infrastructure-93CH-5065213
+- AWS at re:Invent 2026: betting on faster AI infrastructure (Technical Innovations keynote) — Investing.com, 2026-12-03. https://www.investing.com/news/transcripts/aws-at-reinvent-2026-betting-on-faster-ai-infrastructure-93CH-5065213
 - Amazon Q3 Earnings Call Full Transcript (AI-assisted translation) — iTiger, 2026-10-29. https://www.itiger.com/news/1163291845
 - Amazon.com Q3 earnings call highlights — MarketBeat, 2026-10-29. https://www.marketbeat.com/instant-alerts/transcript-amazoncom-q3-earnings-call-highlights-2026-10-29/
 - Microsoft FY26 Q2 press release — Microsoft IR, 2026-01-28. https://www.microsoft.com/en-us/investor/earnings/fy-2026-q2/press-release-webcast
@@ -744,12 +747,12 @@ EDGAR filings, investor-relations releases (Amazon, Alphabet, Microsoft, Broadco
 - Alphabet Q2 2025 earnings call transcript — Motley Fool, 2025-07-23. https://www.fool.com/earnings/call-transcripts/2025/07/23/alphabet-googl-q2-2025-earnings-call-transcript/
 - Amazon (AMZN) Q4 2025 Earnings Call Transcript — Motley Fool, 2026-02-05. https://www.fool.com/earnings/call-transcripts/2026/02/05/amazon-amzn-q4-2025-earnings-call-transcript/
 - Alphabet Form 8-K Ex. 99.1, Q3 2026 — SEC, 2026-10-28. https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm
-- Broadcom Form 8-K — SEC, 2026-04-06. https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm
 - Amazon Q1 2026 earnings release — SEC EDGAR, 2026-04-29. https://www.sec.gov/Archives/edgar/data/1018724/000101872426000012/amzn-20260331xex991.htm
 - Amazon Q2 2026 earnings release — SEC EDGAR, 2026-07-30. https://www.sec.gov/Archives/edgar/data/1018724/000101872426000024/amzn-20260630xex991.htm
 - Amazon Q3 2026 earnings release — SEC EDGAR, 2026-10-29. https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm
 - Amazon.com Form 10-Q for the quarter ended 2026-09-30 — SEC EDGAR, 2026-10-30. https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm
 - Anthropic, PBC filings (S-1 2026-10-26; S-1/A; S-1MEF) — SEC EDGAR, 2026-11-20. https://www.sec.gov/cgi-bin/browse-edgar?company=anthropic&type=S-1&dateb=&owner=include&count=40&action=getcompany
+- Broadcom Inc. Form 8-K — SEC EDGAR, 2026-04-06. https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm
 - Blackstone Digital Infrastructure Trust 8-K Exhibit 99.1 (AWS JV) — SEC filing, 2026-11-16. https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778dex991.htm
 - Alphabet (GOOGL) Q3 2026 Earnings Call Transcript — The Motley Fool, 2026-10-29. https://www.fool.com/earnings/call-transcripts/2026/10/29/alphabet-googl-q3-2026-earnings-call-transcript/
 - Amazon (AMZN) Q1 2026 Earnings Call Transcript — The Motley Fool, 2026-04-29. https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/
@@ -765,7 +768,7 @@ Artificial Analysis, SemiAnalysis, MLCommons, OpenRouter, LMArena and its mirror
 - Claude Opus 5.5 providers — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/models/claude-opus-5-5/providers
 - Claude Sonnet 5.5 providers — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/models/claude-sonnet-5-5/providers
 - Gemini 3 Pro: everything you need to know — Artificial Analysis, 2025-11-18. https://artificialanalysis.ai/articles/gemini-3-pro-everything-you-need-to-know
-- LLM Leaderboard (Intelligence Index v5.0.2) — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/leaderboards/models
+- LLM Leaderboard — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/leaderboards/models
 - Nova 2.0 Lite (high) model page — Artificial Analysis, 2026-12-05. https://artificialanalysis.ai/models/nova-2-0-lite-reasoning
 - Speech to Speech leaderboard — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/speech-to-speech
 - Apple Intelligence Foundation Language Models (arXiv 2407.21075) — arXiv:2407.21075, 2024-07-29. https://arxiv.org/html/2407.21075v1
@@ -784,7 +787,7 @@ Artificial Analysis, SemiAnalysis, MLCommons, OpenRouter, LMArena and its mirror
 - Amazon Ergo 1.0 providers — OpenRouter, 2026-12-05 (accessed). https://openrouter.ai/amazon/ergo-1.0
 - OpenRouter Apps — OpenRouter, 2026-12-05. https://openrouter.ai/apps
 - OpenRouter Rankings — OpenRouter, 2026-12-05 (accessed). https://openrouter.ai/rankings
-- LMArena text results (Pydantic AI Model Registry) — Pydantic, 2026-12-04. https://pydantic.dev/models/benchmarks/lmarena/
+- LMArena text results — Pydantic AI Model Registry, 2026-12-04. https://pydantic.dev/models/benchmarks/lmarena/
 - google-adk — PyPI, 2026-12-03. https://pypi.org/project/google-adk/
 - PyPI a2a-sdk — PyPI, 2026-11-30. https://pypi.org/project/a2a-sdk/
 - pypistats: strands-agents — pypistats.org, 2026-12-05 (accessed). https://pypistats.org/api/packages/strands-agents/recent
@@ -794,13 +797,13 @@ Artificial Analysis, SemiAnalysis, MLCommons, OpenRouter, LMArena and its mirror
 - Anthropic Growth and Bedrock Mix Drive AWS Margins Higher While Peers Lag — SemiAnalysis, 2026-05-27. https://newsletter.semianalysis.com/p/anthropic-growth-and-bedrock-mix
 - AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive — SemiAnalysis, 2026-11-27. https://newsletter.semianalysis.com/p/trainium3-inferencex
 - The Everything Store Now Sells Annapurna Silicon — SemiAnalysis, 2026-12-04. https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna
-- The Iron(wood) Throne: Google's TPU Stakes Its Claim on Inference — SemiAnalysis, 2026-11-05. https://newsletter.semianalysis.com/p/tpu-strikes-the-king
+- The Iron(wood) Throne — SemiAnalysis, 2026-11-05. https://newsletter.semianalysis.com/p/tpu-strikes-the-king
 - SemiAnalysis InferenceX GitHub — SemiAnalysis (GitHub), 2026-12-05. https://github.com/SemiAnalysisAI/InferenceX
 - InferenceX (page self-describes as unofficial copy) — SemiAnalysis InferenceX, 2026-12-05 (accessed). https://inferencex.semianalysis.com/
 - Stack Overflow Developer Survey 2026 - AI — Stack Overflow, 2026-10-06. https://survey.stackoverflow.co/2026/ai
 - Stack Overflow Developer Survey 2026 - AI tool usage data — Stack Overflow, 2026-10-06. https://survey.stackoverflow.co/2026/ai/data/ai-select
 - Stack Overflow Developer Survey 2026 — Technology — Stack Overflow, 2026-10-06. https://survey.stackoverflow.co/2026/technology
-- The results of the 2026 Developer Survey are here — Stack Overflow, 2026-10-06. https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/
+- The results of the 2026 Developer Survey are here! — Stack Overflow, 2026-10-06. https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/
 - terminal-bench@2.1 leaderboard — tbench.ai, 2026-05-01. https://www.tbench.ai/leaderboard/terminal-bench/2.1
 
 ### Analysts and press (138)
@@ -876,7 +879,7 @@ News outlets, trade press, analyst and research firms (including Synergy, Menlo 
 - Last Week in AWS blog index — Last Week in AWS, 2026-12-05 (accessed). https://www.lastweekinaws.com/blog/tag/revenue/
 - 31 Announcements from Matt Garman's AWS re:Invent 2026 Keynote — Logicata, 2026-12-01. https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/
 - Amazon.com Speeds Data Center Builds, Boosts Trainium4 AI Chip Target at AWS re:Invent — MarketBeat via TradingView, 2026-12-03. https://www.tradingview.com/news/marketbeat:3fac0dc2d094b:0-amazon-com-speeds-data-center-builds-boosts-trainium4-ai-chip-target-at-aws-re-invent/
-- 2026: The State of Enterprise AI — Menlo Ventures, 2026-11-03. https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
+- 2026: The State of Enterprise AI — Menlo Ventures (an Anthropic investor), 2026-11-03. https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
 - Sundar Pichai, Alphabet cloud revenue, Gemini, Search — Motley Fool, 2026-11-14. https://fool.com/investing/2026/11/14/sundar-pichai-alphabet-cloud-revenue-gemini-search
 - AWS Trainium4 re:Invent update: what the figures mean — Neoteo, 2026-12-05 (accessed). https://www.neoteo.com/en/awss-trainium4-figures-vary-by-precision-format
 - WebDev Arena November ranking — Neoteo, 2026-11. https://www.neoteo.com/en/claude-opus-55-leads-the-reported-november-webdev-arena-ranking
@@ -893,7 +896,7 @@ News outlets, trade press, analyst and research firms (including Synergy, Menlo 
 - Amazon to invest $35B in India by 2030 (mentions Google's $15B India AI hub) — SiliconANGLE, 2025-12-10. https://siliconangle.com/2025/12/10/amazon-invest-35b-india-2030-focus-ai-logistics/
 - AWS debuts Graviton5 — SiliconANGLE, 2025-12-04. https://siliconangle.com/2025/12/04/aws-debuts-graviton5-powerful-efficient-custom-cpu-cloud-workloads/
 - AWS launches Kiro general availability with team features and CLI support — SiliconANGLE, 2025-11-17. https://siliconangle.com/2025/11/17/aws-launches-kiro-general-availability-team-features-cli-support/
-- AWS re:Invent takeaways: Provable security could unlock enterprise agents — SiliconANGLE, 2026-12-04. https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/
+- AWS re:Invent takeaways: provable security could unlock agents — SiliconANGLE, 2026-12-04. https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/
 - Cloud quarterly: Azure's AI pop, AWS supply pinch, Google's execution — SiliconANGLE, 2025-08-09. https://siliconangle.com/2025/08/09/cloud-quarterly-azures-ai-pop-aws-supply-pinch-googles-execution/
 - Google Elmina data centre is now live — SoyaCincau, 2026-11-04. https://soyacincau.com/2026/11/04/google-elmina-data-centre-live-puncak-alam-serendah-port-dickson/amp/
 - Worldwide market share of leading cloud infrastructure service providers (Synergy Q1 2026) — Statista, 2026-05-01. https://www.statista.com/chart/18819/worldwide-market-share-of-leading-cloud-infrastructure-service-providers/
@@ -1026,21 +1029,21 @@ Government and regulator pages, standards bodies and vendors other than the five
 
 | Claim | Used in | Single source | Label as used | Why still used |
 |---|---|---|---|---|
-| Ergo's median throughput on Bedrock is about 147 tokens/s | Conventions; 02, 03, 04, 05, 13 | OpenRouter's provider page [10], as reported by a reseller's review [11] and Hacker News users [12] | INDEPENDENT, M | The only launch-week measurement. Artificial Analysis's 164 and later 300 tokens/s [13] is a second, different measurement. Docs 02, 03 and 05 show both; 04 and 13 show only the first (section 8.3) |
-| Ergo Turbo reaches about 2,200 tokens/s on Trainium3SR | Conventions; 02, 03, 04, 05, 08, 11 | AWS | AWS-CLAIM | Limited preview with no independent measurement; always labeled as a claim |
-| A Google Cloud AI budget alert fired about 10 hours late, before a $76K bill | 02, 03, 06, 13 | One Hacker News thread [14] | OTHER-CLAIM, unverified (02); INDEPENDENT, M, partly unverified (13) | Used as a trust signal, not a measurement. The label differs across documents |
-| Google spend caps reached GA on 2026-10-30 | 03 (Commercial: Spend controls) | Hacker News commenters [14] | INDEPENDENT, M | No Google release note was found. The row is rated Insufficient evidence |
-| Enterprise LLM API spend shares: Anthropic 55%, OpenAI 31%, Google 9% | Conventions; 02, 03, 05, 06, 11, 13 | Menlo Ventures survey [15], an Anthropic investor | INDEPENDENT | The only share-of-spend survey retrieved. The investor relationship is disclosed each time |
-| Trainium3 with vLLM beats GB300 on cost per token at TCO | Conventions; 02, 03, 04, 05, 08, 11, 12 | SemiAnalysis study [16], made with AWS engineering support | INDEPENDENT, M | No vendor-neutral benchmark exists. AWS does not submit Trainium to MLPerf |
-| Google's Claude endpoint costs 1.17x (Opus 5.5) and 1.62x (Sonnet 5.5) Bedrock's per task at max effort, at equal list prices | 03, 05, 06, 12 | Artificial Analysis provider comparison [17][18] | INDEPENDENT, M | Applied as a sensitivity in 12, not as the base case |
+| Ergo's median throughput on Bedrock is about 147 tokens/s | Conventions; 01, 02, 03, 04, 05, 07, 13 | OpenRouter's provider page [10], as reported by a reseller's review [11] and Hacker News users [12] | INDEPENDENT, M | The only launch-week measurement. Artificial Analysis's 164 and later 300 tokens/s [13] is a second, different measurement. Docs 02, 03 and 05 show both; 04 and 13 show only the first (section 8.3) |
+| Ergo Turbo reaches about 2,200 tokens/s on Trainium3SR | Conventions; 02, 03, 04, 05, 07, 08, 11 | AWS | AWS-CLAIM | Limited preview with no independent measurement; always labeled as a claim |
+| A Google Cloud AI budget alert fired about 10 hours late, before a $76K bill | 02, 03, 06, 09, 13 | One Hacker News thread [14] | OTHER-CLAIM, unverified (02); INDEPENDENT, M (09; partly unverified in 13) | Used as a trust signal, not a measurement. The label differs across documents |
+| Google spend caps reached GA on 2026-10-30 | 03 (Commercial: Spend controls); 07 R-13 | Hacker News commenters [14] | INDEPENDENT, M | No Google release note was found. The row is rated Insufficient evidence |
+| Enterprise LLM API spend shares: Anthropic 55%, OpenAI 31%, Google 9% | Conventions; 01, 02, 03, 05, 06, 07, 08, 09, 11, 13 | Menlo Ventures survey [15], an Anthropic investor | INDEPENDENT, M (OTHER-CLAIM in 07 R-05) | The only share-of-spend survey retrieved. The investor relationship is disclosed each time |
+| Trainium3 with vLLM beats GB300 on cost per token at TCO | Conventions; 01, 02, 03, 04, 05, 07, 08, 11, 12 | SemiAnalysis study [16], made with AWS engineering support | INDEPENDENT, M | No vendor-neutral benchmark exists. AWS does not submit Trainium to MLPerf |
+| Google's Claude endpoint costs 1.17x (Opus 5.5) and 1.62x (Sonnet 5.5) Bedrock's per task at max effort, at equal list prices | 01, 03, 05, 06, 07, 09, 12 | Artificial Analysis provider comparison [17][18] | INDEPENDENT, M | Applied as a sensitivity in 12, not as the base case |
 | Trainium3 was "rushed" to market | 04, 06 | Bloomberg headline and snippet [3] | INDEPENDENT | Article paywalled; context only |
 | Startups found Trainium "less competitive" than GPUs; Cohere and Stability AI reported "extremely limited" access | 04, 05 | Business Insider's report of a leaked internal document, read in its Japanese edition [5] | INDEPENDENT | The only customer-experience evidence on Trainium |
 | Nova Premier is among Nova models being wound down | 04 (PD-AWS-011) | One July 2026 report | INDEPENDENT, M | Not on AWS's lifecycle page; shown as unconfirmed |
-| Bedrock has more than 300,000 customers | 02, 04, 05, 11 | A secondary recap of the CEO keynote | AWS-CLAIM | AWS publishes no definition of a customer; cited as a claim only |
-| Kiro monthly users grew about 9x year over year | 02, 05, 08, 12 | AWS | AWS-CLAIM | No absolute numbers; Kiro is absent from the 2026 developer surveys |
+| Bedrock has more than 300,000 customers | 01, 02, 04, 05, 07, 11 | A secondary recap of the CEO keynote | AWS-CLAIM | AWS publishes no definition of a customer; cited as a claim only |
+| Kiro monthly users grew about 9x year over year | 02, 05, 07, 08, 12 | AWS | AWS-CLAIM | No absolute numbers; Kiro is absent from the 2026 developer surveys |
 | Data-center build time fell from about 30 to 12 months; 750 MW a year reclaimed | 02 (INF-023) | Secondary keynote write-ups | AWS-CLAIM via secondary sources | Kept as Not verified |
 | Strands improves token efficiency by 28% | 02 | iTWire | AWS-CLAIM via secondary source | Flagged; no primary source |
-| Amazon's Q3 2026 earnings-call wording | 05, 11, 13 | Machine-translated transcript [7] | FACT for the substance; wording approximate | No official transcript retrieved |
+| Amazon's Q3 2026 earnings-call wording | 05, 07, 08, 09, 11, 13 | Machine-translated transcript [7] | FACT for the substance; wording approximate | No official transcript retrieved |
 
 ## 6. Assumptions register
 
@@ -1081,7 +1084,7 @@ Government and regulator pages, standards bodies and vendors other than the five
 | M-15 | Months = days ÷ 30.44; a date given only as a month is placed on the 15th | n/a | Convention | All slip and lag figures, to about half a month | 04 |
 | M-16 | Preview prices are not commitments | n/a | Preview terms change, as Kiro's did | Price-change verdicts | 04 |
 | M-17 | Missing adoption data never counts as failure | n/a | Symmetry rule | Keeps DELIVERED-LIMITED-ADOPTION rare. 17 AWS features are recorded as "no public evidence found" | 04; Conventions |
-| M-18 | Expected GA = preview date + the median preview-to-GA time | 4.5 months (n = 10). For Claude Managed Agents: re-check 2027-04-15; escalate if no GA by 2027-06-01 | ESTIMATE from the AWS ledger | Re-check calendar | 04 |
+| M-18 | Expected GA = preview date + the median preview-to-GA time | 4.5 months (n = 10). For Claude Managed Agents: re-check 2027-04-15; escalate if no GA by 2027-06-01 | ESTIMATE from the AWS ledger | Re-check calendar in 04 and the expiry dates in 07 | 04 |
 | M-19 | A slip is measured to first availability, including a gated preview or public beta, when GA has not happened | n/a | Ledger practice, applied to both vendors | AWS median slip of 5.1 months. Measured to GA it would be 9.3 months (section 8.4) | 04; Conventions |
 | M-20 | The two ledgers are compared although their samples are not matched | AWS 50 entries, Google 34, chosen differently | Research scope | Any cross-vendor reading of verdict shares | 04 §8 |
 | M-21 | A representative agent task: 30 turns on Claude Sonnet 5.5; 20,000 input tokens per turn, 80% from cache; 1,000 output tokens per turn | About $0.70 per task; range $0.60–0.90 | Illustrative | The 85/5/10 split of agentic spend | 05-B |
@@ -1092,13 +1095,13 @@ Government and regulator pages, standards bodies and vendors other than the five
 | M-26 | AWS revenue share on Claude sold through Bedrock | 0–20%, central 10% | A stated parameter, not a known term | Outcome (i) AWS take ($40–65) | 05-B; 11 |
 | M-27 | AWS's share of the labs' compute | 40–60%, central 50% (HYPOTHESIS, L) | Anthropic also has multi-gigawatt TPU capacity from 2027 | Outcome (ii) AWS take ($13–30) | 05-B |
 | M-28 | Moving tokens between clouds is cheap: 1M tokens is about 4 MB; internet egress is $0.09 per GB | About $0.0004 per 1M tokens | ESTIMATE, H for the order of magnitude | "Inference is physically separable from the data"; variant (iii), where Google takes about $88–93 of $100 | 05-B |
-| M-29 | Lab commitments in Amazon's backlog: $238B of $578B | About 41%, range 30–45% | Sum of public commitments ($38B, $100B and more than $100B) | "The demand engine is two frontier labs" (11) | 11 |
+| M-29 | Lab commitments in Amazon's backlog: $238B of $578B | About 41%, range 30–45% | Sum of public commitments ($38B, $100B and more than $100B) | "The demand engine is two frontier labs" (11); the capacity and backlog rebuttals (07 R-03, R-16) | 11; 07 |
 | M-30 | Bedrock contribution margin on Claude: fee F 30–45, revenue share r 0–20%, cost to serve C 15–25 per $100 | Cases: 17%, 52% and 73% | ESTIMATE, L | Bedrock's economics in 05 and 11 | 11 |
-| M-31 | List price per peak FP8 petaflop-hour = list chip-hour price ÷ peak dense FP8 (Ironwood 4.614 PF, Trainium3 2.52 PF) | Ironwood 3-year $1.17 vs Trn3 Capacity Block $1.77 | Peak, not delivered, performance (ESTIMATE, M) | 03 silicon pricing row; 06; 08 BET-3 | 03; 06; 08 |
+| M-31 | List price per peak FP8 petaflop-hour = list chip-hour price ÷ peak dense FP8 (Ironwood 4.614 PF, Trainium3 2.52 PF) | Ironwood 3-year $1.17 vs Trn3 Capacity Block $1.77 | Peak, not delivered, performance (ESTIMATE, M) | 03 silicon pricing row; 06; 07 R-01; 08 BET-3 | 03; 06; 07; 08 |
 | M-32 | English text averages 4 characters per token | 3 to 4.5 (workbook `G_cpt`) | Rule of thumb | Model Armor is about 6x cheaper per character than one Bedrock Guardrails content policy | 03; 12; 13 |
 | M-33 | An agent gateway uses about 1 vCPU-hour per 15,000 calls | About $5.67 per 1M calls for Google's gateway | ESTIMATE | 03 agent-gateway price comparison against AgentCore's $5 per 1M | 03 |
 | M-34 | Bedrock reaches the spend of every vendor whose frontier models it sells | About 86% of measured enterprise LLM API spend (Menlo shares) | ESTIMATE on a single survey | GAP-02 severity | 06 |
-| M-35 | New-customer frontier quota on Google is 15–60x below Bedrock's Opus default | 30M ÷ 2M to 500K tokens per minute; different models, so indicative only | ESTIMATE | GAP-03 severity | 06 |
+| M-35 | New-customer frontier quota on Google is 15–60x below Bedrock's Opus default | 30M ÷ 2M to 500K tokens per minute; different models, so indicative only | ESTIMATE | GAP-03 severity; 07 R-03; 08 candidate C7 | 06 |
 | M-36 | Entry ticket for in-country Gemini in India: one Provisioned Throughput GSU at the 1-month, non-global rate | About $2,970 a month ($3.70 × 1.1 × 730 hours) | ESTIMATE | "A real barrier for mid-market BFSI" (13 India) | 13 |
 
 ### 6.3 Workbook assumptions by workload
@@ -1324,16 +1327,19 @@ These 32 inputs are observed or vendor-stated, not assumed. They are listed so t
   - The 171 gaps recorded in the ten research JSON files.
   - The open-question sections of the deliverables: 02 Open questions; 04 §8; 06's thin-evidence list and its Insufficient-evidence rows; 13 §5.
   - Deliverable 05's "What would change the verdict" triggers.
-  - Deliverable 08's `[INPUT]` items and invalidation tests.
+  - Deliverable 08's `[INPUT]` items, invalidation tests and rejected-candidate triggers (§5).
+  - Deliverable 07's "Proof required" `[INPUT]` items and its expiry and re-check table.
+  - Deliverable 09's `[INPUT]` items, P0 baselines and leadership decisions D1 to D7.
+  - Deliverable 01's `[INPUT]` item and its "What would change this assessment" list.
   - The prices deliverable 12 could not capture.
 - **Method.**
   - Questions that ask the same thing were merged and grouped by theme.
   - Ten gaps only record the search-quota limit; they are covered in section 2.
   - Ten gaps were resolved during synthesis (7.12).
-- **Result.** 97 questions remain. 32 need Google-internal data, marked `[INPUT: …]`.
+- **Result.** 103 questions remain. 44 need Google-internal data, marked `[INPUT: …]`.
 - **"Raised in" codes.**
   - Research briefs, with the gap's position in the brief's `gaps` list: IA (inventory-ai), II (inventory-infra), AS (aws-strategy), SI (silicon-infra), PR (pricing), GP (google-portfolio), LA (ledger-aws), LG (ledger-google), IN (independent), JP (japac).
-  - Deliverables: 02 OQ = Open questions item; 04 §8; 05-A to 05-H = hypothesis triggers; 06 TE = thin-evidence list; 06 IE = Insufficient-evidence rows; 08 BET-n; 12 A-n = item n in 12's list of assumed inputs; 13 OQ = §5 item.
+  - Deliverables: 01 = executive readout; 02 OQ = Open questions item; 04 §8; 05-A to 05-H = hypothesis triggers; 06 TE = thin-evidence list; 06 IE = Insufficient-evidence rows; 07 R-n = rebuttal n; 07 RC = 07's re-check table; 08 BET-n; 09 P0-n, D-n and action IDs (PE, CM, GT, EC, EX); 12 A-n = item n in 12's list of assumed inputs; 13 OQ = §5 item.
 
 ### 7.2 AWS announcements and event coverage
 
@@ -1341,14 +1347,14 @@ These 32 inputs are observed or vendor-stated, not assumed. They are listed so t
 |---|---|---|---|---|
 | A1 | What did the Technical Innovations keynote (12-03) and the Partner keynote (12-02) announce, and what did the What's New posts dated 12-03 contain? | The 135-announcement inventory is a floor. Trainium4 targets, build times and the carbon target rest on secondary summaries | Official keynote videos or transcripts; the What's New feed for 12-03 once indexed | IA 2, 3; II 7, 11, 15; 02 OQ11 |
 | A2 | Were minor What's New items, Region announcements made only in local press, or in-window updates to Q Developer, Q Business, Nova Act, HealthScribe, Supply Chain or Amazon One missed? | Absence is recorded as "no public evidence found", not proof | A full pull of the What's New API and regional press for 11-16 to 12-05 | IA 1, 13, 14, 15; II 10 |
-| A3 | What will Claude Managed Agents on Bedrock cost at GA, when will it reach GA, which 14 Regions host it (any in APAC), and will it match Anthropic's own platform, for example on built-in web search? | No charge in preview; $0.08 per session-hour on Anthropic's platform. In W2 it could cut AWS's stack to about four services | GA notice; Bedrock price list; Region table. [INPUT: technical and contractual status of Claude Managed Agents on Agent Platform] | 02 OQ1; 04 §8; 06 IE; 12 A20; JP 12 |
-| A4 | Can Claude in AWS AI Factories be ordered today? At what price, lead time, minimum size and SLA, and in which countries? Is OpenAI on premises an offer or an intention? | Decides BET-4's window and the sovereign rows in 03 and 13 | A working What's New page or price sheet; a named production customer. [INPUT: Google Distributed Cloud AI pipeline and current lead times by country, JAPAC included] | IA 6, 7; II 13; 02 OQ2; 04 §8; 08 BET-4; 13 OQ11 |
+| A3 | What will Claude Managed Agents on Bedrock cost at GA, when will it reach GA, which 14 Regions host it (any in APAC), and will it match Anthropic's own platform, for example on built-in web search? | No charge in preview; $0.08 per session-hour on Anthropic's platform. In W2 it could cut AWS's stack to about four services | GA notice; Bedrock price list; Region table. [INPUT: technical and contractual status of Claude Managed Agents on Agent Platform; Managed Agents API GA date and price] | 02 OQ1; 04 §8; 06 IE; 12 A20; JP 12; 07 R-08, RC |
+| A4 | Can Claude in AWS AI Factories be ordered today? At what price, lead time, minimum size and SLA, and in which countries? Is OpenAI on premises an offer or an intention? | Decides BET-4's window and the sovereign rows in 03 and 13 | A working What's New page or price sheet; a named production customer. [INPUT: Google Distributed Cloud AI pipeline and current lead times by country, JAPAC included] | IA 6, 7; II 13; 02 OQ2; 04 §8; 08 BET-4; 13 OQ11; 07 R-12, RC; 09 §7 |
 | A5 | Which GPT-6 family models are GA on Bedrock and which are gated: Daybreak eligibility, and base GPT-6 Sol and Luna? When do OpenAI's stateful runtime and managed agents reach GA? What contract term lets OpenAI's proprietary models run on Bedrock, given Microsoft's API exclusivity? | Model breadth flips W1 and shapes W2. The deliverables disagree on Sol and Luna (section 8.3) | Bedrock model-access pages per model; GA notices; filings | AS 2; 02 OQ3; 04 §8 |
-| A6 | What are Bedrock Gateway's price, Regions and GA date? Does it support models on other clouds now or "next year"? Do smart-routing savings hold up independently? | A spend-control and routing layer that reaches into other clouds | Gateway documentation and price list; an independent test | IA 8; 02 OQ4; 04 §8 |
-| A7 | What are Greenlight's price, Regions and gating? How hard is rule authoring, and which policies can it actually prove? | Provable policy is part of AWS's agent-control bet (11) | Documentation, price list and hands-on reports | IA 9; 02 OQ5 |
+| A6 | What are Bedrock Gateway's price, Regions and GA date? Does it support models on other clouds now or "next year"? Do smart-routing savings hold up independently? | A spend-control and routing layer that reaches into other clouds | Gateway documentation and price list; an independent test | IA 8; 02 OQ4; 04 §8; 07 R-07, RC |
+| A7 | What are Greenlight's price, Regions and gating? How hard is rule authoring, and which policies can it actually prove? | Provable policy is part of AWS's agent-control bet (11) | Documentation, price list and hands-on reports | IA 9; 02 OQ5; 07 R-09, RC |
 | A8 | When did DevOps Agent become Ops Agent, and what are Ops Agent's GA date and price? When did the frontier agents reach GA? Is the Kiro autonomous agent GA, renamed or folded into Kiro Crew? What are Kiro Crew's formal status and crew-level price? | Ledger entries PD-AWS-030 and the agent rows in 03 | AWS and Kiro documentation; price pages | IA 12, 20; LA 5; 02 OQ9, OQ10; 04 §8 |
-| A9 | What are the prices and lifecycle commitments for Quick Docs, Sheets and Slides? Has Quick superseded Q Business and Q Developer? | W3 has confidence L. Quick reaching GA with seat wins inside Workspace accounts would invalidate BET-1 | Quick price page; lifecycle notices | IA 15; 02 OQ8; 08 BET-1 |
-| A10 | Is AWS Context GA or in preview for each connector, and when does it reach APAC Regions? | Sources disagree. It is AWS's free data-context layer and BET-2's main threat | AWS documentation and Region table | LA 15; 04 §8; 08 BET-2 |
+| A9 | What are the prices and lifecycle commitments for Quick Docs, Sheets and Slides? Has Quick superseded Q Business and Q Developer? | W3 has confidence L. Quick reaching GA with seat wins inside Workspace accounts would invalidate BET-1 | Quick price page; lifecycle notices | IA 15; 02 OQ8; 08 BET-1; 07 R-11, RC |
+| A10 | Is AWS Context GA or in preview for each connector, and when does it reach APAC Regions? | Sources disagree. It is AWS's free data-context layer and BET-2's main threat | AWS documentation and Region table | LA 15; 04 §8; 08 BET-2; 07 R-10, RC |
 | A11 | Is budget-bounded buying by agents live in AWS Marketplace? | Agent mode, Data as a Service and Express Checkout are GA; budgets were not verified | The Marketplace blog body or documentation | IA 5; 02 conflicts table |
 | A12 | Do "Security Threat Check" for Bedrock Guardrails and "Package Hound" exist? When did Strands Box ship, and does Strands improve token efficiency by 28%? What do CloudWatch Observations and the new Amazon Connect features include? | Items reported only by press or not fetched | Primary AWS pages | IA 10, 13, 19 |
 | A13 | Is Nova being wound down? Will Nova 2 Pro and Nova 2 Omni reach GA or retire? Did any Nova model ship context above 2M tokens? | Tests the July 2026 wind-down report and decides PD-AWS-014 | Bedrock lifecycle page; Nova model cards; an AWS statement | IA 14; LA 3, 4; IN 4; 04 §8 |
@@ -1361,11 +1367,11 @@ These 32 inputs are observed or vendor-stated, not assumed. They are listed so t
 | ID | Question | Why it matters | Evidence that would settle it | Raised in |
 |---|---|---|---|---|
 | B1 | What does Ergo's license text say about the revenue threshold for hosts? Will AWS lengthen the 45-day end-of-life notice? Will there be EU or APAC routes and a release cadence? Which knowledge cutoff is right, May or June 2026? | Ergo's fit for regulated and APAC buyers (13 §4.3) | Final license text; Bedrock and Hugging Face model cards | IA 16; 02 OQ6 |
-| B2 | Do Ergo's independent results hold for 90 days? Throughput readings range from 35 to 300 tokens/s. No independent quality benchmark beyond runs AWS marks as independent, and no Turbo measurement, exist | The Ergo scrutiny row in 04; the Ergo figures in the conventions file | Artificial Analysis and OpenRouter time series to 2027-03-05; an independent Turbo test | IA 17; SI 4; IN 17; 02 OQ6; 04 §8 |
+| B2 | Do Ergo's independent results hold for 90 days? Throughput readings range from 35 to 300 tokens/s. No independent quality benchmark beyond runs AWS marks as independent, and no Turbo measurement, exist | The Ergo scrutiny row in 04; the Ergo figures in the conventions file | Artificial Analysis and OpenRouter time series to 2027-03-05; an independent Turbo test | IA 17; SI 4; IN 17; 02 OQ6; 04 §8; 01; 07 R-06, RC |
 | B3 | Where do 2026 frontier models stand on SWE-bench Verified and Pro, GPQA, tau-bench and the LMArena Vision and WebDev boards? | Coding and agent quality claims rest on fewer boards than in 2025 | Current leaderboards | IN 2, 3; GP 3 |
 | B4 | Which Gemini 4 launch details are right where DataCamp, the Q3 earnings call and the Vertex lifecycle table disagree? Is Gemini 4 Live GA or preview on the Gemini API and on Agent Platform? | Ledger accuracy; BET-5 needs Live on Agent Platform with GA terms by 2027-03-31 | Google primary pages; model cards [37] | LG 15; GP 12; 04 §8; 08 BET-5 |
-| B5 | Does Artificial Analysis's measured Google-endpoint premium for Claude reflect production cache behavior? It is 1.17x for Opus 5.5 and 1.62x for Sonnet 5.5 at max effort, and higher for Opus at low effort | It cuts W1 to 1.06x, makes AWS 14% cheaper on W2 cloud cost and widens W8 to 1.66x | A repeat run after any cache-pricing change. [INPUT: Vertex Claude cache-hit telemetry from production accounts] | 06 TE (GAP-07); 12 summary |
-| B6 | Is Gemini cheaper per successful task than GPT-6.2 and Claude on enterprise agent workloads? | GAP-08 and hypotheses A and D rest on one index and one task mix | An independent cost-per-task study on enterprise agent workloads | 06 TE (GAP-08); 05-A; 05-D; 08 BET-6 |
+| B5 | Does Artificial Analysis's measured Google-endpoint premium for Claude reflect production cache behavior? It is 1.17x for Opus 5.5 and 1.62x for Sonnet 5.5 at max effort, and higher for Opus at low effort | It cuts W1 to 1.06x, makes AWS 14% cheaper on W2 cloud cost and widens W8 to 1.66x | A repeat run after any cache-pricing change. [INPUT: Vertex Claude cache-hit telemetry from production accounts; root cause of the premium and a fix date] | 06 TE (GAP-07); 12 summary; 01; 07 R-02; 09 P0-4 |
+| B6 | Is Gemini cheaper per successful task than GPT-6.2 and Claude on enterprise agent workloads? | GAP-08 and hypotheses A and D rest on one index and one task mix | An independent cost-per-task study on enterprise agent workloads. [INPUT: third-party cost per resolved task for Gemini 3.8 Flash and Gemini 4 Hydrogen on an agentic coding benchmark, against Ergo] | 06 TE (GAP-08); 05-A; 05-D; 08 BET-6; 01; 07 R-06; 09 P0-6 |
 | B7 | What merge rates and straight-through-processing rates do the candidate models reach on real customer work? | One point of merge rate or STP outweighs every platform line in W2 and W6 | Pilot measurements. [INPUT: merge-rate and STP results by model from Google-run pilots] | 12 W2, W6; 08 BET-2 |
 | B8 | Which compliance attestations cover Gemini 4, Ergo and the new Claude versions, and since when? | Regulated buyers cannot use a model outside the attestation boundary | Attestation lists. [INPUT: Gemini 4 attestation list (FedRAMP, ISMAP, IRAP and others) and dates] | GP 9; 06 IE |
 | B9 | What does Google pay to serve Gemini on its own silicon? | BET-6 prices on cost per successful task | [INPUT: serving cost per 1M tokens for Gemini 4 Hydrogen and Flash on Ironwood and on TPU 8i] | 08 BET-6 |
@@ -1374,40 +1380,42 @@ These 32 inputs are observed or vendor-stated, not assumed. They are listed so t
 
 | ID | Question | Why it matters | Evidence that would settle it | Raised in |
 |---|---|---|---|---|
-| C1 | Will TPU 8t and 8i reach preview or GA by 2026-12-31, as promised for "later this year"? | Decides PD-G-017, Google's silicon credibility and BET-3 | Cloud TPU release notes and price sheet [20][33]. [INPUT: TPU 8t and 8i private-preview status and GA date] | SI 3; LG 11; 02 OQ12; 04 §8; 06 IE; 08 BET-3 |
-| C2 | Is Trainium available in APAC? The EC2 Region table lists Trn2 in Tokyo, Mumbai, Hyderabad and Melbourne, and a Capacity Block price is listed for Hyderabad; deliverable 04 says none was found. Where is Trainium3 offered? | Decides the APAC rationale in PD-AWS-004 and -005, and 13's silicon conclusions | A fresh EC2 Region table [22]; Capacity Block offerings by Region [23]; a Trn3 Region list | LA 7; JP 9; 04 §8 |
+| C1 | Will TPU 8t and 8i reach preview or GA by 2026-12-31, as promised for "later this year"? | Decides PD-G-017, Google's silicon credibility and BET-3 | Cloud TPU release notes and price sheet [20][33]. [INPUT: TPU 8t and 8i private-preview status and GA date] | SI 3; LG 11; 02 OQ12; 04 §8; 06 IE; 08 BET-3; 01; 07 R-01, RC; 09 D3 |
+| C2 | Is Trainium available in APAC? The EC2 Region table lists Trn2 in Tokyo, Mumbai, Hyderabad and Melbourne, and a Capacity Block price is listed for Hyderabad; deliverable 04 says none was found. Where is Trainium3 offered? | Decides the APAC rationale in PD-AWS-004 and -005, and 13's silicon conclusions | A fresh EC2 Region table [22]; Capacity Block offerings by Region [23]; a Trn3 Region list | LA 7; JP 9; 04 §8; 01 |
 | C3 | What are Trainium3SR's specifications, Regions and price? What are Trainium4's absolute specifications, is its "10x" per chip or per rack, when did it tape out, and how much capacity is open beyond the anchor labs? | AWS's silicon roadmap claims are relative multipliers only | AWS specification pages; independent teardown | II 2, 3; SI 4, 5; 02 OQ7 |
-| C4 | Can anyone reproduce Trainium3's "more than 2x tokens per dollar" against GB300 without vendor support? Will Trainium or Ironwood and TPU 8 appear in MLPerf? | Every silicon cost comparison in 03, 05 and 08 rests on vendor-assisted work | An independent benchmark; MLPerf submissions | II 4; SI 2, 11; 04 §8; 05-D; 06 IE; 08 BET-3 |
+| C4 | Can anyone reproduce Trainium3's "more than 2x tokens per dollar" against GB300 without vendor support? Will Trainium or Ironwood and TPU 8 appear in MLPerf? | Every silicon cost comparison in 03, 05 and 08 rests on vendor-assisted work | An independent benchmark; MLPerf submissions. [INPUT: Ironwood cost per 1M tokens on GLM-5.3 at matched time to first token against Trainium3 and GB300, preferably measured by a third party] | II 4; SI 2, 11; 04 §8; 05-D; 06 IE; 08 BET-3; 07 R-01 |
 | C5 | What model FLOPs utilization do Trainium3 and Ironwood reach on comparable runs? | W7A breaks even at 34.1% MFU for Trn3 against Ironwood at 35% | Independent like-for-like MFU. [INPUT: Ironwood MFU on comparable customer training runs] | 12 W7 |
-| C6 | How is Anthropic's compute split across AWS, Google, Azure and its own sites? Did about 1 GW of Trainium go live by end-2026, and did Google deliver more than 1 GW of TPU in 2026? Where does Anthropic's incremental capacity go from 2027? | PD-G-019; hypothesis C; BET-3 invalidation test | Anthropic or Alphabet disclosures; Anthropic's first annual report | AS 3; II 9; LG 12; 04 §8; 05-C; 08 BET-3 |
+| C6 | How is Anthropic's compute split across AWS, Google, Azure and its own sites? Did about 1 GW of Trainium go live by end-2026, and did Google deliver more than 1 GW of TPU in 2026? Where does Anthropic's incremental capacity go from 2027? | PD-G-019; hypothesis C; BET-3 invalidation test | Anthropic or Alphabet disclosures; Anthropic's first annual report | AS 3; II 9; LG 12; 04 §8; 05-C; 08 BET-3; 01 |
 | C7 | How many gigawatts do AWS and Google have online and planned, and what capacity constraints did each describe in 2026? | Capacity, not chips, may bind both clouds | Earnings-call transcripts; filings | SI 8 |
-| C8 | Is P6e-GB300 available on AWS? What do P7 instances cost on demand and under Savings Plans? What do A4X, A4X Max, A5X and TPU 8 cost? Is A5X GA and self-serve? | GPU and next-generation accelerator rows in 03 | Price lists; release notes | SI 6, 7; II 5; PR 10; GP 8; 02 OQ12 |
-| C9 | What hardware serves Claude on Bedrock, on Google and on Anthropic's own API? | Serving differences cannot be attributed to silicon without it | Vendor disclosures | SI 13 |
+| C8 | Is P6e-GB300 available on AWS? What do P7 instances cost on demand and under Savings Plans? What do A4X, A4X Max, A5X and TPU 8 cost? Is A5X GA and self-serve? | GPU and next-generation accelerator rows in 03 | Price lists; release notes. [INPUT: A5X reservation price, minimum term and lead time, and a date for a published price] | SI 6, 7; II 5; PR 10; GP 8; 02 OQ12; 07 R-04 |
+| C9 | What hardware serves Claude on Bedrock, on Google and on Anthropic's own API? | Serving differences cannot be attributed to silicon without it | Vendor disclosures. [INPUT: share of Gemini and Claude traffic on Agent Platform served on TPUs, if Google chooses to disclose it] | SI 13; 07 R-02 |
 | C10 | Are Pathways on Cloud, TorchTPU and TorchNeuron GA? | Developer accessibility in hypothesis D | Release notes | SI 15; LA 6 |
 | C11 | Do Safe Superintelligence, Midjourney and Meta use TPUs, and on what terms? Will a second external TPU anchor sign by 2027-03-31? | BET-3's second-anchor test | Company or Alphabet disclosures | SI 10; LG 6; 08 BET-3 |
 | C12 | On what hardware were Nova and Ergo trained, with how many chips and at what MFU? | Evidence for AWS's model-silicon co-design | A technical report | SI 9 |
-| C13 | How often do Agent Platform customers hit 429 errors by tier, model and Region? How fast are quota increases granted? What are Claude-on-Vertex default quotas? | GAP-03 rests on developer reports, not rates. Frontier headroom is estimated at 15–60x below Bedrock's | Published quota tables. [INPUT: 429 rate by tier, model and Region; quota-increase turnaround; deals lost or delayed on capacity] | PR 14; 06 TE (GAP-03); 12 A23 |
+| C13 | How often do Agent Platform customers hit 429 errors by tier, model and Region? How fast are quota increases granted? What are Claude-on-Vertex default quotas? | GAP-03 rests on developer reports, not rates. Frontier headroom is estimated at 15–60x below Bedrock's | Published quota tables. [INPUT: 429 rate by tier, model and Region; quota-increase turnaround; deals lost or delayed on capacity] | PR 14; 06 TE (GAP-03); 12 A23; 01; 07 R-03; 09 P0-1 |
 | C14 | Is Ironwood offered in APAC? How much in-country Gemini capacity exists in Tokyo, Osaka, Mumbai, Delhi, Sydney, Singapore and Seoul, and what would pay-as-you-go there cost? | 13's residency and capacity conclusions | TPU zone list. [INPUT: regional TPU and GPU capacity plan, 2027] | JP 9; 13 OQ2 |
+| C15 | How will 2027 TPU and GPU capacity be split across Cloud quotas, in-country serving, model training and external TPU sales? How much Ironwood capacity is open to customers without anchor-lab commitments, and how much frontier capacity goes to free-tier traffic that never converts? | One pool feeds 09's P0-1, P0-5 and P0-6, and BETs 3 and 6. Without explicit floors, the most recent large deal sets the split (08 §4) | A leadership allocation decision (09 D1, due 2026-12-19). [INPUT: allocation floors by claimant; Ironwood capacity without anchor-lab commitments by Region and quarter, with lead time; share of frontier capacity used by unconverted free-tier traffic] | 01; 07 R-01; 08 §4, BET-3; 09 D1, §5 |
 
 ### 7.5 Prices, quotas and commercial terms
 
 | ID | Question | Why it matters | Evidence that would settle it | Raised in |
 |---|---|---|---|---|
-| D1 | What are Gemini Enterprise's list prices by edition (Business, Standard, Plus, Frontline) and its overage rules? What do Workspace with Gemini and Microsoft 365 Copilot seats cost? | W3 rests on an assumed $45 Plus seat ($30–60) and $0 overage | Google's price pages. [INPUT: Gemini Enterprise list prices and overage rules, confirmed by product management] | PR 2, 3, 17; GP 2; 02 OQ12; 12 A1, A2, A10 |
-| D2 | Is Gemini Enterprise for Customer Experience GA? What do it, Conversational Agents (Dialogflow CX), the CCAI Platform and Cloud speech services cost? | W4's verdict moves between 0.62x and 1.33x of AWS platform cost on this price | Price pages. [INPUT: GA status, pricing and reference customers for Gemini Enterprise for Customer Experience] | PR 4, 17; GP 6; 02 OQ12; 06 IE; 08 BET-5; 12 A3, A4 |
-| D3 | What do Provisioned Throughput GSUs cost and deliver for Gemini 3.8 Flash, including the burndown rate and the Single Zone price? Is Provisioned Throughput offered for Claude 5.x on Agent Platform? What does Bedrock charge for Claude provisioned throughput? | W6 Japan rests on three unverified GSU inputs | Price pages. [INPUT: Agent Platform Provisioned Throughput coverage and price for Claude 5.x] | PR 6; JP 7; 06 IE; 12 A6, A7, A8, A9 |
-| D4 | Is the Bedrock Reserved unit per 1M or per 1K TPM-hour, and will Reserved cover Claude 5.x? | Decides whether Reserved is a discount or a capacity product | AWS pricing page or account-team confirmation | PR 15; 12 A15 |
+| D1 | What are Gemini Enterprise's list prices by edition (Business, Standard, Plus, Frontline) and its overage rules? What do Workspace with Gemini and Microsoft 365 Copilot seats cost? | W3 rests on an assumed $45 Plus seat ($30–60) and $0 overage | Google's price pages. [INPUT: Gemini Enterprise list prices and overage rules, confirmed by product management] | PR 2, 3, 17; GP 2; 02 OQ12; 12 A1, A2, A10; 07 R-11 |
+| D2 | Is Gemini Enterprise for Customer Experience GA? What do it, Conversational Agents (Dialogflow CX), the CCAI Platform and Cloud speech services cost? | W4's verdict moves between 0.62x and 1.33x of AWS platform cost on this price | Price pages. [INPUT: GA status, pricing and reference customers for Gemini Enterprise for Customer Experience] | PR 4, 17; GP 6; 02 OQ12; 06 IE; 08 BET-5; 12 A3, A4; 09 GT-06 |
+| D3 | What do Provisioned Throughput GSUs cost and deliver for Gemini 3.8 Flash, including the burndown rate and the Single Zone price? Is Provisioned Throughput offered for Claude 5.x on Agent Platform? What does Bedrock charge for Claude provisioned throughput? | W6 Japan rests on three unverified GSU inputs | Price pages. [INPUT: Agent Platform Provisioned Throughput coverage and price for Claude 5.x; availability and lead time for Gemini 4 and Claude 5.x by Region] | PR 6; JP 7; 06 IE; 12 A6, A7, A8, A9; 07 R-03, R-05; 09 CM-02 |
+| D4 | Is the Bedrock Reserved unit per 1M or per 1K TPM-hour, and will Reserved cover Claude 5.x? Will Bedrock add a batch tier for Claude 5.5 models? | Decides whether Reserved is a discount or a capacity product. A Bedrock batch tier for Claude 5.5 would remove the batch advantage in 07 R-05, R-07, C-02 and C-04 | AWS pricing page or account-team confirmation | PR 15; 12 A15; 07 R-05, RC |
 | D5 | Does AgentCore bill runtime memory over session wall time or only active time? | W5 moves from 1.79x to 1.60x | AWS pricing documentation or a metered test | 12 A14 |
 | D6 | What are the S3 Vectors tier breakpoints, Athena and BigQuery scan prices, BigQuery storage, AWS Interconnect multicloud and BigQuery cross-cloud query prices, egress between 10 and 150 TB, and APAC egress? | W5 and W8 inputs; BET-2's economics | Price pages | PR 13; 12 A11, A12, A13, A17, A18; 08 BET-2 |
 | D7 | What do Vertex AI Search, RAG Engine, BigQuery AI functions and vector search, AlloyDB AI and Aurora pgvector cost? What do model tuning, Knowledge Base reranking and the OpenSearch Serverless minimum cost? | Retrieval and tuning rows in 03 are not priced | Price pages | PR 5, 7, 8, 9 |
-| D8 | What are Marketplace fees, EDP and PPA terms, Bedrock and SageMaker Savings Plans and flexible CUD rates? How far do negotiated prices sit below list? | Every price comparison is at list | Public terms. [INPUT: distribution of negotiated discounts on Gemini, Claude-on-Agent-Platform and TPU deals versus list] | PR 11; 06 IE |
-| D9 | What AI credits does AWS Activate give, and do credits on either cloud cover Claude? Which APAC startup cohorts run in 2026? | W1 and the startup segment; Google's up to $350,000 is known | AWS Activate terms. [INPUT: startup cohort retention onto paid Agent Platform usage] | PR 11; JP 14; 06 IE; 12 A22; 13 OQ10 |
-| D10 | What does the Bedrock SLA say? Will Gemini 4 get a latency SLA? | Google's latency objective covers only Gemini 2.5 | SLA pages. [INPUT: plan and date for a Gemini 4 latency SLA] | 06 IE; 12 A23 |
+| D8 | What are Marketplace fees, EDP and PPA terms, Bedrock and SageMaker Savings Plans and flexible CUD rates? How far do negotiated prices sit below list? | Every price comparison is at list | Public terms. [INPUT: distribution of negotiated discounts on Gemini, Claude-on-Agent-Platform and TPU deals versus list]. [INPUT: Google Cloud Marketplace fees and commitment burn-down rules for AI agents; count of AI agent listings] | PR 11; 06 IE; 07 R-14 |
+| D9 | What AI credits does AWS Activate give, and do credits on either cloud cover Claude? Which APAC startup cohorts run in 2026? | W1 and the startup segment; Google's up to $350,000 is known | AWS Activate terms. [INPUT: startup cohort retention onto paid Agent Platform usage] | PR 11; JP 14; 06 IE; 12 A22; 13 OQ10; 08 §5 |
+| D10 | What does the Bedrock SLA say? Will Gemini 4 get a latency SLA? | Google's latency objective covers only Gemini 2.5 | SLA pages. [INPUT: plan and date for a Gemini 4 latency SLA] | 06 IE; 12 A23; 09 P0-3 |
 | D11 | What free-tier limits apply to GitHub Copilot, Cursor, Jules, Antigravity and the Gemini CLI? | Developer acquisition comparisons | Product pages | PR 16 |
 | D12 | What would telephony and payment-provider fees add to W4 and W5? | Both are excluded on both sides | Connect telephony rates; partner telephony and payment rates | PR 12; 12 A19 |
 | D13 | Can JAPAC customers pay for AI services in JPY, INR, KRW, AUD or IDR on either cloud? | Procurement friction in 13 | Billing documentation | JP 13; 13 OQ9 |
 | D14 | Is the Vertex Opus 5.5 global batch price of $2.50/$12.50 a page error? | Claude prices on Google's partner page carry confidence M | A corrected page [30] or a Google statement | GP 13; 03 conflicts |
-| D15 | How much revenue is at risk from Gemini's price increases (12-01, 01-01 and 01-12), in APAC and globally? | Price predictability (GAP-04) gates every bet in 08 | [INPUT: Gemini consumption by model and segment before and after 2026-12-01, APAC included] | 13 OQ4; 08 BET-6 |
+| D15 | How much revenue is at risk from Gemini's price increases (12-01, 01-01 and 01-12), in APAC and globally? | Price predictability (GAP-04) gates every bet in 08 | [INPUT: Gemini consumption by model and segment before and after 2026-12-01, APAC included; the November 2026 baseline for 09 P0-2] | 13 OQ4; 08 BET-6; 01; 07 RC; 09 P0-2 |
+| D16 | What 2027 Gemini price roadmap, including notice periods and the treatment of committed customers, can Google commit to publicly? | Four Gemini price increases in eight weeks make AI spend governance an unfavorable topic for Google (07 R-13). 09 needs a pricing doctrine before 2027-01-01 (D2) | A published price-change and lifecycle policy. [INPUT: Gemini price roadmap for 2027 that Cloud pricing can commit to publicly] | 01; 07 R-13, RC; 09 P0-2, D2 |
 
 ### 7.6 Financials and partner economics
 
@@ -1421,42 +1429,46 @@ These 32 inputs are observed or vendor-stated, not assumed. They are listed so t
 | E6 | What exactly was said on Amazon's Q3 2026 call, which products the Q1 2026 transcript names, and what the "SpaceX compute deal" reference on Alphabet's Q2 call means | Quotes come from a machine-translated or garbled transcript | Official transcripts | AS 12; LA 13; LG 20 |
 | E7 | When did Wiz close, and what did Alphabet originally commit to? Were there AWS-specific layoffs or sales-compensation changes in 2026? What did the 2025 AWS reorganization change? | Hypothesis H needs organizational evidence | Primary releases; reporting | LG 5; GP 8; AS 10, 14; 05-H |
 | E8 | How large is each bet in deliverable 08 today? | 08's prioritization has no internal sizing | [INPUT: revenue, growth and gross margin for Gemini Enterprise seats, Agent Platform tokens by model family, BigQuery cross-cloud usage, TPU system sales, Google Distributed Cloud AI and contact-center AI] | 08 §1 and BET-1 to BET-6 |
+| E9 | What pricing latitude does Google have under its Anthropic distribution agreement? | Decides whether the Claude cost-per-task premium can be closed by price or only by cache handling (09 P0-4, D4) | [INPUT: pricing latitude under the Anthropic distribution agreement] | 07 R-05; 09 P0-4, D4 |
 
 ### 7.7 Google portfolio status
 
 | ID | Question | Why it matters | Evidence that would settle it | Raised in |
 |---|---|---|---|---|
-| F1 | At what stage is Google's Agent Identity API, and who uses it? | AWS's agent identity is in preview; Google's stage was not captured | Release notes. [INPUT: Agent Identity API launch stage and adoption] | GP 8; 02 OQ12; 06 IE |
+| F1 | At what stage is Google's Agent Identity API, and who uses it? | AWS's agent identity is in preview; Google's stage was not captured | Release notes. [INPUT: Agent Identity API launch stage and adoption] | GP 8; 02 OQ12; 06 IE; 07 R-09 |
 | F2 | What is the status of Jules, Firebase Studio, Colab, the Gemini CLI repository and Project Mariner as a standalone product? | Coding and agent rows in 03 | Product pages; release notes | GP 5 |
-| F3 | Are Spanner and Cloud SQL AI features, Looker and Data Studio, the Lightning Engine for Spark, Data Agent Kit, Managed Lustre at 10 TB/s and the Virgo network GA? When will BigQuery `AI.SEARCH` and `CREATE AI INDEX` leave preview? | Data rows in 03; BET-2 fails if `AI.SEARCH` is still in preview on 2027-06-30 | Release notes | GP 7; 08 BET-2 |
-| F4 | Can customers buy Claude Opus and Sonnet 5.5 on Vertex with Singapore ML processing? Is Gemini Enterprise's Australian in-country option still offered? | Google's own pages conflict with Anthropic's documentation | Data-residency page [35]. [INPUT: product confirmation from Cloud AI product management and the Anthropic partnership team] | JP 10, 11; 13 OQ3 |
+| F3 | Are Spanner and Cloud SQL AI features, Looker and Data Studio, the Lightning Engine for Spark, Data Agent Kit, Managed Lustre at 10 TB/s and the Virgo network GA? When will BigQuery `AI.SEARCH` and `CREATE AI INDEX` leave preview? What does Knowledge Catalog cost, and which customers run BigQuery cross-cloud connections over Amazon S3 in production? | Data rows in 03; BET-2 fails if `AI.SEARCH` is still in preview on 2027-06-30 | Release notes. [INPUT: Knowledge Catalog pricing and measured accuracy lift on a public benchmark; citable production references for BigQuery cross-cloud connections over Amazon S3] | GP 7; 08 BET-2; 07 R-10 |
+| F4 | Can customers buy Claude Opus and Sonnet 5.5 on Vertex with Singapore ML processing? Is Gemini Enterprise's Australian in-country option still offered? | Google's own pages conflict with Anthropic's documentation | Data-residency page [35]. [INPUT: product confirmation from Cloud AI product management and the Anthropic partnership team] | JP 10, 11; 13 OQ3; 09 PE-05 |
 | F5 | When will Google's Malaysia and New Zealand Regions open? | ANZ and ASEAN residency (13) | Google Cloud Region list | JP 18 |
 | F6 | What does Google offer for mainframe and legacy modernization, and with which partners? | AWS Transform has a mainframe agent in preview | [INPUT: Google's mainframe and legacy modernization offering and partners] | 06 IE |
 | F7 | Historical details the ledger could not re-verify: the Google Domains sale, the Cloud IoT Core shutdown day, Duet AI's launch price, AlphaFold 3's code-release wording, Looker Modeler after preview, Dialogflow's version history, Code Assist productivity evidence, Project Astra's timing, ADK's GA date and the AP2 donation to FIDO | Confidence of individual Google ledger entries | Primary sources | LG 2, 3, 4, 7, 8, 9, 10, 13, 14; GP 8; 04 §8 |
+| F8 | Does Agent Platform have a GA cross-model router, and what does it save on a public benchmark? | Without one, Google has no answer to Bedrock Gateway's claimed 40–50% routing savings (07 R-07) | Release notes; a public benchmark. [INPUT: Agent Platform routing capability, GA status and measured savings] | 07 R-07 |
+| F9 | When will Agent Platform offer GA deterministic or verifiable policy enforcement? Which production customers of Agent Gateway with Model Armor can be cited? | Greenlight is AWS's provable-policy claim; Google has no formal-methods equivalent (07 R-09) | Release notes; citable references. [INPUT: roadmap date for GA deterministic policy enforcement; citable Agent Gateway and Model Armor production references] | 07 R-09 |
+| F10 | Can Claude run on Google Distributed Cloud, and under what contract? | AWS has announced Claude on premises through AI Factories. If Google Distributed Cloud cannot offer it, BET-4 rests on Gemini alone | Product documentation. [INPUT: whether Claude can run on Google Distributed Cloud, and the contractual path] | 07 R-12 |
 
 ### 7.8 Adoption, customers, developers and analysts
 
 | ID | Question | Why it matters | Evidence that would settle it | Raised in |
 |---|---|---|---|---|
-| G1 | Has any third party confirmed a customer outcome tied to a re:Invent 2026 launch? Can Google's named customers be independently verified? | No production claim in the study has third-party confirmation | Case studies with measured outcomes | IN 12; GP 11 |
+| G1 | Has any third party confirmed a customer outcome tied to a re:Invent 2026 launch? Can Google's named customers be independently verified? | No production claim in the study has third-party confirmation | Case studies with measured outcomes. [INPUT: referenceable Google production customers by industry, Region and workload] | IN 12; GP 11; 07 R-15 |
 | G2 | Which platforms run production agents: AgentCore, Agent Platform, LangGraph, CrewAI or the OpenAI Agents SDK? | GAP-16 rests on download counts | An independent survey. [INPUT: ADK projects deployed to Agent Runtime] | IN 11; 06 TE (GAP-16) |
-| G3 | How many people use Kiro, Antigravity and the Gemini CLI? What do the 2026 Stack Overflow and JetBrains surveys show beyond Claude Code and Copilot, and is Antigravity's 15% global or India-only? | GAP-11 rests on surveys, not active use | Survey tables. [INPUT: Antigravity and Gemini CLI active users after the Code Assist migration] | IN 5, 6, 7; 06 TE (GAP-11) |
+| G3 | How many people use Kiro, Antigravity and the Gemini CLI? What do the 2026 Stack Overflow and JetBrains surveys show beyond Claude Code and Copilot, and is Antigravity's 15% global or India-only? | GAP-11 rests on surveys, not active use | Survey tables. [INPUT: Antigravity weekly active developers, Gemini CLI active users and enterprise seat retention after the Code Assist sunset] | IN 5, 6, 7; 06 TE (GAP-11); 07 R-11; 08 §5 |
 | G4 | How many paid Gemini Enterprise seats are there, at what realized price and consumption, and with what attach in AWS-primary accounts that run Workspace? Does Workspace pull through Agent Platform and BigQuery? Does AI attach stall after the price rises? | BET-1 and hypothesis G | [INPUT: paid Gemini Enterprise seats, realized price per seat, consumption per seat and attach rate in AWS-primary Workspace accounts] | GP 10; 05-G; 06 IE; 08 BET-1 |
-| G5 | Where, why and to whom does Google lose AI deals against Bedrock, by segment and Region, APAC included? | No row in 03 or 06 can show where deals are actually lost | [INPUT: win/loss against Bedrock by reason code, segment and Region, H2 2026] | 06 IE; 08 BET-4; 13 OQ1 |
-| G6 | How strong are Google's partner and marketplace channels: GSI capacity, certified practitioners, partner-sourced AI revenue, Marketplace AI transaction value and fees? | AWS claims 22 FDE partners and a $1B FDE investment | [INPUT: partner-program metrics, certified AI practitioners at top GSIs, partner-sourced AI revenue, and Marketplace AI and agent transaction value and fee terms] | GP 11; 06 IE |
+| G5 | Where, why and to whom does Google lose AI deals against Bedrock, by segment and Region, APAC included? | No row in 03 or 06 can show where deals are actually lost | [INPUT: win/loss against Bedrock by reason code, segment and Region, H2 2026, including capacity, price, residency (Australia) and product churn or model retirement as reasons] | 06 IE; 08 BET-4; 13 OQ1; 01; 07 R-16, rebuttals not to use; 09 P0-1, §1 |
+| G6 | How strong are Google's partner and marketplace channels: GSI capacity, certified practitioners, partner-sourced AI revenue, Marketplace AI transaction value and fees? | AWS claims 22 FDE partners and a $1B FDE investment | [INPUT: partner-program metrics, certified AI practitioners at top GSIs, partner-sourced AI revenue, and Marketplace AI and agent transaction value and fee terms]. [INPUT: time to production for partner-led agent deployments, with references] | GP 11; 06 IE; 07 R-14 |
 | G7 | Where do Gartner and Forrester place Google and AWS in 2025–26, and what did analysts say about re:Invent 2026? | GAP-21 captures one side only | Analyst reports. [INPUT: Google's Gartner and Forrester placements, 2025–26] | IN 9; LG 18; AS 9; 06 TE (GAP-21) |
 | G8 | What do the surveys the study could not retrieve show: Flexera 2026, the Morgan Stanley CIO survey, Battery Ventures, Retool, KPMG, McKinsey and a16z? What are OpenRouter's author-level token shares? | Enterprise demand evidence is thin outside Menlo | The surveys themselves | IN 10, 16 |
 | G9 | What do Reddit developers and commentators such as Simon Willison, Latent Space and Stratechery say about re:Invent 2026? Has anyone compared it with Google Cloud Next '26 and Microsoft Ignite 2026? | Sentiment skews to Hacker News | Direct reading once search is available | IN 8, 13, 14; SI 12 |
 | G10 | Is there independent evidence on Google Cloud's enterprise sales coverage, partner quality or account management? | GTM weaknesses in 04 are limited to capacity, developer experience and lifecycle | Independent customer surveys | LG 17; 05-H |
 | G11 | Are EKS Auto Mode, Aurora DSQL, zero-ETL, Model Distillation, Custom Model Import and Marketplace agents widely used? | Recorded as "no public evidence found", not failure | AWS adoption disclosures | LA 17 |
-| G12 | Which way are the path-dependency signals moving: lab-direct growth against Bedrock growth, Claude features appearing first on other clouds, AWS AI revenue concentrating in existing accounts, regulated buyers buying directly from labs? | Triggers that would change the verdicts on hypotheses A, B, C and F | Disclosures named in 05's triggers | 05-A, 05-B, 05-C, 05-F |
+| G12 | Which way are the path-dependency signals moving: lab-direct growth against Bedrock growth, Claude features appearing first on other clouds, AWS AI revenue concentrating in existing accounts, regulated buyers buying directly from labs? | Triggers that would change the verdicts on hypotheses A, B, C and F | Disclosures named in 05's triggers | 05-A, 05-B, 05-C, 05-F; 01 |
 
 ### 7.9 Reliability and operations
 
 | ID | Question | Why it matters | Evidence that would settle it | Raised in |
 |---|---|---|---|---|
-| H1 | Are Google's spend caps GA, and how fast are caps and budget alerts enforced on both clouds? | A widely discussed report described an alert 10 hours late; the GA date rests on Hacker News commenters | An independent test of enforcement latency on both clouds. [INPUT: cap enforcement latency distribution] | 02 OQ12; 03 Spend controls; 06 IE |
-| H2 | What monthly availability do Gemini and Claude endpoints on Agent Platform achieve, and AWS's equivalents? What incidents fell below the post-event-summary threshold in 2026? | Incident lists are not availability rates | Status histories. [INPUT: measured monthly availability of Gemini and Claude endpoints on Agent Platform] | AS 11; IN 15; 06 IE |
+| H1 | Are Google's spend caps GA, and how fast are caps and budget alerts enforced on both clouds? | A widely discussed report described an alert 10 hours late; the GA date rests on Hacker News commenters | An independent test of enforcement latency on both clouds. [INPUT: cap enforcement latency distribution and GA documentation] | 02 OQ12; 03 Spend controls; 06 IE; 07 R-13; 09 P0-2 |
+| H2 | What monthly availability do Gemini and Claude endpoints on Agent Platform achieve, and AWS's equivalents? What incidents fell below the post-event-summary threshold in 2026? | Incident lists are not availability rates | Status histories. [INPUT: measured monthly availability of Gemini and Claude endpoints on Agent Platform] | AS 11; IN 15; 06 IE; 01 |
 
 ### 7.10 JAPAC
 
@@ -1486,8 +1498,8 @@ These 32 inputs are observed or vendor-stated, not assumed. They are listed so t
 
 | Gap | Resolution | Where |
 |---|---|---|
-| GP 8: Ironwood GA date (2025-11-06 announcement vs 2026-03-31) | 2026-03-31, from Google's own Cloud TPU release notes [20]. The research called it an independent tracker's date | Conventions; 03, 04, 05, 12 |
-| The pricing brief's $0.08 per session-hour Managed Agents charge on Bedrock | No charge on Bedrock in preview; $0.08 is Anthropic's own-platform price [1][2] | Conventions; 03, 04, 05, 11, 12 |
+| GP 8: Ironwood GA date (2025-11-06 announcement vs 2026-03-31) | 2026-03-31, from Google's own Cloud TPU release notes [20]. The research called it an independent tracker's date | Conventions; 01, 03, 04, 05, 09, 12 |
+| The pricing brief's $0.08 per session-hour Managed Agents charge on Bedrock | No charge on Bedrock in preview; $0.08 is Anthropic's own-platform price [1][2] | Conventions; 03, 04, 05, 07, 11, 12 |
 | IA 22 and II 16: Google equivalents from pre-mid-2026 knowledge | Replaced with the Google portfolio brief's 12-05 statuses | 02, 03 |
 | AS 8 and LA 10: no independent Ergo placement | Artificial Analysis index 38, rank 18 overall and second among open-weight models; OpenRouter throughput [10][13] | Independent brief; 02, 03 |
 | GP 4: Artificial Analysis top-three values | Claude Fable 5.2 65, GPT-6.2 Astra 62, Gemini 4 Neon 62 [19] | Independent brief; Conventions |
@@ -1505,10 +1517,10 @@ These were settled in the conventions file, so every document should use the sam
 
 | ID | Conflict | Evidence on each side | Resolution | Applied in |
 |---|---|---|---|---|
-| R-01 | Price of Claude Managed Agents on Bedrock | The pricing brief recorded $0.08 per session-hour, billed by AWS. AWS's What's New post says there is no additional charge beyond Claude tokens and AWS resources [2]. Anthropic's pricing page applies $0.08 to its own platform and says its rates do not apply on Bedrock [1] | No charge on Bedrock during the preview. The pricing brief misread Anthropic's page. The GA price is unknown | 03, 04, 05, 11, 12. Not yet in 02 or 13 (8.3) |
-| R-02 | Ironwood GA date | Google's 2025-11-06 post was headlined as GA but said "generally available in the coming weeks" [21]. The Cloud TPU release notes record TPU7x in preview on 2025-11-24 and GA on 2026-03-31 [20]. The Google portfolio brief called the second date an independent tracker's | 2026-03-31, from Google's release notes. Either date is well before re:Invent, so no position depends on it | 03, 04, 05, 12. Not yet in 02 or 13 (8.3) |
+| R-01 | Price of Claude Managed Agents on Bedrock | The pricing brief recorded $0.08 per session-hour, billed by AWS. AWS's What's New post says there is no additional charge beyond Claude tokens and AWS resources [2]. Anthropic's pricing page applies $0.08 to its own platform and says its rates do not apply on Bedrock [1] | No charge on Bedrock during the preview. The pricing brief misread Anthropic's page. The GA price is unknown | 03, 04, 05, 07, 11, 12. Not yet in 02 or 13 (8.3) |
+| R-02 | Ironwood GA date | Google's 2025-11-06 post was headlined as GA but said "generally available in the coming weeks" [21]. The Cloud TPU release notes record TPU7x in preview on 2025-11-24 and GA on 2026-03-31 [20]. The Google portfolio brief called the second date an independent tracker's | 2026-03-31, from Google's release notes. Either date is well before re:Invent, so no position depends on it | 01, 03, 04, 05, 09, 12. Not yet in 02 or 13 (8.3) |
 | R-03 | Delivery-ledger totals | The research ledgers' totals against deliverable 04's six re-ratings (table below) | Use the re-rated totals: AWS 19 DELIVERED, 11 DEPRECATED-REPOSITIONED, 6 LIMITED-AVAILABILITY, 4 PARTIAL, 4 DELAYED, 3 UNVERIFIABLE, 2 DELIVERED-LIMITED-ADOPTION, 1 ASPIRATIONAL-NOT-COMMITMENT; Google 14 DELIVERED, 6 DEPRECATED-REPOSITIONED, 4 PARTIAL, 4 UNVERIFIABLE, 3 LIMITED-AVAILABILITY, 2 DELAYED, 1 DELIVERED-LIMITED-ADOPTION | Conventions; 03, 05. 04 still carries an older note calling this a conflict (8.3) |
-| R-04 | OpenAI model status on Bedrock | The price list shows ungated prices for GPT-6 Sol and Luna. AWS's documentation history lists the Daybreak variants of Sol and Luna for eligible customers. The ledger shows GPT-6.2 Astra and Sol GA on 11-17 [24]. About Amazon describes the wider partnership [25] | GA for GPT-5.6, GPT-6 Astra, GPT-6.2 Astra and GPT-6.2 Sol. Daybreak (cyber) models gated. Base GPT-6 Sol and Luna probably GA (HYPOTHESIS) | 02, 03, 12. 13 states Sol and Luna are gated, as FACT (8.3) |
+| R-04 | OpenAI model status on Bedrock | The price list shows ungated prices for GPT-6 Sol and Luna. AWS's documentation history lists the Daybreak variants of Sol and Luna for eligible customers. The ledger shows GPT-6.2 Astra and Sol GA on 11-17 [24]. About Amazon describes the wider partnership [25] | GA for GPT-5.6, GPT-6 Astra, GPT-6.2 Astra and GPT-6.2 Sol. Daybreak (cyber) models gated. Base GPT-6 Sol and Luna probably GA (HYPOTHESIS) | 02, 03, 07, 12. 13 states Sol and Luna are gated, as FACT (8.3) |
 | R-05 | AWS AI revenue | Recaps implied a new figure | None at re:Invent. AWS's last figure is a run-rate above $25B, from Q2 2026 earnings (AWS-CLAIM) [44] | All |
 | R-06 | Trainium2 availability | The research ledger rated it DELIVERED. It launched in one Region through Capacity Blocks [9] and was "largely sold out" in April 2026 (AWS-CLAIM) | LIMITED-AVAILABILITY, the same standard applied to Trainium3 | All. Deliverable 04's APAC rationale still conflicts with the Region table (8.3) |
 
@@ -1527,23 +1539,23 @@ These were settled in the conventions file, so every document should use the sam
 
 | ID | Conflict | Resolution | Where |
 |---|---|---|---|
-| R-07 | Status of AI Factories with Claude: one inventory had Announced (undated) after a 404; the other had GA from a What's New entry worded "now deliver", with no price, SLA or Region list [26] | Announced (undated), dated 12-02. No price, SLA, country list or production customer. A lead time of about 3–6 months is reported | 02, 03 |
+| R-07 | Status of AI Factories with Claude: one inventory had Announced (undated) after a 404; the other had GA from a What's New entry worded "now deliver", with no price, SLA or Region list [26] | Announced (undated), dated 12-02. No price, SLA, country list or production customer. A lead time of about 3–6 months is reported | 01, 02, 03, 07 |
 | R-08 | OpenAI models in AI Factories: About Amazon says they can run on premises "for the first time"; iTWire calls it an intention [27] | Announced (undated), readiness N / N / N. Left open | 02, 03 |
-| R-09 | AWS Marketplace for agents: one inventory could not verify it; the other found GA What's New posts dated 11-19 [39] | GA for agent mode, Data as a Service and Express Checkout. Budget-bounded buying not verified | 02 |
+| R-09 | AWS Marketplace for agents: one inventory could not verify it; the other found GA What's New posts dated 11-19 [39] | GA for agent mode, Data as a Service and Express Checkout. Budget-bounded buying not verified | 02, 07 |
 | R-10 | IBM and AWS APAC Center of Excellence: GA in one brief, Announced (undated) in another [40] | Counted as launched; it is a five-year collaboration | 02 |
-| R-11 | Gemini on Google Distributed Cloud: GA in the Google portfolio brief, Preview in JAPAC | Both hold. Air-gapped GDC with Gemini is GA; KDDI's Japan offering is in trial [41] | 02, 13 |
+| R-11 | Gemini on Google Distributed Cloud: GA in the Google portfolio brief, Preview in JAPAC | Both hold. Air-gapped GDC with Gemini is GA; KDDI's Japan offering is in trial [41] | 01, 02, 07, 08, 13 |
 | R-12 | Kiro Crew: listed as GA; AWS says "starting today" with no label [38] | Counted as GA and flagged | 02 |
-| R-13 | Ergo throughput: about 147 tokens/s median on OpenRouter at launch, 188–209 three days later; 164 then 300 on Artificial Analysis; one Hacker News user saw 35; AWS claims more than 400 [10][12][13] | Treat as volatile and show every figure with its date and source | 02, 03, 05. Not yet in 04 or 13 (8.3) |
+| R-13 | Ergo throughput: about 147 tokens/s median on OpenRouter at launch, 188–209 three days later; 164 then 300 on Artificial Analysis; one Hacker News user saw 35; AWS claims more than 400 [10][12][13] | Treat as volatile and show every figure with its date and source | 02, 03, 05, 07. Not yet in 01, 04 or 13 (8.3) |
 | R-14 | Trainium in APAC: the JAPAC brief found none; the EC2 Region table lists Trn2 in Tokyo, Mumbai, Hyderabad and Melbourne [22], and the Capacity Block price list names Hyderabad [23] | Cite the Region table for where Trn2 is listed and the ledger rating for whether capacity can be bought | 03, 06, 13. Not yet in 04 (8.3) |
 | R-15 | Ergo's rank: 18th on the Artificial Analysis index against "second of 36 open-weight models" [13] | Both true for different populations; both shown with the population named | 03 |
-| R-16 | List-price parity for Claude against Artificial Analysis's measured cost per task, which is higher on Google's endpoint [17][18] | List prices are the base case; the measured premium is a sensitivity | 03, 06, 12 |
+| R-16 | List-price parity for Claude against Artificial Analysis's measured cost per task, which is higher on Google's endpoint [17][18] | List prices are the base case; the measured premium is a sensitivity | 01, 03, 06, 07, 09, 12 |
 | R-17 | Claude Fable 5.2 fast mode: the pricing brief called it first-party only; Anthropic's announcement lists it for Google Cloud and not AWS [42] | Available on Google Cloud, not AWS (M). The pricing note referred to Anthropic's own price list | 03 |
-| R-18 | Bedrock Reserved tier: the conventions say Bedrock "sells a Reserved tier"; the price list shows it covers Claude 4.5 and 4.6 and Haiku 4.5, not Claude 5.x, with a unit labeled "per 1M TPM-hour" [36] | Coverage narrowed to older models. Unit read as per 1K TPM-hour (ESTIMATE, M) | 03, 12 |
-| R-19 | TPU 8t and 8i: one brief marked them delayed; the Google ledger marked them unverifiable until the window closes [32][33] | "GA not verified; due by 2026-12-31" | 03, 04, 06 |
+| R-18 | Bedrock Reserved tier: the conventions say Bedrock "sells a Reserved tier"; the price list shows it covers Claude 4.5 and 4.6 and Haiku 4.5, not Claude 5.x, with a unit labeled "per 1M TPM-hour" [36] | Coverage narrowed to older models. Unit read as per 1K TPM-hour (ESTIMATE, M) | 03, 07, 12 |
+| R-19 | TPU 8t and 8i: one brief marked them delayed; the Google ledger marked them unverifiable until the window closes [32][33] | "GA not verified; due by 2026-12-31" | 01, 03, 04, 06, 07, 08, 09 |
 | R-20 | Gemini 2.5 retirement date: 10-16 in one source, 10-20 in another [31] | Stated as October 2026 | 03 |
-| R-21 | Agent Platform's Claude Opus 5.5 global batch price of $2.50/$12.50 does not fit its other Claude prices [30] | Treated as a probable page error; not used | 03 |
-| R-22 | Bedrock Gateway support for models on other clouds: the What's New page against keynote recaps that say "next year" [28] | Left open; re-check 2027-04-15 | 04 |
-| R-23 | AWS Context: GA on AWS's What's New page [29] and About Amazon; preview in some recaps | Counted GA in 02 from the primary page; left open in 04 per connector | 02, 04 |
+| R-21 | Agent Platform's Claude Opus 5.5 global batch price of $2.50/$12.50 does not fit its other Claude prices [30] | Treated as a probable page error; not used | 03, 09 |
+| R-22 | Bedrock Gateway support for models on other clouds: the What's New page against keynote recaps that say "next year" [28] | Left open; re-check 2027-04-15 | 04, 07 |
+| R-23 | AWS Context: GA on AWS's What's New page [29] and About Amazon; preview in some recaps | Counted GA in 02 from the primary page; left open in 04 per connector | 02, 04, 07 |
 | R-24 | Gemini 4 launch details: DataCamp says Argon came first, for trusted cyber defenders; the Q3 call says Carbon went to them first; the Vertex lifecycle table shows Argon GA [37] | The ledger relies on Google's own sources; left open | 04 |
 | R-25 | Claude on Vertex in Singapore: Google's page marks ML processing in Singapore for Claude 5.x [35]; Anthropic's documentation lists only global and multi-region endpoints for Claude 4.5 and later | Left open; needs product confirmation | 13 OQ3 |
 | R-26 | Nova Premier: a July 2026 report says it is being wound down; AWS's lifecycle page does not list it | Shown as unconfirmed; DELAYED verdict unaffected | 04 |
@@ -1558,16 +1570,17 @@ These are quality problems found while compiling this appendix. Each one has a s
 | Q-02 | 02: deep dive "5. Trainium3 cost claim and Trainium4 roadmap" and inventory row INF-003. 13: §4.2 APAC availability lag history (Ironwood row) | Ironwood's GA date shown as "disputed (2025-11-06 or 2026-03-31)" | Use 2026-03-31, citing the Cloud TPU release notes (R-02) |
 | Q-03 | 04: §2 Re-ratings (PD-AWS-004); §3 Theme 1, row PD-AWS-004; §4 APAC lag table (Accelerators row); §7 Symmetric comparison (silicon access row); §8 open question on APAC Trainium | "No APAC found after 24.0 months" for Trn2. The EC2 Region table cited by 03, 06 and 13 lists Trn2 in four APAC Regions, and the price list names a Hyderabad Capacity Block | Keep LIMITED-AVAILABILITY on the sold-out grounds; correct the APAC wording and lag figure |
 | Q-04 | 04: §1 Source limits (Ironwood GA date note) and §2 ("Conflict with the shared facts") | Notes say the conventions file calls 2026-03-31 an independent tracker's date and carries the research totals. The conventions file has since adopted both of 04's positions | Delete both notes |
-| Q-05 | 04: §4 Claims arithmetic (Ergo throughput) and §5 scrutiny table (Ergo row). 13: §2.1 and §4.3. Conventions: Ergo bullet | Only the OpenRouter figure (147, then 188–209) is given. Artificial Analysis's 164 at launch and 300 on 12-05, used in 02, 03 and 05, is omitted, so 04's "37% of the claim" understates the latest reading | Show both series with dates (R-13) |
-| Q-06 | 13: §1 (first list) and §2.1 | States as FACT, H that the re:Invent additions GPT-6 Sol and Luna are for eligible customers only. 02, 03 and the conventions treat base Sol and Luna as probably GA (HYPOTHESIS); 12 treats GPT-6.2 Sol as GA | Align with R-04 and keep the HYPOTHESIS label until access pages are checked |
+| Q-05 | 04: §4 Claims arithmetic (Ergo throughput) and §5 scrutiny table (Ergo row). 13: §2.1 and §4.3. 01: "What AWS is promising that customers should scrutinize", Ergo bullet. Conventions: Ergo bullet | Only the OpenRouter figure (147, then 188–209) is given. Artificial Analysis's 164 at launch and 300 on 12-05, used in 02, 03, 05 and 07, is omitted, so 04's "37% of the claim" understates the latest reading. 01 cites the Artificial Analysis leaderboard (its source 6) for the 147 figure, which Artificial Analysis did not report | Show both series with dates, as 07 R-06 does (R-13) |
+| Q-06 | 13: §1 (first list) and §2.1 | States as FACT, H that the re:Invent additions GPT-6 Sol and Luna are for eligible customers only. 02, 03, 07 and the conventions treat base Sol and Luna as probably GA (HYPOTHESIS); 12 treats GPT-6.2 Sol as GA | Align with R-04 and keep the HYPOTHESIS label until access pages are checked |
 | Q-07 | 13: Sources, entry 106 | The AWS China page [34] is the only deliverable URL not found in any research file | Confirm it was fetched under the conventions' rule for checking a disputed fact, or replace it with a research source |
 | Q-08 | 03: §3 Models, row "Latency to first answer token" | The row's AWS evidence is Ergo throughput in tokens per second, a different metric from time to first token | Rename the row or give time-to-first-token figures |
-| Q-09 | 02: deep dive "8. AI spend governance"; 03: §4 Model platforms, Spend controls row; 13: §2.2 Digital natives | The same Hacker News report [14] is labeled OTHER-CLAIM, unverified in 02 and INDEPENDENT, M in 13. 03's "spend caps GA 2026-10-30" rests on commenters in the same thread | Use one label (OTHER-CLAIM for the user's report) and mark the GA date as unverified |
-| Q-10 | Sources lists of 02, 03, 04, 05, 06, 08, 11, 12 and 13 | Metadata differs for the same URL. The ITPro live blog [8] is dated 12-02 in 02 and 11 and 12-01 in 04. About Amazon's AWS–OpenAI post [25] is dated 12-02 in 02, 03, 06 and 13, 12-01 in 05 and 11, and "12-01, updated 12-02" in 04 and 08. Google's Ironwood post [21] carries two titles: one in 02, 03, 05 and 06, another in 04 and 12 | Harmonize titles and dates; this register uses one version of each |
-| Q-11 | 08: Sources, and references to action IDs | 14 numbered sources are never cited in the text: entries 4, 5, 8, 34, 37, 50 to 54, 57, 58, 64 and 75. 08 also cites action IDs (for example CM-01, PE-07, GT-06) defined in 09, which did not exist when this was written | Cite or remove the 14 entries; check action IDs once 09 lands |
+| Q-09 | 02: deep dive "8. AI spend governance". 03: §4 Model platforms, Spend controls row. 07: R-13, Google's position. 09: P0-2. 13: §2.2 Digital natives | The same Hacker News report [14] is labeled OTHER-CLAIM, unverified in 02 and INDEPENDENT, M in 09 and 13. 03 and 07 date spend-caps GA to 2026-10-30 on the word of commenters in the same thread | Use one label (OTHER-CLAIM for the user's report) and mark the GA date as unverified |
+| Q-10 | Sources lists of 02, 03, 04, 05, 06, 09, 11 and 12 | Metadata differs for the same URL. The ITPro live blog [8] is dated 12-02 in 02 and 11 and 12-01 in 04. Google's Ironwood post [21] carries one title in 02, 03, 05, 06 and 09 and another in 04 and 12. The AWS–OpenAI post [25], listed here earlier, was harmonized to "2026-12-01 (updated 2026-12-02)" in every deliverable while this appendix was compiled | Harmonize titles and dates; this register uses one version of each |
+| Q-11 | 07: R-05, "What is true" | Menlo's enterprise spend shares are labeled OTHER-CLAIM. 01, 05, 08, 09 and 13 label the same survey INDEPENDENT, M | Use one label, with the investor disclosure the conventions require |
 | Q-12 | 05: §B, the $100 model | Compute as a share of token revenue is 25–45% in Step 2, 30–45% as the infrastructure fee in outcome (i) and 25–40% in the outcome (ii) assumptions | Use one range, or explain why the fee and the lab's wholesale cost differ |
-| Q-13 | 12: Bottom line. 06: GAP-07 | "1.2x to 2.7x" mixes effort levels. The 1.2x is Opus 5.5 at max effort; the 2.7x is Opus 5.5 at low effort ($2.64 against $0.98), which 06 compares with providers "elsewhere" and 12 attributes to Bedrock. The workbook uses max effort only (1.17x and 1.62x) | State the effort level and the comparator |
+| Q-13 | 12: Bottom line. 06: GAP-07. 01: "What AWS got right", Measured cost per task. 07: R-02, Google's position | "1.2x to 2.7x" mixes effort levels. The 1.2x is Opus 5.5 at max effort; the 2.7x is Opus 5.5 at low effort ($2.64 against $0.98), which 06 and 09 compare with providers "elsewhere" and 01, 07 and 12 attribute to Bedrock. The workbook uses max effort only (1.17x and 1.62x) | State the effort level and the comparator, as the table in 09 P0-4 does |
 | Q-14 | Research files: google-portfolio gap 8 | It calls 2026-03-31 an "independent tracker" date, though the date comes from Google's release notes | Note the correction in the research file, or rely on R-02 |
+| Q-15 | 01: "What would change this assessment", last line | Points to `14-adversarial-review.md` for the direct answers and the four-perspective review. That file did not exist on 2026-12-05 | Publish 14 with 01, or remove the pointer |
 
 ### 8.4 A method caveat on slip statistics
 
@@ -1592,18 +1605,18 @@ These are quality problems found while compiling this appendix. Each one has a s
 12. Amazon Ergo: A fast, cost-effective open-weights model (discussion thread) — Hacker News, 2026-12-01. https://news.ycombinator.com/item?id=50718402
 13. Amazon Ergo model page — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/models/amazon-ergo
 14. Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) — Hacker News, 2026-12-04. https://news.ycombinator.com/item?id=50760520
-15. 2026: The State of Enterprise AI — Menlo Ventures, 2026-11-03. https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
+15. 2026: The State of Enterprise AI — Menlo Ventures (an Anthropic investor), 2026-11-03. https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
 16. AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive — SemiAnalysis, 2026-11-27. https://newsletter.semianalysis.com/p/trainium3-inferencex
 17. Claude Opus 5.5 providers — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/models/claude-opus-5-5/providers
 18. Claude Sonnet 5.5 providers — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/models/claude-sonnet-5-5/providers
-19. LLM Leaderboard (Intelligence Index v5.0.2) — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/leaderboards/models
+19. LLM Leaderboard — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/leaderboards/models
 20. Cloud TPU release notes — Google Cloud, 2026-12-05 (accessed). https://docs.cloud.google.com/tpu/docs/release-notes
 21. Announcing Ironwood TPUs General Availability and new Axion VMs — Google Cloud blog, 2025-11-06. https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads
 22. Amazon EC2 instance types by Region — AWS docs, 2026-12-05 (accessed). https://docs.aws.amazon.com/ec2/latest/instancetypes/ec2-instance-regions.html
 23. Amazon EC2 Capacity Blocks for ML pricing — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/capacityblocks/pricing/
 24. OpenAI GPT-6.2 Astra and GPT-6.2 Sol are now generally available on Amazon Bedrock — AWS What's New, 2026-11-17. https://aws.amazon.com/about-aws/whats-new/2026/11/openai-gpt-6-2-astra-sol-amazon-bedrock/
 25. AWS and OpenAI partner to help enterprises secure, build, and scale AI — About Amazon, 2026-12-01 (updated 2026-12-02). https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai
-26. AWS and Anthropic extend partnership (Claude on-premises, Managed Agents) — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
+26. AWS and Anthropic extend partnership (Claude on-premises via AI Factories, Managed Agents) — About Amazon, 2026-12-02. https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents
 27. AWS re:Invent 2026 day 3: Claude goes on-premises, Aurora learns to branch — iTWire, 2026-12-03. https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data
 28. Amazon Bedrock Gateway and smart routing are now available in gated preview — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/
 29. AWS Context is now generally available — AWS What's New, 2026-12-01. https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/
