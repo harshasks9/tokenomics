@@ -169,7 +169,7 @@ ESTIMATE. The structure is medium confidence; the numbers are low confidence. Ev
 - Claude costs Microsoft about Anthropic's list price, which is the same on every channel (FACT, H for list parity; HYPOTHESIS, L that Microsoft pays near list inside Copilot) [17].
 - Model tokens are about 15–30% of seat revenue, 40–60% of credit revenue and about 85% of Foundry agent spend (HYPOTHESIS, L; the Foundry share follows the re:Invent task model).
 - Claude carries 30–50% of the frontier tokens in Microsoft's products (HYPOTHESIS, L). Microsoft does not disclose the split.
-- Neoclouds supply 10–20% of Microsoft's AI compute (HYPOTHESIS, L). Microsoft's disclosed neocloud commitments are up to about $70.9B over several years, against about $170B of capex in calendar 2026 alone [46][47][13].
+- Neoclouds supply 10–20% of Microsoft's AI compute (HYPOTHESIS, L). Microsoft's disclosed neocloud commitments are up to about $70.9B over several years, against about $170B of capex in calendar 2026 alone [46][47][13]. That capex excludes $329.1B of leases signed but not yet commenced (FACT, H) [34].
 - A lab selling directly spends 25–45% of its revenue on compute, the range used in the re:Invent model (HYPOTHESIS, M).
 - OpenAI pays Microsoft a revenue share through 2030, reported as 20% and subject to an undisclosed cap. We use 10–20% to allow for the cap (FACT for the terms; INDEPENDENT, M for the 20%) [39][48].
 - Azure's share of OpenAI's compute is 25–40% and of Anthropic's 10–20% (HYPOTHESIS, L). OpenAI also has commitments with Oracle, AWS, CoreWeave, AMD, Broadcom and NVIDIA, about $1.15T in total in one estimate. Anthropic's commitments are with AWS, Google and Microsoft [49][50][51].
@@ -242,7 +242,7 @@ Counting the suite, Microsoft's revenue from the account falls by about 40–50%
 
 - **Microsoft's share of AI spend falls from about $81 to about $20 per $100** when the relationship moves to labs or rival assistants, a drop of about three-quarters. Its revenue from the account, counting the suite, falls by about 40–50%. AWS's take in the re:Invent model fell from about $50 to about $20 on a different bill, so the two are not like for like.
 - **Microsoft's hedge is asymmetric.** Each dollar of OpenAI spend returns about 27 cents to Microsoft, through Azure compute and the revenue share. Each dollar of Anthropic spend returns about 5 cents. Gemini spend returns nothing in knowledge work. In coding, Gemini use inside GitHub Copilot earns Microsoft seat and credit revenue [148].
-- **Seat erosion matters as much as share of AI spend.** In the 1,000-person example, Microsoft's AI capture in outcome (ii) is about $15,400 a month (about 20% of $76,000). Losing 100 E7 seats to agents costs $9,900 a month, about two-thirds of that (ESTIMATE, L).
+- **Seat erosion matters as much as share of AI spend.** In the 1,000-person example, Microsoft's AI capture in outcome (ii) is about $15,400 a month (about 20% of $76,000). Losing 100 seats to agents costs $6,000 a month at E5 prices and $9,900 at E7, about 40% to two-thirds of that (ESTIMATE, L).
 - **Traditional cloud primitives are a small share of a knowledge-work AI bill in either outcome.** What decides the split is who holds the contract, the identity and the context.
 - **Google gains materially only where Gemini wins the assistant:** in variant (iii), and in Gemini's share of outcome (ii), about $14 per $100 on spend shares (about $24 on presence). About $6 of the $14 is TPU compute sold to Anthropic. In outcome (i), Google captures nothing it can see.
 
@@ -618,7 +618,7 @@ Does Microsoft's existing customer estate make AI adoption easier, or does it cr
 ### Evidence for: retrofit and inertia
 
 - **The suite is being retrofitted.** Althoff: "E5 was created pre the agentic world" (MSFT-CLAIM, M) [36]. E7 bundles the retrofit. Office in Copilot moves the apps inside the assistant rather than redesigning them [29].
-- **Evidence of value is thin.** Six public-sector studies found modest self-reported time savings (10–26 minutes a day) and no measured productivity result. All predate agents and Cowork (INDEPENDENT, H) [103][102][104][105]. Gartner (2025): 5% of organizations that finished Copilot pilots were moving to larger deployment (INDEPENDENT, M) [106].
+- **Evidence of value is thin.** Six public-sector studies found modest self-reported time savings (10–26 minutes a day) and no measured productivity result. All predate agents and Cowork (INDEPENDENT, H) [103][102][104][105]. Gartner (2025, 187 IT leaders, pre-agent product): 5% of organizations that finished Copilot pilots were moving to larger deployment (INDEPENDENT, M) [106].
 - **Retrofitted permissions leak.** Three Copilot data-exfiltration chains have been disclosed since June 2025, all fixed and none exploited in the wild. The ledger rates Copilot's permission controls PARTIAL (INDEPENDENT, H) [107].
 - **Windows slips.** Agents built into Windows 11 are "still coming". Recall was delayed by about 10 months (ledger PD-MSFT-030). Copilot+ PCs reached about 2.3% of shipments (INDEPENDENT, M) [93][108].
 - **The core proved fragile.** The 24-hour Microsoft 365 outage came from a latent July defect, and the fix took 5–6 days to reach all regions (FACT, H) [99]. Reuters reported a "Code Red" with a one-hour response target (INDEPENDENT, M) [109].
@@ -935,7 +935,7 @@ Where Google's path dependency cuts the other way:
 33. Microsoft to expand Azure Maia system to multi-gigawatt deployments — Official Microsoft Blog, 2026-10-12. https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/
 34. Microsoft 2026 Annual Report (FY26 10-K financial statements) — Microsoft IR, 2026-10-14. https://www.microsoft.com/investor/reports/ar26/index.html
 35. Introducing the new Microsoft IQ: Putting your organization's intelligence to work in every agent — Azure Blog, 2026-11-17. https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent
-36. Ignite 2026 keynote recap — Microsoft Azure Korea community, 2026-12-05. https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/
+36. Ignite 2026 keynote recap (Korean) — Microsoft Azure Korea community blog, 2026-11-18. https://microsoft.github.io/azurekorea/ignite-2026-keynote-recap/
 37. Microsoft FY26 Q4 earnings conference call — Microsoft IR, 2026-07-29. https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4
 38. Microsoft Ignite 2026: Building Windows for the next era of work — Windows Experience Blog, 2026-11-17. https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/
 39. The next phase of the Microsoft-OpenAI partnership — Official Microsoft Blog, 2026-04-27. https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/
@@ -989,7 +989,7 @@ Where Google's path dependency cuts the other way:
 87. Gemini Enterprise Agent Platform release notes — Google Cloud, 2026-12-05. https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
 88. Gemini Enterprise Agent Platform pricing — Google Cloud, 2026-12-05. https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing
 89. Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) — Hacker News, 2026-12-04. https://news.ycombinator.com/item?id=50760520
-90. What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents — Azure SQL Blog, 2026-12-05. https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764
+90. What's new in databases at Microsoft Ignite 2026: AI-ready data for apps and agents — Azure SQL Blog, 2026-11-17. https://techcommunity.microsoft.com/blog/azuresqlblog/whats-new-in-databases-at-microsoft-ignite-2026-ai-ready-data-for-apps-and-agent/4570764
 91. Microsoft Fabric pricing — Microsoft, 2026-12-05. https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/
 92. BigQuery release notes — Google Cloud, 2026-12-05. https://docs.cloud.google.com/bigquery/docs/release-notes
 93. Ignite 2026: Agents Are Still Coming to Windows 11 — Thurrott, 2026-11-17. https://www.thurrott.com/?p=343991
@@ -1007,7 +1007,7 @@ Where Google's path dependency cuts the other way:
 105. Evaluation of a trial of generative AI (Copilot) in The Treasury — Australian Treasury, 2025-02-11. https://evaluation.treasury.gov.au/publications/evaluation-generative-artificial-intelligence
 106. Gartner: Microsoft Copilot hype offset by ROI and readiness realities — Techpartner.news, 2025-06-26. https://www.techpartner.news/news/gartner-microsoft-copilot-hype-offset-by-roi-and-readiness%20realities-618118
 107. Microsoft 365 Copilot SearchLeak: one-click data exfiltration — The Next Web, 2026-06-15. https://thenextweb.com/news/microsoft-365-copilot-searchleak-one-click-data-exfiltration
-108. Microsoft's Copilot AI PC plan fizzled, but it still served a purpose — Engadget, 2026-12-05. https://www.engadget.com/computing/laptops/microsofts-copilot-ai-pc-plan-fizzled-but-it-still-served-a-purpose-130000239.html
+108. Microsoft's Copilot+ AI PC plan fizzled, but it still served a purpose — Engadget, 2025-12-05. https://www.engadget.com/computing/laptops/microsofts-copilot-ai-pc-plan-fizzled-but-it-still-served-a-purpose-130000239.html
 109. Microsoft declares 'Code Red' after historic outage, internal memos show (Reuters) — BNN Bloomberg, 2026-11-24. https://www.bnnbloomberg.ca/business/company-news/2026/11/24/microsoft-declares-code-red-after-historic-outage-internal-memos-show-reuters-exclusive/
 110. Microsoft offers in-country data processing to 15 countries to strengthen sovereign controls for Microsoft 365 Copilot — Microsoft 365 Blog, 2025-11-04. https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/
 111. JetBrains Developer Ecosystem 2026 coding-agent adoption — Gigazine, 2026-08-24. https://gigazine.net/gsc_news/en/20260824-ai-coding-agent-adoption-trends/

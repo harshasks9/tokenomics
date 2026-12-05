@@ -130,7 +130,7 @@ The capability ratings in `03`, the gap ratings in `06` and the workload table i
 - **A model lead did not hold share before.** Gemini 3 Pro led at launch, and spend share still fell from 21% to 9%. Platform share tracks which labs' models a cloud can sell more than first-party quality.
 - **Concentration was reported for Microsoft only.** Google's Anthropic-linked backlog may be up to about 55% of $561B (ESTIMATE, L). Alphabet's Q3 free cash flow was −$9.1B and its TPU inventory rose to $13.3B [3]. Both companies are funding AI capacity ahead of revenue, and each depends on one lab.
 - **Microsoft's margin fall was misattributed.** Microsoft Cloud gross margin fell from 68% to 66%, which management attributes to AI infrastructure and the mix shift toward Azure. Company operating margin rose from 48.9% to 49.7% over the same year [7].
-- **Headline numbers were assertions.** The $100 split blended presence with spend; on Menlo's spend shares alone, Google's take in the multi-lab outcome roughly halves. The "$80 of $100" and the "94%" pool did not survive.
+- **Headline numbers were assertions.** The $100 split blended presence with spend; on Menlo's spend shares alone, Google's take in the multi-lab outcome falls from about $24 to about $14 of each $100. The "$80 of $100" and the "94%" pool did not survive.
 - **Pricing was read asymmetrically.** Microsoft's increases were described as a meter and margin pressure, Google's as an advantage, although Google raised its Workspace plans more in percentage terms.
 
 ## Explicit items
