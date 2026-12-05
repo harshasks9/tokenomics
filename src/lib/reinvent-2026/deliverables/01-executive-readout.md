@@ -12,7 +12,7 @@ AWS did not try to win the frontier-model race at re:Invent 2026, and it does no
 - **Demand secured with equity.** Amazon has invested $18B in Anthropic and $50B in OpenAI. The labs committed more than $238B of compute spend in return, roughly 40% of AWS's $578B backlog (ESTIMATE, M; method in `11-aws-strategy.md`) [2][14][15]. AWS last put its AI business above a $25B run-rate at Q2 2026 earnings and gave no new figure at re:Invent (AWS-CLAIM) [3].
 - **Silicon economics.** Trainium3 is GA. SemiAnalysis found it beats GB300 on cost per token at TCO across most of the curve, with weaker time to first token. AWS engineers supported that study, and AWS does not submit Trainium to MLPerf (INDEPENDENT, M) [16].
 - **Day-one headroom.** Bedrock's default for Claude Opus 5.5 is 30M tokens per minute cross-region (FACT) [9]. That is what a proof of concept actually meets.
-- **Measured cost per task.** At identical list prices, Artificial Analysis measured Google's Claude endpoint at 1.2x to 2.7x Bedrock's cost per task, mainly because of how caching is priced and handled (INDEPENDENT, M) [7][8].
+- **Measured cost per task.** List prices are identical, but Artificial Analysis measured higher cost per task on Google's Claude endpoint. At max effort it measured 1.17x Bedrock for Opus 5.5 ($11.79 against $10.04) and 1.62x for Sonnet 5.5 ($14.47 against $8.91). At low effort, Opus 5.5 on Google cost 2.7x other providers ($2.64 against $0.98). Artificial Analysis attributes most of the gap to how caching is priced and handled (INDEPENDENT, M) [7][8].
 - **Incumbency converted into AI.** MUFG named AWS "one of its primary AI providers" at re:Invent (AWS-CLAIM, H) [17]. In Japan, AWS hosts 1,564 municipalities on Government Cloud against Google's 8 (INDEPENDENT, H) [18][32].
 
 ## Where Google is genuinely behind
@@ -32,7 +32,7 @@ Google is ahead in model latency and multimodality, available accelerators (Iron
 
 AWS rarely misses a dated commitment outright: none of its 50 ledger entries is MISSED-EXPLICIT, and silicon dates have held (`04-promise-delivery-ledger.md`). Its narrative runs ahead of delivery in specific places:
 
-- **Ergo's speed and benchmarks.** AWS claims 400 tokens/s; independent measurement shows a median of about 147 on Bedrock. Turbo mode is in limited preview. Ergo is verbose: $1.67 per index task against $0.41 for Claude Haiku 5.5, which scores about the same (INDEPENDENT, H) [6][12].
+- **Ergo's speed and benchmarks.** AWS claims more than 400 tokens/s. Independent measurements put the median at 147 on OpenRouter at launch and about 300 on Artificial Analysis by 12-05 (INDEPENDENT, M) [34][35]. Turbo mode is in limited preview. Ergo is verbose: $1.67 per index task against $0.41 for Claude Haiku 5.5, which scores about the same (INDEPENDENT, H) [6][12].
 - **Agent trust, mostly in preview.** IAM agent identity, Greenlight, Bedrock Gateway budgets and agent discovery are preview or gated preview, mostly without prices or Region lists (FACT, H) [27][28].
 - **AI Factories.** Claude can run on premises, but pricing, country list and SLA are unpublished, and named customers are only exploring (FACT for the announcement) [29].
 - **Trainium access.** Trainium2 is still LIMITED-AVAILABILITY, and AWS calls Trainium3 "nearly fully subscribed". AWS says "much of" Trainium4 is already reserved (AWS-CLAIM, M) [33].
@@ -124,3 +124,5 @@ The six direct answers and the four-perspective adversarial review are in `14-ad
 31. Cloud Market Growth Rate Surges to Well Over 50% per Year; Q3 Revenues Reach $168 Billion — Synergy Research Group, 2026-10-29. https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion
 32. Government cloud provider counts (column) — issoh, accessed 2026-12-05. https://www.issoh.co.jp/md/column/16643
 33. Amazon (AMZN) Q1 2026 Earnings Call Transcript — The Motley Fool, 2026-04-29. https://www.fool.com/earnings/call-transcripts/2026/04/29/amazon-amzn-q1-2026-earnings-call-transcript/
+34. Amazon Ergo 1.0 providers — OpenRouter, 2026-12-05 (accessed). https://openrouter.ai/amazon/ergo-1.0
+35. Amazon Ergo — Artificial Analysis, 2026-12-05 (accessed). https://artificialanalysis.ai/models/amazon-ergo
