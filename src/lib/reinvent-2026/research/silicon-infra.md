@@ -320,7 +320,7 @@ leaderboard capture (gap).
 | Signal | AWS | Google |
 |---|---|---|
 | Revenue (Q3 2026) | AWS $46.0B, +39% YoY; Q2 +37%; Q1 +28% [44][45][51] | Google Cloud $30.7B, +103% YoY; Q2 +82%; Q1 +63% [20][47] |
-| Capex | Q3 2026 $77.3B; TTM $215.2B; 2026 cash capex guided ~$220B (per Q3 release, as read by fetch tool; M) [51] | Q1 $35.7B, Q2 $44.9B, Q3 $51.4B (Alphabet total; $132.0B YTD) [20][47] |
+| Capex | Q3 2026 $77.3B; TTM $215.2B; 2026 cash capex "approximately $220 billion" (Q3 release; FACT H) [51] | Q1 $35.7B, Q2 $44.9B, Q3 $51.4B (Alphabet total; $132.0B YTD) [20][47] |
 | Power / GW | Contracted Trainium GW: Anthropic up to 5 GW, OpenAI ~2 GW [14][15]. "Capacity Flow" adds 750 MW/yr of usable capacity; lease-to-operation cut from ~30 to ~12 months; fleet PUE 1.14; ">20 data-centre rooms weekly" in 2026 [5]. "AI chip installed every 14 seconds" ≈ 2.25M chips/yr (ESTIMATE: 31.5M s ÷ 14) [7] | Anthropic >1 GW TPU in 2026 + ~3.5 GW from 2027 [18][19]. "Six times more computing power per unit of electricity than five years ago" [9]. **No company-wide GW figure found in 2026 SEC releases** |
 | Constraint statements | Not found in 2026 SEC releases; call transcripts not retrievable (gap) | Not found in releases (gap) |
 
@@ -387,7 +387,7 @@ TPU use, Meta–Google TPU contract terms and HN/Reddit developer sentiment not 
 10. Tom's Hardware, "Google splits its TPU into two chips…", 2026-04-27. https://www.tomshardware.com/tech-industry/semiconductors/google-splits-its-tpu-into-two-chips-for-the-first-time-with-training-and-inference-variants
 11. AWS, "Amazon EC2 Capacity Blocks for ML pricing". https://aws.amazon.com/ec2/capacityblocks/pricing/ (accessed 2026-12-05)
 12. Amazon, "AWS activates Project Rainier…", 2025-06-24, updated 2025-10-29. https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster
-13. Techtimes / AWS Q1 2026 release (see [44]) for ">1M Trainium2" usage statements.
+13. AWS Trainium customers page ("almost a million Trainium2 chips", see [38]) and Tech Times [4] ("over one million Trainium2 chips"), accessed 2026-12-05.
 14. CNBC, "Amazon to invest up to another $25 billion in Anthropic…", 2026-04-20. https://www.cnbc.com/2026/04/20/amazon-invest-up-to-25-billion-in-anthropic-part-of-ai-infrastructure.html
 15. Amazon press release, "OpenAI and Amazon Announce Strategic Partnership", 2026-02-27. https://press.aboutamazon.com/2026/2/openai-and-amazon-announce-strategic-partnership
 16. SemiAnalysis, "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive", 2026-11-27 (public portion). https://newsletter.semianalysis.com/p/trainium3-inferencex

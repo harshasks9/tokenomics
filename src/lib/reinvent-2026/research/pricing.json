@@ -21903,7 +21903,858 @@
    "confidence": "H"
   }
  ],
- "quotas": [],
+ "quotas": [
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 5.5 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "30,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 5.5 global cross-region inference tokens per minute - default",
+   "value": "30,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 5.5 in-region on-demand tokens per minute - default",
+   "value": "15,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 5 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "30,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 5 global cross-region inference tokens per minute - default",
+   "value": "30,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 5 in-region on-demand tokens per minute - default",
+   "value": "15,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 4.8 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "30,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 4.8 global cross-region inference tokens per minute - default",
+   "value": "30,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 4.7 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "10,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 4.6 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "3,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 4.6 global cross-region inference tokens per minute - default",
+   "value": "3,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 4.6 in-region on-demand tokens per minute - default",
+   "value": "1,500,000 TPM",
+   "region": "each supported region",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Sonnet 5.5 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "6,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Sonnet 5.5 global cross-region inference tokens per minute - default",
+   "value": "6,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Sonnet 5 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "6,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Sonnet 5 global cross-region inference tokens per minute - default",
+   "value": "6,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Sonnet 5 in-region on-demand tokens per minute - default",
+   "value": "3,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Sonnet 4.6 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "6,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Sonnet 4.6 global cross-region inference tokens per minute - default",
+   "value": "6,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Sonnet 4.6 in-region on-demand tokens per minute - default",
+   "value": "3,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Haiku 5.5 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "10,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Haiku 5.5 global cross-region inference tokens per minute - default",
+   "value": "10,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Haiku 4.5 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "5,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Haiku 4.5 global cross-region inference tokens per minute - default",
+   "value": "5,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Fable 5.2 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "10,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Fable 5.2 global cross-region inference tokens per minute - default",
+   "value": "10,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Fable 5.1 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "10,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Fable 5.1 global cross-region inference tokens per minute - default",
+   "value": "10,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Fable 5 geo cross-region inference tokens per minute (input+output) - default",
+   "value": "4,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Fable 5 global cross-region inference tokens per minute - default",
+   "value": "4,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Nova 2 Lite geo cross-region inference tokens per minute (input+output) - default",
+   "value": "8,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Nova 2 Lite global cross-region inference tokens per minute - default",
+   "value": "8,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Nova 2 Pro Preview geo cross-region inference tokens per minute (input+output) - default",
+   "value": "1,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Nova 2 Pro Preview global cross-region inference tokens per minute - default",
+   "value": "1,000,000 TPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Haiku 4.5 global cross-region requests per minute - default",
+   "value": "10,000 RPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Opus 4.6 global cross-region requests per minute - default",
+   "value": "10,000 RPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Claude Sonnet 4.6 global cross-region requests per minute - default",
+   "value": "10,000 RPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Nova 2 Lite global cross-region requests per minute - default",
+   "value": "2,000 RPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Nova 2 Pro Preview global cross-region requests per minute - default",
+   "value": "100 RPM",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Nova 2 Lite global cross-region tokens per day",
+   "value": "11,520,000,000",
+   "region": "each supported region",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Opus 5.5 input tokens per minute",
+   "value": "20,000,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Opus 5.5 output tokens per minute",
+   "value": "2,000,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Opus 5 input tokens per minute",
+   "value": "20,000,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Opus 5 output tokens per minute",
+   "value": "2,000,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Sonnet 5 input tokens per minute",
+   "value": "3,000,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Sonnet 5 output tokens per minute",
+   "value": "300,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Fable 5.1 input tokens per minute",
+   "value": "5,000,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Fable 5.1 output tokens per minute",
+   "value": "500,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Fable 5 input tokens per minute",
+   "value": "2,000,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock (bedrock-mantle endpoint)",
+   "limit": "Claude Fable 5 output tokens per minute",
+   "value": "200,000",
+   "region": "each supported region",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Batch inference input file size (Claude Opus 5 / Sonnet 4.6 / Haiku 4.5)",
+   "value": "1 GB",
+   "region": "each supported region",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock",
+   "limit": "Cross-region inference data residency",
+   "value": "Geographic profiles route within US/EU/APAC geography; Global profiles route to any commercial region (~10% cheaper); priced by source region; CloudTrail logs inferenceRegion",
+   "region": "global",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock AgentCore Runtime",
+   "limit": "Active session workloads per account",
+   "value": "5,000 in us-east-1 and us-west-2; 2,500 in other regions",
+   "region": "us-east-1",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock AgentCore Runtime",
+   "limit": "Total agents per account",
+   "value": "1,000",
+   "region": "us-east-1",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock AgentCore Runtime",
+   "limit": "Maximum hardware per session",
+   "value": "2 vCPU/8 GB default; up to 8 vCPU/32 GB with resource configurations (V2)",
+   "region": "us-east-1",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock AgentCore Runtime",
+   "limit": "Maximum session duration (microVM)",
+   "value": "8 hours",
+   "region": "us-east-1",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock AgentCore Runtime",
+   "limit": "Async job max duration",
+   "value": "8 hours (microVMs), 14 days (Instances)",
+   "region": "us-east-1",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock AgentCore Runtime",
+   "limit": "Data-plane TPS per account (InvokeAgentRuntime etc.)",
+   "value": "1,000 TPS",
+   "region": "us-east-1",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock AgentCore Runtime",
+   "limit": "New Runtime session creation rate",
+   "value": "25 TPS",
+   "region": "us-east-1",
+   "adjustable": true,
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock AgentCore Runtime",
+   "limit": "Session storage",
+   "value": "1 GB per session",
+   "region": "us-east-1",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "AWS",
+   "service": "Amazon Bedrock AgentCore Runtime",
+   "limit": "Docker image size",
+   "value": "2 GB (V1) / 10 GB (V2)",
+   "region": "us-east-1",
+   "adjustable": false,
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Standard PayGo (shared capacity)",
+   "limit": "Gemini Pro/Neon/Carbon/Argon org-level prioritized throughput, Tier 1 ($10-$250 30-day spend)",
+   "value": "500,000 TPM (burndown-adjusted, per model, global endpoint; not a hard cap)",
+   "region": "global",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Standard PayGo (shared capacity)",
+   "limit": "Gemini Pro/Neon/Carbon/Argon org-level prioritized throughput, Tier 2 ($250-$2,000)",
+   "value": "1,000,000 TPM (burndown-adjusted, per model, global endpoint; not a hard cap)",
+   "region": "global",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Standard PayGo (shared capacity)",
+   "limit": "Gemini Pro/Neon/Carbon/Argon org-level prioritized throughput, Tier 3 ($2,000-$50,000)",
+   "value": "2,000,000 TPM (burndown-adjusted, per model, global endpoint; not a hard cap)",
+   "region": "global",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Standard PayGo (shared capacity)",
+   "limit": "Gemini Pro/Neon/Carbon/Argon org-level prioritized throughput, Tier 4 (>$50,000)",
+   "value": "10,000,000 TPM (burndown-adjusted, per model, global endpoint; not a hard cap)",
+   "region": "global",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Standard PayGo (shared capacity)",
+   "limit": "Gemini Flash/Flash-Lite/Hydrogen org-level prioritized throughput, Tier 1 ($10-$250 30-day spend)",
+   "value": "2,000,000 TPM (burndown-adjusted, per model, global endpoint; not a hard cap)",
+   "region": "global",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Standard PayGo (shared capacity)",
+   "limit": "Gemini Flash/Flash-Lite/Hydrogen org-level prioritized throughput, Tier 2 ($250-$2,000)",
+   "value": "4,000,000 TPM (burndown-adjusted, per model, global endpoint; not a hard cap)",
+   "region": "global",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Standard PayGo (shared capacity)",
+   "limit": "Gemini Flash/Flash-Lite/Hydrogen org-level prioritized throughput, Tier 3 ($2,000-$50,000)",
+   "value": "10,000,000 TPM (burndown-adjusted, per model, global endpoint; not a hard cap)",
+   "region": "global",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Standard PayGo (shared capacity)",
+   "limit": "Gemini Flash/Flash-Lite/Hydrogen org-level prioritized throughput, Tier 4 (>$50,000)",
+   "value": "50,000,000 TPM (burndown-adjusted, per model, global endpoint; not a hard cap)",
+   "region": "global",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Standard PayGo",
+   "limit": "Multi-region (us/eu) and single-region endpoints",
+   "value": "Standard PayGo without usage tiers, separate capacity pools; single-region has lowest headroom",
+   "region": "us / eu / regional",
+   "adjustable": false,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI Flex/Deferred",
+   "limit": "Flex PayGo model request rate (shared with Deferred)",
+   "value": "3,000 RPM per project per base model",
+   "region": "global",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "Agent Runtime query/streamQuery per minute",
+   "value": "90",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "Agent Runtime resources per project",
+   "value": "100",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "Agent Runtime session writes per minute",
+   "value": "500",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "Agent Runtime session reads per minute",
+   "value": "10,000",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "Session event appends per minute",
+   "value": "1,000",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "Memory Bank writes per minute",
+   "value": "100",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "Memory Bank reads per minute",
+   "value": "300",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "Code Execution sandbox execute requests per minute",
+   "value": "1,000",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "Code Execution sandbox entities per region",
+   "value": "1,000",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "BidiStreamQuery concurrent live connections per minute",
+   "value": "10",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Agent Platform Agent Runtime (Agent Engine)",
+   "limit": "A2A sendMessage/cancelTask per minute",
+   "value": "60",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI RAG Engine",
+   "limit": "RAG Engine data-service requests per minute per region",
+   "value": "60",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI RAG Engine",
+   "limit": "RAG Engine retrieve (RetrievalContexts) requests per minute per region",
+   "value": "600",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  },
+  {
+   "provider": "Google",
+   "service": "Vertex AI RAG Engine",
+   "limit": "RAG Engine concurrent ImportRagFiles",
+   "value": "3 RPM",
+   "region": "per region",
+   "adjustable": true,
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/quotas",
+   "checked": "2026-12-05"
+  }
+ ],
  "facts": [
   {
    "id": "F-001",
@@ -22354,6 +23205,66 @@
    "pub_date": "accessed 2026-12-05",
    "stale": false,
    "note": ""
+  },
+  {
+   "id": "F-031",
+   "topic": "Quota: Bedrock Claude defaults",
+   "claim": "Bedrock default cross-region (geo and global) quotas: Opus 5.5 / Opus 5 / Opus 4.8 30M TPM; Fable 5.2/5.1 and Haiku 5.5 10M TPM; Sonnet 5.5 / Sonnet 5 / Sonnet 4.6 6M TPM; in-region on-demand Opus 5.5 15M TPM (not adjustable). Cross-region quotas adjustable.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Amazon Bedrock endpoints and quotas",
+   "publisher": "AWS",
+   "url": "https://docs.aws.amazon.com/general/latest/gr/bedrock.html",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-032",
+   "topic": "Quota: Vertex Standard PayGo tiers",
+   "claim": "Vertex Standard PayGo replaces fixed per-model quotas with spend-based org tiers on the global endpoint: Pro-class Gemini 500K-10M TPM, Flash-class 2M-50M TPM across Tiers 1-4 ($10 to >$50K 30-day spend); thresholds are prioritisation levels, not hard caps; multi-region and single-region endpoints get no tiers and separate capacity pools.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Standard PayGo",
+   "publisher": "Google",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-033",
+   "topic": "Data residency vs price",
+   "claim": "Bedrock geographic cross-region profiles keep processing within US/EU/APAC; global profiles route worldwide and are ~10% cheaper; Vertex multi-region (us/eu) endpoints constrain processing to a jurisdiction but cost +10% for Claude and lose Standard PayGo tier throughput.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Cross-Region inference / Standard PayGo",
+   "publisher": "AWS / Google",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "F-034",
+   "topic": "Agent runtime limits",
+   "claim": "AgentCore Runtime: 8-hour max microVM session, 2 vCPU/8 GB default (8 vCPU/32 GB max), 5,000 active sessions in us-east-1, 25 TPS new-session rate. Google Agent Runtime: 90 query RPM and 100 runtime resources per project by default; Memory Bank 100 write / 300 read RPM.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "AgentCore quotas / Agent Platform quotas",
+   "publisher": "AWS / Google",
+   "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/bedrock-agentcore-limits.html",
+   "pub_date": "accessed 2026-12-05",
+   "stale": false,
+   "note": ""
   }
  ],
  "gaps": [
@@ -22372,6 +23283,7 @@
   "AWS & Google Marketplace fees, EDP/PPA terms, Savings Plans for Bedrock/SageMaker, flexible CUD rates, AWS Activate and Google for Startups AI credit tiers (and whether credits cover Claude) not captured.",
   "Telephony (DID/toll-free per-minute) for Amazon Connect not captured.",
   "APAC-source egress tables on Google network pricing page are tabbed and not separately captured.",
+  "Claude-on-Vertex per-model default quotas (QPM/TPM) not found on fetched docs pages (Claude doc page has no quota table).",
   "Bedrock 'Reserved' tier unit ('1M TPM Hour' vs per 1K TPM) needs confirmation against the AWS pricing page."
  ]
 }
