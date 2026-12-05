@@ -175,7 +175,7 @@ As of 2026-12-05. This is an independent analysis built only from public sources
     - Using or integrating: ServiceNow, Salesforce, Datadog.
     - Planning: Delta, LoanLogics, Accenture.
     - Exploring: Paylocity.
-- **Strands Box** is an open-source sandbox for Claude Code, Codex and Kiro CLI, released in November. Its exact date is unpinned [70][12]. AgentCore Runtime support for it is in preview [35].
+- **Strands Box** is an open-source sandbox for Claude Code, Codex and Kiro CLI, released in November. Its exact date is unpinned [70][71][12]. AgentCore Runtime support for it is in preview [35].
 
 **AgentCore** (month-level dates from the release notes [35] unless stated)
 
