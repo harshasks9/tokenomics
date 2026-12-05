@@ -267,6 +267,135 @@
    ]
   },
   {
+   "id": "PD-GOOG-W-012",
+   "company": "Google",
+   "theme": "coding (free tier for individuals)",
+   "promise": "\"Get coding help from Gemini Code Assist — now for free\": \"practically unlimited capacity with up to 180,000 code completions per month\" (6,000 requests/day) in \"the public preview of Gemini Code Assist for individuals\".",
+   "promise_date": "2025-02-25",
+   "promise_source": {
+    "title": "Get coding help from Gemini Code Assist — now for free",
+    "url": "https://blog.google/technology/developers/gemini-code-assist-free/",
+    "date": "2025-02-25"
+   },
+   "promised_outcome": "A free, high-allowance AI coding assistant for individual developers (positioned against GitHub Copilot Free's 2,000 completions/month)",
+   "timeline": "public preview; no end date stated",
+   "what_shipped": "Free tier ran ~16 months. On 2026-05-19 Google announced that from 2026-06-18 Gemini Code Assist IDE extensions and Gemini CLI \"stopped serving requests\" for Gemini Code Assist for individuals and for Google AI Pro/Ultra consumer tiers; \"Login with Google\" no longer works. Users are pointed to the Antigravity family (Antigravity Free plan uses a weekly quota, per re:Invent google-portfolio).",
+   "current_status": "Discontinued for consumer accounts; replaced by Antigravity.",
+   "adoption_evidence": "INDEPENDENT proxy: Gemini Code Assist VS Code extension 5.83M installs (accessed 2026-12-05, re:Invent independent.md); no active-user figures.",
+   "remaining_gap": "The 180,000-completions free allowance no longer exists in its original form.",
+   "customer_consequence": "Individual developers who standardised on the free extension had ~30 days' notice to move tools; the free offer that undercut GitHub Copilot Free was withdrawn rather than converted.",
+   "verdict": "DEPRECATED-REPOSITIONED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Get coding help from Gemini Code Assist — now for free",
+     "url": "https://blog.google/technology/developers/gemini-code-assist-free/",
+     "date": "2025-02-25"
+    },
+    {
+     "title": "An important update: Transitioning Gemini CLI to Antigravity CLI (Google Developers Blog)",
+     "url": "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+     "date": "2026-05-19"
+    },
+    {
+     "title": "Gemini Code Assist consumer accounts (deprecation page)",
+     "url": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Gemini CLI and Code Assist shutting down for consumers (9to5Google)",
+     "url": "https://9to5google.com/2026/06/17/gemini-cli-code-assist-shutting-down/",
+     "date": "2026-06-17"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-013",
+   "company": "Google",
+   "theme": "coding (Gemini CLI)",
+   "promise": "Gemini CLI, \"fully open source (Apache 2.0)\", with \"the industry's largest allowance: 60 model requests per minute and 1,000 requests per day at no charge\" for personal Google accounts, \"during this preview\".",
+   "promise_date": "2025-06-25",
+   "promise_source": {
+    "title": "Gemini CLI: your open-source AI agent",
+    "url": "https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/",
+    "date": "2025-06-25"
+   },
+   "promised_outcome": "Free, open-source terminal coding agent with a generous free quota",
+   "timeline": "preview; no end date stated",
+   "what_shipped": "Gemini CLI shipped and was widely used. On 2026-05-19 Google announced a transition to the closed-harness Antigravity CLI (\"we can serve you best by pouring our energy into a single product\"); from 2026-06-18 the free Login-with-Google tier and AI Pro/Ultra access stopped. Gemini CLI remains usable with paid Gemini API / Agent Platform keys and Code Assist Standard/Enterprise licences (themselves stop-sold 2026-10-09, see PD-GOOG-W-014). Google says Antigravity CLI will not have 1:1 feature parity at launch.",
+   "current_status": "Open-source CLI still exists but its free quota has ended and Google's investment has moved to Antigravity CLI.",
+   "adoption_evidence": "INDEPENDENT proxies (accessed 2026-12-05, re:Invent independent.md): google-gemini/gemini-cli 109.6k GitHub stars; 2.19M npm downloads in 30 days to 2026-12-03 (vs 71.0M Claude Code, 117.3M OpenAI Codex).",
+   "remaining_gap": "Free allowance withdrawn after ~12 months; feature parity in the successor not guaranteed.",
+   "customer_consequence": "Teams that scripted CI and developer workflows around Gemini CLI's free tier must move to paid keys or a new tool with different extension semantics.",
+   "verdict": "DEPRECATED-REPOSITIONED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Gemini CLI: your open-source AI agent",
+     "url": "https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/",
+     "date": "2025-06-25"
+    },
+    {
+     "title": "An important update: Transitioning Gemini CLI to Antigravity CLI",
+     "url": "https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
+     "date": "2026-05-19"
+    },
+    {
+     "title": "Bye-bye Gemini CLI: Google nudges devs toward Antigravity (The Register)",
+     "url": "https://www.theregister.com/ai-ml/2026/05/20/bye-bye-gemini-cli-google-nudges-devs-toward-antigravity/5243605",
+     "date": "2026-05-20"
+    },
+    {
+     "title": "Gemini Code Assist consumer accounts (deprecation page)",
+     "url": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals?hl=en",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-014",
+   "company": "Google",
+   "theme": "coding (enterprise: Gemini Code Assist Standard/Enterprise)",
+   "promise": "Gemini Code Assist Enterprise generally available from $45 per user-month ($19 on a 1-year promo to 2025-03-31), with code customization from private repositories; GitHub.com and GitLab.com first, \"additional source control systems and self-hosted, on-prem repos coming in early 2025\".",
+   "promise_date": "2024-10",
+   "promise_source": {
+    "title": "Introducing Gemini Code Assist Enterprise (Google Cloud blog)",
+    "url": "https://cloud.google.com/blog/products/application-development/introducing-gemini-code-assist-enterprise",
+    "date": "2024-10 (search snippet; not fetched)"
+   },
+   "promised_outcome": "An enterprise AI coding product competing with GitHub Copilot Business/Enterprise, grounded in the customer's own code",
+   "timeline": "GA at announcement; more repo hosts \"early 2025\"",
+   "what_shipped": "Code customization GA 2024-09-30 (release notes); docs now list GitHub Enterprise, GitLab Enterprise and Bitbucket Data Center hosts and up to 20,000 indexed repos; customization in Gemini CLI/agent mode in preview 2025-11-12. Then the product was sunset: no new Standard/Enterprise purchases from 2026-10-09; new Gemini Enterprise Standard/Plus subscriptions no longer include Code Assist; annual auto-renewal until 2027-01-31, monthly until 2027-12-31; Gemini Enterprise entitlement ends 2027-03-31; \"Support will be limited to the Gemini 3.x model family only.\" \"Going forward, agentic coding assistance will be available through Antigravity.\"",
+   "current_status": "Stop-sold exactly two years after the Enterprise launch; supported to contract end on frozen models.",
+   "adoption_evidence": "INDEPENDENT proxy: 5.83M VS Code installs (all tiers). Management conceded (Q2 2026 call) \"coding and agentic coding is an example of [areas where] we need to improve\" (re:Invent ledger source [2]).",
+   "remaining_gap": "Customers must re-platform to Antigravity in Gemini Enterprise before final renewal; whether code-customization indexes carry over was not documented on the sunset page.",
+   "customer_consequence": "Enterprise buyers who chose Google over GitHub Copilot face a forced product migration within 2-3 years of purchase, with models frozen in the interim.",
+   "verdict": "DEPRECATED-REPOSITIONED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Introducing Gemini Code Assist Enterprise",
+     "url": "https://cloud.google.com/blog/products/application-development/introducing-gemini-code-assist-enterprise",
+     "date": "2024-10"
+    },
+    {
+     "title": "Gemini Code Assist release notes",
+     "url": "https://docs.cloud.google.com/gemini/docs/codeassist/release-notes",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Code customization overview",
+     "url": "https://docs.cloud.google.com/gemini/docs/codeassist/code-customization-overview",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Gemini Code Assist sunset",
+     "url": "https://docs.cloud.google.com/gemini/docs/codeassist/sunset",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
    "id": "PD-GOOG-W-020",
    "company": "Google",
    "theme": "competition with Microsoft (EU licensing complaint)",
