@@ -1,0 +1,2788 @@
+{
+ "agent": "japac",
+ "as_of": "2026-12-05",
+ "method_note": "~30 web searches plus fetches of Microsoft Learn, Microsoft Source Asia, government sites and the Azure Retail Prices API (2026-12-05). Google and regulatory facts reused from src/lib/reinvent-2026/research/japac.md with their underlying URLs.",
+ "announcements": [
+  {
+   "id": "IG-JP-001",
+   "date": "2026-04-03",
+   "title": "Microsoft US$10B Japan investment 2026-2029 with SoftBank/SAKURA GPU access via Azure",
+   "service": "Azure / Microsoft 365 / GitHub",
+   "area": "regions",
+   "where": "pre-ignite",
+   "status": "ANNOUNCED-UNDATED",
+   "delivery_commitment": "2026-2029",
+   "novelty": "INCREMENTAL",
+   "regions": "Japan",
+   "pricing": "not published",
+   "msft_claims": [
+    "94% of Nikkei 225 firms use Microsoft 365 Copilot (MSFT-CLAIM)",
+    "3.4M people skilled in two years (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "Same-day editor's note moved Japan Copilot in-country processing to 2028"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini on GDC at KDDI Osaka-Sakai; Sakana investment",
+    "status": "PREVIEW",
+    "note": "Sibling re:Invent japac"
+   },
+   "materiality": "high",
+   "why_it_matters": "Largest Microsoft Japan pledge; pairs capacity with domestic GPU partners while Copilot residency slips to 2028.",
+   "sources": [
+    {
+     "title": "Microsoft deepens its commitment to Japan with $10 billion investment",
+     "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
+     "date": "2026-04-03"
+    },
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "id": "IG-JP-002",
+   "date": "2026-04-03",
+   "title": "Microsoft 365 Copilot in-country processing re-scoped to local inferencing; Japan 2028, Malaysia dropped",
+   "service": "Microsoft 365 Copilot",
+   "area": "sovereign",
+   "where": "blog",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "AU/IN/UAE/UK/US end-2026; Canada 2027; Japan 2028",
+   "novelty": "REBRAND-REPACKAGE",
+   "regions": "AU, IN, JP (+UAE, UK, US, CA)",
+   "pricing": "included",
+   "msft_claims": [],
+   "independent_evidence": [
+    "Roadmap RM571886 'In development' Dec 2026 target (2026-09-23)"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "Gemini Enterprise in-country locations JP/IN/SG",
+    "status": "GA",
+    "note": "GA with allowlist"
+   },
+   "materiality": "high",
+   "why_it_matters": "Opens a two-year residency window for Google in Japan.",
+   "sources": [
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    },
+    {
+     "title": "RM571886 Microsoft Copilot (Microsoft 365): Local inferencing (roadmap mirror)",
+     "url": "https://mc.merill.net/message/RM571886",
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "id": "IG-JP-003",
+   "date": "2026-04-23",
+   "title": "Microsoft A$25B Australia investment to end-2029; MACS extension",
+   "service": "Azure",
+   "area": "regions",
+   "where": "pre-ignite",
+   "status": "ANNOUNCED-DATED",
+   "delivery_commitment": "by end-2029",
+   "novelty": "INCREMENTAL",
+   "regions": "Australia",
+   "pricing": "not published",
+   "msft_claims": [
+    "footprint +140% by end-2029 (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "A$1B Digital Future Initiative",
+    "status": "UNKNOWN",
+    "note": "Sibling"
+   },
+   "materiality": "high",
+   "why_it_matters": "Cements Microsoft as AU public-sector anchor.",
+   "sources": [
+    {
+     "title": "Microsoft deepens commitment to Australia with A$25 billion investment",
+     "url": "https://news.microsoft.com/source/asia/2026/04/23/investing-in-australias-ai-future/",
+     "date": "2026-04-23"
+    }
+   ]
+  },
+  {
+   "id": "IG-JP-004",
+   "date": "2026-09-21",
+   "title": "India South Central (Hyderabad) region launched as Asia/Global South hub",
+   "service": "Azure",
+   "area": "regions",
+   "where": "pre-ignite",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "India",
+   "pricing": "n/a",
+   "msft_claims": [
+    "US$20.5B India commitment (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "Unite.AI reports GA 2026-08-06"
+   ],
+   "customers_named": [
+    {
+     "name": "HDFC Bank",
+     "stage": "announced",
+     "evidence": "DR region"
+    },
+    {
+     "name": "Adani Group",
+     "stage": "announced",
+     "evidence": "named"
+    },
+    {
+     "name": "Bajaj Finserv",
+     "stage": "announced",
+     "evidence": "named"
+    },
+    {
+     "name": "PB Pay",
+     "stage": "announced",
+     "evidence": "named"
+    }
+   ],
+   "google_equivalent": {
+    "name": "US$15B Visakhapatnam AI hub",
+    "status": "UNKNOWN",
+    "note": "Sibling"
+   },
+   "materiality": "medium",
+   "why_it_matters": "Capacity, but no Foundry OpenAI model yet listed in the region.",
+   "sources": [
+    {
+     "title": "Microsoft establishes India South Central region as a strategic hub for Asia and Global South",
+     "url": "https://news.microsoft.com/source/asia/2026/09/21/ai-ambition-into-action-microsoft-brings-ai-ready-capabilities-across-its-india-cloud-infrastructure-establishes-india-south-central-region-as-a-strategic-hub-for-asia-and-global-south/",
+     "date": "2026-09-21"
+    },
+    {
+     "title": "Microsoft brings fourth India cloud region online in Hyderabad (Unite.AI)",
+     "url": "https://www.unite.ai/microsoft-brings-fourth-india-cloud-region-online-in-hyderabad/",
+     "date": "2026-08"
+    },
+    {
+     "title": "Region availability for Foundry Models sold by Azure",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "IG-JP-005",
+   "date": "2026-05-20",
+   "title": "NTT DATA tsuzumi 2 on Microsoft Foundry (Japan)",
+   "service": "Microsoft Foundry",
+   "area": "models",
+   "where": "press-release",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Japan",
+   "pricing": "pay-as-you-go via Azure Marketplace",
+   "msft_claims": [],
+   "independent_evidence": [
+    "Evaluation purpose only; no tuning"
+   ],
+   "customers_named": [],
+   "google_equivalent": {
+    "name": "none found for tsuzumi on Vertex",
+    "status": "NONE",
+    "note": "Google aligned with Sakana"
+   },
+   "materiality": "low",
+   "why_it_matters": "Microsoft distributes Japanese local models in its catalogue.",
+   "sources": [
+    {
+     "title": "tsuzumi 2 available on Microsoft Azure (NTT DATA)",
+     "url": "https://www.nttdata.com/global/ja/news/topics/2026/052001",
+     "date": "2026-05-20"
+    }
+   ]
+  },
+  {
+   "id": "IG-JP-006",
+   "date": "2026-02-26",
+   "title": "Australia five-year Volume Sourcing Arrangement incl. Copilot",
+   "service": "Microsoft 365 Copilot / Azure",
+   "area": "copilot-m365",
+   "where": "blog",
+   "status": "GA",
+   "delivery_commitment": null,
+   "novelty": "INCREMENTAL",
+   "regions": "Australia",
+   "pricing": "volume pricing (not published)",
+   "msft_claims": [
+    "'confidence for whole-of-government Copilot adoption' (MSFT-CLAIM)"
+   ],
+   "independent_evidence": [
+    "DTA leads the arrangement"
+   ],
+   "customers_named": [
+    {
+     "name": "Australian Government (APS)",
+     "stage": "announced",
+     "evidence": "VSA"
+    }
+   ],
+   "google_equivalent": {
+    "name": "none found",
+    "status": "NONE",
+    "note": ""
+   },
+   "materiality": "high",
+   "why_it_matters": "Whole-of-government licensing vehicle that includes Copilot.",
+   "sources": [
+    {
+     "title": "Enabling the next phase of digital government in Australia (VSA)",
+     "url": "https://news.microsoft.com/source/asia/2026/02/26/enabling-the-next-phase-of-digital-government-in-australia/",
+     "date": "2026-02-26"
+    }
+   ]
+  }
+ ],
+ "capabilities": [
+  {
+   "id": "MS-JP-001",
+   "company": "Microsoft",
+   "layer": "infrastructure",
+   "capability": "APAC region footprint",
+   "product": "Azure regions",
+   "status": "GA",
+   "since": "2010-01-01",
+   "regions": "16 GA APAC regions + restricted Australia Central 2; preview Taiwan North, Southeast Asia 3",
+   "pricing": "n/a",
+   "limits": "No region in TH, VN, PH; Taiwan and Johor in preview",
+   "evidence": "Azure regions list updated 2026-11-22",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "List of Azure Regions",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-002",
+   "company": "Microsoft",
+   "layer": "model-platform",
+   "capability": "APAC Data Zone (bloc-bounded processing) for Azure OpenAI",
+   "product": "Microsoft Foundry Data Zone Standard / Provisioned / Batch",
+   "status": "GA",
+   "since": "2026-12-05",
+   "regions": "australiaeast, japaneast, koreacentral, southeastasia, southindia",
+   "pricing": "1.2x Global tokens (GPT-6.x, GPT-5.6); PTU $1.20/h",
+   "limits": "Processing anywhere in APAC, not in-country; Microsoft may add regions without notice; DZ Provisioned only gpt-5.2 and gpt-5.6-sol",
+   "evidence": "Deployment types page and region availability tables; launch date of APAC zone not found ('since' = date observed)",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Understanding deployment types in Microsoft Foundry Models",
+     "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/deployment-types",
+     "date": "2026-08-12"
+    },
+    {
+     "title": "Region availability for Foundry Models sold by Azure",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+     "date": "2026-10-19"
+    },
+    {
+     "title": "Azure Retail Prices API",
+     "url": "https://prices.azure.com/api/retail/prices",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-003",
+   "company": "Microsoft",
+   "layer": "model-platform",
+   "capability": "In-country pay-as-you-go frontier model",
+   "product": "Azure OpenAI Standard (regional)",
+   "status": "GA",
+   "since": "2026-07-09",
+   "regions": "Australia East only (gpt-5.6-sol)",
+   "pricing": "not compared",
+   "limits": "JP/IN only gpt-4o and gpt-4.1-mini; KR/SG embeddings only",
+   "evidence": "Standard/Regional APAC table",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Region availability for Foundry Models sold by Azure",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-004",
+   "company": "Microsoft",
+   "layer": "model-platform",
+   "capability": "In-country provisioned GPT-5.x",
+   "product": "Azure OpenAI Regional Provisioned",
+   "status": "GA",
+   "since": "2025-08-07",
+   "regions": "AU East, Japan East, Korea Central, South India, Southeast Asia (mini only)",
+   "pricing": "$2.28-$2.72 per PTU-hour; min 50 PTU",
+   "limits": "No GPT-6.x regional in APAC",
+   "evidence": "Regional Provisioned APAC table; Retail Prices API",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Region availability for Foundry Models sold by Azure",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+     "date": "2026-10-19"
+    },
+    {
+     "title": "Azure Retail Prices API",
+     "url": "https://prices.azure.com/api/retail/prices",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-005",
+   "company": "Microsoft",
+   "layer": "model-platform",
+   "capability": "Claude in Foundry residency options",
+   "product": "Claude Platform on Foundry",
+   "status": "GA",
+   "since": "2025-11-18",
+   "regions": "Global; US Data Zone",
+   "pricing": "Claude Consumption Units at Anthropic list; US DZ 1.1x",
+   "limits": "No APAC option; not for Korean enterprise accounts or CSP subscriptions",
+   "evidence": "Claude hosting comparison page",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Compare hosting options for Claude models in Microsoft Foundry",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-hosting-comparison",
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-006",
+   "company": "Microsoft",
+   "layer": "enterprise-ai",
+   "capability": "Microsoft 365 Copilot local inferencing (AU, IN)",
+   "product": "Microsoft 365 Copilot",
+   "status": "ANNOUNCED-DATED",
+   "since": "2025-11-04",
+   "regions": "Australia, India (also UAE, UK, US)",
+   "pricing": "included",
+   "limits": "Roadmap 'In development' as of 2026-09-23; GA target Dec 2026",
+   "evidence": "Editor's note and roadmap RM571886",
+   "label": "FACT",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    },
+    {
+     "title": "RM571886 Microsoft Copilot (Microsoft 365): Local inferencing (roadmap mirror)",
+     "url": "https://mc.merill.net/message/RM571886",
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-007",
+   "company": "Microsoft",
+   "layer": "enterprise-ai",
+   "capability": "Microsoft 365 Copilot local inferencing (Japan)",
+   "product": "Microsoft 365 Copilot",
+   "status": "ANNOUNCED-DATED",
+   "since": "2025-11-04",
+   "regions": "Japan",
+   "pricing": "included",
+   "limits": "Moved from end-2025 to 2028",
+   "evidence": "Editor's note 2026-04-03",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-008",
+   "company": "Microsoft",
+   "layer": "infrastructure",
+   "capability": "Sovereign Public Cloud and Sovereign Private Cloud for India",
+   "product": "Microsoft Sovereign Cloud / Azure Local / Microsoft 365 Local",
+   "status": "GA",
+   "since": "2025-12-09",
+   "regions": "India regions; customer/partner datacentres",
+   "pricing": "not published",
+   "limits": "Some controls 'as supported services roll out' in India South Central",
+   "evidence": "Microsoft India announcements",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft invests US$17.5 billion in India",
+     "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+     "date": "2025-12-09"
+    },
+    {
+     "title": "Microsoft establishes India South Central region as a strategic hub for Asia and Global South",
+     "url": "https://news.microsoft.com/source/asia/2026/09/21/ai-ambition-into-action-microsoft-brings-ai-ready-capabilities-across-its-india-cloud-infrastructure-establishes-india-south-central-region-as-a-strategic-hub-for-asia-and-global-south/",
+     "date": "2026-09-21"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-009",
+   "company": "Microsoft",
+   "layer": "ecosystem",
+   "capability": "Partner sovereign cloud in Korea",
+   "product": "KT Secure Public Cloud (on Azure)",
+   "status": "GA",
+   "since": "2025-11-12",
+   "regions": "Korea",
+   "pricing": "not published",
+   "limits": "Finance and manufacturing first; CSAP status unknown",
+   "evidence": "Korean press coverage of launch",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "KT, MS collaboration launches Korea-specific Secure Public Cloud (Herald)",
+     "url": "https://www.heraldk.com/article/2025111116092840322",
+     "date": "2025-11-11"
+    },
+    {
+     "title": "KT Corporation and Microsoft take 'giant step'",
+     "url": "https://news.microsoft.com/source/asia/2024/09/28/kt-corporation-and-microsoft-take-giant-step-to-accelerate-ai-innovation-in-korea-2/",
+     "date": "2024-09-29"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-010",
+   "company": "Microsoft",
+   "layer": "infrastructure",
+   "capability": "Domestic partner GPU capacity inside Azure (Japan)",
+   "product": "SoftBank AI computing platform via Azure; SAKURA internet (exploring)",
+   "status": "ANNOUNCED-UNDATED",
+   "since": "2026-04-03",
+   "regions": "Japan",
+   "pricing": "not published",
+   "limits": "SAKURA only 'exploring'",
+   "evidence": "Japan US$10B release",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft deepens its commitment to Japan with $10 billion investment",
+     "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
+     "date": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-011",
+   "company": "Microsoft",
+   "layer": "models",
+   "capability": "Japanese local model in Foundry",
+   "product": "NTT DATA tsuzumi 2 (Azure Marketplace, managed compute)",
+   "status": "GA",
+   "since": "2026-05-20",
+   "regions": "Japan",
+   "pricing": "pay-as-you-go via Marketplace (not published here)",
+   "limits": "Evaluation/verification purpose; no tuning",
+   "evidence": "NTT DATA release",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "tsuzumi 2 available on Microsoft Azure (NTT DATA)",
+     "url": "https://www.nttdata.com/global/ja/news/topics/2026/052001",
+     "date": "2026-05-20"
+    },
+    {
+     "title": "NTT tsuzumi on Microsoft Azure from 2024-11-20 (NTT DATA)",
+     "url": "https://www.nttdata.com/global/ja/news/topics/2024/112000",
+     "date": "2024-11-20"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-012",
+   "company": "Microsoft",
+   "layer": "models",
+   "capability": "Indian-language model in Foundry",
+   "product": "Sarvam-105B",
+   "status": "GA",
+   "since": "2026-03-30",
+   "regions": "not stated",
+   "pricing": "not stated",
+   "limits": "Deployment mode not stated",
+   "evidence": "Microsoft Foundry blog",
+   "label": "FACT",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Now in Foundry: NVIDIA Nemotron 3 Super, IBM Granite 4.0, Sarvam-105B",
+     "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/now-in-foundry-nvidia-nemotron-3-super-120b-a12b-ibm-granite-4-0/ba-p/4506917",
+     "date": "2026-03-30"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-013",
+   "company": "Microsoft",
+   "layer": "model-platform",
+   "capability": "OpenAI models in mainland China",
+   "product": "Azure operated by 21Vianet",
+   "status": "GA",
+   "since": "unknown",
+   "regions": "China (21Vianet regions)",
+   "pricing": "not published",
+   "limits": "Model list not on Learn; Anthropic absent; start date not verified (reported since 2024)",
+   "evidence": "Press reporting (Bloomberg via secondary)",
+   "label": "INDEPENDENT",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft is OpenAI's China reseller (citing Bloomberg)",
+     "url": "https://buttondown.com/versestudio/archive/microsoft-is-openai-s-china-reseller/",
+     "date": "2026-06-21"
+    },
+    {
+     "title": "Service availability and roadmaps for Azure in China",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/sovereign-cloud-china",
+     "date": "2026-11-04"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-014",
+   "company": "Microsoft",
+   "layer": "infrastructure",
+   "capability": "NVIDIA Blackwell/Hopper VMs priced in APAC",
+   "product": "ND GB200 v6, ND H200 v5, NC/ND H100 v5",
+   "status": "GA",
+   "since": "unknown",
+   "regions": "GB200: AU East/SE, KR Central/South, South India, Indonesia Central. H200: JP East/West, SEA, MY West, ID Central, KR South, AU East/SE",
+   "pricing": "+15% to +55% vs eastus2",
+   "limits": "Price meter is not proof of free capacity; no GB300 meter; regional launch dates not verified",
+   "evidence": "Azure Retail Prices API",
+   "label": "FACT",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Azure Retail Prices API",
+     "url": "https://prices.azure.com/api/retail/prices",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "MS-JP-015",
+   "company": "Microsoft",
+   "layer": "coding",
+   "capability": "GitHub Enterprise Cloud data residency in Japan",
+   "product": "GitHub Enterprise Cloud",
+   "status": "GA",
+   "since": "2026-04-03",
+   "regions": "Japan",
+   "pricing": "not published",
+   "limits": "",
+   "evidence": "Japan US$10B release",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft deepens its commitment to Japan with $10 billion investment",
+     "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
+     "date": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "id": "GC-JP-001",
+   "company": "Google",
+   "layer": "model-platform",
+   "capability": "In-country Gemini processing in APAC",
+   "product": "Vertex AI",
+   "status": "GA",
+   "since": "2026-12-05",
+   "regions": "AU, IN, JP, SG (Gemini 3.5 Flash); KR (2.5 Flash); JP (3.8 Flash, 2.5 Pro); SG (4 Argon)",
+   "pricing": "requires Single Zone Provisioned Throughput outside US/EU",
+   "limits": "No APAC multi-region",
+   "evidence": "Sibling re:Invent japac (reused)",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Vertex AI data residency",
+     "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Generative AI locations (Vertex)",
+     "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "GC-JP-002",
+   "company": "Google",
+   "layer": "enterprise-ai",
+   "capability": "Gemini Enterprise in-country locations",
+   "product": "Gemini Enterprise",
+   "status": "GA",
+   "since": "2026-12-05",
+   "regions": "JP, IN, SG (GA with allowlist)",
+   "pricing": "seat",
+   "limits": "Some models/features global-only",
+   "evidence": "Sibling re:Invent japac (reused)",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Gemini Enterprise data residency and ML regional processing",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/locations",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "GC-JP-003",
+   "company": "Google",
+   "layer": "infrastructure",
+   "capability": "APAC regions where Azure has none",
+   "product": "Google Cloud regions",
+   "status": "GA",
+   "since": "2026-01-21",
+   "regions": "Bangkok (TH), Changhua (TW)",
+   "pricing": "n/a",
+   "limits": "Malaysia and Auckland pending",
+   "evidence": "Sibling re:Invent japac (reused)",
+   "label": "FACT",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Google Cloud Launches New Cloud Region in Thailand",
+     "url": "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+     "date": "2026-01-21"
+    },
+    {
+     "title": "Google Cloud locations",
+     "url": "https://cloud.google.com/about/locations",
+     "date": "2026-03-27"
+    },
+    {
+     "title": "Google announces US$15B Malaysia investment",
+     "url": "https://www.googlecloudpresscorner.com/2026-11-04-Google-Announces-Digital-Infrastructure-Expansion-Local-Jobs-Water-Replenishment-and-Clean-Energy-Initiatives-with-US-15-Billion-Malaysia-Investment",
+     "date": "2026-11-04"
+    },
+    {
+     "title": "Bringing our first cloud region to Aotearoa New Zealand",
+     "url": "https://blog.google/intl/en-nz/company-news/2022_08_bringing-our-first-cloud-region-to-nz/",
+     "date": "2022-08"
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "id": "PD-MSFT-JP-001",
+   "company": "Microsoft",
+   "theme": "sovereignty / Copilot",
+   "promise": "Microsoft 365 Copilot in-country data processing in Japan by end of 2025",
+   "promise_date": "2025-11-04",
+   "promise_source": {
+    "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+    "date": "2026-04-03"
+   },
+   "promised_outcome": "Copilot prompts/responses processed in Japan under normal operations",
+   "timeline": "end of 2025",
+   "what_shipped": "Not shipped; re-scoped to 'local data inferencing'",
+   "current_status": "Expected in 2028 (editor's note 2026-04-03)",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "About two years",
+   "customer_consequence": "Japanese regulated customers wanting in-country AI processing for Copilot must wait to 2028",
+   "verdict": "DELAYED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    },
+    {
+     "title": "Microsoft deepens its commitment to Japan with $10 billion investment",
+     "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
+     "date": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "id": "PD-MSFT-JP-002",
+   "company": "Microsoft",
+   "theme": "sovereignty / Copilot",
+   "promise": "Microsoft 365 Copilot in-country data processing in Australia and India by end of 2025",
+   "promise_date": "2025-11-04",
+   "promise_source": {
+    "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+    "date": "2026-04-03"
+   },
+   "promised_outcome": "In-country processing of Copilot interactions",
+   "timeline": "end of 2025",
+   "what_shipped": "Not shipped by end-2025; retargeted to end-2026",
+   "current_status": "Roadmap RM571886 'In development', GA target Dec 2026 (as of 2026-09-23)",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "GA not confirmed as of 2026-12-05",
+   "customer_consequence": "One-year slip for AU/IN regulated buyers",
+   "verdict": "DELAYED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    },
+    {
+     "title": "RM571886 Microsoft Copilot (Microsoft 365): Local inferencing (roadmap mirror)",
+     "url": "https://mc.merill.net/message/RM571886",
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "id": "PD-MSFT-JP-003",
+   "company": "Microsoft",
+   "theme": "sovereignty / Copilot",
+   "promise": "Microsoft 365 Copilot in-country data processing in Malaysia in 2026",
+   "promise_date": "2025-11-04",
+   "promise_source": {
+    "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+    "date": "2026-04-03"
+   },
+   "promised_outcome": "In-country processing in Malaysia",
+   "timeline": "2026",
+   "what_shipped": "Nothing; Malaysia omitted from the 2026-04-03 revised list",
+   "current_status": "Not mentioned",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "No date",
+   "customer_consequence": "Malaysian buyers have only APAC Data Zone (Foundry) style bloc options",
+   "verdict": "DEPRECATED-REPOSITIONED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "id": "PD-MSFT-JP-004",
+   "company": "Microsoft",
+   "theme": "regions",
+   "promise": "India South Central (Hyderabad) cloud region live in mid-2026",
+   "promise_date": "2025-12-09",
+   "promise_source": {
+    "title": "Microsoft invests US$17.5 billion in India",
+    "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+    "date": "2025-12-09"
+   },
+   "promised_outcome": "New 3-AZ region",
+   "timeline": "mid-2026",
+   "what_shipped": "Region GA (reported 2026-08-06); formal launch 2026-09-21",
+   "current_status": "GA; Foundry and further services 'in the coming months'",
+   "adoption_evidence": "Adani, Bajaj Finserv, HDFC Bank, PB Pay named",
+   "remaining_gap": "No Foundry OpenAI model listed in India South Central",
+   "customer_consequence": "Capacity and DR in India; AI models still served from South India/Global",
+   "verdict": "DELIVERED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Microsoft invests US$17.5 billion in India",
+     "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+     "date": "2025-12-09"
+    },
+    {
+     "title": "Microsoft establishes India South Central region as a strategic hub for Asia and Global South",
+     "url": "https://news.microsoft.com/source/asia/2026/09/21/ai-ambition-into-action-microsoft-brings-ai-ready-capabilities-across-its-india-cloud-infrastructure-establishes-india-south-central-region-as-a-strategic-hub-for-asia-and-global-south/",
+     "date": "2026-09-21"
+    },
+    {
+     "title": "Microsoft brings fourth India cloud region online in Hyderabad (Unite.AI)",
+     "url": "https://www.unite.ai/microsoft-brings-fourth-india-cloud-region-online-in-hyderabad/",
+     "date": "2026-08"
+    },
+    {
+     "title": "Region availability for Foundry Models sold by Azure",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "PD-MSFT-JP-005",
+   "company": "Microsoft",
+   "theme": "regions",
+   "promise": "First Thailand datacenter region",
+   "promise_date": "2024-05-01",
+   "promise_source": {
+    "title": "Microsoft announces Thai datacenter region, AI training (Hurriyet Daily News)",
+    "url": "https://www.hurriyetdailynews.com/microsoft-announces-thai-datacenter-region-ai-training-193006",
+    "date": "2024-05"
+   },
+   "promised_outcome": "Azure region in Thailand",
+   "timeline": "none stated",
+   "what_shipped": "Investment reaffirmed (>US$1B 2026-28) with local partners; no region on Azure regions list",
+   "current_status": "Not live as of 2026-11-22",
+   "adoption_evidence": "KBTG and SCBX said to plan use (Nov 2025)",
+   "remaining_gap": "Region launch",
+   "customer_consequence": "Thai customers served from Singapore/Malaysia while Google has a Bangkok region",
+   "verdict": "PARTIAL",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft Deepens Thailand Partnership with more than US$1 billion Investment",
+     "url": "https://news.microsoft.com/source/asia/2026/03/31/microsoft-deepens-thailand-partnership-with-more-than-us1-billion-investment-spanning-technology-trust-and-talent/",
+     "date": "2026-03-31"
+    },
+    {
+     "title": "List of Azure Regions",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+     "date": "2026-11-22"
+    },
+    {
+     "title": "Microsoft announces Thai datacenter region, AI training (Hurriyet Daily News)",
+     "url": "https://www.hurriyetdailynews.com/microsoft-announces-thai-datacenter-region-ai-training-193006",
+     "date": "2024-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-MSFT-JP-006",
+   "company": "Microsoft",
+   "theme": "regions",
+   "promise": "Taiwan datacenter region",
+   "promise_date": "2020-10-01",
+   "promise_source": {
+    "title": "Azure regions list (Taiwan North preview); original 2020 announcement not re-verified",
+    "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+    "date": "2026-11-22"
+   },
+   "promised_outcome": "Azure region in Taiwan",
+   "timeline": "none verified",
+   "what_shipped": "Taiwan North listed as preview",
+   "current_status": "Preview ('coming soon')",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "GA",
+   "customer_consequence": "Taiwan customers lack a GA Azure region; Google's Changhua region is live",
+   "verdict": "LIMITED-AVAILABILITY",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "List of Azure Regions",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "PD-MSFT-JP-007",
+   "company": "Microsoft",
+   "theme": "regions",
+   "promise": "Indonesia Central and Malaysia West regions (US$1.7B / US$2.2B, 2024-28)",
+   "promise_date": "2024-04-30",
+   "promise_source": {
+    "title": "Microsoft's commitment to supporting cloud infrastructure demand in Asia",
+    "url": "https://azure.microsoft.com/en-us/blog/microsofts-commitment-to-supporting-cloud-infrastructure-demand-in-asia/",
+    "date": "2025-05"
+   },
+   "promised_outcome": "Regions in Jakarta and Kuala Lumpur",
+   "timeline": "none stated",
+   "what_shipped": "Both regions GA in May 2025 (3 AZ each)",
+   "current_status": "GA; GPU VM SKUs priced",
+   "adoption_evidence": "no public evidence found beyond Microsoft-named customers",
+   "remaining_gap": "No Foundry OpenAI model listed in either region",
+   "customer_consequence": "In-country infrastructure but AI served from other regions",
+   "verdict": "DELIVERED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Microsoft opens its first cloud region in Indonesia",
+     "url": "https://news.microsoft.com/source/asia/2025/05/27/microsoft-opens-indonesia-central/?lang=id",
+     "date": "2025-05-27"
+    },
+    {
+     "title": "Microsoft's commitment to supporting cloud infrastructure demand in Asia",
+     "url": "https://azure.microsoft.com/en-us/blog/microsofts-commitment-to-supporting-cloud-infrastructure-demand-in-asia/",
+     "date": "2025-05"
+    },
+    {
+     "title": "List of Azure Regions",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+     "date": "2026-11-22"
+    },
+    {
+     "title": "Region availability for Foundry Models sold by Azure",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "PD-MSFT-JP-008",
+   "company": "Microsoft",
+   "theme": "partners / Copilot seats",
+   "promise": "Cognizant, Infosys, TCS and Wipro to deploy 200,000+ Copilot licences",
+   "promise_date": "2025-12-11",
+   "promise_source": {
+    "title": "Cognizant, Infosys, TCS and Wipro emerge as Frontier Firms with Microsoft",
+    "url": "https://news.microsoft.com/source/asia/2025/12/11/cognizant-infosys-tcs-and-wipro-emerge-as-frontier-firms-with-microsoft-deploying-copilot-and-agentic-ai-across-the-enterprise/",
+    "date": "2025-12-11"
+   },
+   "promised_outcome": ">50,000 seats per firm",
+   "timeline": "none stated",
+   "what_shipped": "Infosys, TCS, Wipro each >100,000; >300,000 combined by 2026-06-03",
+   "current_status": "Scaled",
+   "adoption_evidence": "Wipro >95% MAU, Infosys >91% MAU (MSFT-CLAIM)",
+   "remaining_gap": "Cognizant figure not updated",
+   "customer_consequence": "Indian SIs become Copilot reference sellers",
+   "verdict": "DELIVERED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Cognizant, Infosys, TCS and Wipro emerge as Frontier Firms with Microsoft",
+     "url": "https://news.microsoft.com/source/asia/2025/12/11/cognizant-infosys-tcs-and-wipro-emerge-as-frontier-firms-with-microsoft-deploying-copilot-and-agentic-ai-across-the-enterprise/",
+     "date": "2025-12-11"
+    },
+    {
+     "title": "Infosys, TCS and Wipro scale Microsoft 365 Copilot to over 300,000 employees",
+     "url": "https://news.microsoft.com/source/asia/2026/06/03/infosys-tcs-and-wipro-scale-microsoft-365-copilot-to-over-300000-employees",
+     "date": "2026-06-03"
+    }
+   ]
+  }
+ ],
+ "prices": [
+  {
+   "id": "PR-JP-001",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-6.2-astra short-context input, Data Zone Standard (APAC)",
+   "unit": "per 1M input tokens",
+   "price_usd": 9.6,
+   "tier": "on-demand",
+   "region": "japaneast",
+   "conditions": "APAC Data Zone; Global = $8.00",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-002",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-6.2-astra short-context input, Data Zone Standard (APAC)",
+   "unit": "per 1M input tokens",
+   "price_usd": 9.6,
+   "tier": "on-demand",
+   "region": "australiaeast",
+   "conditions": "APAC Data Zone; Global = $8.00",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-003",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-6.2-astra short-context input, Data Zone Standard (APAC)",
+   "unit": "per 1M input tokens",
+   "price_usd": 9.6,
+   "tier": "on-demand",
+   "region": "koreacentral",
+   "conditions": "APAC Data Zone; Global = $8.00",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-004",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-6.2-astra short-context input, Data Zone Standard (APAC)",
+   "unit": "per 1M input tokens",
+   "price_usd": 9.6,
+   "tier": "on-demand",
+   "region": "southeastasia",
+   "conditions": "APAC Data Zone; Global = $8.00",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-005",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-6.2-astra short-context input, Data Zone Standard (APAC)",
+   "unit": "per 1M input tokens",
+   "price_usd": 9.6,
+   "tier": "on-demand",
+   "region": "southindia",
+   "conditions": "APAC Data Zone; Global = $8.00",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-006",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-6.2-astra short-context output, Data Zone Standard (APAC)",
+   "unit": "per 1M output tokens",
+   "price_usd": 48.0,
+   "tier": "on-demand",
+   "region": "japaneast",
+   "conditions": "APAC Data Zone; Global = $40.00; same in AU East, KR Central, SEA, S India",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-007",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-6.2-astra short-context input, Global Standard",
+   "unit": "per 1M input tokens",
+   "price_usd": 8.0,
+   "tier": "on-demand",
+   "region": "japaneast",
+   "conditions": "Global",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-008",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-6.2-astra short-context input, Data Zone Standard (US)",
+   "unit": "per 1M input tokens",
+   "price_usd": 8.8,
+   "tier": "on-demand",
+   "region": "eastus2",
+   "conditions": "US Data Zone (1.1x)",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-009",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-6.2-sol short-context input / output, Data Zone Standard (APAC)",
+   "unit": "per 1M input tokens",
+   "price_usd": 2.4,
+   "tier": "on-demand",
+   "region": "japaneast",
+   "conditions": "output $12.00; Global $2.00/$10.00",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-010",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI (Foundry)",
+   "sku": "gpt-5.6-sol short-context input, Data Zone Standard (APAC)",
+   "unit": "per 1M input tokens",
+   "price_usd": 4.8,
+   "tier": "on-demand",
+   "region": "japaneast",
+   "conditions": "output $24.00; Global $4.00/$20.00; southeastasia meter shows $4.40 input (anomaly)",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-011",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI Provisioned",
+   "sku": "Provisioned Managed Global Unit",
+   "unit": "per PTU-hour",
+   "price_usd": 1.0,
+   "tier": "provisioned",
+   "region": "global (any region meter)",
+   "conditions": "Global min 15 PTU; APAC DZ $1.20 in all five APAC DZ regions (US DZ $1.10)",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-012",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI Provisioned",
+   "sku": "Provisioned Managed Data Zone (APAC) Unit",
+   "unit": "per PTU-hour",
+   "price_usd": 1.2,
+   "tier": "provisioned",
+   "region": "japaneast",
+   "conditions": "Global min 15 PTU; APAC DZ $1.20 in all five APAC DZ regions (US DZ $1.10)",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-013",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI Provisioned",
+   "sku": "Provisioned Managed Regional Unit",
+   "unit": "per PTU-hour",
+   "price_usd": 2.28,
+   "tier": "provisioned",
+   "region": "australiaeast",
+   "conditions": "in-region processing; min 50 PTU (sibling pricing.md)",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-014",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI Provisioned",
+   "sku": "Provisioned Managed Regional Unit",
+   "unit": "per PTU-hour",
+   "price_usd": 2.28,
+   "tier": "provisioned",
+   "region": "southindia",
+   "conditions": "in-region processing; min 50 PTU (sibling pricing.md)",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-015",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI Provisioned",
+   "sku": "Provisioned Managed Regional Unit",
+   "unit": "per PTU-hour",
+   "price_usd": 2.46,
+   "tier": "provisioned",
+   "region": "japaneast",
+   "conditions": "in-region processing; min 50 PTU (sibling pricing.md)",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-016",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI Provisioned",
+   "sku": "Provisioned Managed Regional Unit",
+   "unit": "per PTU-hour",
+   "price_usd": 2.46,
+   "tier": "provisioned",
+   "region": "koreacentral",
+   "conditions": "in-region processing; min 50 PTU (sibling pricing.md)",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-017",
+   "provider": "Microsoft",
+   "service": "Azure OpenAI Provisioned",
+   "sku": "Provisioned Managed Regional Unit",
+   "unit": "per PTU-hour",
+   "price_usd": 2.72,
+   "tier": "provisioned",
+   "region": "southeastasia",
+   "conditions": "in-region processing; min 50 PTU (sibling pricing.md)",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-018",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND128isr_NDR_GB200_v6 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 108.16,
+   "tier": "on-demand",
+   "region": "eastus2",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-019",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND128isr_NDR_GB200_v6 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 124.4,
+   "tier": "on-demand",
+   "region": "koreasouth",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-020",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND128isr_NDR_GB200_v6 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 126.54,
+   "tier": "on-demand",
+   "region": "indonesiacentral",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-021",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND128isr_NDR_GB200_v6 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 146.0,
+   "tier": "on-demand",
+   "region": "koreacentral",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-022",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND128isr_NDR_GB200_v6 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 156.84,
+   "tier": "on-demand",
+   "region": "australiaeast",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-023",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND128isr_NDR_GB200_v6 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 163.32,
+   "tier": "on-demand",
+   "region": "southindia",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-024",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND96isr_H200_v5 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 84.8,
+   "tier": "on-demand",
+   "region": "eastus2",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-025",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND96isr_H200_v5 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 99.216,
+   "tier": "on-demand",
+   "region": "indonesiacentral",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-026",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND96isr_H200_v5 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 99.216,
+   "tier": "on-demand",
+   "region": "malaysiawest",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-027",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND96isr_H200_v5 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 106.0,
+   "tier": "on-demand",
+   "region": "japaneast",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-028",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND96isr_H200_v5 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 106.0,
+   "tier": "on-demand",
+   "region": "koreasouth",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-029",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND96isr_H200_v5 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 110.24,
+   "tier": "on-demand",
+   "region": "southeastasia",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-030",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND96isr_H200_v5 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 122.96,
+   "tier": "on-demand",
+   "region": "australiaeast",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-031",
+   "provider": "Microsoft",
+   "service": "Azure Virtual Machines",
+   "sku": "Standard_ND96isr_H200_v5 (Linux PAYG)",
+   "unit": "per hour",
+   "price_usd": 131.44,
+   "tier": "on-demand",
+   "region": "japanwest",
+   "conditions": "price meter does not prove available capacity",
+   "checked": "2026-12-05",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "label": "FACT",
+   "confidence": "H"
+  },
+  {
+   "id": "PR-JP-032",
+   "provider": "Microsoft",
+   "service": "Microsoft 365 Copilot Business",
+   "sku": "Copilot Business add-on (Japan)",
+   "unit": "per user-month",
+   "price_usd": 21.0,
+   "tier": "list-seat",
+   "region": "japan",
+   "conditions": "JPY 3,148 list (annual commitment, ex-tax); JPY 2,698 promo (~$18); 1-300 seats; promo to 2026-12-31",
+   "checked": "2026-12-05",
+   "url": "https://www.microsoft.com/ja-jp/microsoft-365/business/additional-services-plans-and-pricing",
+   "label": "FACT",
+   "confidence": "M"
+  }
+ ],
+ "facts": [
+  {
+   "id": "JP-001",
+   "topic": "investment-IN",
+   "claim": "Microsoft committed US$17.5B in India over CY2026-2029 (announced 2025-12-09), described as its largest investment in Asia; builds on US$3B (Jan 2025).",
+   "value": 17.5,
+   "unit": "US$B",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft invests US$17.5 billion in India",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+   "pub_date": "2025-12-09",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-002",
+   "topic": "investment-IN",
+   "claim": "Microsoft now cites a US$20.5B India commitment (US$3B + US$17.5B) at the India South Central launch.",
+   "value": 20.5,
+   "unit": "US$B",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft establishes India South Central region as a strategic hub for Asia and Global South",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/09/21/ai-ambition-into-action-microsoft-brings-ai-ready-capabilities-across-its-india-cloud-infrastructure-establishes-india-south-central-region-as-a-strategic-hub-for-asia-and-global-south/",
+   "pub_date": "2026-09-21",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-003",
+   "topic": "investment-JP",
+   "claim": "Microsoft announced US$10B (~JPY1.6T) for Japan over 2026-2029 on 2026-04-03, building on US$2.9B (Apr 2024).",
+   "value": 10,
+   "unit": "US$B",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft deepens its commitment to Japan with $10 billion investment",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
+   "pub_date": "2026-04-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-004",
+   "topic": "investment-AU",
+   "claim": "Microsoft announced A$25B (US$18B) in Australia to end-2029 on 2026-04-23; footprint to grow >140%.",
+   "value": 25,
+   "unit": "A$B",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft deepens commitment to Australia with A$25 billion investment",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/04/23/investing-in-australias-ai-future/",
+   "pub_date": "2026-04-23",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-005",
+   "topic": "investment-AU",
+   "claim": "The Oct 2023 A$5B commitment grew Microsoft's Australian datacentre presence to 29 sites across three Azure regions.",
+   "value": 29,
+   "unit": "sites",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft deepens commitment to Australia with A$25 billion investment",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/04/23/investing-in-australias-ai-future/",
+   "pub_date": "2026-04-23",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-006",
+   "topic": "investment-SG",
+   "claim": "Microsoft is 'on track to spend' US$5.5B in Singapore from 2025 to end-2029 (announced 2026-04-01).",
+   "value": 5.5,
+   "unit": "US$B",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft announces $5.5 billion spend in Singapore",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/04/01/microsoft-announces-5-5-billion-spend-and-new-microsoft-elevate-programs-to-support-every-tertiary-student-educator-and-nonprofit-to-power-singapores-ai-future/",
+   "pub_date": "2026-04-01",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-007",
+   "topic": "investment-TH",
+   "claim": "Microsoft announced >US$1B for Thailand cloud and AI infrastructure 2026-2028 (2026-03-31), with partners Gulf, AIS, CP Group, True and True IDC.",
+   "value": 1,
+   "unit": "US$B",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft Deepens Thailand Partnership with more than US$1 billion Investment",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/03/31/microsoft-deepens-thailand-partnership-with-more-than-us1-billion-investment-spanning-technology-trust-and-talent/",
+   "pub_date": "2026-03-31",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-008",
+   "topic": "investment-ID-MY",
+   "claim": "Microsoft committed US$1.7B (Indonesia, 2024-28) and US$2.2B (Malaysia, 2024-28).",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft's commitment to supporting cloud infrastructure demand in Asia",
+   "publisher": "Microsoft",
+   "url": "https://azure.microsoft.com/en-us/blog/microsofts-commitment-to-supporting-cloud-infrastructure-demand-in-asia/",
+   "pub_date": "2025-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-009",
+   "topic": "investment-KR",
+   "claim": "No 2026 Microsoft investment figure for Korea was found; the March 2026 AI Tour Seoul release discloses none.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "M",
+   "source_title": "Microsoft AI Tour Seoul: Korea as global AI hub (Korean)",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/03/26/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%84-%EA%B8%80%EB%A1%9C%EB%B2%8C-ai-%ED%97%88%EB%B8%8C/?lang=ko",
+   "pub_date": "2026-03-26",
+   "stale": false,
+   "note": "absence of evidence; Korean-language search"
+  },
+  {
+   "id": "JP-010",
+   "topic": "investment-compare",
+   "claim": "Microsoft JAPAC pledges (IN 17.5, AU 18, JP 10, SG 5.5, TH 1, ID 1.7, MY 2.2) sum to about US$56B vs about US$34B for Google (IN 15, MY 2+15, TH 1, AU A$1B).",
+   "value": 56,
+   "unit": "US$B",
+   "label": "ESTIMATE",
+   "confidence": "M",
+   "source_title": "Microsoft invests US$17.5 billion in India",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+   "pub_date": "2025-12-09",
+   "stale": false,
+   "note": "Method: sum of headline vendor figures; periods and capex/opex scope differ; Google JP JPY100B excluded (L in sibling). Google figures from sibling re:Invent japac."
+  },
+  {
+   "id": "JP-011",
+   "topic": "regions",
+   "claim": "Azure lists 16 GA Asia Pacific regions (Australia Central/East/Southeast, Central India, East Asia (HK), India South Central, Indonesia Central, Japan East/West, Korea Central/South, Malaysia West, New Zealand North, South India, Southeast Asia, West India) plus restricted Australia Central 2.",
+   "value": 16,
+   "unit": "regions",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "List of Azure Regions",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+   "pub_date": "2026-11-22",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-012",
+   "topic": "regions",
+   "claim": "Taiwan North (Taipei) and Southeast Asia 3 (Senai, Malaysia) are listed as preview ('coming soon') regions; no Azure region exists in Thailand, Vietnam or the Philippines.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "List of Azure Regions",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+   "pub_date": "2026-11-22",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-013",
+   "topic": "regions-IN",
+   "claim": "India South Central (Hyderabad, 3 AZ) is live; GA reported 2026-08-06 and formally launched 2026-09-21 as a 'strategic hub for Asia and the Global South'. Customers named: Adani, Bajaj Finserv, HDFC Bank, PB Pay.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft establishes India South Central region as a strategic hub for Asia and Global South",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/09/21/ai-ambition-into-action-microsoft-brings-ai-ready-capabilities-across-its-india-cloud-infrastructure-establishes-india-south-central-region-as-a-strategic-hub-for-asia-and-global-south/",
+   "pub_date": "2026-09-21",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-014",
+   "topic": "regions-ID",
+   "claim": "Indonesia Central (3 AZ) opened 2025-05-27; Malaysia West opened May 2025.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft opens its first cloud region in Indonesia",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2025/05/27/microsoft-opens-indonesia-central/?lang=id",
+   "pub_date": "2025-05-27",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-015",
+   "topic": "regions-google",
+   "claim": "Google is live in Thailand (Bangkok, 2026-01-21) and Taiwan (Changhua) where Azure is not; Google has no live region in Malaysia or New Zealand.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Google Cloud Launches New Cloud Region in Thailand",
+   "publisher": "Google Cloud",
+   "url": "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+   "pub_date": "2026-01-21",
+   "stale": false,
+   "note": "Google facts reused from sibling re:Invent japac study"
+  },
+  {
+   "id": "JP-016",
+   "topic": "foundry-datazone",
+   "claim": "Foundry Data Zone deployments exist for US, EU and Asia Pacific; APAC Data Zone processes prompts 'within any Asia Pacific nation' and Microsoft can add regions to a data zone without prior notice.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Understanding deployment types in Microsoft Foundry Models",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/deployment-types",
+   "pub_date": "2026-08-12",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-017",
+   "topic": "foundry-datazone",
+   "claim": "APAC Data Zone Standard is offered in australiaeast, japaneast, koreacentral, southeastasia and southindia and includes gpt-6.2-astra, gpt-6.2-sol, gpt-6.1-sol, gpt-6.1-terra, gpt-5.6-sol, gpt-5.4 and gpt-5.2.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Region availability for Foundry Models sold by Azure",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+   "pub_date": "2026-10-19",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-018",
+   "topic": "foundry-regional",
+   "claim": "Standard (in-region, pay-as-you-go) Azure OpenAI deployment of a current frontier model in APAC exists only for gpt-5.6-sol in Australia East; Japan East and South India have only gpt-4o/gpt-4.1-mini; Korea Central and Southeast Asia only embeddings.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Region availability for Foundry Models sold by Azure",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+   "pub_date": "2026-10-19",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-019",
+   "topic": "foundry-regional",
+   "claim": "Regional Provisioned (in-region PTU) in APAC: AU East gpt-5/5.1/5.2/5.4/5.4-mini/5.6-sol/o3; Japan East gpt-5/5.1/5.2/5.4/5.4-mini/o1/o4-mini; Korea Central gpt-5/5.2/5.4/5.4-mini; Southeast Asia gpt-5.4-mini; South India gpt-5/5.1/5.4-mini. No GPT-6.x regional deployment in APAC (UAE North has gpt-6-sol).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Region availability for Foundry Models sold by Azure",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+   "pub_date": "2026-10-19",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-020",
+   "topic": "foundry-regions",
+   "claim": "Foundry Azure OpenAI models are listed in only five APAC regions; none in Central India, India South Central, Japan West, Indonesia Central, Malaysia West, New Zealand North or East Asia (HK).",
+   "value": 5,
+   "unit": "regions",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Region availability for Foundry Models sold by Azure",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+   "pub_date": "2026-10-19",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-021",
+   "topic": "foundry-launch-order",
+   "claim": "Microsoft states new models launch Global first, then Data Zone, then geography-based; geography-based types have 'no guaranteed availability date'.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Understanding deployment types in Microsoft Foundry Models",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/concepts/deployment-types",
+   "pub_date": "2026-08-12",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-022",
+   "topic": "claude-foundry",
+   "claim": "Claude in Foundry (Azure-hosted) supports Global Standard and US Data Zone Standard only; Anthropic-hosted is Global only. No APAC data zone or regional option.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Compare hosting options for Claude models in Microsoft Foundry",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-hosting-comparison",
+   "pub_date": "2026-11-24",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-023",
+   "topic": "claude-foundry",
+   "claim": "Claude in Foundry is not supported for 'Enterprise accounts in South Korea' or Cloud Solution Provider (CSP) subscriptions.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Compare hosting options for Claude models in Microsoft Foundry",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-hosting-comparison",
+   "pub_date": "2026-11-24",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-024",
+   "topic": "pricing-datazone",
+   "claim": "APAC Data Zone prices are 1.2x Global for gpt-6.2-astra ($9.60/$48 vs $8/$40 per 1M, short context) in all five APAC DZ regions; US Data Zone is $8.80/$44 (1.1x).",
+   "value": 1.2,
+   "unit": "multiplier",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Azure Retail Prices API",
+   "publisher": "Microsoft",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-025",
+   "topic": "pricing-ptu",
+   "claim": "PTU hourly prices: Global $1.00; APAC Data Zone $1.20 (US DZ $1.10); Regional Australia East $2.28, South India $2.28, Japan East $2.46, Korea Central $2.46, Southeast Asia $2.72.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Azure Retail Prices API",
+   "publisher": "Microsoft",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-026",
+   "topic": "pricing-ptu",
+   "claim": "Minimum in-Japan regional GPT-5.x commitment is about $17,600/month (50 PTU x $352 monthly reservation) vs $3,900/month for the Global minimum (15 x $260).",
+   "value": 17600,
+   "unit": "US$/month",
+   "label": "ESTIMATE",
+   "confidence": "M",
+   "source_title": "Azure Retail Prices API",
+   "publisher": "Microsoft",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": "Reservation prices and minimum PTUs from sibling ignite-2026 pricing.md"
+  },
+  {
+   "id": "JP-027",
+   "topic": "pricing-gpu",
+   "claim": "GB200 VM (ND128isr GB200 v6) list price per hour: eastus2 $108.16; koreasouth $124.40; indonesiacentral $126.54; koreacentral $146.00; australiaeast $156.84; southindia $163.32 (+15% to +51%).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Azure Retail Prices API",
+   "publisher": "Microsoft",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-028",
+   "topic": "pricing-gpu",
+   "claim": "H200 VM (ND96isr H200 v5) list price per hour: eastus2 $84.80; indonesiacentral and malaysiawest $99.22; japaneast and koreasouth $106.00; southeastasia $110.24; australiaeast $122.96; japanwest $131.44. No GB300 meter in any region.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Azure Retail Prices API",
+   "publisher": "Microsoft",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-029",
+   "topic": "pricing-gpu",
+   "claim": "Azure H100 VM SKUs are also priced in jioindiacentral and jioindiawest (Reliance Jio partner regions).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Azure Retail Prices API",
+   "publisher": "Microsoft",
+   "url": "https://prices.azure.com/api/retail/prices",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-030",
+   "topic": "pricing-seat-JP",
+   "claim": "Microsoft 365 Copilot Business in Japan lists at JPY3,148 per user-month (annual, ex-tax), promo JPY2,698; USD $21 list / $18 promo (1-300 seats, promo to 2026-12-31).",
+   "value": 3148,
+   "unit": "JPY per user-month",
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "Microsoft 365 additional services plans and pricing (Japan)",
+   "publisher": "Microsoft",
+   "url": "https://www.microsoft.com/ja-jp/microsoft-365/business/additional-services-plans-and-pricing",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-031",
+   "topic": "m365-in-country",
+   "claim": "Nov 2025 promise: Microsoft 365 Copilot in-country processing in Australia, UK, India and Japan by end-2025 and 11 more countries incl. Malaysia in 2026.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+   "publisher": "Microsoft",
+   "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+   "pub_date": "2026-04-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-032",
+   "topic": "m365-in-country",
+   "claim": "Editor's note 2026-04-03: local data inferencing expected in Australia, India, UAE, UK and US by end-2026, Canada 2027, Japan 2028; Malaysia not mentioned.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+   "publisher": "Microsoft",
+   "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+   "pub_date": "2026-04-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-033",
+   "topic": "m365-in-country",
+   "claim": "Roadmap RM571886 'Local inferencing' status 'In development', GA target December CY2026, countries AU, IN, UAE, UK, US (modified 2026-09-23).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "RM571886 Microsoft Copilot (Microsoft 365): Local inferencing (roadmap mirror)",
+   "publisher": "mc.merill.net",
+   "url": "https://mc.merill.net/message/RM571886",
+   "pub_date": "2026-09-23",
+   "stale": false,
+   "note": "third-party mirror of the Microsoft 365 roadmap"
+  },
+  {
+   "id": "JP-034",
+   "topic": "m365-in-country",
+   "claim": "The Japan slip to 2028 was published the same day (2026-04-03) Microsoft announced its US$10B Japan investment.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Microsoft deepens its commitment to Japan with $10 billion investment",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
+   "pub_date": "2026-04-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-035",
+   "topic": "sovereign-JP",
+   "claim": "SoftBank will let customers use its AI computing platform 'from within the Microsoft Azure environment'; SAKURA internet is 'exploring' a similar offer.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft deepens its commitment to Japan with $10 billion investment",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
+   "pub_date": "2026-04-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-036",
+   "topic": "adoption-JP",
+   "claim": "Microsoft states 94 percent of Nikkei 225 firms use Microsoft 365 Copilot.",
+   "value": 94,
+   "unit": "percent",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft deepens its commitment to Japan with $10 billion investment",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
+   "pub_date": "2026-04-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-037",
+   "topic": "sovereign-JP",
+   "claim": "On Japan's Government Cloud, municipalities: AWS 1,564, OCI 461, Google 8, Azure 0.",
+   "value": 0,
+   "unit": "municipalities on Azure",
+   "label": "INDEPENDENT",
+   "confidence": "H",
+   "source_title": "Government Cloud: AWS over 80% (ITmedia)",
+   "publisher": "www.itmedia.co.jp",
+   "url": "https://www.itmedia.co.jp/business/articles/2606/17/news021.html",
+   "pub_date": "2026-06-17",
+   "stale": false,
+   "note": "reused from sibling re:Invent japac"
+  },
+  {
+   "id": "JP-038",
+   "topic": "sovereign-IN",
+   "claim": "Microsoft launched Sovereign Public Cloud and Sovereign Private Cloud (Azure Local) and Microsoft 365 Local for India.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Microsoft invests US$17.5 billion in India",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+   "pub_date": "2025-12-09",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-039",
+   "topic": "government-IN",
+   "claim": "e-Shram and National Career Service integrate Azure OpenAI, targeting 310M+ informal workers.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft invests US$17.5 billion in India",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+   "pub_date": "2025-12-09",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-040",
+   "topic": "government-AU",
+   "claim": "Australia's five-year Volume Sourcing Arrangement with Microsoft, led by the DTA, covers Copilot, M365, Azure and Dynamics 365.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Enabling the next phase of digital government in Australia (VSA)",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/02/26/enabling-the-next-phase-of-digital-government-in-australia/",
+   "pub_date": "2026-02-26",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-041",
+   "topic": "government-AU",
+   "claim": "Microsoft-ASD Cyber Shield has secured 38,000+ government accounts and identified 35 previously unknown vulnerabilities; to be extended to more agencies.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft deepens commitment to Australia with A$25 billion investment",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/04/23/investing-in-australias-ai-future/",
+   "pub_date": "2026-04-23",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-042",
+   "topic": "government-AU",
+   "claim": "DTA Copilot trial (Jan-Jun 2024): 7,769 licences across ~60 agencies; 77% optimistic; 1 in 3 daily users.",
+   "value": 7769,
+   "unit": "licences",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Evaluation of the whole-of-government trial of Microsoft 365 Copilot (DTA)",
+   "publisher": "Digital Transformation Agency (AU)",
+   "url": "https://www.digital.gov.au/initiatives/copilot-trial",
+   "pub_date": "2024-10-23",
+   "stale": true,
+   "note": "historical"
+  },
+  {
+   "id": "JP-043",
+   "topic": "government-AU",
+   "claim": "APS AI Plan: GovAI Chat, a government-run platform with onshore processing for all public servants; alpha April 2026, beta July 2026; model supplier not disclosed.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "M",
+   "source_title": "GovAI Chat alpha trial now open (Department of Finance)",
+   "publisher": "Department of Finance (AU)",
+   "url": "https://www.finance.gov.au/about-us/news/2026/govai-chat-alpha-trial-now-open-sign-now",
+   "pub_date": "2026",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-044",
+   "topic": "government-AU",
+   "claim": "Microsoft states Microsoft 365 with Copilot is in scope of its 2026 IRAP PROTECTED assessment.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "2026 Independent IRAP Assessments of Microsoft's Azure, Dynamics365 and Microsoft 365",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/03/26/irap-au-2026/",
+   "pub_date": "2026-03-26",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-045",
+   "topic": "sovereign-KR",
+   "claim": "KT Secure Public Cloud, built with Microsoft on Azure with confidential computing, launched 2025-11-12 targeting finance and manufacturing first.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "H",
+   "source_title": "KT, MS collaboration launches Korea-specific Secure Public Cloud (Herald)",
+   "publisher": "www.heraldk.com",
+   "url": "https://www.heraldk.com/article/2025111116092840322",
+   "pub_date": "2025-11-11",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-046",
+   "topic": "sovereign-KR",
+   "claim": "Korea's National AI Computing Center: Samsung SDS-led consortium (Naver Cloud, Samsung C&T, Kakao, Samsung Electronics, KT, others) confirmed 2026-05-11; Haenam; 15,000+ GPUs by 2028; no hyperscaler member.",
+   "value": 15000,
+   "unit": "GPUs",
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Samsung SDS consortium confirmed for National AI Computing Center (MTN)",
+   "publisher": "news.mtn.co.kr",
+   "url": "https://news.mtn.co.kr/news-detail/2026051116505976891",
+   "pub_date": "2026-05-11",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-047",
+   "topic": "government-SG",
+   "claim": "GovTech's whole-of-government LaunchPad is built on Azure OpenAI; a 2026 GovTech deck lists MS Copilot, Claude, ChatGPT and Gemini as productivity surfaces.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "GovTech's LaunchPad ignites AI innovation across Singapore's Public Sector",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/en-sg/?p=33179",
+   "pub_date": "unknown",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-048",
+   "topic": "partners-IN",
+   "claim": "Infosys, TCS and Wipro each scaled Microsoft 365 Copilot to 100,000+ employees, >300,000 combined, by 2026-06-03; Wipro >95% and Infosys >91% monthly active usage.",
+   "value": 300000,
+   "unit": "seats",
+   "label": "MSFT-CLAIM",
+   "confidence": "H",
+   "source_title": "Infosys, TCS and Wipro scale Microsoft 365 Copilot to over 300,000 employees",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/06/03/infosys-tcs-and-wipro-scale-microsoft-365-copilot-to-over-300000-employees",
+   "pub_date": "2026-06-03",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-049",
+   "topic": "partners-KR",
+   "claim": "KT adopted Microsoft 365 Copilot; Hyundai Department Store's Azure OpenAI assistant HEYDI grew to 80,000 uses/month; Hyundai AutoEver adopted GitHub Copilot.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft AI Tour Seoul: Korea as global AI hub (Korean)",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/03/26/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%84-%EA%B8%80%EB%A1%9C%EB%B2%8C-ai-%ED%97%88%EB%B8%8C/?lang=ko",
+   "pub_date": "2026-03-26",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-050",
+   "topic": "local-models",
+   "claim": "Sarvam-105B (English + 22 Indian languages) is available in Microsoft Foundry (2026-03-30).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Now in Foundry: NVIDIA Nemotron 3 Super, IBM Granite 4.0, Sarvam-105B",
+   "publisher": "Microsoft",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/now-in-foundry-nvidia-nemotron-3-super-120b-a12b-ibm-granite-4-0/ba-p/4506917",
+   "pub_date": "2026-03-30",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-051",
+   "topic": "local-models",
+   "claim": "NTT DATA tsuzumi 2 available on Microsoft Foundry in Japan from 2026-05-20 for evaluation/verification; managed compute; no tuning; production use expected on NTT DATA private environments.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "tsuzumi 2 available on Microsoft Azure (NTT DATA)",
+   "publisher": "NTT DATA",
+   "url": "https://www.nttdata.com/global/ja/news/topics/2026/052001",
+   "pub_date": "2026-05-20",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-052",
+   "topic": "local-models",
+   "claim": "SEA-LION v4 was built on Gemma 3 27B with Google Cloud Vertex Training Clusters support.",
+   "value": null,
+   "unit": null,
+   "label": "GOOGLE-CLAIM",
+   "confidence": "M",
+   "source_title": "SEA-LION v4 (Gemmaverse, Google DeepMind)",
+   "publisher": "Google DeepMind",
+   "url": "https://deepmind.google/models/gemma/gemmaverse/sea-lion-v4/",
+   "pub_date": "2025",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-053",
+   "topic": "gcr-CN",
+   "claim": "Microsoft sells OpenAI models via Azure in China (21Vianet); ByteDance reportedly on track to spend >US$1B on Microsoft AI and cloud services in 2026; Anthropic absent.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "M",
+   "source_title": "Microsoft is OpenAI's China reseller (citing Bloomberg)",
+   "publisher": "buttondown.com",
+   "url": "https://buttondown.com/versestudio/archive/microsoft-is-openai-s-china-reseller/",
+   "pub_date": "2026-06-21",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-054",
+   "topic": "gcr-CN",
+   "claim": "Azure in China is operated by Shanghai Blue Cloud (21Vianet) as a physically separated instance; Learn lists no Azure OpenAI model table for China.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Service availability and roadmaps for Azure in China",
+   "publisher": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/azure/reliability/sovereign-cloud-china",
+   "pub_date": "2026-11-04",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-055",
+   "topic": "gcr-CN",
+   "claim": "In May 2024 Microsoft offered relocation to 700-800 China-based staff, mostly ML/cloud, to the US, Ireland, Australia and NZ (WSJ via The Register); Microsoft called it an optional transfer for a subset of employees.",
+   "value": 750,
+   "unit": "staff",
+   "label": "INDEPENDENT",
+   "confidence": "H",
+   "source_title": "Microsoft asks some China staff to relocate (The Register)",
+   "publisher": "www.theregister.com",
+   "url": "https://www.theregister.com/2024/05/17/microsoft_china_staff_relocate/",
+   "pub_date": "2024-05-17",
+   "stale": true,
+   "note": "historical; no 2025-26 follow-up verified"
+  },
+  {
+   "id": "JP-056",
+   "topic": "gcr-HK",
+   "claim": "Microsoft said there was 'no change to our Azure OpenAI service offerings in Hong Kong' after OpenAI's 2024 API curbs.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "M",
+   "source_title": "Microsoft maintains AI services in Hong Kong, as OpenAI curbs API access (SCMP)",
+   "publisher": "www.scmp.com",
+   "url": "https://www.scmp.com/tech/big-tech/article/3268233/microsoft-maintains-ai-services-hong-kong-openai-curbs-api-access-china",
+   "pub_date": "2024-07",
+   "stale": true,
+   "note": ""
+  },
+  {
+   "id": "JP-057",
+   "topic": "gcr-HK",
+   "claim": "Google opened the Gemini web app to all users in Hong Kong on 2026-03-16; mobile to follow.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "H",
+   "source_title": "Google to open Gemini to all users in Hong Kong (Caixin)",
+   "publisher": "www.caixinglobal.com",
+   "url": "https://www.caixinglobal.com/2026-03-17/google-to-open-gemini-to-all-users-in-hong-kong-102423987.html",
+   "pub_date": "2026-03-17",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-058",
+   "topic": "gcr-HK",
+   "claim": "Microsoft 365 E7 (Frontier Suite) GA in Hong Kong on 2026-05-01.",
+   "value": null,
+   "unit": null,
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft Brings Agentic AI to Hong Kong Organizations",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/04/22/from-ai-experiments-to-frontier-success-microsoft-brings-agentic-ai-to-hong-kong-organizations/",
+   "pub_date": "2026-04-22",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-059",
+   "topic": "developers-IN",
+   "claim": "India has 21.9M+ GitHub developers, added 5.2M in a year (~14% of new accounts), projected 57.5M by 2030.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "GitHub projects India to have over 57.5 million developers by 2030 (Business Standard)",
+   "publisher": "www.business-standard.com",
+   "url": "https://www.business-standard.com/industry/news/github-india-57-million-developers-2030-ai-growth-125102801381_1.html",
+   "pub_date": "2025-10-28",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-060",
+   "topic": "developers-KR",
+   "claim": "Korea's developer community on GitHub exceeds 2.72M (GitHub Innovation Graph, cited by Microsoft Korea).",
+   "value": 2720000,
+   "unit": "developers",
+   "label": "MSFT-CLAIM",
+   "confidence": "M",
+   "source_title": "Microsoft AI Tour Seoul: Korea as global AI hub (Korean)",
+   "publisher": "Microsoft",
+   "url": "https://news.microsoft.com/source/asia/2026/03/26/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%84-%EA%B8%80%EB%A1%9C%EB%B2%8C-ai-%ED%97%88%EB%B8%8C/?lang=ko",
+   "pub_date": "2026-03-26",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-061",
+   "topic": "workspace-JP",
+   "claim": "Japan groupware survey (BOXIL, Jun 2025, n=1,704): Microsoft 365 14.72%, Cybozu Office 12.86%, Google Workspace 7.21%.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "M",
+   "source_title": "Groupware share and market size (BOXIL)",
+   "publisher": "boxil.jp",
+   "url": "https://boxil.jp/mag/a7630/",
+   "pub_date": "2025",
+   "stale": false,
+   "note": ""
+  },
+  {
+   "id": "JP-062",
+   "topic": "workspace-JP",
+   "claim": "Japan groupware survey (PIGNUS, Jul 2024, n=3,558): Microsoft 25.21%, Cybozu Office 14.67%, Google Workspace 9.0%.",
+   "value": null,
+   "unit": null,
+   "label": "INDEPENDENT",
+   "confidence": "M",
+   "source_title": "Groupware share: Microsoft, Cybozu, Google Workspace top (PIGNUS, Web Tantou-sha Forum)",
+   "publisher": "webtan.impress.co.jp",
+   "url": "https://webtan.impress.co.jp/n/2024/07/15/47329",
+   "pub_date": "2024-07-15",
+   "stale": true,
+   "note": ""
+  },
+  {
+   "id": "JP-063",
+   "topic": "google-residency",
+   "claim": "Vertex commits in-country ML processing for Gemini 3.5 Flash in AU/IN/JP/SG, Gemini 2.5 Flash adds KR; outside US/EU requires Single Zone Provisioned Throughput; Claude processing committed in SG only.",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Vertex AI data residency",
+   "publisher": "Google",
+   "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": "reused from sibling re:Invent japac"
+  },
+  {
+   "id": "JP-064",
+   "topic": "google-residency",
+   "claim": "Gemini Enterprise in-country locations: JP (asia-northeast1), IN, SG (GA with allowlist).",
+   "value": null,
+   "unit": null,
+   "label": "FACT",
+   "confidence": "H",
+   "source_title": "Gemini Enterprise data residency and ML regional processing",
+   "publisher": "Google",
+   "url": "https://docs.cloud.google.com/gemini/enterprise/docs/locations",
+   "pub_date": "2026-12-05",
+   "stale": false,
+   "note": "reused from sibling re:Invent japac"
+  }
+ ],
+ "market_summary": [
+  {
+   "market": "JP",
+   "msft_advantage": "94% of Nikkei 225 claim; M365 leads groupware surveys",
+   "google_advantage": "In-country Gemini Enterprise/Gemini now; Copilot residency slipped to 2028",
+   "contested": "Sovereign compute (SoftBank-in-Azure vs KDDI GDC); government prefers domestic LLMs on SAKURA",
+   "net_call": "Microsoft (seats); Google opening on residency",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft deepens its commitment to Japan with $10 billion investment",
+     "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
+     "date": "2026-04-03"
+    },
+    {
+     "title": "Groupware share and market size (BOXIL)",
+     "url": "https://boxil.jp/mag/a7630/",
+     "date": "2025"
+    },
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    },
+    {
+     "title": "Gemini Enterprise data residency and ML regional processing",
+     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/locations",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "market": "IN",
+   "msft_advantage": "300,000+ Copilot seats at Infosys/TCS/Wipro; US$17.5B; Hyderabad region",
+   "google_advantage": "Newer in-country Gemini (3.5 Flash) vs Microsoft GPT-5/5.1 PTU-only",
+   "contested": "Copilot local inferencing due Dec 2026, still in development",
+   "net_call": "Microsoft",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Infosys, TCS and Wipro scale Microsoft 365 Copilot to over 300,000 employees",
+     "url": "https://news.microsoft.com/source/asia/2026/06/03/infosys-tcs-and-wipro-scale-microsoft-365-copilot-to-over-300000-employees",
+     "date": "2026-06-03"
+    },
+    {
+     "title": "Microsoft invests US$17.5 billion in India",
+     "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17-5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
+     "date": "2025-12-09"
+    },
+    {
+     "title": "Region availability for Foundry Models sold by Azure",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+     "date": "2026-10-19"
+    },
+    {
+     "title": "Vertex AI data residency",
+     "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "RM571886 Microsoft Copilot (Microsoft 365): Local inferencing (roadmap mirror)",
+     "url": "https://mc.merill.net/message/RM571886",
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "market": "KR",
+   "msft_advantage": "KT alliance (SPC on Azure; KT on M365 Copilot)",
+   "google_advantage": "Claude in Foundry excludes Korean EA accounts; Gemini 2.5 Flash in-KR",
+   "contested": "National AI Computing Center to Samsung SDS consortium",
+   "net_call": "Microsoft (via KT), weak",
+   "confidence": "L-M",
+   "sources": [
+    {
+     "title": "KT, MS collaboration launches Korea-specific Secure Public Cloud (Herald)",
+     "url": "https://www.heraldk.com/article/2025111116092840322",
+     "date": "2025-11-11"
+    },
+    {
+     "title": "Microsoft AI Tour Seoul: Korea as global AI hub (Korean)",
+     "url": "https://news.microsoft.com/source/asia/2026/03/26/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%84-%EA%B8%80%EB%A1%9C%EB%B2%8C-ai-%ED%97%88%EB%B8%8C/?lang=ko",
+     "date": "2026-03-26"
+    },
+    {
+     "title": "Compare hosting options for Claude models in Microsoft Foundry",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models-hosting-comparison",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Samsung SDS consortium confirmed for National AI Computing Center (MTN)",
+     "url": "https://news.mtn.co.kr/news-detail/2026051116505976891",
+     "date": "2026-05-11"
+    }
+   ]
+  },
+  {
+   "market": "SG",
+   "msft_advantage": "US$5.5B; GovTech LaunchPad on Azure OpenAI",
+   "google_advantage": "In-SG processing for Claude 5.5 and Gemini; Gemini Enterprise sg; SEA-LION on Gemma",
+   "contested": "GovTech multi-vendor productivity surfaces",
+   "net_call": "Contested; Google ahead on in-country AI",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft announces $5.5 billion spend in Singapore",
+     "url": "https://news.microsoft.com/source/asia/2026/04/01/microsoft-announces-5-5-billion-spend-and-new-microsoft-elevate-programs-to-support-every-tertiary-student-educator-and-nonprofit-to-power-singapores-ai-future/",
+     "date": "2026-04-01"
+    },
+    {
+     "title": "GovTech's LaunchPad ignites AI innovation across Singapore's Public Sector",
+     "url": "https://news.microsoft.com/en-sg/?p=33179",
+     "date": "unknown"
+    },
+    {
+     "title": "Vertex AI data residency",
+     "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "SEA-LION v4 (Gemmaverse, Google DeepMind)",
+     "url": "https://deepmind.google/models/gemma/gemmaverse/sea-lion-v4/",
+     "date": "2025"
+    }
+   ]
+  },
+  {
+   "market": "ID",
+   "msft_advantage": "Indonesia Central live; GB200/H200 priced at lowest APAC premium",
+   "google_advantage": "",
+   "contested": "Neither serves frontier models in-country",
+   "net_call": "Contested",
+   "confidence": "L-M",
+   "sources": [
+    {
+     "title": "Microsoft opens its first cloud region in Indonesia",
+     "url": "https://news.microsoft.com/source/asia/2025/05/27/microsoft-opens-indonesia-central/?lang=id",
+     "date": "2025-05-27"
+    },
+    {
+     "title": "Azure Retail Prices API",
+     "url": "https://prices.azure.com/api/retail/prices",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "market": "MY",
+   "msft_advantage": "Malaysia West live; SEA 3 (Johor) preview",
+   "google_advantage": "US$15B pledge 2027-28",
+   "contested": "Copilot in-country for MY dropped",
+   "net_call": "Microsoft now",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "List of Azure Regions",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+     "date": "2026-11-22"
+    },
+    {
+     "title": "Google announces US$15B Malaysia investment",
+     "url": "https://www.googlecloudpresscorner.com/2026-11-04-Google-Announces-Digital-Infrastructure-Expansion-Local-Jobs-Water-Replenishment-and-Clean-Energy-Initiatives-with-US-15-Billion-Malaysia-Investment",
+     "date": "2026-11-04"
+    },
+    {
+     "title": "Microsoft offers in-country data processing to 15 countries for Microsoft 365 Copilot (editor's note 2026-04-03)",
+     "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/11/04/microsoft-offers-in-country-data-processing-to-15-countries-to-strengthen-sovereign-controls-for-microsoft-365-copilot/",
+     "date": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "market": "TH",
+   "msft_advantage": ">US$1B pledge",
+   "google_advantage": "Bangkok region live; Azure none",
+   "contested": "Gemini not served in-region",
+   "net_call": "Google (infrastructure)",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft Deepens Thailand Partnership with more than US$1 billion Investment",
+     "url": "https://news.microsoft.com/source/asia/2026/03/31/microsoft-deepens-thailand-partnership-with-more-than-us1-billion-investment-spanning-technology-trust-and-talent/",
+     "date": "2026-03-31"
+    },
+    {
+     "title": "Google Cloud Launches New Cloud Region in Thailand",
+     "url": "https://www.googlecloudpresscorner.com/2026-01-21-Google-Cloud-Launches-New-Cloud-Region-in-Thailand,-Bolstering-its-Commitment-to-Advancing-the-Countrys-AI-Driven-Digital-Economy",
+     "date": "2026-01-21"
+    },
+    {
+     "title": "List of Azure Regions",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "market": "VN/PH",
+   "msft_advantage": "",
+   "google_advantage": "",
+   "contested": "No region from either",
+   "net_call": "Neither / gap",
+   "confidence": "L",
+   "sources": [
+    {
+     "title": "List of Azure Regions",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "market": "AU",
+   "msft_advantage": "A$25B; VSA incl. Copilot; only APAC PAYG in-country frontier model",
+   "google_advantage": "",
+   "contested": "GovAI Chat supplier undisclosed",
+   "net_call": "Microsoft",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Microsoft deepens commitment to Australia with A$25 billion investment",
+     "url": "https://news.microsoft.com/source/asia/2026/04/23/investing-in-australias-ai-future/",
+     "date": "2026-04-23"
+    },
+    {
+     "title": "Enabling the next phase of digital government in Australia (VSA)",
+     "url": "https://news.microsoft.com/source/asia/2026/02/26/enabling-the-next-phase-of-digital-government-in-australia/",
+     "date": "2026-02-26"
+    },
+    {
+     "title": "Region availability for Foundry Models sold by Azure",
+     "url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure-region-availability",
+     "date": "2026-10-19"
+    },
+    {
+     "title": "GovAI Chat alpha trial now open (Department of Finance)",
+     "url": "https://www.finance.gov.au/about-us/news/2026/govai-chat-alpha-trial-now-open-sign-now",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "market": "NZ",
+   "msft_advantage": "New Zealand North live",
+   "google_advantage": "",
+   "contested": "No Foundry OpenAI models in NZ North",
+   "net_call": "Microsoft",
+   "confidence": "M-H",
+   "sources": [
+    {
+     "title": "List of Azure Regions",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+     "date": "2026-11-22"
+    },
+    {
+     "title": "Bringing our first cloud region to Aotearoa New Zealand",
+     "url": "https://blog.google/intl/en-nz/company-news/2022_08_bringing-our-first-cloud-region-to-nz/",
+     "date": "2022-08"
+    }
+   ]
+  },
+  {
+   "market": "HK",
+   "msft_advantage": "Azure OpenAI maintained for HK customers",
+   "google_advantage": "Consumer Gemini app opened 2026-03-16",
+   "contested": "Google and Anthropic API routes restricted",
+   "net_call": "Microsoft",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft maintains AI services in Hong Kong, as OpenAI curbs API access (SCMP)",
+     "url": "https://www.scmp.com/tech/big-tech/article/3268233/microsoft-maintains-ai-services-hong-kong-openai-curbs-api-access-china",
+     "date": "2024-07"
+    },
+    {
+     "title": "Microsoft Azure OpenAI service page (CityU HK)",
+     "url": "https://www.cityu.edu.hk/its/services-facilities/list-of-services-facilities/m/microsoft-azure-openai",
+     "date": "2026-06"
+    },
+    {
+     "title": "Google to open Gemini to all users in Hong Kong (Caixin)",
+     "url": "https://www.caixinglobal.com/2026-03-17/google-to-open-gemini-to-all-users-in-hong-kong-102423987.html",
+     "date": "2026-03-17"
+    },
+    {
+     "title": "Gemini API available regions",
+     "url": "https://aistudio.google.com/docs/available-regions",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "market": "TW",
+   "msft_advantage": "",
+   "google_advantage": "Changhua region live vs Azure Taiwan North preview",
+   "contested": "No in-country frontier models",
+   "net_call": "Google (infrastructure)",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "List of Azure Regions",
+     "url": "https://learn.microsoft.com/en-us/azure/reliability/regions-list",
+     "date": "2026-11-22"
+    },
+    {
+     "title": "Google Cloud locations",
+     "url": "https://cloud.google.com/about/locations",
+     "date": "2026-03-27"
+    }
+   ]
+  },
+  {
+   "market": "CN",
+   "msft_advantage": "OpenAI models via 21Vianet; ByteDance >US$1B",
+   "google_advantage": "",
+   "contested": "Geopolitical exposure",
+   "net_call": "Microsoft (unique, high-risk)",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Microsoft is OpenAI's China reseller (citing Bloomberg)",
+     "url": "https://buttondown.com/versestudio/archive/microsoft-is-openai-s-china-reseller/",
+     "date": "2026-06-21"
+    }
+   ]
+  }
+ ],
+ "google_response_hypotheses": [
+  "HYPOTHESIS: Use the 2026-2028 Japan residency window (Copilot local inferencing slipped to 2028) with Gemini Enterprise asia-northeast1, KDDI on-prem Gemini and Sakana for regulated Japanese accounts.",
+  "HYPOTHESIS: Launch an 'asia' multi-region pay-as-you-go endpoint at +10% to undercut Microsoft's APAC Data Zone (1.2x) and remove the Provisioned Throughput barrier.",
+  "HYPOTHESIS: Lower Single Zone PT minimums in JP/IN/AU/SG; Microsoft's in-Japan GPT-5.x entry is ~$17,600/month (ESTIMATE).",
+  "HYPOTHESIS: Extend Claude-on-Vertex residency to JP/KR/AU/IN and make it resellable; Claude in Foundry excludes Korean EA and CSP and has no APAC option.",
+  "HYPOTHESIS: Contest the Indian SI channel (Microsoft >300k seats at Infosys/TCS/Wipro) with Client Zero offers to HCLTech/Cognizant/LTIMindtree and INR pricing.",
+  "HYPOTHESIS: Serve Gemini in-region in Bangkok and Changhua, the only in-scope markets where Google has a live region and Azure does not; close NZ and Malaysia region gaps.",
+  "HYPOTHESIS: List Sarvam, tsuzumi and Gemma-based regional models (SEA-LION) in Model Garden with in-region serving; bid as model/tooling supplier to national compute programmes (Korea NAICC, Japan GENAI).",
+  "HYPOTHESIS: Korea is Microsoft's least-defended North Asian market (no 2026 investment, no Copilot residency plan, Claude restrictions)."
+ ],
+ "gaps": [
+  "WebSearch budget (~30) limited coverage; several items rest on search snippets rather than fetched pages (marked in sources).",
+  "No country-level Azure vs Google Cloud share data for any JAPAC market; no EA vs CSP split by country.",
+  "Model supplier for Australia's GovAI Chat; Singapore public-service Copilot licence decision.",
+  "Korea CSAP status for Azure or KT SPC; Microsoft role (if any) in IndiaAI Mission.",
+  "Whether Australia/India Copilot local inferencing reached GA in December 2026 (roadmap last seen 2026-09-23).",
+  "Azure OpenAI model list for 21Vianet China regions (not on Learn); Microsoft China staffing changes in 2025-26 (e.g., lab closures) not verified.",
+  "Enterprise Microsoft 365 Copilot price in JPY/INR/KRW/AUD; regional discounts beyond the global SMB promo.",
+  "GitHub developer counts for JP, ID, AU, SG (Octoverse country tables not retrieved).",
+  "Local models (Sarashina, PLaMo, EXAONE, HyperCLOVA X, Krutrim, SEA-LION) in Foundry or Model Garden: catalogues not checked exhaustively.",
+  "Actual Azure GPU capacity by APAC region (only list-price meters observed); Google TPU coverage beyond Tokyo.",
+  "Vietnam and Philippines: no Microsoft or Google investment or region evidence gathered.",
+  "Launch date of the Foundry APAC Data Zone not found; Taiwan region original announcement (2020) not re-verified.",
+  "Ignite 2026 (17-20 Nov): no JAPAC-specific announcement found in sources consulted."
+ ]
+}
