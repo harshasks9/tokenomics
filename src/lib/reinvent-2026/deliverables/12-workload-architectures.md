@@ -73,7 +73,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 | Sonnet 5.5 interactive tokens: 8.6B, 1.4B, 4.3B, 1.8B | PR-0370, PR-0374, PR-0376, PR-0378 | $31,104 | PR-0690, PR-0691, PR-0686, PR-0687 | $31,104 |
 | Offline jobs, Sonnet 5.5: 12.0B input, 1.6B output | PR-0376, PR-0378 (on-demand) | $40,000 | PR-0688, PR-0689 (batch) | $20,000 |
 | Safety screening: 96M text units vs 24.0B tokens | PR-1260 | $6,720 | PR-1475 | $2,400 |
-| Egress: 260 GB vs 334 GiB billable | PR-1442 | $23 | PR-1451 | $40 |
+| Egress: 260 GB vs 334 GiB billable [15][16] | PR-1442 | $23 | PR-1451 | $40 |
 | **Total** | | **$86,905** | | **$62,602** |
 
 ### Cost per successful outcome
@@ -120,7 +120,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 - **Quality.** The models are the same, so quality is identical by construction.
 - **Bedrock quotas.** Default cross-Region quotas are 10M TPM for Haiku 5.5 and 6M TPM for Sonnet 5.5, both adjustable (FACT) [17].
   - This scenario averages about 2.1M TPM on Haiku and peaks near 6.3M TPM at three times the average (ESTIMATE). That is within the default.
-- **Vertex quotas.** Claude-on-Vertex quotas were not captured (gap). Google states that Standard PayGo "doesn't reserve dedicated capacity" (FACT) [20], and developers report 429 errors on Gemini (INDEPENDENT, M) [64]. Whether the same applies to Claude partner models was not captured.
+- **Vertex quotas.** Claude-on-Vertex quotas were not captured from Google's quota page (gap) [19]. Google states that Standard PayGo "doesn't reserve dedicated capacity" (FACT) [20], and developers report 429 errors on Gemini (INDEPENDENT, M) [64]. Whether the same applies to Claude partner models was not captured.
 - **SLAs.** Google publishes 99.5% for Gemini online inference [22]. The Bedrock SLA was not captured.
 
 ### Lock-in
@@ -188,7 +188,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 - **Outcome:** a pull request merged without rework. The merge rate is 60% on both clouds (ESTIMATE; no independent merge-rate data).
 - **Result:** $45.19 on AWS vs $45.17 on Google per merged PR.
   - Cloud cost alone is $3.52 vs $3.50 (1.006x).
-  - The gap is $150 of runtime plus $880 of screening a month.
+  - The gap is $1,022 a month: $150 of runtime and $880 of screening, less $8 on the gateway.
   - Review is 92% of the cost per merged PR.
 
 | Sensitivity (per merged PR) | AWS | Google | AWS / Google |
@@ -218,7 +218,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 | Amazon Ergo with merge rate scaled by AWS FMR-Bench (65.4 / 85.3), giving 46.0% | 38 | $1.67 | $0.36 | $55.13 | 56.1% |
 | Gemini 4 Neon (Vertex only, GA, gated) | 62 | $6.44 | $1.37 | $43.95 | 58.4% |
 
-- **Cheapest per attempt.** The cheapest options per attempt are AWS-only models. Each must still merge within 2 to 4 points of Opus 5.5 to win.
+- **Cheapest per attempt.** The cheapest options per attempt are AWS-only models. Each must still merge within 2.8 to 4.2 points of Opus 5.5 to win.
 - **AA index is not a merge rate.** Ergo scores 38 on AA [57]. At AWS's own FMR-Bench ratio it costs 22% more per merged PR than Opus 5.5.
 - **Neon access.** Gemini 4 Neon is limited to "verified enterprise customers in select regions", on the global, US and EU endpoints only (FACT, H) [65].
 
@@ -256,7 +256,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 - **Draw on platform at list price:** within 0.1% per merged PR.
 - **Confidence:** high.
 - **If AA's provider premium holds** in production, AWS is 14% cheaper on cloud cost and about 1% cheaper in total.
-- **Model choice is the lever.** AWS offers more low-cost frontier options, but each must hold its merge rate within 2 to 4 points of Opus 5.5.
+- **Model choice is the lever.** AWS offers more low-cost frontier options, but each must hold its merge rate within 2.8 to 4.2 points of Opus 5.5.
 - **What would flip it:** measured merge rates per model on the customer's own repositories.
 
 ## W3. Enterprise-wide knowledge workers
@@ -369,10 +369,10 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 ### Cost per successful outcome
 
 - **Outcome:** a contact resolved on first contact, by AI or by a human after escalation.
-- **Result:** $3.05 on AWS vs $3.04 on Google per resolved contact (1.002x).
+- **Result:** $3.045 on AWS vs $3.038 on Google per resolved contact (1.002x).
   - Cloud and AI alone: $0.241 vs $0.234.
 - **Containment is worth far more than the platform gap.**
-  - One containment point is worth $198,990 a month on either side. That is about eight times the base cloud gap of $24,638.
+  - One containment point is worth $198,990 a month at AWS prices and $197,888 at Google's assumed prices, counting human time and platform minutes avoided. That is about eight times the base cloud gap of $24,638.
   - At base, Google is already cheaper by the equivalent of 0.12 containment points.
 
 | Sensitivity (monthly cloud and AI) | AWS | Google | AWS / Google |
@@ -429,7 +429,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 | Runtime | AgentCore Runtime (GA) [35] | Agent Runtime (GA) [24] |
 | Tools | AgentCore Gateway (GA) | Agent Gateway (GA) |
 | Memory | AgentCore Memory, short and long term [7] | Memory Bank and Sessions, billed since 2026-09-01 [6] |
-| Retrieval | S3 Vectors with hybrid search (available) [44] | Vector Search [6] |
+| Retrieval | S3 Vectors with hybrid search (available) [10][44] | Vector Search [6] |
 | Safety | GuardrailChecks content and prompt-attack checks [3] | Model Armor (GA) [21] |
 | Payments | AgentCore Payments: Stripe, PayPal and Amazon Pay checkout, GA in 5 Regions [36] | AP2 protocol (v0.2, pre-1.0, donated to FIDO) [69], or a direct payment-provider tool behind Agent Gateway (workaround) |
 
@@ -595,7 +595,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 
 | Layer | AWS | Google |
 |---|---|---|
-| Accelerator | Trn3 UltraServer through EC2 Capacity Blocks, us-east-2 and the South Bend Local Zone, $4.47 per chip-hour [12] | Ironwood (TPU7x), us-central1, DWS Calendar mode at $8.40 per chip-hour [13]. GA on 2026-03-31 per Google's TPU release notes [51]; the 2025-11-06 announcement said "in the coming weeks" [50] |
+| Accelerator | Trn3 UltraServer through EC2 Capacity Blocks, us-east-2 and the South Bend Local Zone, $4.47 per chip-hour [12] | Ironwood (TPU7x), us-central1, DWS Calendar mode at $8.40 per chip-hour [13]. GA on 2026-03-31 per Google's TPU release notes [51]; the 2025-11-06 announcement said "generally available in the coming weeks" [50] |
 | Software | Neuron SDK 2.34. The TorchNeuron native PyTorch backend is still Beta; JAX NeuronX [54] | JAX and Pathways. PyTorch/XLA deprecated and replaced by TorchTPU; GA status not stated [55] |
 | Orchestration | SageMaker HyperPod or EKS | GKE or Vertex training |
 | Fine-tuning GPUs | p5.48xlarge on-demand or Capacity Blocks [11][12] | a3-megagpu-8g on-demand or DWS Flex-start [14] |
@@ -622,7 +622,7 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
 | Part A: Ironwood 3-year commitment ($5.40, PR-1423); needs continuous use | $929,138 | $613,041 | 1.52x |
 | Part A: Ironwood on-demand ($12.00, PR-1419) | $929,138 | $1,362,313 | 0.68x |
 | Part A: Trainium2 Capacity Block at the independent 30.5% MFU (DER-TRN2-CHIP) | $1,033,441 | $953,619 | 1.08x |
-| Part B: p5 Capacity Block (PR-1411) vs a3-mega DWS Flex-start (PR-GC-017, $40.32) | $13,754 | $11,612 | 1.18x |
+| Part B: p5 Capacity Block (PR-1411) vs a3-mega DWS Flex-start (PR-GC-017-FLEX, $40.32) | $13,754 | $11,612 | 1.18x |
 
 To match Ironwood's 3-year commitment, Trainium3 would need 53.0% MFU.
 
@@ -835,7 +835,7 @@ Everything here is an ASSUMPTION or ESTIMATE, not a verified price. Each has its
 
 ## Sources
 
-1. Pricing (Claude API Docs) — Anthropic, 2026-12-05. https://platform.claude.com/docs/en/about-claude/pricing
+1. Pricing — Claude API Docs — Anthropic, 2026-12-05. https://platform.claude.com/docs/en/about-claude/pricing
 2. AWS Price List API, offer AmazonBedrockFoundationModels — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/region_index.json
 3. AWS Price List API, offers AmazonBedrock and AmazonBedrockService — AWS, 2026-12-05. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/region_index.json
 4. Partner model pricing (Claude and open models on Vertex / Agent Platform) — Google Cloud, 2026-12-05. https://cloud.google.com/model-garden/partner-models/pricing
@@ -890,13 +890,13 @@ Everything here is an ASSUMPTION or ESTIMATE, not a verified price. Each has its
 53. Amazon's Trainium Takes a Strike at the Training King — SemiAnalysis, 2026-10-23. https://newsletter.semianalysis.com/p/amazons-trainium-takes-a-strike-at
 54. AWS Neuron SDK release notes (2.34.0) — AWS, 2026-11-30. https://awsdocs-neuron.readthedocs-hosted.com/en/latest/release-notes/index.html
 55. Run a calculation on a Cloud TPU VM using PyTorch (PyTorch/XLA deprecation notice) — Google Cloud, 2026-12-05. https://docs.cloud.google.com/tpu/docs/run-calculation-pytorch
-56. LLM Leaderboard (Intelligence Index, cost and time per task) — Artificial Analysis, 2026-12-05. https://artificialanalysis.ai/leaderboards/models
+56. LLM Leaderboard (Intelligence Index v5.0.2, cost and time per task) — Artificial Analysis, 2026-12-05. https://artificialanalysis.ai/leaderboards/models
 57. Amazon Ergo model page — Artificial Analysis, 2026-12-05. https://artificialanalysis.ai/models/amazon-ergo
 58. Speech to Speech leaderboard — Artificial Analysis, 2026-12-05. https://artificialanalysis.ai/speech-to-speech
 59. Introducing Amazon Ergo — About Amazon, 2026-12-01. https://www.aboutamazon.com/amazon-ergo
 60. Claude Opus 5.5 model card, Amazon Bedrock User Guide — AWS, 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-5.html
 61. Claude Sonnet 5.5 model card, Amazon Bedrock User Guide — AWS, 2026-12-05. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html
-62. Data residency (where your data lives and is processed) — Google Cloud, 2026-12-05. https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency
+62. Data residency (Where your data lives and is processed) — Google Cloud, 2026-12-05. https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency
 63. Amazon Bedrock AgentCore supported Regions — AWS, 2026-12-05. https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html
 64. Google Vertex not suitable for small production workloads in practice? Error 429 — Google Developer forums, 2026-02-19. https://discuss.google.dev/t/google-vertex-not-suitable-for-small-production-workloads-in-practice-error-429-resources-exhausted/332643
 65. Gemini 4 Neon — Google Cloud, 2026-12-04. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon
