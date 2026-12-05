@@ -1,0 +1,103 @@
+{
+ "agent": "ledger-google",
+ "as_of": "2026-12-05",
+ "scope_note": "New Google ledger entries on themes where Google competes with Microsoft (Workspace AI, assistants, enterprise agents, coding, Chrome/Android, Workspace sovereignty, competition/multicloud commitments). Complements src/lib/reinvent-2026/research/ledger-google.json (PD-G-001..034), which is referenced, not repeated.",
+ "ledger": [
+  {
+   "id": "PD-GOOG-W-005",
+   "company": "Google",
+   "theme": "assistant migration (Google Assistant to Gemini, mobile)",
+   "promise": "\"Over the coming months, we're upgrading more users on mobile devices from Google Assistant to Gemini; and later this year, the classic Google Assistant will no longer be accessible on most mobile devices or available for new downloads on mobile app stores.\" Tablets, cars and devices that connect to the phone (headphones, watches) to be upgraded too, undated.",
+   "promise_date": "2025-03-14",
+   "promise_source": {
+    "title": "The Assistant experience on mobile is upgrading to Gemini (B. Marquardt)",
+    "url": "https://blog.google/products/gemini/google-assistant-gemini-mobile/",
+    "date": "2025-03-14"
+   },
+   "promised_outcome": "Classic Assistant retired on most phones by end of 2025; Gemini as the only assistant on mobile",
+   "timeline": "\"later this year\" (2025) for most mobile devices; no date for tablets, cars, paired devices",
+   "what_shipped": "2025-12-19: Google said it was \"adjusting\" the plan to upgrade \"most mobile devices by the end of 2025\" and that the work would \"continue into 2026\". 2026-08-04: users emailed that Assistant is \"going away on mobile devices\" from 2026-09-04 (phones, tablets, Wear OS, headphones, Android Auto projected from a phone); cars with Google built-in keep Assistant beyond that date. 2026-09-28: 9to5Google found Assistant gone on every device it checked in the US and Europe and the \"Switch to Google Assistant\" option removed.",
+   "current_status": "Gemini has replaced Assistant on Android phones, tablets and paired devices (rollout from 2026-09-04). Cars with Google built-in and home devices are outside this change (see PD-GOOG-W-006).",
+   "adoption_evidence": "GOOGLE-CLAIM (Q3 2026 call): Gemini app \"one billion users\" (metric not stated as MAU), per re:Invent ledger source [PD-G context]; no figure for Assistant users migrated.",
+   "remaining_gap": "None for phones; in-car (Google built-in) still on Assistant with no published date.",
+   "customer_consequence": "The end-2025 deadline slipped about 8 months. Assistant routines and integrations that Gemini did not replicate had a longer runway, but the switch is now one-way (no switch back). Managed Android fleets had to plan for Gemini as the default assistant.",
+   "verdict": "DELAYED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "The Assistant experience on mobile is upgrading to Gemini",
+     "url": "https://blog.google/products/gemini/google-assistant-gemini-mobile/",
+     "date": "2025-03-14"
+    },
+    {
+     "title": "Google Assistant will go away in 2026 (9to5Google), citing Google support-community update",
+     "url": "https://9to5google.com/2025/12/19/google-assistant-gemini-2026/",
+     "date": "2025-12-19"
+    },
+    {
+     "title": "Here's an update on our work to upgrade mobile Assistant devices to Gemini (Google Gemini Help community)",
+     "url": "https://support.google.com/gemini/thread/396052272/here%E2%80%99s-an-update-on-our-work-to-upgrade-mobile-assistant-devices-to-gemini",
+     "date": "2025-12-19"
+    },
+    {
+     "title": "Google Assistant going away on mobile September 4, 2026 (9to5Google)",
+     "url": "https://9to5google.com/2026-08-04/google-assistant-september-2026-shutdown/",
+     "date": "2026-08-04"
+    },
+    {
+     "title": "Gemini fully replaces Google Assistant on Android (9to5Google)",
+     "url": "https://9to5google.com/2026/09/28/google-assistant-gemini-android/",
+     "date": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-006",
+   "company": "Google",
+   "theme": "assistant migration (home devices and cars)",
+   "promise": "Home devices (speakers, displays, TVs) to get \"a new experience powered by Gemini\"; \"We look forward to sharing more details with you in the next few months\"; until then \"Google Assistant will continue to operate on these devices.\" Later (Oct 2025) Gemini for Home announced with early access from October 2025.",
+   "promise_date": "2025-03-14",
+   "promise_source": {
+    "title": "The Assistant experience on mobile is upgrading to Gemini",
+    "url": "https://blog.google/products/gemini/google-assistant-gemini-mobile/",
+    "date": "2025-03-14"
+   },
+   "promised_outcome": "Gemini replaces Assistant on Nest speakers/displays, Google TV and cars",
+   "timeline": "none stated for home devices or cars",
+   "what_shipped": "Gemini for Home early access began 2025-10-28 (opt-in, home-based). Expanded to 16 more countries and seven languages in April 2026. As of 2026-12-05 Google's help page still says \"Early access ... is rolling out\" to 20 countries, with Brazil, Colombia, India, Singapore, South Korea and Taiwan \"coming in December\". Basic features free; Gemini Live on speakers needs Google Home Premium (from $10/month). Once switched a home cannot return to Assistant. Cars with Google built-in keep Assistant beyond 2026-09-04.",
+   "current_status": "Opt-in early access on home devices after ~14 months; Assistant remains the default for homes that have not opted in; no retirement date for Assistant on home devices or built-in car systems.",
+   "adoption_evidence": "no public evidence found (no opt-in counts published)",
+   "remaining_gap": "General availability and an Assistant end date for home devices, Google TV and cars with Google built-in; Gemini Live on speakers is paywalled.",
+   "customer_consequence": "Two assistant stacks coexist; some Gemini capabilities on home devices require a paid subscription that Assistant did not.",
+   "verdict": "PARTIAL",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "The Assistant experience on mobile is upgrading to Gemini",
+     "url": "https://blog.google/products/gemini/google-assistant-gemini-mobile/",
+     "date": "2025-03-14"
+    },
+    {
+     "title": "Gemini for Home voice assistant preview (9to5Google)",
+     "url": "https://9to5google.com/2025/10/28/gemini-for-home-voice-assistant-preview/",
+     "date": "2025-10-28"
+    },
+    {
+     "title": "Google Home expands Gemini access globally (9to5Google)",
+     "url": "https://9to5google.com/2026/04/08/google-home-expands-gemini-access-globally-as-the-assistant-replacement-improves",
+     "date": "2026-04-08"
+    },
+    {
+     "title": "Learn about Gemini for Home voice assistant (Google Home Help)",
+     "url": "https://support.google.com/googlehome/answer/16618650?hl=en",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Google Assistant going away on mobile September 4, 2026 (9to5Google)",
+     "url": "https://9to5google.com/2026-08-04/google-assistant-september-2026-shutdown/",
+     "date": "2026-08-04"
+    }
+   ]
+  }
+ ]
+}
