@@ -137,7 +137,7 @@ The rule matters most where a status rests on secondary sources. Foundry Local a
 
 ### 2.1 The shared search quota
 
-All ten briefs shared one web-search quota. It constrained every brief, and every brief records it.
+All ten briefs shared one web-search quota. It constrained every brief, and several record running short of it.
 
 - Recorded search use: the Microsoft ledger about 37 searches and 17 fetches; the independent brief about 38 searches; the JAPAC brief about 30; the Google ledger about 25 searches before a shared rate limit blocked blog.google late in the run.
 - After the quota ran out, agents could only fetch URLs they already knew: official blogs, the Book of News, price pages and APIs, documentation, release notes and links from known pages. Most evidence gathered late in each brief came from these direct fetches.
@@ -259,7 +259,7 @@ Record counts and gap counts are computed from each brief's JSON file. Distinct 
 | Developer community and reference | 19 | 9 | Hacker News, developer forums and blogs, independent tests and Wikipedia |
 | **Total** | **653** | **504** | |
 
-20 URLs have no recorded title and 9 have no recorded date. 113 are undated pages dated by retrieval, mostly documentation and price lists. 151 URLs appear only in research files and are not cited in any deliverable. The list is long by design.
+20 URLs have no recorded title and 9 have no recorded date. 113 are undated pages dated by retrieval, mostly documentation and price lists. 149 URLs appear only in research files and are not cited in any deliverable. The list is long by design.
 
 ### Microsoft primary (180)
 
@@ -977,13 +977,13 @@ These claims carry weight in a conclusion but rest on one source, or on one chai
 | Enterprise model-spend shares, including the 86% and 64% of spend each company can reach | 03, 05 to 08, 13 | Menlo Ventures [19], an Anthropic investor, fielded before Gemini 4 | Stated with its conflict of interest |
 | Claude Sonnet 5.5 costs more per task on Google than on Azure | 03, 05, 09, 11, 12 | Artificial Analysis provider pages [25][26], one harness | The only like-for-like measurement. Used as a sensitivity only, never in a base case (M-16) |
 | MAI Code 2 at about 10% of Opus 5.5 per task at list; pass rate 8 of 20 | 02 to 05, 07, 11 to 13 | One developer's replay test (Botmonster) [16] and a provisional Arena result (AlphaSignal) [17] | No independent benchmark exists (IN 9). Labeled INDEPENDENT, M |
-| Microsoft declared a "Code Red" after the November outage | 02, 03, 04, 05, 09, 12, 13 | One Reuters report [22], read through BNN Bloomberg's syndication [23] | Reported by a reliable outlet; the memos were not seen. INDEPENDENT, M |
+| Microsoft declared a "Code Red" after the November outage | 02 to 05, 07, 09, 12, 13 | One Reuters report [22], read through BNN Bloomberg's syndication [23] | Reported by a reliable outlet; the memos were not seen. INDEPENDENT, M |
 | Microsoft is renting less neocloud capacity | 03, 05, 07, 11 | One Bloomberg article of 2026-11-05, read through summaries (SI 8) | Used at M or L, beside Microsoft's own capacity statements |
-| A Google budget alert fired 10 hours late on a $76K bill | 03, 06, 09, 13 | One Hacker News post [21] | A single user report. The labels differ between files (Q-04) |
+| A Google budget alert fired 10 hours late on a $76K bill | 03, 05 to 07, 09, 13 | One Hacker News post [21] | A single user report. The labels differ between files (Q-04) |
 | Gemini 3.8 Live at about $0.84 a conversation hour | 03, 06, 08, 12 | Artificial Analysis's speech-to-speech page [27] | No list price per hour exists. The workbook range is $0.50 to $1.70 (doc 12 item 10) |
 | CX Agent Studio at $0.45 a session | 12 | A search excerpt of a page rendered in JavaScript | Used as an ASSUMPTION, L. It is the packaged-route sensitivity, not the base case |
-| Copilot Business moves to usage billing by default through CSP, with a 4,000-credit cap | 04 | The Microsoft ledger brief, without a licensing page | 02 leaves it out for that reason (02 OQ 3). 04 uses it (Q-06) |
-| Computer Use in the Gemini API became GA on 2026-10-30 | 04 | Secondary reports; blog.google was rate-limited | Kept with an open re-check (04 §8 14) |
+| Copilot Business moves to usage billing by default through CSP, with a 4,000-credit cap | 04, 05, 11, 13 | The research did not tie it to a licensing page. 05 and 11 cite the Copilot Credits Guide for the row that contains it; 13 cites UC Today [24] | 02 leaves it out (02 OQ 3). The others use it at M or as "reported" (Q-06) |
+| Computer Use in the Gemini API became GA on 2026-10-30 | 02 to 04 | Secondary reports; blog.google was rate-limited | Kept with an open re-check (04 §8 14) |
 | Jules shuts down on 2026-12-31 | 03 to 09, 13 | Reports differ: 2026 or 2027 (GP 8) | Used at M with the earlier date, which is the cautious reading for Google |
 | Cursor's revenue above $2B | 02, 03, 05 to 09, 11, 13 | One report. A later figure of more than $4B was not read in a primary source (IN 14) | The lower, better-sourced figure was used |
 | Microsoft's efficiency figures for Maia | 02 to 05, 07, 08, 11 | Microsoft only. Maia has never appeared in MLPerf or on InferenceX (SI 1) | Labeled MSFT-CLAIM. No conclusion treats Maia as proven |
@@ -1058,17 +1058,17 @@ The study has 179 explicit assumptions.
 
 ### 6.3 Workbook assumptions by workload
 
-Each row gives the workbook key, the assumption, the base value with its low and high, the label, the workbook's basis and the conclusions sensitive to it. Values are as the workbook holds them.
+Each row gives the workbook key, the assumption, the base value with its low and high, the label, the workbook's basis and the conclusions sensitive to it. Values are as the workbook holds them. "(none recorded)" means the workbook gives no basis: the input is a scenario setting chosen by the study, such as a volume or a token count.
 
 **All workloads** (8 assumptions)
 
 | Key | Assumption | Value (low to high) | Label | Basis in the workbook | Conclusions sensitive to it |
 |---|---|---|---|---|---|
 | `G_weeks` | Weeks in a month | 4.33 weeks (fixed) | ESTIMATE | 52 / 12 | Converts weekly to monthly figures in W2 and W3. Fixed arithmetic |
-| `G_safety_ms` | Azure AI Content Safety or Prompt Shields screening, per 1M tokens | $0.1 per 1M tokens ($0 to $0.4) | ASSUMPTION | Not captured in the research. Set equal to Google Model Armor (RI-PR-1475) so an unverified price creates no gap | Set equal to Google Model Armor, so it creates no gap. A higher Azure price would raise Microsoft's cost in W1, W2 and W5. Not tested in 12 (D8) |
+| `G_safety_ms` | Azure AI Content Safety or Prompt Shields screening, per 1M tokens | $0.10 per 1M tokens ($0 to $0.40) | ASSUMPTION | Not captured in the research. Set equal to Google Model Armor (RI-PR-1475) so an unverified price creates no gap | Set equal to Google Model Armor, so it creates no gap. A higher Azure price would raise Microsoft's cost in W1, W2 and W5. Not tested in 12 (D8) |
 | `G_dev_rate` | Developer loaded cost | $100 per hour ($60 to $150) | ASSUMPTION | [INPUT: customer loaded cost] | W2 total only: review time costs about $2.0M a month at base. Moves the W2 total (0.98x) toward the AI-only ratio (0.83x) as it falls |
-| `G_agent_min` | Contact-center or claims-handler loaded cost | $1 per minute ($0.6 to $1.5) | ASSUMPTION | [INPUT: customer labor cost] | W4 total only: human handling costs about $10.7M a month at base. One point of containment is worth about $195k a month |
-| `G_chat_esc` | Human cost of an escalated chat | $3 per chat ($1.5 to $6) | ASSUMPTION | [INPUT: customer labor cost] | W4 total only, with G_agent_min |
+| `G_agent_min` | Contact-center or claims-handler loaded cost | $1 per minute ($0.60 to $1.50) | ASSUMPTION | [INPUT: customer labor cost] | W4 total only: human handling costs about $10.7M a month at base. One point of containment is worth about $195k a month |
+| `G_chat_esc` | Human cost of an escalated chat | $3 per chat ($1.50 to $6) | ASSUMPTION | [INPUT: customer labor cost] | W4 total only, with G_agent_min |
 | `G_rework` | Rework cost of a case that fails straight-through processing | $15 per case ($5 to $40) | ASSUMPTION | [INPUT: customer process cost] | W6 total only. One point of straight-through processing is worth about $45k a month |
 | `G_kw_rate` | Knowledge-worker loaded cost | $60 per hour ($40 to $100) | ASSUMPTION | [INPUT: customer loaded cost] | W3A value side: at $60 an hour Microsoft breaks even at 8.1 minutes saved a week and Google at 6.9 |
 | `G_de_fte` | Data-engineering cost | $20,000 per FTE-month ($15,000 to $30,000) | ASSUMPTION | [INPUT: customer loaded cost] | W8A and W8B: replication effort at 1.0 FTE gives W8A 1.52x |
@@ -1078,16 +1078,16 @@ Each row gives the workbook key, the assumption, the base value with its low and
 | Key | Assumption | Value (low to high) | Label | Basis in the workbook | Conclusions sensitive to it |
 |---|---|---|---|---|---|
 | `W1_mau` | Monthly active users | 400,000 users (100,000 to 2,000,000) | ESTIMATE | Series A to B consumer AI app | Interactive traffic is priced the same on both sides in W1A, so more of it moves W1A toward 1.00x. Not tested in 12 separately |
-| `W1_req` | Interactive requests per user a month | 60 requests (20 to 150) | ESTIMATE | None | As W1_mau |
+| `W1_req` | Interactive requests per user a month | 60 requests (20 to 150) | ESTIMATE | (none recorded) | As W1_mau |
 | `W1_haiku` | Share of requests routed to the small model | 85% (70% to 95%) | ESTIMATE | Router policy | The mix between small and mid-tier models. W1B swings on whether Sol's AA cost carries over (0.55x on AA scaling). Not tested in 12 separately |
-| `W1_in` | Input tokens per request | 4,000 tokens (2,000 to 8,000) | ESTIMATE | None | As W1_mau |
-| `W1_cr` | Cache-read share of input | 60% (40% to 80%) | ESTIMATE | None | Not tested in 12. Cache-read prices differ by model, so it moves W1B more than W1A |
-| `W1_cw` | Cache-write share of input (5-minute or 30-minute write) | 10% (5% to 15%) | ESTIMATE | None | W1B: Gemini 4 cache writes billed from 2027-01-12 give 1.27x |
-| `W1_out` | Output tokens per request | 500 tokens (300 to 1,000) | ESTIMATE | None | As W1_mau |
-| `W1_jobs` | Offline, latency-tolerant jobs a month | 2,000,000 jobs (0 to 5,000,000) | ESTIMATE | None | **Swing.** W1A is 1.00x with no offline jobs and 1.54x at 5M. Batch share is 12's key swing for W1A |
-| `W1_jin` | Input tokens per offline job | 6,000 tokens (3,000 to 12,000) | ESTIMATE | None | With W1_jobs. Not tested in 12 separately |
-| `W1_jout` | Output tokens per offline job | 800 tokens (400 to 1,600) | ESTIMATE | None | With W1_jobs. Not tested in 12 separately |
-| `W1_screen` | Tokens screened for safety per request | 1,000 tokens (500 to 4,000) | ESTIMATE | None | Not tested in 12. Priced equal on both sides (G_safety_ms) |
+| `W1_in` | Input tokens per request | 4,000 tokens (2,000 to 8,000) | ESTIMATE | (none recorded) | As W1_mau |
+| `W1_cr` | Cache-read share of input | 60% (40% to 80%) | ESTIMATE | (none recorded) | Not tested in 12. Cache-read prices differ by model, so it moves W1B more than W1A |
+| `W1_cw` | Cache-write share of input (5-minute or 30-minute write) | 10% (5% to 15%) | ESTIMATE | (none recorded) | W1B: Gemini 4 cache writes billed from 2027-01-12 give 1.27x |
+| `W1_out` | Output tokens per request | 500 tokens (300 to 1,000) | ESTIMATE | (none recorded) | As W1_mau |
+| `W1_jobs` | Offline, latency-tolerant jobs a month | 2,000,000 jobs (0 to 5,000,000) | ESTIMATE | (none recorded) | **Swing.** W1A is 1.00x with no offline jobs and 1.54x at 5M. Batch share is 12's key swing for W1A |
+| `W1_jin` | Input tokens per offline job | 6,000 tokens (3,000 to 12,000) | ESTIMATE | (none recorded) | With W1_jobs. Not tested in 12 separately |
+| `W1_jout` | Output tokens per offline job | 800 tokens (400 to 1,600) | ESTIMATE | (none recorded) | With W1_jobs. Not tested in 12 separately |
+| `W1_screen` | Tokens screened for safety per request | 1,000 tokens (500 to 4,000) | ESTIMATE | (none recorded) | Not tested in 12. Priced equal on both sides (G_safety_ms) |
 | `W1_succ` | Success rate (answer accepted without regeneration, or job completed) | 90% (80% to 95%) | ESTIMATE | Same on both clouds in W1A (same models). Held equal in W1B; no independent task-level gap | Held equal on both sides (M-01), so it does not move the ratio |
 
 **W2 Coding agents** (17 assumptions)
@@ -1095,17 +1095,17 @@ Each row gives the workbook key, the assumption, the base value with its low and
 | Key | Assumption | Value (low to high) | Label | Basis in the workbook | Conclusions sensitive to it |
 |---|---|---|---|---|---|
 | `W2_devs` | Developers | 2,000 developers (500 to 10,000) | ESTIMATE | GitHub-centric engineering organization | Not tested in 12. Scales cost on both sides; the ratio per merged pull request is unchanged |
-| `W2_tasks` | Background agent tasks per developer a month | 40 tasks (10 to 100) | ESTIMATE | None | Not tested in 12. More tasks draw down the pooled seat credits faster |
-| `W2_in` | Cumulative input tokens per task | 2,000,000 tokens (1,000,000 to 4,000,000) | ESTIMATE | None | Not tested in 12. Token cost per task, with W2_credit_factor |
-| `W2_cr` | Cache-read share of input | 90% (80% to 95%) | ESTIMATE | None | Not tested in 12 |
-| `W2_cw` | Cache-write share of input | 5% (3% to 10%) | ESTIMATE | None | Not tested in 12 |
-| `W2_out` | Output tokens per task | 40,000 tokens (20,000 to 80,000) | ESTIMATE | None | Not tested in 12 |
+| `W2_tasks` | Background agent tasks per developer a month | 40 tasks (10 to 100) | ESTIMATE | (none recorded) | Not tested in 12. More tasks draw down the pooled seat credits faster |
+| `W2_in` | Cumulative input tokens per task | 2,000,000 tokens (1,000,000 to 4,000,000) | ESTIMATE | (none recorded) | Not tested in 12. Token cost per task, with W2_credit_factor |
+| `W2_cr` | Cache-read share of input | 90% (80% to 95%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W2_cw` | Cache-write share of input | 5% (3% to 10%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W2_out` | Output tokens per task | 40,000 tokens (20,000 to 80,000) | ESTIMATE | (none recorded) | Not tested in 12 |
 | `W2_wall` | Wall time per task | 25 minutes (10 to 45) | ESTIMATE | AA time per task for Opus 5.5 Max is 25.5 minutes | Runner minutes on the Microsoft side. Runners at $0 give 0.77x on AI and cloud |
-| `W2_vcpu` | Sandbox vCPU | 2 vCPU (2 to 4) | ESTIMATE | None | Not tested in 12. Sandbox compute on the Google side |
-| `W2_mem` | Sandbox memory | 4 GiB (4 to 8) | ESTIMATE | None | Not tested in 12. Sandbox compute on the Google side |
-| `W2_active` | Active CPU share of wall time | 30% (20% to 60%) | ESTIMATE | None | Not tested in 12. Google's runtime bills active time only |
-| `W2_tools` | Tool calls per task | 150 calls (50 to 300) | ESTIMATE | None | Not tested in 12 |
-| `W2_untrusted` | Untrusted tokens screened for prompt injection per task | 50,000 tokens (20,000 to 100,000) | ESTIMATE | None | Not tested in 12. Priced equal on both sides |
+| `W2_vcpu` | Sandbox vCPU | 2 vCPU (2 to 4) | ESTIMATE | (none recorded) | Not tested in 12. Sandbox compute on the Google side |
+| `W2_mem` | Sandbox memory | 4 GiB (4 to 8) | ESTIMATE | (none recorded) | Not tested in 12. Sandbox compute on the Google side |
+| `W2_active` | Active CPU share of wall time | 30% (20% to 60%) | ESTIMATE | (none recorded) | Not tested in 12. Google's runtime bills active time only |
+| `W2_tools` | Tool calls per task | 150 calls (50 to 300) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W2_untrusted` | Untrusted tokens screened for prompt injection per task | 50,000 tokens (20,000 to 100,000) | ESTIMATE | (none recorded) | Not tested in 12. Priced equal on both sides |
 | `W2_review` | Developer review time per attempt | 15 minutes (5 to 30) | ESTIMATE | [INPUT: review-time telemetry] | W2 total: review at 5 minutes gives 0.95x. Human review costs about $2.0M a month at base |
 | `W2_merge` | Merge rate (pull request merged without rework) | 60% (40% to 80%) | ESTIMATE | Same model on both sides; no independent merge-rate data | Held equal on both sides (M-01). Break-even merge rates against Opus 5.5: Fable 67.3%; Astra, Sol and MAI Code 2 57.7%; Neon 58.4% |
 | `W2_credit_factor` | GitHub AI-credit charge for Claude Opus 5.5 tokens, as a multiple of API list | 1x (0.9x to 1.3x) | ASSUMPTION | GitHub prices credits per model by tokens (FACT); per-model rates not captured | **Swing.** At 1.3x of API list, W2 reaches 1.01x on AI and cloud. 12's key swing for W2 |
@@ -1116,35 +1116,35 @@ Each row gives the workbook key, the assumption, the base value with its low and
 
 | Key | Assumption | Value (low to high) | Label | Basis in the workbook | Conclusions sensitive to it |
 |---|---|---|---|---|---|
-| `W3_users` | Employees on Microsoft 365 E3 and Entra | 20,000 users (5,000 to 100,000) | ESTIMATE | None | Not tested in 12. Scales cost on both sides; the per-user ratio is unchanged |
-| `W3_tasks` | AI-assisted tasks per user a month | 40 tasks (20 to 80) | ESTIMATE | None | W3A value side only |
+| `W3_users` | Employees on Microsoft 365 E3 and Entra | 20,000 users (5,000 to 100,000) | ESTIMATE | (none recorded) | Not tested in 12. Scales cost on both sides; the per-user ratio is unchanged |
+| `W3_tasks` | AI-assisted tasks per user a month | 40 tasks (20 to 80) | ESTIMATE | (none recorded) | W3A value side only |
 | `W3_accept` | Share of AI-assisted tasks whose output is accepted | 70% (50% to 85%) | ESTIMATE | Held equal; no comparative evidence | W3A value side only |
 | `W3_ms_credits` | Copilot Credits per user a month (Cowork, Code, frontier models) | $5 per user-month ($0 to $20) | ASSUMPTION | Metered at $0.01 per credit (FACT); no usage telemetry published | **Swing.** W3A is 1.00x with no metered use and 1.11x when heavy ($20 against $15). 12's key swing for W3A |
 | `W3_g_overage` | Gemini Enterprise usage beyond the pooled seat credit | $0 per user-month ($0 to $15) | ASSUMPTION | Pooled $10 (Standard) credit covers first-party models; rates beyond it not captured | W3A heavy case: $15 of overage against $20 of credits gives 1.11x |
-| `W3_days_week` | Working days a week | 5 days (fixed) | ESTIMATE | None | W3A value side only |
-| `W3_week_hours` | Working week | 37.5 hours (35 to 40) | ESTIMATE | None | W3A value side only (HMRC conversion) |
+| `W3_days_week` | Working days a week | 5 days (fixed) | ESTIMATE | (none recorded) | W3A value side only |
+| `W3_week_hours` | Working week | 37.5 hours (35 to 40) | ESTIMATE | (none recorded) | W3A value side only (HMRC conversion) |
 | `W3B_migr` | Suite migration cost, amortized | $0 per user-month ($0 to $20) | ASSUMPTION | [INPUT: migration quote]. Base excludes it | W3B: $20 a user-month amortized gives 3.93x |
 
 **W4 Contact center** (18 assumptions)
 
 | Key | Assumption | Value (low to high) | Label | Basis in the workbook | Conclusions sensitive to it |
 |---|---|---|---|---|---|
-| `W4_calls` | Voice calls a month | 1,500,000 calls (500,000 to 5,000,000) | ESTIMATE | None | Not tested in 12. Voice volume weights the Live price (W4_gem_live_hr) |
-| `W4_ai_min` | AI-handled minutes per call | 6 minutes (3 to 10) | ESTIMATE | None | Not tested in 12. As W4_calls |
-| `W4_chats` | Chats a month | 3,000,000 chats (1,000,000 to 10,000,000) | ESTIMATE | None | Not tested in 12. Chat volume weights token prices |
-| `W4_msgs` | Messages per chat | 12 messages (6 to 20) | ESTIMATE | None | Not tested in 12 |
+| `W4_calls` | Voice calls a month | 1,500,000 calls (500,000 to 5,000,000) | ESTIMATE | (none recorded) | Not tested in 12. Voice volume weights the Live price (W4_gem_live_hr) |
+| `W4_ai_min` | AI-handled minutes per call | 6 minutes (3 to 10) | ESTIMATE | (none recorded) | Not tested in 12. As W4_calls |
+| `W4_chats` | Chats a month | 3,000,000 chats (1,000,000 to 10,000,000) | ESTIMATE | (none recorded) | Not tested in 12. Chat volume weights token prices |
+| `W4_msgs` | Messages per chat | 12 messages (6 to 20) | ESTIMATE | (none recorded) | Not tested in 12 |
 | `W4_contain` | Containment (resolved without a human) | 45% (30% to 60%) | ESTIMATE | Held equal; no independent containment data | **Swing** for the W4 total (1.03x): Google's lead equals 1.9 points of containment. Held equal on both sides (M-01) |
-| `W4_hum_min` | Human minutes per escalated call | 7 minutes (4 to 10) | ESTIMATE | None | W4 total only, with G_agent_min |
+| `W4_hum_min` | Human minutes per escalated call | 7 minutes (4 to 10) | ESTIMATE | (none recorded) | W4 total only, with G_agent_min |
 | `W4_fcr` | First-contact resolution | 85% (75% to 92%) | ESTIMATE | Held equal | Not tested in 12. Held equal on both sides |
-| `W4_chat_in` | Input tokens per chat message | 2,500 tokens (1,500 to 5,000) | ESTIMATE | None | Not tested in 12 |
-| `W4_chat_cr` | Cache-read share of chat input | 60% (40% to 80%) | ESTIMATE | None | Not tested in 12 |
-| `W4_chat_cw` | Cache-write share of chat input | 5% (2% to 10%) | ESTIMATE | None | Not tested in 12 |
-| `W4_chat_out` | Output tokens per chat message | 150 tokens (80 to 300) | ESTIMATE | None | Not tested in 12 |
-| `W4_voice_vcpu` | Agent runtime vCPU per live voice session | 0.25 vCPU (0.1 to 0.5) | ESTIMATE | None | Not tested in 12. Runtime for live voice sessions |
-| `W4_voice_mem` | Agent runtime memory per live voice session | 0.5 GiB (0.25 to 1) | ESTIMATE | None | Not tested in 12 |
-| `W4_chat_active` | Active runtime seconds per chat message (1 vCPU, 2 GiB) | 4 seconds (2 to 8) | ESTIMATE | None | Not tested in 12 |
-| `W4_gem_live_hr` | Gemini 3.8 Live cost per conversation hour | $0.84 per hour ($0.5 to $1.7) | ASSUMPTION | AA-measured on its benchmark (re:Invent study), not a list price; context is re-billed each turn | W4 on AI: $1.70 an hour gives 1.67x and $0.50 gives 3.39x (base 2.63x) |
-| `W4_cx_session` | CX Agent Studio price per chat or voice session | $0.45 per session ($0.4 to $0.5) | ASSUMPTION | Search excerpt of a JS-rendered Google page (M); GA scope unconfirmed | **Swing.** Google's packaged route, CX Agent Studio at $0.45 a session, gives 0.26x |
+| `W4_chat_in` | Input tokens per chat message | 2,500 tokens (1,500 to 5,000) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W4_chat_cr` | Cache-read share of chat input | 60% (40% to 80%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W4_chat_cw` | Cache-write share of chat input | 5% (2% to 10%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W4_chat_out` | Output tokens per chat message | 150 tokens (80 to 300) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W4_voice_vcpu` | Agent runtime vCPU per live voice session | 0.25 vCPU (0.1 to 0.5) | ESTIMATE | (none recorded) | Not tested in 12. Runtime for live voice sessions |
+| `W4_voice_mem` | Agent runtime memory per live voice session | 0.5 GiB (0.25 to 1) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W4_chat_active` | Active runtime seconds per chat message (1 vCPU, 2 GiB) | 4 seconds (2 to 8) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W4_gem_live_hr` | Gemini 3.8 Live cost per conversation hour | $0.84 per hour ($0.50 to $1.70) | ASSUMPTION | AA-measured on its benchmark (re:Invent study), not a list price; context is re-billed each turn | W4 on AI: $1.70 an hour gives 1.67x and $0.50 gives 3.39x (base 2.63x) |
+| `W4_cx_session` | CX Agent Studio price per chat or voice session | $0.45 per session ($0.40 to $0.50) | ASSUMPTION | Search excerpt of a JS-rendered Google page (M); GA scope unconfirmed | **Swing.** Google's packaged route, CX Agent Studio at $0.45 a session, gives 0.26x |
 | `W4_cx_overage` | CX Agent Studio voice overage after the included minutes | $0.0025 per second (fixed) | ASSUMPTION | Same excerpt (M) | Part of the CX Agent Studio case (0.26x) |
 | `W4_cx_incl` | CX Agent Studio voice minutes included per session | 5 minutes (fixed) | ASSUMPTION | Same excerpt (M) | Part of the CX Agent Studio case (0.26x) |
 
@@ -1152,51 +1152,51 @@ Each row gives the workbook key, the assumption, the base value with its low and
 
 | Key | Assumption | Value (low to high) | Label | Basis in the workbook | Conclusions sensitive to it |
 |---|---|---|---|---|---|
-| `W5_sessions` | Shopping-assistant sessions a month | 5,000,000 sessions (1,000,000 to 20,000,000) | ESTIMATE | None | Not tested in 12. Scales cost on both sides; the ratio per order is unchanged |
-| `W5_turns` | Turns per session | 8 turns (4 to 15) | ESTIMATE | None | Not tested in 12 |
-| `W5_haiku` | Share of turns on Claude Haiku 5.5 (rest on Sonnet 5.5) | 80% (60% to 90%) | ESTIMATE | None | Not tested in 12. The model mix is the same on both sides |
-| `W5_in` | Input tokens per turn | 3,000 tokens (2,000 to 6,000) | ESTIMATE | None | Not tested in 12 |
-| `W5_cr` | Cache-read share of input | 50% (30% to 70%) | ESTIMATE | None | Not tested in 12 |
-| `W5_cw` | Cache-write share of input | 10% (5% to 15%) | ESTIMATE | None | Not tested in 12 |
-| `W5_out` | Output tokens per turn | 300 tokens (150 to 600) | ESTIMATE | None | Not tested in 12 |
-| `W5_tools` | Tool calls per turn | 2 calls (1 to 4) | ESTIMATE | None | Not tested in 12 |
-| `W5_active` | Active runtime seconds per turn (1 vCPU, 2 GiB) | 5 seconds (2 to 10) | ESTIMATE | None | Active runtime. If Foundry bills session wall time instead, W5 moves from 0.97x to 2.24x (M-12) |
-| `W5_session_min` | Session wall time | 10 minutes (5 to 20) | ESTIMATE | None | **Swing.** Wall time drives Foundry's cost if hosted agents bill on wall time: 2.24x (M-12). 12's key swing for W5 |
-| `W5_shoppers` | Returning shoppers with long-term memory | 2,000,000 shoppers (500,000 to 5,000,000) | ESTIMATE | None | Not tested in 12. Memory store size |
-| `W5_records` | Memory records per shopper | 10 records (5 to 30) | ESTIMATE | None | Not tested in 12 |
-| `W5_rec_kb` | Size per memory record | 2 KB (1 to 4) | ESTIMATE | None | Not tested in 12 |
-| `W5_reads` | Memory reads a month | 25,000,000 reads (10,000,000 to 80,000,000) | ESTIMATE | None | Not tested in 12. Memory reads, priced as Cosmos DB on Microsoft's side |
-| `W5_writes` | Memory writes a month | 10,000,000 writes (5,000,000 to 40,000,000) | ESTIMATE | None | Not tested in 12 |
-| `W5_ex_in` | Memory-extraction input tokens per session | 2,000 tokens (1,000 to 4,000) | ESTIMATE | None | Not tested in 12 |
-| `W5_ex_out` | Memory-extraction output tokens per session | 200 tokens (100 to 400) | ESTIMATE | None | Not tested in 12 |
-| `W5_screen` | Tokens screened for safety per turn | 800 tokens (400 to 2,000) | ESTIMATE | None | Not tested in 12. Priced equal on both sides |
-| `W5_vec_gb` | Vector index size (5M items x 1,024 dimensions x 4 bytes) | 20.5 GB (fixed) | ESTIMATE | None | Not tested in 12. Derived from catalog size |
+| `W5_sessions` | Shopping-assistant sessions a month | 5,000,000 sessions (1,000,000 to 20,000,000) | ESTIMATE | (none recorded) | Not tested in 12. Scales cost on both sides; the ratio per order is unchanged |
+| `W5_turns` | Turns per session | 8 turns (4 to 15) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_haiku` | Share of turns on Claude Haiku 5.5 (rest on Sonnet 5.5) | 80% (60% to 90%) | ESTIMATE | (none recorded) | Not tested in 12. The model mix is the same on both sides |
+| `W5_in` | Input tokens per turn | 3,000 tokens (2,000 to 6,000) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_cr` | Cache-read share of input | 50% (30% to 70%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_cw` | Cache-write share of input | 10% (5% to 15%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_out` | Output tokens per turn | 300 tokens (150 to 600) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_tools` | Tool calls per turn | 2 calls (1 to 4) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_active` | Active runtime seconds per turn (1 vCPU, 2 GiB) | 5 seconds (2 to 10) | ESTIMATE | (none recorded) | Active runtime. If Foundry bills session wall time instead, W5 moves from 0.97x to 2.24x (M-12) |
+| `W5_session_min` | Session wall time | 10 minutes (5 to 20) | ESTIMATE | (none recorded) | **Swing.** Wall time drives Foundry's cost if hosted agents bill on wall time: 2.24x (M-12). 12's key swing for W5 |
+| `W5_shoppers` | Returning shoppers with long-term memory | 2,000,000 shoppers (500,000 to 5,000,000) | ESTIMATE | (none recorded) | Not tested in 12. Memory store size |
+| `W5_records` | Memory records per shopper | 10 records (5 to 30) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_rec_kb` | Size per memory record | 2 KB (1 to 4) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_reads` | Memory reads a month | 25,000,000 reads (10,000,000 to 80,000,000) | ESTIMATE | (none recorded) | Not tested in 12. Memory reads, priced as Cosmos DB on Microsoft's side |
+| `W5_writes` | Memory writes a month | 10,000,000 writes (5,000,000 to 40,000,000) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_ex_in` | Memory-extraction input tokens per session | 2,000 tokens (1,000 to 4,000) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_ex_out` | Memory-extraction output tokens per session | 200 tokens (100 to 400) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W5_screen` | Tokens screened for safety per turn | 800 tokens (400 to 2,000) | ESTIMATE | (none recorded) | Not tested in 12. Priced equal on both sides |
+| `W5_vec_gb` | Vector index size (5M items x 1,024 dimensions x 4 bytes) | 20.5 GB (fixed) | ESTIMATE | (none recorded) | Not tested in 12. Derived from catalog size |
 | `W5_search_su` | Azure AI Search S1 scale units (partitions x replicas) | 3 units (2 to 6) | ASSUMPTION | QPS per replica not captured; 3 units for about 30 QPS average and 90 peak | Six S1 units give 0.98x (base 0.97x) |
 | `W5_vs_nodes` | Vector Search e2-standard-16 serving nodes | 2 nodes (2 to 4) | ASSUMPTION | Same basis as re:Invent W5 | Not tested in 12. Google's vector serving cost |
 | `W5_cosmos_ru` | Cosmos DB autoscale RU/s billed (memory store) | 2,000 RU/s (1,000 to 6,000) | ASSUMPTION | Foundry agent memory is unpriced (gap); a self-built store on Cosmos DB is modeled | Not tested in 12. Foundry memory priced as Cosmos DB (doc 12 item 15) |
 | `W5_aigw` | Azure AI Gateway price per 1M calls | $0 per 1M calls ($0 to $5.67) | ASSUMPTION | GA and free until 2027-01-01; later price not captured. High end = Google Agent Gateway rate | Azure AI Gateway after its free period gives 0.98x |
-| `W5_intent` | Sessions with purchase intent | 20% (10% to 30%) | ESTIMATE | None | Sets orders per session. Equal on both sides; no effect on the ratio |
+| `W5_intent` | Sessions with purchase intent | 20% (10% to 30%) | ESTIMATE | (none recorded) | Sets orders per session. Equal on both sides; no effect on the ratio |
 | `W5_conv` | Conversion of purchase-intent sessions | 20% (10% to 30%) | ESTIMATE | Held equal; same models | As W5_intent |
 
 **W6 Regulated enterprise (EU)** (15 assumptions)
 
 | Key | Assumption | Value (low to high) | Label | Basis in the workbook | Conclusions sensitive to it |
 |---|---|---|---|---|---|
-| `W6_cases` | Claims cases a month | 300,000 cases (100,000 to 1,000,000) | ESTIMATE | None | Not tested in 12. Scales cost on both sides |
-| `W6_calls` | Model calls per case | 3 calls (2 to 6) | ESTIMATE | None | Not tested in 12 |
-| `W6_in` | Input tokens per case | 24,000 tokens (12,000 to 60,000) | ESTIMATE | None | Not tested in 12 |
-| `W6_cr` | Cache-read share of input | 40% (20% to 60%) | ESTIMATE | None | Not tested in 12 |
-| `W6_cw` | Cache-write share of input | 5% (2% to 10%) | ESTIMATE | None | Not tested in 12 |
-| `W6_out` | Output tokens per case | 2,500 tokens (1,000 to 5,000) | ESTIMATE | None | Not tested in 12 |
-| `W6_active` | Active runtime seconds per case (1 vCPU, 2 GiB) | 30 seconds (10 to 90) | ESTIMATE | None | Not tested in 12 |
-| `W6_queries` | Policy-document retrieval queries per case | 4 queries (2 to 8) | ESTIMATE | None | Not tested in 12 |
-| `W6_tools` | Tool calls per case | 4 calls (2 to 8) | ESTIMATE | None | Not tested in 12 |
+| `W6_cases` | Claims cases a month | 300,000 cases (100,000 to 1,000,000) | ESTIMATE | (none recorded) | Not tested in 12. Scales cost on both sides |
+| `W6_calls` | Model calls per case | 3 calls (2 to 6) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W6_in` | Input tokens per case | 24,000 tokens (12,000 to 60,000) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W6_cr` | Cache-read share of input | 40% (20% to 60%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W6_cw` | Cache-write share of input | 5% (2% to 10%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W6_out` | Output tokens per case | 2,500 tokens (1,000 to 5,000) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W6_active` | Active runtime seconds per case (1 vCPU, 2 GiB) | 30 seconds (10 to 90) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W6_queries` | Policy-document retrieval queries per case | 4 queries (2 to 8) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W6_tools` | Tool calls per case | 4 calls (2 to 8) | ESTIMATE | (none recorded) | Not tested in 12 |
 | `W6_review` | Human review per case | 4 minutes (2 to 8) | ESTIMATE | Same on both sides | W6 total: human review costs about $1.875M a month at base, which keeps the total near 1.00x |
 | `W6_stp` | Straight-through processing (closed without rework) | 85% (70% to 95%) | ESTIMATE | Held equal; different models, no comparative evidence | **Swing** for the W6 total: Google's lead equals 0.009 points of straight-through processing. Held equal on both sides (M-01) |
 | `W6_eu_ms` | Foundry Agent Service EU price factor vs eastus2 | 1.1x (1x to 1.2x) | ASSUMPTION | PR-1166 conditions: up to 1.2x in other regions | EU factors at 1.2 on both sides give 1.02x. Claude in an EU Data Zone at 1.1x gives 0.94x (M-13) |
 | `W6_eu_g` | Agent Runtime EU price factor vs us-central1 | 1x (1x to 1.2x) | ASSUMPTION | EU Agent Runtime price not captured | EU factors at 1.2 on both sides give 1.02x |
-| `W6_search_su` | Azure AI Search S1 scale units (two replicas for the read SLA) | 2 units (2 to 4) | ESTIMATE | None | Not tested in 12. Two replicas for the read SLA |
-| `W6_handlers` | Claims handlers using the agent (Agent 365 option) | 1,000 users (500 to 3,000) | ESTIMATE | None | Licensing Agent 365 for each handler gives 1.73x |
+| `W6_search_su` | Azure AI Search S1 scale units (two replicas for the read SLA) | 2 units (2 to 4) | ESTIMATE | (none recorded) | Not tested in 12. Two replicas for the read SLA |
+| `W6_handlers` | Claims handlers using the agent (Agent 365 option) | 1,000 users (500 to 3,000) | ESTIMATE | (none recorded) | Licensing Agent 365 for each handler gives 1.73x |
 
 **W7 Training and fine-tuning** (7 assumptions)
 
@@ -1207,28 +1207,28 @@ Each row gives the workbook key, the assumption, the base value with its low and
 | `W7_ml_gb` | MLPerf Training v6.1 DeepSeek-V3: Azure GB200 accelerator-hours (10,240 x 2.36 min) | 402.8 accelerator-hours (fixed) | ESTIMATE | Azure 10,240-GB200 result (FACT); hours computed (ESTIMATE, L-M) | As W7_ml_iw |
 | `W7_run_succ` | Share of runs that complete and meet the eval target | 85% (70% to 95%) | ESTIMATE | Held equal | Held equal on both sides (M-01) |
 | `W7B_node_hours` | Fine-tuning node-hours a month (8-GPU nodes) | 288 node-hours (96 to 960) | ESTIMATE | 12 jobs on four nodes, 72 hours in all | Not tested in 12. Scales cost on both sides. W7B swings on commitment term instead: 0.80x at 1 year, 1.13x at 3 years |
-| `W7B_jobs` | Fine-tuning jobs a month | 12 jobs (4 to 40) | ESTIMATE | None | Sets jobs per month. Equal on both sides |
+| `W7B_jobs` | Fine-tuning jobs a month | 12 jobs (4 to 40) | ESTIMATE | (none recorded) | Sets jobs per month. Equal on both sides |
 | `W7B_succ` | Share of jobs meeting their target | 85% (70% to 95%) | ESTIMATE | Held equal | Held equal on both sides (M-01) |
 
 **W8 Data estate** (17 assumptions)
 
 | Key | Assumption | Value (low to high) | Label | Basis in the workbook | Conclusions sensitive to it |
 |---|---|---|---|---|---|
-| `W8_analysts` | Analysts and business users | 5,000 users (1,000 to 20,000) | ESTIMATE | None | Not tested in 12. Scales cost on both sides |
-| `W8_q` | Questions per user a month | 120 questions (40 to 300) | ESTIMATE | None | Not tested in 12. Scales cost on both sides |
-| `W8_in` | Input tokens per question | 30,000 tokens (15,000 to 60,000) | ESTIMATE | None | Not tested in 12 |
-| `W8_cr` | Cache-read share of input | 50% (30% to 70%) | ESTIMATE | None | Not tested in 12 |
-| `W8_cw` | Cache-write share of input | 5% (2% to 10%) | ESTIMATE | None | Not tested in 12 |
-| `W8_out` | Output tokens per question | 2,000 tokens (1,000 to 4,000) | ESTIMATE | None | Not tested in 12 |
-| `W8_sql` | SQL queries per question | 3 queries (1 to 6) | ESTIMATE | None | Not tested in 12. Query compute is priced equal on both sides |
-| `W8_scan_gb` | GB scanned per query | 2 GB (0.5 to 10) | ESTIMATE | None | Not tested in 12. As W8_sql |
+| `W8_analysts` | Analysts and business users | 5,000 users (1,000 to 20,000) | ESTIMATE | (none recorded) | Not tested in 12. Scales cost on both sides |
+| `W8_q` | Questions per user a month | 120 questions (40 to 300) | ESTIMATE | (none recorded) | Not tested in 12. Scales cost on both sides |
+| `W8_in` | Input tokens per question | 30,000 tokens (15,000 to 60,000) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W8_cr` | Cache-read share of input | 50% (30% to 70%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W8_cw` | Cache-write share of input | 5% (2% to 10%) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W8_out` | Output tokens per question | 2,000 tokens (1,000 to 4,000) | ESTIMATE | (none recorded) | Not tested in 12 |
+| `W8_sql` | SQL queries per question | 3 queries (1 to 6) | ESTIMATE | (none recorded) | Not tested in 12. Query compute is priced equal on both sides |
+| `W8_scan_gb` | GB scanned per query | 2 GB (0.5 to 10) | ESTIMATE | (none recorded) | Not tested in 12. As W8_sql |
 | `W8_scan_price` | Query compute per TiB scanned, set equal on both sides | $6.25 per TiB ($3 to $9) | ASSUMPTION | BigQuery on-demand list (PR-1267). Fabric capacity has no per-TiB equivalent; equal by assumption | Set equal on both sides. Microsoft query compute on a reserved F64 gives W8A 1.03x and W8B 0.54x |
-| `W8_active` | Active runtime seconds per question (1 vCPU, 2 GiB) | 20 seconds (10 to 60) | ESTIMATE | None | Not tested in 12 |
+| `W8_active` | Active runtime seconds per question (1 vCPU, 2 GiB) | 20 seconds (10 to 60) | ESTIMATE | (none recorded) | Not tested in 12 |
 | `W8_accept` | Share of answers the analyst accepts | 75% (60% to 90%) | ESTIMATE | Same model on both sides | Held equal on both sides (M-01) |
-| `W8_ws_tb` | Working set replicated to the other cloud | 200 TB (50 to 500) | ESTIMATE | None | Not tested in 12. Replica storage in the replication option |
-| `W8_sync_tb` | Monthly sync volume | 20 TB (5 to 50) | ESTIMATE | None | Not tested in 12. Replication egress |
-| `W8_fte` | Replication pipeline and dual governance | 0.5 FTE (0.25 to 1) | ESTIMATE | None | **Swing** for W8A: at 1.0 FTE it gives 1.52x. 12's key swing for W8A |
-| `W8_fte_a` | Query-in-place option: engineering effort | 0.25 FTE (0.1 to 0.5) | ESTIMATE | None | **Swing** for W8B: Google's query-in-place option at 0.25 FTE gives 0.87x (Google 1.15x) |
+| `W8_ws_tb` | Working set replicated to the other cloud | 200 TB (50 to 500) | ESTIMATE | (none recorded) | Not tested in 12. Replica storage in the replication option |
+| `W8_sync_tb` | Monthly sync volume | 20 TB (5 to 50) | ESTIMATE | (none recorded) | Not tested in 12. Replication egress |
+| `W8_fte` | Replication pipeline and dual governance | 0.5 FTE (0.25 to 1) | ESTIMATE | (none recorded) | **Swing** for W8A: at 1.0 FTE it gives 1.52x. 12's key swing for W8A |
+| `W8_fte_a` | Query-in-place option: engineering effort | 0.25 FTE (0.1 to 0.5) | ESTIMATE | (none recorded) | **Swing** for W8B: Google's query-in-place option at 0.25 FTE gives 0.87x (Google 1.15x) |
 | `W8_az_egress` | Azure internet egress | $0.08 per GB ($0.05 to $0.12) | ASSUMPTION | Not captured in the research | W8B option A, with W8_egress_share |
 | `W8_egress_share` | Share of scanned bytes leaving the source cloud in the query-in-place option | 1% (0% to 10%) | ASSUMPTION | Depends on push-down and caching [INPUT] | W8B option A: 1% gives 0.87x and 10% gives 0.61x |
 
@@ -1351,7 +1351,7 @@ These 29 inputs are not assumptions. They are listed because the ratios in 12 de
 | ID | Question | Why it matters | What would settle it | Raised in |
 |---|---|---|---|---|
 | D1 | What are the AI Flex Plan's discount tiers, minimum, term and drawdown rules? Do Azure consumption commitments count, and do third-party models draw down? | One commitment across Copilot, Foundry, GitHub and Security Copilot is Microsoft's procurement edge (09 MS-D3) | The Copilot Credits Guide or licensing terms. [INPUT: AI Flex Plan and enterprise-agreement discount terms in target accounts; Google Cloud sales finance] | 02 OQ 2, 07 [INPUT] |
-| D2 | Has usage-based billing become the default for Copilot Business through CSP, with a 4,000-credit cap? | 04 uses it; 02 excludes it for lack of a licensing page (Q-06) | Partner Center announcements or the CSP licensing guide | 02 OQ 3 |
+| D2 | Has usage-based billing become the default for Copilot Business through CSP, with a 4,000-credit cap? | 04, 05, 11 and 13 use it; 02 excludes it for lack of a licensing page (Q-06) | The December Copilot Credits Guide, Partner Center announcements or the CSP licensing guide | 02 OQ 3 |
 | D3 | What does Azure AI Gateway cost after 2027-01-01, and do the 10,000 free requests apply per gateway or per subscription? | W5 assumes $0 in the base case | The Azure API Management price page after 2027-01-01 | II 18, 02 OQ 8, 12 item 18, R-22 |
 | D4 | Which models does Microsoft's new latency SLA cover, and what is each model's tokens-per-second target? | Contractual latency terms are a 06 gap and a 09 P0 | The product documentation the SLA references | PR 4, 02 OQ 9, 04 §8 11 |
 | D5 | What service limits apply to Microsoft 365 Copilot users? | Usage caps change the value of the seat in W3 | Learn service-description pages | PR 3 |
@@ -1424,7 +1424,7 @@ These 29 inputs are not assumptions. They are listed because the ratios in 12 de
 | G4 | What do the Microsoft-commissioned Forrester TEI and GigaOm studies claim? | They are MSFT-CLAIM by construction but shape buyer views | The studies themselves | IN 6 |
 | G5 | What do IT administrators say on Reddit and similar forums? | Community evidence skews to developers | Manual review of the forums | IN 7 |
 | G6 | What do Directions on Microsoft, Stratechery, The Information and The Ken say about Ignite? | Expert commercial analysis is thin | Licensed access | IN 8 |
-| G7 | Has any named enterprise cancelled Microsoft 365 Copilot in 2026? | Preference evidence is anecdotal | Press reports or customer statements | IN 13 |
+| G7 | Has any named enterprise canceled Microsoft 365 Copilot in 2026? | Preference evidence is anecdotal | Press reports or customer statements | IN 13 |
 | G8 | Are Microsoft's named customers (Chevron, BlackRock, Unilever, AT&T, Lilly and others) in production as stated? | Customer claims are MSFT-CLAIM | Customer statements or independent reporting | IA 10 |
 | G9 | How many paid Workspace seats are there, and how many users use Gemini in Workspace, Workspace Studio, Gemini in Chrome and Gemini for Government? | Google has no public adoption figure either (01) | Alphabet disclosure. [INPUT: Workspace net seat adds and seats with Gemini by segment, and switching wins from Microsoft 365; Workspace finance] | GP 5, GP 13, LG 8, 08 [INPUT] |
 | G10 | How many Gemini Enterprise seats are paid, at what realized price, with what weekly use and retention, and how many sit in Microsoft 365 tenants at firms of 5,000 or more staff? | 05-A, 06 and the coexistence bet depend on it | [INPUT: paid seats, realized price, weekly active users as a share of seats, retention, and use of the Microsoft 365 data store; Gemini Enterprise product management] | 05 [INPUT], 06 [INPUT], 07 [INPUT], 08 [INPUT] |
@@ -1456,7 +1456,7 @@ These 29 inputs are not assumptions. They are listed because the ratios in 12 de
 | I4 | How has APAC Gemini consumption changed since the December price changes? | 13 links JAPAC exposure to list price | [INPUT: APAC Gemini consumption by model and segment before and after 2026-12-01; Cloud AI finance] | 13 OQ 5 |
 | I5 | Can Korean enterprise accounts and customers billed in Hong Kong use Claude on Vertex and Agent Platform? | Claude on Foundry excludes them, which gives Google a narrow lead (09 MS-EC-05) | [INPUT: Vertex and Agent Platform Claude terms for Korean enterprise accounts and Hong Kong billing; Cloud legal with product management] | 13 OQ 7, 09 MS-EC-05 |
 | I6 | Which Azure OpenAI models does 21Vianet offer, does Microsoft 365 Copilot run there, and did Microsoft's China staffing change? | 13's Greater China section rests on 2024 sources (section 5.1) | Learn documentation for 21Vianet; Microsoft statements | JP 6, 13 OQ 8 |
-| I7 | Who supplies the models for Australia's GovAI Chat, and what did Singapore decide on Copilot licences for the public service? | The APAC public-sector rows in 03 and 13 | Government procurement notices. [INPUT: APAC public-sector pipeline and losses to Microsoft by country; public sector sales] | JP 3, 13 OQ 10, 06 [INPUT] |
+| I7 | Who supplies the models for Australia's GovAI Chat, and what did Singapore decide on Copilot licenses for the public service? | The APAC public-sector rows in 03 and 13 | Government procurement notices. [INPUT: APAC public-sector pipeline and losses to Microsoft by country; public sector sales] | JP 3, 13 OQ 10, 06 [INPUT] |
 | I8 | What is the CSAP status of Azure, KT's Secure Public Cloud and Google in Korea, and does Microsoft have a role in the IndiaAI Mission? | Public-sector eligibility in two growth markets | Government registries and announcements | JP 4, 13 OQ 11 |
 | I9 | When will Gemini 4 run in-country in Japan, India and Australia? | 09 MS-PE-07 and MS-PE-08 | [INPUT: in-country processing plan; Cloud AI product management] | 07 [INPUT], 09 [INPUT] |
 | I10 | How many JAPAC developers use Antigravity and GitHub, by country? | Developer reach in 13 | Octoverse country tables. [INPUT: Antigravity weekly active users by country; Antigravity product management] | JP 8, 13 OQ 14 |
@@ -1568,7 +1568,7 @@ These were found by reading the deliverables against each other, CONVENTIONS and
 | Q-03 | CONVENTIONS ("Patterns"); 03 (row on GA against preview, and §12); 05 §H; 07 (introduction to "Expiry and re-check dates", and "Rebuttals Google should not use") | Microsoft's median announcement-to-GA is given as 7.5 months. 04 computes 7.6 from exact days and explains the difference | Use 7.6 months, starting with CONVENTIONS |
 | Q-04 | 13, §1 | Labels the Hacker News report of a late Google budget alert [21] INDEPENDENT, M. 03 and 06 label it OTHER-CLAIM | OTHER-CLAIM: it is one customer's unverified report |
 | Q-05 | 02, "Notable absences", paid-seat row | Labels the ~6% seat share ESTIMATE, L. CONVENTIONS, 03, 06, 07, 08, 11 and 13 use ESTIMATE, M | Use ESTIMATE, M, or explain the lower confidence |
-| Q-06 | 04, §3 Theme 3, PD-MSFT-014 | States at H that usage billing became the default for Copilot Business through CSP on 2026-12-01, with a 4,000-credit cap. The sources are 2023–24 blogs, the E7 GA post and UC Today [24]. 02 excludes the claim because no licensing page supports it (02 OQ 3) | Cite a Partner Center or licensing source, or lower the confidence to M and note 02's exclusion |
+| Q-06 | 04, PD-MSFT-014 row; 05 (pricing-model row and §H); 11 (pricing model); 13 §1 | State that usage billing is on by default for Copilot Business through CSP from 2026-12-01, most with a 4,000-credit cap. 02 leaves the claim out because the research did not tie it to a licensing page (02 OQ 3). The support differs: 05 and 11 cite the December Copilot Credits Guide and the Book of News for the whole row; 13 cites UC Today [24] and says "reportedly"; 04 cites older Microsoft blogs, the E7 GA post and UC Today | Check the Copilot Credits Guide. If it states the default, cite it in every file and close 02 OQ 3. If not, write "reported" everywhere, as 13 does |
 | Q-07 | 02 (deep dive 3 on Agent 365, and the inventory row "Agent governance and identity"); 12 (W6 reference architectures) | Call the cross-cloud Agent Gateway "Private preview". 03, 05, 06, 08 and 13 say "Limited Preview since 2026-11-11" | Use "Limited Preview (gated) since 2026-11-11" everywhere |
 | Q-08 | 02, inventory row INF-001, and 02 OQ 14 | Say the Cobalt 200 price pages were not checked and ask its cost. The silicon brief records D4ps_v7 at $0.196 an hour (FACT, H), and 03 and 11 use it | Cite the price and close that part of 02 OQ 14 |
 | Q-09 | CONVENTIONS, Cobalt 200 bullet | Says "one secondary source says 24" regions. The research, 02 and 04 attribute 24 to the Book of News [4], a Microsoft primary source | Say "the Book of News says 24; use 23, citing the Cobalt blog" |
