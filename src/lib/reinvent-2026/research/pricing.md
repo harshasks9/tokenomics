@@ -1,6 +1,6 @@
 # Pricing, quotas and limits: AWS vs Google Cloud AI (as of 2026-12-05)
 
-Agent: `pricing`. All prices are list prices in USD and were checked on 2026-12-05 against the official pricing pages, AWS Price List API offer files, or official docs. Machine-readable records are in `pricing.json`: 1,460 price records, 85 quota records, 34 facts and 17 gaps. Evidence label is FACT (official list price) unless marked otherwise. Base regions are us-east-1 and us-central1/global. APAC regions are shown where their prices differ. The WebSearch budget ran out partway through this run, so the later items come only from direct fetches of known official URLs. Anything not captured is listed under Gaps.
+Agent: `pricing`. All prices are list prices in USD and were checked on 2026-12-05 against the official pricing pages, AWS Price List API offer files, or official docs. Machine-readable records are in `pricing.json`: 1,493 price records, 85 quota records, 39 facts and 17 gaps. Evidence label is FACT (official list price) unless marked otherwise. Base regions are us-east-1 and us-central1/global. APAC regions are shown where their prices differ. The WebSearch budget ran out partway through this run, so the later items come only from direct fetches of known official URLs. Anything not captured is listed under Gaps.
 
 ## Headline findings
 
@@ -17,7 +17,7 @@ Agent: `pricing`. All prices are list prices in USD and were checked on 2026-12-
    - Gemini 4 Carbon and Argon doubled to $4/$20 on 2026-12-01 when the promotion ended.
    - Gemini 3.6/3.7/3.8 Flash double to $1.50/$7.50 on 2027-01-01.
    - Gemini 4 starts charging for cache writes on 2027-01-12.
-   - Robotics-ER 2.0 doubles on 2027-01-01.
+   - Robotics-ER 2.0 and the Gemini 3.8 Flash/Flash-Lite TTS previews double on 2027-01-01 [29].
    - Since 2026-11-13, Gemini completions over 32K tokens are billed even when the request fails [6].
 8. **Claude prices are flat or falling.** The Sonnet 5 increase to $3/$15 was cancelled [1]. Bedrock cut the Sonnet 5.5 cache-read price by 50% on 2026-10-07 [3].
 9. **Agent runtime unit prices are close.**
@@ -133,12 +133,12 @@ Sources: [7][8][9]. Bedrock Flows cost $0.035 per 1K node transitions and Intell
 |---|---|---|
 | Serverless vector store | S3 Vectors: $0.06/GB-mo storage; $0.20/GB PUT; $2.50/1M queries; data processed from $0.004/TB | Vector Search: build $3/GiB; streaming $0.45/GiB; e2-standard-2 node $0.0938/hr (2M×128-d at 100 QPS ≈ $68/mo) |
 | Managed retrieval service | AgentCore Knowledge Base: $5/GB-mo; $0.001/query; $0.004/agentic query | Agent Retrieval: storage-optimized CU $2.30/hr; performance-optimized CU $0.065/hr; write $0.45/GiB |
-| Search engine | OpenSearch Serverless $0.24/OCU-hr (Tokyo $0.334, Mumbai $0.2472, Sydney $0.281, Singapore $0.283, Seoul $0.293) | Vertex AI Search: not captured |
+| Search engine | OpenSearch Serverless $0.24/OCU-hr (Tokyo $0.334, Mumbai $0.2472, Sydney $0.281, Singapore $0.283, Seoul $0.293) | Agent Search (Vertex AI Search): Standard $1.50/1K queries, Enterprise $4.00/1K (core generative answers included), advanced answers +$4/1K; 10K free queries/month [28] |
 | Enterprise index | Kendra GenAI Enterprise $0.32/hr base (+$0.25 storage, +$0.07 query units); Enterprise edition $1.40/hr | — |
 | Document parsing | Bedrock Data Automation $0.010/page (standard), $0.040 (custom) | — |
 | Embeddings | Nova MME $0.135/1M text tokens | Gemini Embedding $0.15/1M ($0.12 batch) |
 
-Sources: [4][7][15]. OpenSearch Serverless costs 39% more in Tokyo than in us-east-1. Its minimum OCU floor was not re-verified.
+Sources: [4][7][15][28]. OpenSearch Serverless costs 39% more in Tokyo than in us-east-1. Its minimum OCU floor was not re-verified.
 
 ## 4. Coding tools
 
@@ -147,7 +147,8 @@ Sources: [4][7][15]. OpenSearch Serverless costs 39% more in Tokyo than in us-ea
 | Kiro (AWS) [10] | Free (50 credits); Pro $20 (1,000); Pro+ $40 (2,000); Pro Max $100 (5,000); Power $200 (10,000); overage $0.04/credit; team credit-pooling seat $20 (500 pooled credits). No separate price for the autonomous agent; credits apply. |
 | Amazon Q Developer Pro [13] | $19 |
 | Gemini Code Assist [11] | Standard $19 (annual) / $22.80 (monthly); Enterprise $45 (annual) / $54 (monthly); Gemini CLI included, with higher limits on Enterprise |
-| Claude Code, GitHub Copilot, Cursor, Jules, Antigravity | Not fetched (see Gaps) |
+| Claude plans incl. Claude Code [27] | Pro $17 (annual) / $20 (monthly); Max $100; **Ultra $200** (new: 10x Pro usage, $200/month API credits); Team standard $20/$25, premium $100/$125 per seat; Enterprise $20/seat **plus usage at API rates** (20-seat minimum) |
+| GitHub Copilot, Cursor, Jules, Antigravity | Not fetched (see Gaps) |
 
 ## 5. Knowledge-worker suites
 
@@ -166,8 +167,10 @@ Sources: [4][7][15]. OpenSearch Serverless costs 39% more in Tokyo than in us-ea
 | Chat / email / tasks | Standard $0.004 / $0.05 / $0.04; AI $0.010 / $0.08 / $0.07 | — |
 | Analytics | Contact Lens $0.015/min voice, $0.0015/chat message | — |
 | Real-time speech model | Nova 2 Sonic speech in $3, speech out $12 per 1M tokens | Gemini 3.8 Live audio in $3, audio out $12 per 1M tokens (**identical**); Gemini 2.5 Flash Live same |
+| Text-to-speech | Polly Generative $30, Neural $16, Standard $4, Long-form $100 per 1M characters | Chirp 3 HD $30, Neural2 $16, Standard/WaveNet $4, Studio $160 per 1M characters (**identical tiers**); Gemini 3.8 Flash TTS $0.50 in / $9 out per 1M tokens, **doubling on 2027-01-01** [29] |
+| Speech-to-text | Transcribe batch $0.006/min, streaming $0.01/min (price-list SKUs; confidence M) | Gemini 3.5 Transcribe ≈ $0.0051/min; Transcribe Live ≈ $0.0089/min; Chirp STT not captured |
 
-Sources: [4][6][14]. Connect rates are the same in all six regions checked. Global Resiliency AI voice costs $0.055/min.
+Sources: [4][6][14][29][30]. Connect rates are the same in all six regions checked. Global Resiliency AI voice costs $0.055/min.
 
 ## 7. Training, fine-tuning and accelerators
 
@@ -188,13 +191,13 @@ Sources: [4][16][17][18][19]. Chip-hour prices are not normalised for performanc
 
 | Item | AWS | Google |
 |---|---|---|
-| Content / topic filters | $0.15 per 1K text units (1 unit = 1,000 characters) | Model Armor not captured |
+| Content / topic filters | $0.15 per 1K text units (1 unit = 1,000 characters), i.e. $0.15 per 1M characters per policy | **Model Armor $0.10 per 1M tokens after 2M free/month** (≈ $0.025 per 1M characters); 3B tokens/month included with SCC Enterprise/Premium subscriptions [31] |
 | Grounding / hallucination checks | Contextual grounding $0.10/1K TU; **Automated Reasoning $0.17/1K TU** | — |
-| PII | Regex $0.10/1K TU; PII detection and word filters free | Sensitive Data Protection not captured |
+| PII | Regex $0.10/1K TU; PII detection and word filters free | SDP inside Model Armor at no extra charge; standalone SDP not captured |
 | Image filters | $0.75/1K images | — |
 | Per-check API (new) | GuardrailChecks: content $0.00007/TU, prompt attack $0.00008/TU, sensitive info $0.0001/TU | — |
 
-Source: [4].
+Sources: [4][31]. At list price, a single Bedrock content-filter policy costs about 6x more per character than Model Armor. This is an estimate, because the units differ.
 
 ## 9. Platform economics
 
@@ -226,9 +229,9 @@ Sources: [22][23][24][25][26].
 ## Gaps
 
 The WebSearch budget ran out during this run. The items below were attempted only through direct fetches of known official URLs, or not at all:
-- Seat prices for Gemini Enterprise editions (pricing URL returns 404), Workspace with Gemini, M365 Copilot, Claude Code plans, GitHub Copilot, Cursor, Jules, Antigravity, and Gemini CLI free-tier limits.
-- Google CES, Conversational Agents and CCAI Platform; Cloud TTS/STT (Chirp); Amazon Polly and Transcribe (price files were downloaded but not analysed); Connect telephony.
-- Model Armor and Sensitive Data Protection; Vertex AI Search, RAG Engine prices, BigQuery AI/vector, AlloyDB AI, Aurora pgvector; the OpenSearch Serverless minimum OCU floor.
+- Seat prices for Gemini Enterprise editions (pricing URL returns 404), Workspace with Gemini (prices render client-side), M365 Copilot, GitHub Copilot, Cursor, Jules, Antigravity, and Gemini CLI free-tier limits.
+- Google CES, Conversational Agents and CCAI Platform; Google Speech-to-Text (Chirp); Connect telephony.
+- Standalone Sensitive Data Protection; RAG Engine prices, BigQuery AI/vector, AlloyDB AI, Aurora pgvector; the OpenSearch Serverless minimum OCU floor.
 - Vertex Provisioned Throughput (GSU) prices; Bedrock Claude provisioned throughput (contact sales); Gemini tuning prices.
 - A4X/A4X Max VM prices; Trn2/Trn3 on-demand prices.
 - Marketplace fees, EDP/PPA terms, Savings Plans for Bedrock/SageMaker, flexible CUD rates, AWS Activate and Google for Startups credit tiers, and whether credits cover Claude.
@@ -262,3 +265,8 @@ The WebSearch budget ran out during this run. The items below were attempted onl
 24. Generative AI on Agent Platform quotas and system limits. Google Cloud. https://cloud.google.com/vertex-ai/generative-ai/docs/quotas (accessed 2026-12-05)
 25. Standard PayGo. Google Cloud. https://cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota (accessed 2026-12-05)
 26. Increase throughput with cross-Region inference. AWS. https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html (accessed 2026-12-05)
+27. Plans & Pricing. Anthropic. https://claude.com/pricing (accessed 2026-12-05)
+28. Agent Search (Vertex AI Search) pricing. Google Cloud. https://cloud.google.com/generative-ai-app-builder/pricing (accessed 2026-12-05)
+29. Text-to-Speech pricing. Google Cloud. https://cloud.google.com/text-to-speech/pricing (accessed 2026-12-05)
+30. AWS Price List API, offers AmazonPolly and transcribe. AWS. https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonPolly/current/region_index.json (accessed 2026-12-05)
+31. Security Command Center pricing (Model Armor section). Google Cloud. https://cloud.google.com/security-command-center/pricing (accessed 2026-12-05)
