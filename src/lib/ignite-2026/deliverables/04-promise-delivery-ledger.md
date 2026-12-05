@@ -573,7 +573,7 @@ Twenty-three new entries, with the same columns and verdict rules as the Microso
 
 Day counts: 238, 364, 364, 395 and 528. Median 12.0 months; mean (7.8 + 12.0 + 12.0 + 13.0 + 17.3) ÷ 5 = 62.1 ÷ 5 = 12.4 months. Against the 3-month reading, the two items that said "soon" were 8.9 months (272 days after 2023-11-29) and 10.0 months (305 days after 2025-03-13) late. The commercial "coming weeks" promise for the Business edition was kept in 81 days (W-011), so the pattern is in features, not packaging [169][179][180][189][190][11].
 
-**Renames.** Agentspace reached GA on 2025-07-31, was renamed Gemini Enterprise 70 days later (2025-10-09, 2.3 months) and is now marketed as "Gemini for business". NotebookLM Enterprise became Gemini Notebook Enterprise on 2026-07-16 and Gemini Notebook for business on 2026-11-12, two renames 119 days (3.9 months) apart. Counting each name change across both Google research samples, 2025–26 holds about 14: Reasoning Engine to Agent Engine; GKE Enterprise folded into GKE; Agentspace to Gemini Enterprise; Workspace Flows to Workspace Studio; Agent Designer to Workflow Builder; Vertex AI to Gemini Enterprise Agent Platform; Agent Engine to Agent Runtime; Mariner into Gemini Agent; Gemini CLI to Antigravity CLI; NotebookLM Enterprise to Gemini Notebook Enterprise, then to Gemini Notebook for business; Gemini Enterprise to "Gemini for business"; Gemini Code Assist to Antigravity; AI Ultra for Business to AI Ultra Access. That is 14 ÷ 24 = 0.58 a month, against Microsoft's 0.67. About three forced a migration: Code Assist, Gemini CLI's free tier and Mariner. The counts depend on how each brief sampled and should be read as about equal [244][245][190][179][199][197][175][246].
+**Renames.** Agentspace reached GA on 2025-07-31, was renamed Gemini Enterprise 70 days later (2025-10-09, 2.3 months) and is now marketed as "Gemini for business". NotebookLM Enterprise became Gemini Notebook Enterprise on 2026-07-16 and Gemini Notebook for business on 2026-11-12, two renames 119 days (3.9 months) apart. Counting each name change across both Google research samples, 2025–26 holds about 14: Reasoning Engine to Agent Engine; GKE Enterprise folded into GKE; Agentspace to Gemini Enterprise; Workspace Flows to Workspace Studio; Agent Designer to Workflow Builder; Vertex AI to Gemini Enterprise Agent Platform; Agent Engine to Agent Runtime; Mariner into Gemini Agent; Gemini CLI to Antigravity CLI; NotebookLM Enterprise to Gemini Notebook Enterprise, then to Gemini Notebook for business; Gemini Enterprise to "Gemini for business"; Gemini Code Assist to Antigravity; AI Ultra for Business to AI Ultra Access. That is 14 ÷ 24 = 0.58 a month, against Microsoft's 0.67. About three forced a migration: Code Assist, Gemini CLI's free tier and Mariner. The counts depend on how each brief sampled and should be read as about equal [176][244][190][179][199][197][175][245].
 
 **The 2026 coding consolidation.** Google retired or began retiring four developer products in one year:
 
@@ -582,21 +582,21 @@ Day counts: 238, 364, 364, 395 and 528. Median 12.0 months; mean (7.8 + 12.0 + 1
 | Gemini Code Assist free tier | 2025-02-25 | stopped serving 2026-06-18 | 15.7 | 30 days | [198][200] |
 | Gemini CLI free tier | 2025-06-25 | ended 2026-06-18 | 11.8 | announced 2026-05-19 | [202][199] |
 | Gemini Code Assist Standard and Enterprise | Oct 2024 | no new sales from 2026-10-09; entitlement ends 2027-03-31 | ~23.8 to stop-sell | 5.7 months to entitlement end | [204][197] |
-| Jules | GA 2025-08-06 | wind-down announced 2026-10-29; sessions ended mid-November; shutdown reported for 2026-12-31 (M) | 14.8 to announcement | about 2 months | [247][248] |
-| Firebase Studio | not captured | new workspaces disabled 2026-06-22; shutdown 2027-03-22 (M) | n/a | about 9 months | [249] |
+| Jules | GA 2025-08-06 | wind-down announced 2026-10-29; sessions ended mid-November; shutdown reported for 2026-12-31 (M) | 14.8 to announcement | about 2 months | [246][247] |
+| Firebase Studio | not captured | new workspaces disabled 2026-06-22; shutdown 2027-03-22 (M) | n/a | about 9 months | [248] |
 
-Antigravity is now Google's single coding product: 2.0 launched 2026-05-19 and went GA in Gemini Enterprise on 2026-10-20, with 2.4M weekly active users (GOOGLE-CLAIM, July 2026). Microsoft's comparable record is one retired technical preview (Copilot Workspace, 13.0 months) and a rename of the Copilot SDK; GitHub Copilot has run continuously since 2021. Retiring four developer products in a year is the sharpest gap between Google's narrative and its delivery in this audit (HYPOTHESIS, M, that it raises switching-risk objections in coding deals) [250][190][207][124][151].
+Antigravity is now Google's single coding product: 2.0 launched 2026-05-19 and went GA in Gemini Enterprise on 2026-10-20, with 2.4M weekly active users (GOOGLE-CLAIM, July 2026). Microsoft's comparable record is one retired technical preview (Copilot Workspace, 13.0 months) and a rename of the Copilot SDK; GitHub Copilot has run continuously since 2021. Retiring four developer products in a year is the sharpest gap between Google's narrative and its delivery in this audit (HYPOTHESIS, M, that it raises switching-risk objections in coding deals) [249][190][207][124][151].
 
 **The Assistant retirement slip.** Google said in March 2025 that classic Assistant would leave most phones "later this year". Removal began on 2026-09-04, 8.1 months late (W-005). Home devices have been in opt-in early access for 13.2 months (403 days since 2025-10-28), 20.7 months after the March 2025 announcement, and some capabilities now need a paid subscription (W-006) [181][184][186][188].
 
-**The "attend for me" demo.** Duet AI's $30 launch in August 2023 showed Meet "join the meeting on your behalf". There is no launch, Labs release or withdrawal notice 39.2 months later (1,194 days). It is scored UNVERIFIABLE because it had no date, not because it is believed delivered. It repeats the pattern of the Gemini 1.0 launch video (December 2023), which Google confirmed was assembled from still frames and text prompts (PD-G-002) [167][171][251][252].
+**The "attend for me" demo.** Duet AI's $30 launch in August 2023 showed Meet "join the meeting on your behalf". There is no launch, Labs release or withdrawal notice 39.2 months later (1,194 days). It is scored UNVERIFIABLE because it had no date, not because it is believed delivered. It repeats the pattern of the Gemini 1.0 launch video (December 2023), which Google confirmed was assembled from still frames and text prompts (PD-G-002) [167][171][250][251].
 
 **From the re:Invent ledger.**
 
-- **Model retirements.** Gemini 2.0 Flash retired 15.8 months after GA; 2.5 Pro and Flash 16.1 months after GA; shorter-term Flash models live about 5–6 months. Gemini 4 Argon was deprecated on the Gemini API 2.5 months after launch, with requests routed to the more expensive Carbon from 2026-12-15. Google's written lifecycle policy (at least 12 months for stable models) has been honored; the cadence is the customer cost (PD-G-028) [253][254].
-- **Frontier models in preview.** Gemini 3 Pro and 3.1 Pro never reached GA on Vertex. A newer GA Pro-class model arrived with Gemini 4 Argon, 10.8 months after the 3 Pro preview. Gemini 4 Neon is GA only for "verified enterprise customers in select regions" (PD-G-030) [253][255][256].
-- **TPU timing.** Trillium arrived on time. Ironwood reached GA on 2026-03-31, 3.0 months after "later this year" and 4.8 months after "generally available in the coming weeks" (PD-G-016). TPU 8t and 8i were promised for "GA later this year" on 2026-04-22 and have no release-note entry, price or zone with 26 days left (PD-G-017). Ironwood did submit to MLPerf Training v6.1 (2026-11-16); the re:Invent study's statement that it had no MLPerf result predates that round and is superseded [257][258][259][260][261][24].
-- **Capacity and price direction.** Alphabet's management said "we are compute constrained" (April 2026), and pay-as-you-go Gemini carries no assured throughput (PD-G-032). Workspace list prices rose 17–22% with the Gemini bundle; the Gemini 4 Argon and Carbon launch promotion ended on 2026-11-30; the Gemini 3.6–3.8 Flash list price doubles on 2027-01-01 [262][263][177][264][265].
+- **Model retirements.** Gemini 2.0 Flash retired 15.8 months after GA; 2.5 Pro and Flash 16.1 months after GA; shorter-term Flash models live about 5–6 months. Gemini 4 Argon was deprecated on the Gemini API 2.5 months after launch, with requests routed to the more expensive Carbon from 2026-12-15. Google's written lifecycle policy (at least 12 months for stable models) has been honored; the cadence is the customer cost (PD-G-028) [252][253].
+- **Frontier models in preview.** Gemini 3 Pro and 3.1 Pro never reached GA on Vertex. A newer GA Pro-class model arrived with Gemini 4 Argon, 10.8 months after the 3 Pro preview. Gemini 4 Neon is GA only for "verified enterprise customers in select regions" (PD-G-030) [252][254][255].
+- **TPU timing.** Trillium arrived on time. Ironwood reached GA on 2026-03-31, 3.0 months after "later this year" and 4.8 months after "generally available in the coming weeks" (PD-G-016). TPU 8t and 8i were promised for "GA later this year" on 2026-04-22 and have no release-note entry, price or zone with 26 days left (PD-G-017). Ironwood did submit to MLPerf Training v6.1 (2026-11-16); the re:Invent study's statement that it had no MLPerf result predates that round and is superseded [256][257][258][259][260][24].
+- **Capacity and price direction.** Alphabet's management said "we are compute constrained" (April 2026), and pay-as-you-go Gemini carries no assured throughput (PD-G-032). Workspace list prices rose 17–22% with the Gemini bundle; the Gemini 4 Argon and Carbon launch promotion ended on 2026-11-30; the Gemini 3.6–3.8 Flash list price doubles on 2027-01-01 [261][262][177][263][264].
 
 **Same statistical treatment as for Microsoft (ESTIMATE).**
 
@@ -612,7 +612,7 @@ Antigravity is now Google's single coding product: 2.0 launched 2026-05-19 and w
 | Model GA to retirement | 15.8 to 16.1; shorter-term models about 5–6 | Lifecycle table |
 | Silicon, announcement to GA | Trillium 7.1, on time; Ironwood 11.7, 3.0 late; TPU 8 pending | n=2 resolved |
 
-Sources for this table: [184][169][190][197][198][199][202][218][219][221][225][247][257][253][259][260].
+Sources for this table: [184][169][190][197][198][199][202][218][219][221][225][246][256][252][258][259].
 
 
 ## 7. Symmetric comparison
@@ -641,7 +641,7 @@ The table applies one standard to both companies. Microsoft figures come from se
 | Security self-reporting | No security entry DELIVERED; SFI progress self-reported | Not audited in this sample | No comparison possible |
 | Contractual latency terms | From December 2026: tokens-per-second SLA with a 10% credit for Provisioned Managed and Priority Processing | Provisioned-throughput latency SLO names only Gemini 2.5 models | Microsoft ahead; no Google latency lead |
 
-Sources for this table: [17][24][266][267][260][30][34][255][256][254][70][251][252][171][36][2][1][262][263][139][147][163][221][227][52][158][175][197][177][166].
+Sources for this table: [17][24][265][266][259][30][34][254][255][253][70][250][251][171][36][2][1][261][262][139][147][163][221][227][52][158][175][197][177][166].
 
 ### Where each company's narrative runs ahead of delivery
 
@@ -684,7 +684,7 @@ Sources for this table: [17][24][266][267][260][30][34][255][256][254][70][251][
 12. Will Google ship or withdraw "attend for me" (W-002)? No re-check date can be set; the claim was never dated.
 13. Does Copilot Code reach GA in December as announced, and at what price? Re-check 2027-01-15 for GA and 2027-04-30 for pricing.
 14. Can Google's computer-use GA in the Gemini API (2026-10-30) be confirmed from a primary source (W-010)?
-15. Did Saudi Arabia East go live in November 2026 as stated? Its status was not captured [268]. Re-check 2027-01-15.
+15. Did Saudi Arabia East go live in November 2026 as stated? Its status was not captured [267]. Re-check 2027-01-15.
 16. How did Microsoft's Ignite 2025 "agentic OS" commitments for Windows fare? They were not audited as separate entries here. Re-check agents in Windows 11 on 2027-03-31.
 17. Does MAI Code 2's price-performance hold at list price after the promotion ends on 2027-05-17? Re-check 2027-05-18 for the list price and 2027-08-15 for 90 days of independent results.
 18. Would a matched re-sample, with the same brief for both companies, change the conclusions in section 7? [INPUT: whether Cloud AI competitive intelligence wants this done]
@@ -934,28 +934,27 @@ Sources for this table: [17][24][266][267][260][30][34][255][256][254][70][251][
 241. Google slams Microsoft cybersecurity, offers Workspace deal — CIO Dive, 2024-05-20. https://www.ciodive.com/news/google-slams-microsoft-cybersecurity-enterprise-software-cloud/716649/
 242. Google Pitches Workspace as Microsoft Email Alternative, Citing CSRB Report — Dark Reading, 2024-05. https://darkreading.com/application-security/google-pitches-workspace-as-more-secure-option-to-microsoft-email-citing-csrb-report
 243. Break free from Microsoft 365's lock-in, vulnerabilities, and outages with Google Workspace and partners — Google Workspace blog, 2025-10-16. https://workspace.google.com/blog/product-announcements/m365-alternative-business-continuity?hl=en
-244. Google launches Gemini Enterprise — 9to5Google, 2025-10-09. https://9to5google.com/2025/10/09/google-gemini-enterprise/
-245. Gemini for business — Google Cloud, accessed 2026-12-05. https://cloud.google.com/gemini
-246. Google quietly shuts down its browser AI agent, Project Mariner — Gigazine, 2026-05-07. https://gigazine.net/gsc_news/en/20260507-google-shuts-down-project-mariner
-247. Jules is now available — Google, 2025-08-06. https://blog.google/technology/google-labs/jules-now-available/
-248. Google kills off Jules, its AI coding agent… — TechRadar, 2026-11-02. https://techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to
-249. Firebase Studio sunset and project migration — Firebase docs, accessed 2026-12-05 (search excerpt). https://firebase.google.com/docs/studio/migrating-project
-250. Google launches Antigravity 2.0 with an updated desktop app and CLI tool — TechCrunch, 2026-05-19 (search result). https://techcrunch.com/2026/05/19/google-launches-antigravity-2-0-with-an-updated-desktop-app-and-cli-tool/
-251. Google's best Gemini demo was faked — TechCrunch, 2023-12-07. https://techcrunch.com/2023/12/07/googles-best-gemini-demo-was-faked/
-252. Gemini benchmark analysis — IEEE Spectrum, 2023-12. https://spectrum.ieee.org/amp/google-gemini-2666582939
-253. Model versions and lifecycle (Gemini on Vertex AI) — Google Cloud, accessed 2026-12-05. https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
-254. Models (Gemini API) — Google, accessed 2026-12-05. https://aistudio.google.com/docs/models
-255. Gemini 3.1 Pro (Vertex AI model page) — Google Cloud, accessed 2026-12-05. https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/3-1-pro
-256. Gemini 4 Neon — Google Cloud documentation, 2026-12-04 (last updated). https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon
-257. Cloud TPU release notes — Google Cloud, accessed 2026-12-05. https://docs.cloud.google.com/tpu/docs/release-notes
-258. Announcing Ironwood TPUs General Availability and new Axion VMs — Google Cloud blog, 2025-11-06. https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads
-259. Introducing Trillium, sixth-generation TPUs — Google Cloud blog, 2024-05-15. https://cloud.google.com/blog/products/compute/introducing-trillium-6th-gen-tpus
-260. Ironwood: The first Google TPU for the age of inference — Google, 2025-04-09. https://blog.google/products/google-cloud/ironwood-tpu-age-of-inference/
-261. Our eighth generation TPUs: two chips for the agentic era — Google, 2026-04-22. https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/
-262. 2026 Q1 Earnings Call transcript — Alphabet, 2026-04-29. https://s206.q4cdn.com/479360582/files/doc_events/2026/Apr/29/2026_Q1_Earnings_Transcript.pdf
-263. Standard PayGo / dynamic shared quota — Google Cloud, accessed 2026-12-05. https://docs.cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota
-264. Agent Platform Pricing (Google models) — Google Cloud, accessed 2026-12-05. https://cloud.google.com/vertex-ai/generative-ai/pricing
-265. Gemini Developer API pricing — Google, accessed 2026-12-05. https://aistudio.google.com/docs/pricing
-266. Cloud TPU pricing — Google Cloud, accessed 2026-12-05. https://cloud.google.com/tpu/pricing
-267. TPU regions and zones — Google Cloud documentation, 2026-12-02 (last updated). https://docs.cloud.google.com/tpu/docs/regions-zones
-268. Microsoft announces that Saudi Arabia East datacenter region will be available in November 2026 — Microsoft Source EMEA, 2026-08-31. https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/
+244. Gemini for business — Google Cloud, accessed 2026-12-05. https://cloud.google.com/gemini
+245. Google quietly shuts down its browser AI agent, Project Mariner — Gigazine, 2026-05-07. https://gigazine.net/gsc_news/en/20260507-google-shuts-down-project-mariner
+246. Jules is now available — Google, 2025-08-06. https://blog.google/technology/google-labs/jules-now-available/
+247. Google kills off Jules, its AI coding agent… — TechRadar, 2026-11-02. https://techradar.com/pro/google-kills-off-jules-its-ai-coding-agent-which-promised-to-do-all-the-jobs-you-didnt-want-to
+248. Firebase Studio sunset and project migration — Firebase docs, accessed 2026-12-05 (search excerpt). https://firebase.google.com/docs/studio/migrating-project
+249. Google launches Antigravity 2.0 with an updated desktop app and CLI tool — TechCrunch, 2026-05-19 (search result). https://techcrunch.com/2026/05/19/google-launches-antigravity-2-0-with-an-updated-desktop-app-and-cli-tool/
+250. Google's best Gemini demo was faked — TechCrunch, 2023-12-07. https://techcrunch.com/2023/12/07/googles-best-gemini-demo-was-faked/
+251. Gemini benchmark analysis — IEEE Spectrum, 2023-12. https://spectrum.ieee.org/amp/google-gemini-2666582939
+252. Model versions and lifecycle (Gemini on Vertex AI) — Google Cloud, accessed 2026-12-05. https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+253. Models (Gemini API) — Google, accessed 2026-12-05. https://aistudio.google.com/docs/models
+254. Gemini 3.1 Pro (Vertex AI model page) — Google Cloud, accessed 2026-12-05. https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/3-1-pro
+255. Gemini 4 Neon — Google Cloud documentation, 2026-12-04 (last updated). https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-neon
+256. Cloud TPU release notes — Google Cloud, accessed 2026-12-05. https://docs.cloud.google.com/tpu/docs/release-notes
+257. Announcing Ironwood TPUs General Availability and new Axion VMs — Google Cloud blog, 2025-11-06. https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads
+258. Introducing Trillium, sixth-generation TPUs — Google Cloud blog, 2024-05-15. https://cloud.google.com/blog/products/compute/introducing-trillium-6th-gen-tpus
+259. Ironwood: The first Google TPU for the age of inference — Google, 2025-04-09. https://blog.google/products/google-cloud/ironwood-tpu-age-of-inference/
+260. Our eighth generation TPUs: two chips for the agentic era — Google, 2026-04-22. https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/
+261. 2026 Q1 Earnings Call transcript — Alphabet, 2026-04-29. https://s206.q4cdn.com/479360582/files/doc_events/2026/Apr/29/2026_Q1_Earnings_Transcript.pdf
+262. Standard PayGo / dynamic shared quota — Google Cloud, accessed 2026-12-05. https://docs.cloud.google.com/vertex-ai/generative-ai/docs/dynamic-shared-quota
+263. Agent Platform Pricing (Google models) — Google Cloud, accessed 2026-12-05. https://cloud.google.com/vertex-ai/generative-ai/pricing
+264. Gemini Developer API pricing — Google, accessed 2026-12-05. https://aistudio.google.com/docs/pricing
+265. Cloud TPU pricing — Google Cloud, accessed 2026-12-05. https://cloud.google.com/tpu/pricing
+266. TPU regions and zones — Google Cloud documentation, 2026-12-02 (last updated). https://docs.cloud.google.com/tpu/docs/regions-zones
+267. Microsoft announces that Saudi Arabia East datacenter region will be available in November 2026 — Microsoft Source EMEA, 2026-08-31. https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/
