@@ -169,12 +169,11 @@ Use these consistently. If you find a better-sourced figure in the research, use
 - **No GPT-6.x model can be deployed in-country anywhere in APAC** (FACT, H). A current frontier OpenAI model is processed in-country on pay-as-you-go only in Australia East. Japan, Korea and India get GPT-5.x in-country only on Regional Provisioned throughput (US$2.28–2.72 per PTU-hour against US$1.00 Global).
 - Microsoft has an **APAC Data Zone** (processing within any APAC nation; a regional bloc, not in-country) at 1.2x Global. Google's multi-region endpoints exist only for `us` and `eu`.
 
-### Delivery-ledger totals (research totals; the ledger deliverable may re-rate)
+### Delivery-ledger totals, after the re-ratings in `04-promise-delivery-ledger.md`. Use these, not the research totals.
 
-- **Microsoft, 47 entries:** 17 DELIVERED, 9 UNVERIFIABLE, 7 PARTIAL, 5 DEPRECATED-REPOSITIONED, 4 DELAYED, 2 DELIVERED-LIMITED-ADOPTION, 1 LIMITED-AVAILABILITY, 1 ASPIRATIONAL-NOT-COMMITMENT, 1 MISSED-EXPLICIT (the CISPE settlement product).
-- **Google, 23 new entries on Microsoft-facing themes:** 10 DELIVERED, 5 DELAYED, 4 DEPRECATED-REPOSITIONED, 3 PARTIAL, 1 UNVERIFIABLE, 0 MISSED-EXPLICIT. They complement the re:Invent study's 34 Google entries, which are cited by id (PD-G-0xx), not repeated.
-- Timing: Microsoft's median announcement-to-GA for 11 product GAs is 7.5 months, close to Google's 7–8 months. Microsoft's material slips cluster in Windows/devices and in regulatory or partner commitments, not Azure platform GAs. When Google says "soon" about Workspace and agent features, the median wait is about a year; explicit Google calendar dates slip 1.5–8 months.
-- **If `04-promise-delivery-ledger.md` re-rates entries, its totals supersede these.** The lead will update this file.
+- **Microsoft, 47 entries:** 19 DELIVERED, 10 UNVERIFIABLE, 5 PARTIAL, 5 DEPRECATED-REPOSITIONED, 2 DELAYED, 2 DELIVERED-LIMITED-ADOPTION, 2 LIMITED-AVAILABILITY, 1 ASPIRATIONAL-NOT-COMMITMENT, 1 MISSED-EXPLICIT (the CISPE settlement product). Re-rated: PD-MSFT-002 DELAYED to DELIVERED (the 2025 date was a reported internal roadmap, not a public commitment); PD-MSFT-006 DELAYED to LIMITED-AVAILABILITY; PD-MSFT-010 PARTIAL to UNVERIFIABLE; PD-MSFT-043 PARTIAL to DELIVERED.
+- **Google, 23 new entries on Microsoft-facing themes:** 10 DELIVERED, 5 DELAYED, 4 DEPRECATED-REPOSITIONED, 3 PARTIAL, 1 UNVERIFIABLE, 0 MISSED-EXPLICIT. **Combined with the re:Invent study's 34 re-rated entries (57):** 24 DELIVERED, 10 DEPRECATED-REPOSITIONED, 7 PARTIAL, 7 DELAYED, 5 UNVERIFIABLE, 3 LIMITED-AVAILABILITY, 1 DELIVERED-LIMITED-ADOPTION, 0 MISSED-EXPLICIT.
+- **Patterns.** Microsoft rarely misses a dated commitment outright (1 of 15) but when late is very late (median 18.1 months on late items). Its distinctive weakness is verifiability: 21.3% UNVERIFIABLE against 8.8% for Google's combined record. Google's distinctive weakness is continuity: "soon" has meant about 12 months for Workspace and agent features, four developer products are being retired, and it renames at about Microsoft's rate. Microsoft's median announcement-to-GA for 11 product GAs is 7.5 months, close to Google's 7–8 months; its slips cluster in Windows/devices, capacity dates and regulatory or partner commitments, not Azure platform GAs.
 
 ## Conflicts already resolved
 
