@@ -22789,7 +22789,7 @@
   {
    "id": "F-003",
    "topic": "Claude APAC pricing",
-   "claim": "Bedrock Claude prices are identical in us-east-1, Tokyo, Mumbai, Sydney, Singapore and Seoul; only availability differs (Opus 5.5/Sonnet 5.5 regional endpoints listed in us-east-1, Tokyo and Sydney; Mumbai, Singapore, Seoul list global only for the newest models).",
+   "claim": "Bedrock Claude prices are identical in us-east-1, Tokyo, Mumbai, Sydney, Singapore and Seoul; only availability differs: regional/geo SKUs for Opus 5.5 and Haiku 5.5 exist in us-east-1, Tokyo and Sydney; Sonnet 5.5 regional in us-east-1 and Sydney (no Sonnet 5.5 SKU at all in the Tokyo file); Mumbai, Singapore and Seoul list only global SKUs for Opus 5.5 / Sonnet 5.5 / Haiku 5.5 / Fable 5.2.",
    "value": null,
    "unit": null,
    "label": "FACT",
