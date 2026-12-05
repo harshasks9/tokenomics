@@ -4,6 +4,173 @@
  "scope_note": "New Google ledger entries on themes where Google competes with Microsoft (Workspace AI, assistants, enterprise agents, coding, Chrome/Android, Workspace sovereignty, competition/multicloud commitments). Complements src/lib/reinvent-2026/research/ledger-google.json (PD-G-001..034), which is referenced, not repeated.",
  "ledger": [
   {
+   "id": "PD-GOOG-W-001",
+   "company": "Google",
+   "theme": "Workspace AI (Duet AI in Meet: take notes for me)",
+   "promise": "Duet AI in Meet \"will soon be able to capture notes, action items, and video snippets in real time\" (\"take notes for me\"), announced with Duet AI for Workspace GA at $30 per user-month for enterprises.",
+   "promise_date": "2023-08-29",
+   "promise_source": {
+    "title": "Duet AI for Google Workspace now generally available",
+    "url": "https://workspace.google.com/blog/product-announcements/duet-ai-in-workspace-now-available",
+    "date": "2023-08-29"
+   },
+   "promised_outcome": "Automatic AI meeting notes in Google Meet",
+   "timeline": "\"soon\"",
+   "what_shipped": "\"Take notes for me\" announced as available 2024-08-27, rollout complete ~2024-09-10, initially only for the Gemini Enterprise, Gemini Education Premium and AI Meetings & Messaging add-ons. Since 2025 it is part of Gemini-included Workspace plans; Help Center lists English, French, German and Italian note-taking, and an in-person-meeting variant in beta.",
+   "current_status": "GA in eligible Workspace editions, limited languages.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "Language coverage (four note-taking languages listed) and in-person meetings still beta.",
+   "customer_consequence": "Customers who bought Duet AI at $30 in late 2023 waited about a year for the flagship Meet feature shown at launch.",
+   "verdict": "DELAYED",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Duet AI for Google Workspace now generally available",
+     "url": "https://workspace.google.com/blog/product-announcements/duet-ai-in-workspace-now-available",
+     "date": "2023-08-29"
+    },
+    {
+     "title": "Google's Duet AI becomes a meeting assistant, doc summarizer and chat companion (TechCrunch)",
+     "url": "https://techcrunch.com/2023/08/29/googles-duet-ai-becomes-a-meeting-assistant-doc-summarizer-and-chat-companion",
+     "date": "2023-08-29"
+    },
+    {
+     "title": "\"Take notes for me\" in Google Meet is now available (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2024/08/take-notes-for-me-google-meet-gemini.html",
+     "date": "2024-08-27"
+    },
+    {
+     "title": "Take notes for me in Google Meet (Meet Help)",
+     "url": "https://support.google.com/meet/answer/14754931?hl=en",
+     "date": "accessed 2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-002",
+   "company": "Google",
+   "theme": "Workspace AI (Duet AI in Meet: attend for me)",
+   "promise": "Duet AI in Meet \"will be able to join the meeting on your behalf\" (\"attend for me\"); shown at the Duet AI GA launch.",
+   "promise_date": "2023-08-29",
+   "promise_source": {
+    "title": "Duet AI for Google Workspace now generally available",
+    "url": "https://workspace.google.com/blog/product-announcements/duet-ai-in-workspace-now-available",
+    "date": "2023-08-29"
+   },
+   "promised_outcome": "An AI delegate that attends meetings for a user",
+   "timeline": "none stated",
+   "what_shipped": "No launch, Labs release or withdrawal notice for \"attend for me\" was found in searches of Google's Workspace Updates blog, Meet Help Center and press (2026-12-05). Related features that did ship: \"take notes for me\" (PD-GOOG-W-001) and \"summary so far\". Constellation Research questioned at the time whether it was the 'killer app' (search snippet: details beyond the demo were scarce).",
+   "current_status": "Not found as an available feature; not publicly withdrawn.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "The headline 'AI attends for you' capability from the $30 Duet AI launch, 39 months on.",
+   "customer_consequence": "A key differentiator in the 2023 pitch against Microsoft 365 Copilot cannot be planned for.",
+   "verdict": "UNVERIFIABLE",
+   "confidence": "M",
+   "sources": [
+    {
+     "title": "Duet AI for Google Workspace now generally available",
+     "url": "https://workspace.google.com/blog/product-announcements/duet-ai-in-workspace-now-available",
+     "date": "2023-08-29"
+    },
+    {
+     "title": "Google's Duet AI becomes a meeting assistant, doc summarizer and chat companion (TechCrunch)",
+     "url": "https://techcrunch.com/2023/08/29/googles-duet-ai-becomes-a-meeting-assistant-doc-summarizer-and-chat-companion",
+     "date": "2023-08-29"
+    },
+    {
+     "title": "Google Workspace's generative AI overhaul: Is 'Attend for me' the killer app? (Constellation Research)",
+     "url": "https://www.constellationr.com/insights/news/google-workspaces-generative-ai-overhaul-attend-me-killer-app",
+     "date": "2023-08 (search snippet; not fetched)"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-003",
+   "company": "Google",
+   "theme": "Workspace AI pricing (no add-ons)",
+   "promise": "Google is \"bringing the latest generative AI capabilities to our business customers without the need to purchase any add-ons\" and is \"removing the need to pay for an add-on to access our latest generative AI capabilities\" (Gemini app, NotebookLM Plus, AI in Gmail, Docs, Sheets, Meet, Chat, Vids).",
+   "promise_date": "2025-01-15",
+   "promise_source": {
+    "title": "Google Workspace enables the future of AI-powered work for every business (J. Dischler)",
+    "url": "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI",
+    "date": "2025-01-15"
+   },
+   "promised_outcome": "One Workspace price includes Google's latest generative AI; no separate AI add-on",
+   "timeline": "new customers from 2025-01-16; existing customers from 2025-03-17 (>10 users) or 2025-07-07 (1-10 users)",
+   "what_shipped": "Gemini bundled with list-price rises (covered in re:Invent PD-G-006). Five months later (2025-06-26) Google launched \"Google AI Ultra for Business\", a self-serve paid add-on for Business and Enterprise editions with Veo 3, Flow, Deep Think, higher Gemini 2.5 Pro limits and Project Mariner (later renamed \"AI Ultra Access\" for most Workspace customers). Workspace Studio (Dec 2025) offered \"promotional access to higher usage limits\", with per-user limits to be published later.",
+   "current_status": "Core Gemini features are included in Business and Enterprise plans; Google's newest and highest-limit capabilities sit in a paid add-on (AI Ultra Access) and, for agents and enterprise search, in Gemini Enterprise seats (from $21/$30, see pricing.md).",
+   "adoption_evidence": "no public evidence found (no add-on seat counts)",
+   "remaining_gap": "\"Latest generative AI ... without ... any add-ons\" did not hold beyond five months for frontier features; AI Ultra Access price was not captured in this run (localised, click-through pricing).",
+   "customer_consequence": "Workspace buyers again face a base-plus-premium AI structure, similar to Microsoft's included Copilot Chat plus paid Microsoft 365 Copilot, though Google's base tier includes more in-app AI.",
+   "verdict": "PARTIAL",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Google Workspace enables the future of AI-powered work for every business",
+     "url": "https://workspace.google.com/blog/product-announcements/empowering-businesses-with-AI",
+     "date": "2025-01-15"
+    },
+    {
+     "title": "Google AI Ultra for Business (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2025/06/google-ai-ultra-for-business.html",
+     "date": "2025-06-26"
+    },
+    {
+     "title": "Google AI Ultra for Business add-on (9to5Google)",
+     "url": "https://9to5google.com/2025/06/26/google-ai-ultra-business/",
+     "date": "2025-06-26"
+    },
+    {
+     "title": "AI Ultra Access (Google Workspace Admin Help)",
+     "url": "https://knowledge.workspace.google.com/admin/gemini/ai-ultra-access",
+     "date": "accessed 2026-12-05"
+    },
+    {
+     "title": "Workspace Studio (Workspace Updates)",
+     "url": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html",
+     "date": "2025-12-03"
+    }
+   ]
+  },
+  {
+   "id": "PD-GOOG-W-004",
+   "company": "Google",
+   "theme": "Workspace AI (agents / automation)",
+   "promise": "Google Workspace Flows: Gemini-powered multi-step workflow automation with custom agents (\"Gems\") across Workspace, announced at Cloud Next 2025 in alpha for enterprise customers.",
+   "promise_date": "2025-04-09",
+   "promise_source": {
+    "title": "Google Workspace Studio launch coverage noting Flows entered alpha at Next 2025 (9to5Google)",
+    "url": "https://9to5google.com/2025/12/03/google-workspace-studio/",
+    "date": "2025-12-03"
+   },
+   "promised_outcome": "No-code agents and automations inside Workspace for business users (Google's answer to Copilot Studio-style agent building in Microsoft 365)",
+   "timeline": "none stated at alpha",
+   "what_shipped": "GA announced 2025-12-03 as Google Workspace Studio, \"an evolution of the capabilities we released in alpha as Google Workspace Flows\". Admin rollout from 2025-12-03; Scheduled Release end users from 2026-03-02; Google's 2026-03-19 update says it \"has now launched to all Rapid Release and Scheduled Release domains\". Editions: Business Starter/Standard/Plus, Enterprise Starter/Standard/Plus, Education, AI Ultra for Business. Connectors to Asana, Jira, Mailchimp, Salesforce.",
+   "current_status": "GA across Business, Enterprise and Education editions, with promotional usage limits.",
+   "adoption_evidence": "no public evidence found",
+   "remaining_gap": "Per-user usage limits were deferred to a later update; the boundary with Gemini Enterprise's Workflow Builder (GA 2026-09-03, see re:Invent google-portfolio) leaves two Google no-code agent builders.",
+   "customer_consequence": "Alpha to full availability took ~11 months with one rename; buyers must choose between Workspace Studio and Gemini Enterprise for agent building.",
+   "verdict": "DELIVERED",
+   "confidence": "H",
+   "sources": [
+    {
+     "title": "Introducing Google Workspace Studio: agents for everyday work (Google Workspace blog)",
+     "url": "https://workspace.google.com/blog/product-announcements/introducing-google-workspace-studio-agents-for-everyday-work",
+     "date": "2025-12-03"
+    },
+    {
+     "title": "Workspace Studio (Workspace Updates, with 2026-03-19 update)",
+     "url": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html",
+     "date": "2025-12-03"
+    },
+    {
+     "title": "Google Workspace Studio (9to5Google)",
+     "url": "https://9to5google.com/2025/12/03/google-workspace-studio/",
+     "date": "2025-12-03"
+    }
+   ]
+  },
+  {
    "id": "PD-GOOG-W-005",
    "company": "Google",
    "theme": "assistant migration (Google Assistant to Gemini, mobile)",
