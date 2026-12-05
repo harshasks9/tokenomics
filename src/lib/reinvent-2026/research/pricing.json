@@ -23809,17 +23809,17 @@
   {
    "id": "F-038",
    "topic": "Guardrail pricing contrast",
-   "claim": "Google Model Armor costs $0.10 per 1M tokens after 2M free (about $0.0004 per 1K characters at 4 chars/token); Bedrock Guardrails content filters cost $0.15 per 1K text units (1,000 characters each), i.e. roughly 300x higher per character at list price.",
+   "claim": "Google Model Armor costs $0.10 per 1M tokens after 2M free/month (about $0.025 per 1M characters at Google's 4 characters/token); Bedrock Guardrails content filters cost $0.15 per 1K text units of 1,000 characters (= $0.15 per 1M characters, charged per policy type). At list price Bedrock is roughly 6x more per character for a single content-filter policy.",
    "value": null,
    "unit": null,
-   "label": "FACT",
+   "label": "ESTIMATE",
    "confidence": "M",
    "source_title": "Security Command Center pricing / AWS Price List AmazonBedrock",
    "publisher": "Google / AWS",
    "url": "https://cloud.google.com/security-command-center/pricing",
    "pub_date": "accessed 2026-12-05",
    "stale": false,
-   "note": "ESTIMATE-style derived comparison; units differ (tokens vs text units)"
+   "note": "Derived comparison; units differ (tokens vs text units); Model Armor bundles several filters per call"
   },
   {
    "id": "F-039",
