@@ -345,7 +345,7 @@ GPT-6.2 Sol and Claude Sonnet 5.5 have the same per-token list prices on Foundry
 ### Verdict
 
 - **W3A: Microsoft wins, on fit; cost is level (1.00x).** The seats cost the same, Copilot works inside the apps where the work happens, and the Google route adds identity federation, a data store that went GA two days into Ignite, and a second vendor to onboard. Confidence M on fit, L on cost.
-  - Google is cheaper only if Copilot Credit use exceeds Gemini overage, and Google does not publish its overage rates. At $5 of credits against $0 of overage, Google is 1.17x cheaper.
+  - Google is cheaper only if Copilot Credit use exceeds Gemini overage, and Google does not publish its overage rates. At $5 of credits against $0 of overage, Microsoft costs 1.17x.
   - No discount is needed at base. In the E5-bound case E7 costs 1.10x before its Entra Suite is valued, and an E7 discount of about 9% erases that; with Agent 365 on the Google side Microsoft is already cheaper (0.94x).
   - What would flip it to Google: heavy Copilot Credit consumption with no matching Gemini overage, or a buyer who needs only search, chat and agents over Microsoft 365 data rather than help inside the Office apps.
   - [INPUT: second-vendor onboarding, compliance integration and run cost per user for Gemini Enterprise in a Microsoft 365 estate]
