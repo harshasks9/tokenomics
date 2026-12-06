@@ -1,6 +1,6 @@
 # Overview
 
-As of 2026-12-05 · Independent analysis from public sources · Internal and confidential draft
+As of 2026-12-05, MLPerf corrected 2026-12-06 · Independent analysis from public sources · Internal and confidential draft
 
 ## The six answers in brief
 
@@ -33,4 +33,5 @@ As of 2026-12-05 · Independent analysis from public sources · Internal and con
   - HYPOTHESIS: our judgment.
 - **Like-for-like comparisons.** A GA product is never compared with a roadmap item. Missing adoption data is not read as failure.
 - **Hostile review.** Four reviewers critiqued the whole study before publication: an AWS CEO, an AWS principal engineer, an enterprise CIO and an independent investor. Their 80 findings changed the framing of Google's commercial position, three claimed technical leads, the order of the bets and part of the P0 list.
+- **Correction, 2026-12-06.** The study first said Ironwood had no MLPerf result. It has one: in MLPerf Training v6.1 (2026-11-16) Ironwood trained DeepSeek-V3 671B on 8,192 chips in 1.70 minutes, about the same accelerator-hours as NVIDIA's 10,240 GB300 GPUs (1.38 minutes) and about 42% fewer than Azure's 10,240 GB200 GPUs (2.36 minutes) (FACT, H for the times; ESTIMATE, M for the ratios). That is parity with NVIDIA's current generation, not a lead. Trainium still has no MLPerf result, and Ironwood has no MLPerf Inference result. The Trainium3 against Ironwood pre-training comparison (W7A) is unchanged: MLPerf reports time to train, not the utilization it rests on. Source: https://mlcommons.org/2026/11/mlperf-training-v6-1-insights/
 - **Internal data.** Google-internal data appears only as [INPUT] placeholders. No internal owners, commitments or revenue figures are invented.

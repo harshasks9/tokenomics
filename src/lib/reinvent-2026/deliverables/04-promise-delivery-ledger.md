@@ -461,7 +461,7 @@ Sources for this table: [15][16][17][18][20][21][68][69][70][71][79][80][81][123
 | Graviton5 performance | Independent 30% gain over Graviton4 (PD-AWS-006) | Workload fit and Arm porting |
 | Bedrock model breadth, including the GA OpenAI models | GA notices are dated and checkable (PD-AWS-023) | Eligibility-gated models |
 | Bedrock lifecycle policy | Retirements have followed the published policy (PD-AWS-026) | Shorter 45-day floors on newer models such as Ergo |
-| Trainium3 cost per token | SemiAnalysis found Trainium3 with vLLM beats GB300 on cost per token at total cost of ownership across most of the curve, with weaker time to first token; AWS engineering supported the study (INDEPENDENT, M) | AWS's "more than 2x tokens per dollar" figure itself has not been reproduced. Neither vendor has MLPerf results for its current chip: AWS has never submitted Trainium; Google's last TPU submissions were Trillium in 2025, and Ironwood and TPU 8 have none (FACT, H) |
+| Trainium3 cost per token | SemiAnalysis found Trainium3 with vLLM beats GB300 on cost per token at total cost of ownership across most of the curve, with weaker time to first token; AWS engineering supported the study (INDEPENDENT, M) | AWS's "more than 2x tokens per dollar" figure itself has not been reproduced. Only Google has an MLPerf result for its current chip. In MLPerf Training v6.1 (2026-11-16), Ironwood trained DeepSeek-V3 671B on 8,192 chips in 1.70 minutes, about the same accelerator-hours as NVIDIA's 10,240 GB300 GPUs in 1.38 minutes (FACT, H for the times; ESTIMATE, M for the ratio). AWS has never submitted Trainium, and no Ironwood MLPerf Inference result exists (FACT, H) |
 
 Sources: [1][2][8][70][71][78][166].
 
@@ -637,7 +637,7 @@ The defensible position is a public proof standard: for any AI capability, a GA 
 | What will Claude Managed Agents on Bedrock cost at GA? | No charge in preview; Anthropic charges $0.08 per session-hour on its own platform | GA notice | 2027-04-15 |
 | Which Gemini 4 launch details are correct where sources conflict? | The research found a DataCamp post conflicting with the earnings call | Google primary pages | Next research cycle |
 | Do independent benchmarks for Ergo hold or move over 90 days? | The Ergo scrutiny row | Artificial Analysis and OpenRouter | 2027-03-05 |
-| Can anyone reproduce AWS's "more than 2x tokens per dollar" for Trainium3 against GB300? | Silicon claims; neither vendor has MLPerf results for its current chip | An independent benchmark without vendor support | Next research cycle |
+| Can anyone reproduce AWS's "more than 2x tokens per dollar" for Trainium3 against GB300? | Silicon claims; Trainium has no MLPerf result, and Ironwood has a training result but no inference result | An independent benchmark without vendor support | Next research cycle |
 | Does Bedrock Gateway already support models hosted on other clouds, or only "next year"? | Conflict between the What's New page and keynote recaps | Gateway documentation | 2027-04-15 |
 | Would a matched sample change the comparison? | The two ledgers were sampled differently (50 against 34 entries, different mixes) | A matched re-sample of 2023–26 keynote promises from both vendors. [INPUT: whether Cloud AI competitive intelligence wants this done] | Next research cycle |
 

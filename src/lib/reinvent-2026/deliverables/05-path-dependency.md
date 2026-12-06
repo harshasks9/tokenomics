@@ -317,7 +317,7 @@ A list price is not availability. Trainium2 is LIMITED-AVAILABILITY and Trainium
 - **Google's co-design loop is older, complete and proven in production.** DeepMind, TPU, XLA, JAX, Pathways and Gemini serving all sit inside one company. AWS's loop is newer and rests on two pillars: Anthropic as design partner and anchor tenant, and Ergo, "co-designed with Trainium" [71].
 - **The loop's benefit is not yet visible in Gemini prices.** Google ended the Gemini 4 Carbon and Argon launch promotion on 2026-11-30 and raises Flash list prices on 2027-01-01 [29]. Either co-design savings are being kept as margin, or capacity is being rationed by price. We cannot tell which (HYPOTHESIS, L).
 - **AWS has matched or beaten Google on the listed commercial terms of custom silicon.** That means short-term price per chip and named anchor-tenant gigawatts. On reserved windows the two are at parity ($1.77 against $1.82). Google's 3-year Ironwood price is the lowest per peak petaflop-hour, but it needs a 3-year commitment. Neither side's list price is reliably purchasable: Trainium2 launched in one region and is still sold out, and Ironwood's public zones are in one US region. Listed regional spread is therefore not a demonstrated advantage for either.
-- **Both are opaque.** Neither vendor has MLPerf results for its current chip: AWS has never submitted Trainium; Google's last TPU submissions were Trillium in 2025, and Ironwood and TPU 8 have none (FACT, H) [43]. Both vendors took part in the SemiAnalysis studies of their chips. The one independent inference benchmark covering both (InferenceX) shows neither clearly ahead of the other, and both behind FP4 NVIDIA systems on several models [43][62].
+- **Both are mostly opaque on inference.** Only Google has an MLPerf result for its current chip. In MLPerf Training v6.1 (2026-11-16), Ironwood trained DeepSeek-V3 671B on 8,192 chips in 1.70 minutes, about the same accelerator-hours as NVIDIA's 10,240 GB300 GPUs in 1.38 minutes (FACT, H for the times; ESTIMATE, M for the ratio) [135]. AWS has never submitted Trainium, and no Ironwood MLPerf Inference result exists (FACT, H) [43]. Both vendors took part in the SemiAnalysis studies of their chips. The one independent inference benchmark covering both (InferenceX) shows neither clearly ahead of the other, and both behind FP4 NVIDIA systems on several models [43][62].
 - **The 2027 contest is entirely theoretical today:** Trainium4 and Trainium3SR against TPU 8t and 8i. Google's specific exposure is that TPU 8 "GA later this year" had not been confirmed by 2026-12-05 [2].
 
 ### Verdict
@@ -326,7 +326,7 @@ A list price is not availability. Trainium2 is LIMITED-AVAILABILITY and Trainium
 
 ### What it means for Google
 
-- Publish verifiable numbers: MLPerf results for Ironwood, and cost per token for Gemini on TPU. Gap response: Improve distribution. Trade-off: it invites comparison where FP4 GPUs currently win, until TPU 8 ships with native FP4.
+- Publish verifiable numbers: an MLPerf Inference result for Ironwood (its training result is at parity with GB300), and cost per token for Gemini on TPU. Gap response: Improve distribution. Trade-off: it invites comparison where FP4 GPUs currently win, until TPU 8 ships with native FP4.
 - Confirm TPU 8t and 8i GA dates publicly. Trade-off: a firm date creates a new promise to keep, and the ledger already records Ironwood as delayed.
 - DWS Calendar already matches Trainium3 Capacity Blocks per peak petaflop-hour. Make it available at larger slice sizes and outside us-central1. Gap response: Build. Trade-off: more utilization risk on scarce TPU capacity.
 
@@ -844,3 +844,4 @@ The same lens applied to Google. Each item states the dependency, the evidence, 
 132. Alphabet Q3 2026 earnings release (Form 8-K Exhibit 99.1) — SEC EDGAR, 2026-10-28. https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm
 133. Amazon Bedrock Service Level Agreement — AWS, 2023-10-04 (fetched 2026-12-05). https://aws.amazon.com/bedrock/sla/
 134. Worldwide market share of leading cloud infrastructure service providers (Synergy Q1 2026) — Statista, 2026-12-05. https://www.statista.com/chart/18819/worldwide-market-share-of-leading-cloud-infrastructure-service-providers/
+135. MLPerf Training v6.1: Bigger Clusters, Broader Hardware — MLCommons, 2026-11-17. https://mlcommons.org/2026/11/mlperf-training-v6-1-insights/

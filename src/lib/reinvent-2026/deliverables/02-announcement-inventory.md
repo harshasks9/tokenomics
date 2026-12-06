@@ -443,7 +443,7 @@ AWS deserves credit here. Ergo is the strongest open-weight model of US origin o
 
 - **AWS's cost claim.** Trainium3 UltraServers deliver more than 2x the tokens per dollar of GB300 on InferenceX (AWS-CLAIM) [33].
 - **SemiAnalysis.** Trainium3 with vLLM beats GB300 on cost per token at total cost of ownership across most of the curve, with a weaker time to first token. AWS engineering supported the study (INDEPENDENT, M) [36].
-- **No MLPerf, on either side.** Neither vendor has MLPerf results for its current chip. AWS has never submitted Trainium; Google's last TPU submissions were Trillium in 2025, and Ironwood and TPU 8 have none (FACT, H) [37]. Both vendors took part in the SemiAnalysis studies of their chips.
+- **MLPerf: Ironwood has a training result; Trainium has none.** Only Google has an MLPerf result for its current chip. In MLPerf Training v6.1 (2026-11-16), Ironwood trained DeepSeek-V3 671B on 8,192 chips in 1.70 minutes, about the same accelerator-hours as NVIDIA's 10,240 GB300 GPUs in 1.38 minutes (FACT, H for the times; ESTIMATE, M for the ratio) [197]. AWS has never submitted Trainium, and no Ironwood MLPerf Inference result exists (FACT, H) [37]. Both vendors took part in the SemiAnalysis studies of their chips.
 - **Trainium4 targets.**
   - AWS now targets 10x MXFP4, 5x MXFP8 and 9x BF16 compute versus Trainium3, and 5x the memory bandwidth (AWS-CLAIM) [38].
   - No absolute specifications were published (INDEPENDENT) [38].
@@ -467,7 +467,7 @@ AWS deserves credit here. Ergo is the strongest open-weight model of US origin o
   - One response is for Google to publish comparable cost-per-token data. The trade-off is exposure to selective counter-benchmarks.
 - **What would change this view.**
   - An independent benchmark run without vendor support.
-  - MLPerf submissions from either vendor.
+  - An MLPerf Inference result from either vendor, and any MLPerf result for Trainium.
   - Trainium4 tape-out and absolute specifications.
   - TPU 8 GA with a price.
 
@@ -1149,7 +1149,7 @@ Every de-duplicated record, grouped by area.
 - **No new compute-volume deal** with a lab.
 - **No Bedrock in the European Sovereign Cloud.** This year's sovereign additions are CloudFront, Outposts, Prometheus and Transcribe [180].
 - **No SageMaker headline and no Amazon Q news.**
-- **No MLPerf submission** for Trainium. Google has none for Ironwood or TPU 8 either (FACT) [37].
+- **No MLPerf submission** for Trainium. Ironwood has an MLPerf Training v6.1 result, at about the same accelerator-hours as NVIDIA's GB300; it has no MLPerf Inference result, and TPU 8 has none (FACT) [197].
 - **Missing silicon details.** No absolute Trainium4 specifications, no Trainium3SR specification or price, and no P7 on-demand price.
 - **No EU or in-country Bedrock route for Ergo** (FACT) [22].
 - **A2A support** beyond the AgentCore Runtime is still "coming soon" (FACT) [196].
@@ -1391,3 +1391,4 @@ Every de-duplicated record, grouped by area.
 194. Nova 2.5 Sonic model card — AWS documentation (Bedrock User Guide), 2026-10-05. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.html
 195. Amazon Bedrock Model Catalog 2026 (notes Nova 2 Pro preview-only) — hidekazu-konishi.com, 2026-12-05 (accessed). https://hidekazu-konishi.com/entry/amazon_bedrock_model_catalog_2026.html
 196. Amazon Bedrock AgentCore FAQs (A2A 'broader support coming soon') — AWS, 2026-12-05 (accessed). https://aws.amazon.com/bedrock/agentcore/faqs/
+197. MLPerf Training v6.1: Bigger Clusters, Broader Hardware — MLCommons, 2026-11-17. https://mlcommons.org/2026/11/mlperf-training-v6-1-insights/
