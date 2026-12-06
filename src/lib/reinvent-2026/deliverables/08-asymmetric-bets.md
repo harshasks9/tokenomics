@@ -180,7 +180,7 @@ Each bet section answers the questions in mandate §10, plus the two lines added
   - GAP-19, anchor-lab committed capacity: sign a second anchor, preferably one not already tied to AWS.
   - GAP-03, capacity. External sales compete with Cloud quotas, so D1 sets a fixed tranche for anchor-lab and external capacity through 2028 (EX-01).
   - GAP-20, custom accelerators in APAC.
-  - Publish verifiable numbers: Ironwood MLPerf results and cost per token (PE-11). Neither vendor has MLPerf results for its current chip.
+  - Publish verifiable numbers: an Ironwood MLPerf Inference result and cost per token (PE-11). Ironwood's MLPerf Training v6.1 result is at parity with GB300; Trainium has no MLPerf result.
 - **How it monetizes.**
   - TPU system sales, leases and managed capacity in partner facilities.
   - Software and support.

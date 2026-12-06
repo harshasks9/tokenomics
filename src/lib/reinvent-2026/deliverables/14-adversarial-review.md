@@ -53,7 +53,7 @@ This document records what changed, then gives the explicit items and the six di
 | Workload cost ratios | List price against list price | Each ratio now shows the AWS-only discount that erases Google's lead, because AWS-primary buyers draw Bedrock spend down against signed commitments. Other changes: W8's cross-cloud case carries an AWS egress sensitivity. W5 is a Google win of 1.6x to 1.8x, not "parity with three changes". W7 training is too close to call. | CIO-01, CIO-02, CEO-05, AWSPE-09, AWSPE-12, AWSPE-13 |
 | Bets | Six bets, led by knowledge workers from Workspace | A foundation move comes first: a Gemini lead on agentic work, at scale, on GA terms, and not on Bedrock. Then five bets, led by TPU beyond Google Cloud. Voice becomes a P1 product play | CEO-01, CEO-04, CEO-07, CEO-17, CIO-02, INV-08 |
 | P0s | Six P0s, including Japan in-country Gemini | Japan moves to P1: MUFG is an AWS win, with no evidence that Google competed. TPU 8 GA or a public reset becomes P0. P0-2 becomes a policy rather than a price level. The 2027 capacity allocation (D1) is set on margin per accelerator-hour. The Claude cost-per-task P0 is verify-first | CEO-08, CEO-09, CIO-06, CIO-07, CIO-08, INV-07, INV-09, INV-10 |
-| Symmetry | Several tests applied to AWS only | Now applied to both sides: MLPerf absence, backlog concentration, Anthropic dependence, the capital cycle, unpublished on-premises prices and the uptime SLA (Bedrock 99.9% against Google 99.5%). The claim that Bedrock is the only catalog with both labs was wrong: Microsoft Foundry also carries both [25] | AWSPE-08, AWSPE-14, CEO-12, CEO-13, CIO-12, INV-04, INV-05, INV-11, INV-13 |
+| Symmetry | Several tests applied to AWS only | Now applied to both sides: MLPerf coverage, backlog concentration, Anthropic dependence, the capital cycle, unpublished on-premises prices and the uptime SLA (Bedrock 99.9% against Google 99.5%). The claim that Bedrock is the only catalog with both labs was wrong: Microsoft Foundry also carries both [25] | AWSPE-08, AWSPE-14, CEO-12, CEO-13, CIO-12, INV-04, INV-05, INV-11, INV-13 |
 
 ### Findings applied in modified form
 
@@ -211,7 +211,7 @@ The ledger totals in `04` and the matrix rating changes in `03` reflect the corr
   - The lab share of Google's backlog.
   - Alphabet's equity position in Anthropic.
   - Bedrock revenue and margin.
-- **Same-model silicon comparisons.** There is no same-model TPU against Trainium test and no independent training utilization at scale for either chip. Neither vendor has MLPerf results for its current chip.
+- **Same-model silicon comparisons.** There is no same-model TPU against Trainium test and no independent training utilization at scale for either chip. Trainium has no MLPerf result; Ironwood's MLPerf Training v6.1 result (missed in this study and corrected on 2026-12-06) is at parity with GB300 [45].
 - **Gemini 4-era demand.** Enterprise spend share after Gemini 4 shipped, and price elasticity after the promotion ended on 2026-11-30.
 - **Regulated Japan.** Whether the newest AI services on either cloud meet FSA and FISC requirements and appear in ISMAP.
 - **Cross-cloud data volume.** How much data BigQuery cross-cloud queries move out of AWS in practice.
@@ -361,3 +361,4 @@ Make that model easy to buy and run under the customer's existing AWS controls.
 42. Amazon Ergo-1.0 model card — AWS Bedrock User Guide, 2026-12-01. https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
 43. Amazon EC2 Trn3 UltraServers — AWS, 2026-12-05 (accessed). https://aws.amazon.com/ec2/instance-types/trn3/
 44. Government cloud provider counts (column) — issoh, accessed 2026-12-05. https://www.issoh.co.jp/md/column/16643
+45. MLPerf Training v6.1: Bigger Clusters, Broader Hardware — MLCommons, 2026-11-17. https://mlcommons.org/2026/11/mlperf-training-v6-1-insights/

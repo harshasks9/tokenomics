@@ -666,7 +666,7 @@ The Bedrock text-unit lines (Automated Reasoning and injection screening) conver
   - Trn3 Capacity Blocks are sold in two locations only, us-east-2 and South Bend [12].
   - Ironwood's documented zones are in us-central1 only, and slices above 2,048 chips go through the account team [49].
   - Both managements say capacity is constrained. A listing is not obtainable capacity on either cloud.
-- **Benchmark coverage.** Neither vendor has MLPerf results for its current chip. AWS has never submitted Trainium; Google's last TPU submissions were Trillium in 2025, and Ironwood and TPU 8 have none (FACT, H) [73]. Both vendors took part in the SemiAnalysis studies of their chips.
+- **Benchmark coverage.** Only Google has an MLPerf result for its current chip. In MLPerf Training v6.1 (2026-11-16), Ironwood trained DeepSeek-V3 671B on 8,192 chips in 1.70 minutes, about the same accelerator-hours as NVIDIA's 10,240 GB300 GPUs in 1.38 minutes (FACT, H for the times; ESTIMATE, M for the ratio) [74]. AWS has never submitted Trainium, and no Ironwood MLPerf Inference result exists (FACT, H) [73]. Both vendors took part in the SemiAnalysis studies of their chips.
 - **Trainium vs GPUs.** AWS claims more than 2x the tokens per dollar of GB300 (AWS-CLAIM). SemiAnalysis broadly supports this on one inference model, with AWS engineering support (INDEPENDENT, M) [52]. That is a GPU comparison. Against TPUs at list price, the economics are close.
 
 ### Lock-in
@@ -935,3 +935,4 @@ Everything here is an ASSUMPTION or ESTIMATE, not a verified price. Each has its
 71. Amazon Bedrock Service Level Agreement — AWS, 2023-10-04 (fetched 2026-12-05). https://aws.amazon.com/bedrock/sla/
 72. Amazon Ergo 1.0 Review: Benchmarks, Pricing and Our Tests vs Claude Opus 5.5 — AI/ML API blog, 2026-12-01 (updated 2026-12-03). https://aimlapi.com/blog/amazon-ergo-review
 73. MLCommons result repositories (training v5.0 to v6.0, inference v5.0 to v6.0) — MLCommons on GitHub, 2026-12-05 (accessed). https://github.com/mlcommons/inference_results_v6.0/tree/main/closed
+74. MLPerf Training v6.1: Bigger Clusters, Broader Hardware — MLCommons, 2026-11-17. https://mlcommons.org/2026/11/mlperf-training-v6-1-insights/
